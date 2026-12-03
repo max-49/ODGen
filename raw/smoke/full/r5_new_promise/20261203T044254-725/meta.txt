@@ -1,0 +1,26 @@
+config=full
+await_mode=full
+case_id=r5_new_promise
+case_file=/sessions/rcw-01qv62hwc9fogyfdhjflrxat/mnt/csec-759-final/repo/cases/r5_new_promise.js
+case_sha256=466fa59a60b60d22ec87315877a282866338ae0a6e7a576063cca0c8590d8675
+vul_type=os_command
+command=ODGEN_AWAIT_MODE=full uv run --frozen python ./odgen.py /sessions/rcw-01qv62hwc9fogyfdhjflrxat/mnt/csec-759-final/repo/cases/r5_new_promise.js -m -a -q -t os_command --timeout 120
+odgen_dir=/sessions/rcw-01qv62hwc9fogyfdhjflrxat/mnt/csec-759-final/repo/ODGen
+odgen_commit=69f1591760ff3a90f2f4e4c9d7e76ed6222673a2
+odgen_branch=master
+odgen_diff_vs_c5157ee_sha256=f1d9068d8cd5a5f39bd676860effb4b43f4f227f1c0f6046fa5b257ac93df609
+odgen_modified_files=0
+python=Python 3.11.17
+node=v22.23.5
+babel=7.29.7
+uv_lock_sha256=82c942d7a111a943909f69213b2d4dff61a74aa05663bc0174358d1c999846a4
+host=Linux aarch64
+start_epoch=1796272974.8087614
+end_epoch=1796272975.2412446
+wall_s=0.432
+peak_rss_kb=68768
+graph_size=2671
+await_sync_decisions=B1_settled:1 
+exit_status=0
+status=ok
+verdict=DETECTED
