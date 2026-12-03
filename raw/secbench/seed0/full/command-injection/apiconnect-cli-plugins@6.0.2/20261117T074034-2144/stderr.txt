@@ -1,0 +1,4176 @@
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['274', '910', '1069', '1088', '6683'], ['862', '910', '1069', '1088', '6683'], ['877', '1069', '1088', '6683'], ['862', '1069', '1088', '6683'], ['274', '910', '1069', '6683'], ['862', '910', '1069', '6683'], ['862', '1088', '6683'], ['877', '1069', '6683'], ['862', '1069', '6683']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 30	var userPluginBaseDir = path.resolve(getConfigDir(), 'plugins', 'node_modules');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 147	    var maybeLocalPath = path.resolve(pluginUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 177	      installCmd = format('%s --registry=%s', installCmd, registryUri);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 141	  var npmScript = which('npm') || which('npm.bat');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 140	function installPlugin(pluginUri, registryUri) {
+  var npmScript = which('npm') || which('npm.bat');
+  if (!npmScript) {
+    throw new Error(g.f('The npm executable is not found on the path.'));
+  }
+
+  try {
+    var maybeLocalPath = path.resolve(pluginUri);
+    if (fs.statSync(maybeLocalPath)) {
+      pluginUri = maybeLocalPath;
+    }
+  } catch (e) {
+    // ignore
+  }
+
+  return mktmpdir()
+    .then(installPluginInDir)
+    .then(function(pluginDir) {
+      if (!validatePlugin(pluginDir)) {
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

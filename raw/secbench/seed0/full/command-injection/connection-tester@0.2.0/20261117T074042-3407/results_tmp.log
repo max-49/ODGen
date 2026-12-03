@@ -1,0 +1,288 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 8	let SOCKET_TIMEOUT = 1000;   //Setting 1s as max acceptable timeout
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 12	    const scriptPath = path.join(__dirname, "./scripts/connection-tester");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 67	module.exports = {
+
+    timeout: function (socketTimeout) {
+
+        if (!!socketTimeout) {
+            SOCKET_TIMEOUT = socketTimeout;
+        }
+
+        return SOCKET_TIMEOUT;
+
+    },
+    test: function ConnectionTester(host, port, callbackOrConnectTimeout, callback) {
+
+        // for backward compatibility
+        if (typeof callbackOrConnectTimeout === 'function') {
+            console.log('deprecated: Please migrate to the new interface ConnectionTester\(host, port, timeout, callback\)');
+            return testAsync(host, port, SOCKET_TIMEOUT, callbackOrConnectTimeout);
+        }
+        if (typeof callbackOrConnectTimeout === 'number') {
+            if (callback) {
+                return testAsync(host, port, callbackOrConnectTimeout, callback);
+            } else {
+                return testSync(host, port, callbackOrConnectTimeout);
+            }
+        }
+        if (callbackOrConnectTimeout === undefined) {
+            return testSync(host, port, SOCKET_TIMEOUT);
+        }
+    }
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 11	    const nodeBinary = process.execPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 10	function testSync(host, port, connectTimeout) {
+    const nodeBinary = process.execPath;
+    const scriptPath = path.join(__dirname, "./scripts/connection-tester");
+    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+
+    const shellOut = shell.execSync(cmd).toString();
+
+    const output = {
+        success: false,
+        error: null
+    };
+
+    if (shellOut) {
+      if (shellOut.match(/true/)) {
+        output.success = true;
+      } else {
+        output.error = shellOut;
+      }
+    } else {
+        output.error = "No output from connection test";
+    }
+    return output;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 8	let SOCKET_TIMEOUT = 1000;   //Setting 1s as max acceptable timeout
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 12	    const scriptPath = path.join(__dirname, "./scripts/connection-tester");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 67	module.exports = {
+
+    timeout: function (socketTimeout) {
+
+        if (!!socketTimeout) {
+            SOCKET_TIMEOUT = socketTimeout;
+        }
+
+        return SOCKET_TIMEOUT;
+
+    },
+    test: function ConnectionTester(host, port, callbackOrConnectTimeout, callback) {
+
+        // for backward compatibility
+        if (typeof callbackOrConnectTimeout === 'function') {
+            console.log('deprecated: Please migrate to the new interface ConnectionTester\(host, port, timeout, callback\)');
+            return testAsync(host, port, SOCKET_TIMEOUT, callbackOrConnectTimeout);
+        }
+        if (typeof callbackOrConnectTimeout === 'number') {
+            if (callback) {
+                return testAsync(host, port, callbackOrConnectTimeout, callback);
+            } else {
+                return testSync(host, port, callbackOrConnectTimeout);
+            }
+        }
+        if (callbackOrConnectTimeout === undefined) {
+            return testSync(host, port, SOCKET_TIMEOUT);
+        }
+    }
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 11	    const nodeBinary = process.execPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 10	function testSync(host, port, connectTimeout) {
+    const nodeBinary = process.execPath;
+    const scriptPath = path.join(__dirname, "./scripts/connection-tester");
+    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+
+    const shellOut = shell.execSync(cmd).toString();
+
+    const output = {
+        success: false,
+        error: null
+    };
+
+    if (shellOut) {
+      if (shellOut.match(/true/)) {
+        output.success = true;
+      } else {
+        output.error = shellOut;
+      }
+    } else {
+        output.error = "No output from connection test";
+    }
+    return output;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 8	let SOCKET_TIMEOUT = 1000;   //Setting 1s as max acceptable timeout
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 12	    const scriptPath = path.join(__dirname, "./scripts/connection-tester");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 67	module.exports = {
+
+    timeout: function (socketTimeout) {
+
+        if (!!socketTimeout) {
+            SOCKET_TIMEOUT = socketTimeout;
+        }
+
+        return SOCKET_TIMEOUT;
+
+    },
+    test: function ConnectionTester(host, port, callbackOrConnectTimeout, callback) {
+
+        // for backward compatibility
+        if (typeof callbackOrConnectTimeout === 'function') {
+            console.log('deprecated: Please migrate to the new interface ConnectionTester\(host, port, timeout, callback\)');
+            return testAsync(host, port, SOCKET_TIMEOUT, callbackOrConnectTimeout);
+        }
+        if (typeof callbackOrConnectTimeout === 'number') {
+            if (callback) {
+                return testAsync(host, port, callbackOrConnectTimeout, callback);
+            } else {
+                return testSync(host, port, callbackOrConnectTimeout);
+            }
+        }
+        if (callbackOrConnectTimeout === undefined) {
+            return testSync(host, port, SOCKET_TIMEOUT);
+        }
+    }
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 11	    const nodeBinary = process.execPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 10	function testSync(host, port, connectTimeout) {
+    const nodeBinary = process.execPath;
+    const scriptPath = path.join(__dirname, "./scripts/connection-tester");
+    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+
+    const shellOut = shell.execSync(cmd).toString();
+
+    const output = {
+        success: false,
+        error: null
+    };
+
+    if (shellOut) {
+      if (shellOut.match(/true/)) {
+        output.success = true;
+      } else {
+        output.error = shellOut;
+      }
+    } else {
+        output.error = "No output from connection test";
+    }
+    return output;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/connection-tester@0.2.0/package/index.js
+Line 13	    const cmd = util.format('"%s" "%s" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+

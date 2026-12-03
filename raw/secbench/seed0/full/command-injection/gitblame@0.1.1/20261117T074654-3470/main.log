@@ -1,0 +1,840 @@
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Current node: 14 Program (line: 9, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 9, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 9, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 9, parent: 18, funcid: 14)
+Current node: 21 MemberExpression (line: 9, parent: 18, funcid: 14)
+Current node: 22 CallExpression (line: 9, parent: 21, funcid: 14)
+Current node: 24 Identifier (line: 9, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 9, parent: 25, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js.
+Current node: 27 Identifier (line: 9, parent: 21, funcid: 14)
+Current node: 28 VariableDeclaration (line: 10, parent: 17, funcid: 14)
+Current node: 28 VariableDeclarator (line: 10, parent: 17, funcid: 14)
+Current node: 29 Identifier (line: 10, parent: 28, funcid: 14)
+Current node: 31 CallExpression (line: 10, parent: 28, funcid: 14)
+Current node: 33 Identifier (line: 10, parent: 31, funcid: 14)
+Current node: 35 Literal (line: 10, parent: 34, funcid: 14)
+Current node: 36 ExpressionStatement (line: 12, parent: 17, funcid: 14)
+Current node: 36 AssignmentExpression (line: 12, parent: 17, funcid: 14)
+Current node: 37 MemberExpression (line: 12, parent: 36, funcid: 14)
+Current node: 38 Identifier (line: 12, parent: 37, funcid: 14)
+Current node: 40 Identifier (line: 12, parent: 37, funcid: 14)
+Current node: 41 FunctionExpression (line: 12, parent: 36, funcid: 14)
+Make 42 CFG_FUNC_ENTRY Artificial node
+Make 43 CFG_FUNC_EXIT Artificial node
+Current node: 49 Identifier (line: 12, parent: 47, funcid: 41)
+Current node: 53 Identifier (line: 12, parent: 51, funcid: 41)
+Current node: 56 BlockStatement (line: 12, parent: 41, funcid: 41)
+Current node: 57 VariableDeclaration (line: 13, parent: 56, funcid: 41)
+Current node: 57 VariableDeclarator (line: 13, parent: 56, funcid: 41)
+Current node: 58 Identifier (line: 13, parent: 57, funcid: 41)
+Current node: 60 CallExpression (line: 13, parent: 57, funcid: 41)
+Current node: 61 Identifier (line: 13, parent: 60, funcid: 41)
+Current node: 63 Identifier (line: 13, parent: 60, funcid: 41)
+Current node: 65 Identifier (line: 13, parent: 64, funcid: 41)
+Current node: 67 VariableDeclaration (line: 14, parent: 56, funcid: 41)
+Current node: 67 VariableDeclarator (line: 14, parent: 56, funcid: 41)
+Current node: 68 Identifier (line: 14, parent: 67, funcid: 41)
+Current node: 70 CallExpression (line: 14, parent: 67, funcid: 41)
+Current node: 71 Identifier (line: 14, parent: 70, funcid: 41)
+Current node: 73 Identifier (line: 14, parent: 70, funcid: 41)
+Current node: 75 Identifier (line: 14, parent: 74, funcid: 41)
+Current node: 77 ExpressionStatement (line: 15, parent: 56, funcid: 41)
+Current node: 77 CallExpression (line: 15, parent: 56, funcid: 41)
+Current node: 79 Identifier (line: 15, parent: 77, funcid: 41)
+Current node: 81 BinaryExpression (line: 15, parent: 80, funcid: 41)
+Current node: 82 Literal (line: 15, parent: 81, funcid: 41)
+Current node: 83 Identifier (line: 15, parent: 81, funcid: 41)
+Current node: 85 ObjectExpression (line: 15, parent: 80, funcid: 41)
+Current node: 86 Property (line: 15, parent: 85, funcid: 41)
+Current node: 87 Identifier (line: 15, parent: 86, funcid: 41)
+Current node: 89 Identifier (line: 15, parent: 86, funcid: 41)
+Current node: 90 FunctionExpression (line: 15, parent: 80, funcid: 41)
+Make 91 CFG_FUNC_ENTRY Artificial node
+Make 92 CFG_FUNC_EXIT Artificial node
+Current node: 98 Identifier (line: 15, parent: 96, funcid: 90)
+Current node: 102 Identifier (line: 15, parent: 100, funcid: 90)
+Current node: 106 Identifier (line: 15, parent: 104, funcid: 90)
+Current node: 109 BlockStatement (line: 15, parent: 90, funcid: 90)
+Current node: 110 IfStatement (line: 16, parent: 109, funcid: 90)
+Current node: 112 BinaryExpression (line: 16, parent: 111, funcid: 90)
+Current node: 113 Identifier (line: 16, parent: 112, funcid: 90)
+Current node: 115 Literal (line: 16, parent: 112, funcid: 90)
+Current node: 118 BlockStatement (line: 16, parent: 111, funcid: 90)
+Current node: 119 ExpressionStatement (line: 17, parent: 118, funcid: 90)
+Current node: 119 CallExpression (line: 17, parent: 118, funcid: 90)
+Current node: 120 Identifier (line: 17, parent: 119, funcid: 90)
+Current node: 122 Identifier (line: 17, parent: 119, funcid: 90)
+Current node: 124 BinaryExpression (line: 17, parent: 123, funcid: 90)
+Current node: 125 Literal (line: 17, parent: 124, funcid: 90)
+Current node: 126 Identifier (line: 17, parent: 124, funcid: 90)
+Current node: 128 ReturnStatement (line: 18, parent: 118, funcid: 90)
+Current node: 129 CallExpression (line: 18, parent: 128, funcid: 90)
+Current node: 131 Identifier (line: 18, parent: 129, funcid: 90)
+Current node: 133 NewExpression (line: 18, parent: 132, funcid: 90)
+Current node: 135 Identifier (line: 18, parent: 133, funcid: 90)
+Current node: 137 Identifier (line: 18, parent: 136, funcid: 90)
+Current node: 139 VariableDeclaration (line: 20, parent: 109, funcid: 90)
+Current node: 139 VariableDeclarator (line: 20, parent: 109, funcid: 90)
+Current node: 140 Identifier (line: 20, parent: 139, funcid: 90)
+Current node: 142 CallExpression (line: 20, parent: 139, funcid: 90)
+Current node: 143 Identifier (line: 20, parent: 142, funcid: 90)
+Current node: 145 Identifier (line: 20, parent: 142, funcid: 90)
+Current node: 147 Literal (line: 20, parent: 146, funcid: 90)
+Current node: 148 ExpressionStatement (line: 21, parent: 109, funcid: 90)
+Current node: 148 CallExpression (line: 21, parent: 109, funcid: 90)
+Current node: 149 Identifier (line: 21, parent: 148, funcid: 90)
+Current node: 151 Identifier (line: 21, parent: 148, funcid: 90)
+Current node: 153 Literal (line: 21, parent: 152, funcid: 90)
+Current node: 154 ExpressionStatement (line: 22, parent: 109, funcid: 90)
+Current node: 154 CallExpression (line: 22, parent: 109, funcid: 90)
+Current node: 156 Identifier (line: 22, parent: 154, funcid: 90)
+Current node: 158 Literal (line: 22, parent: 157, funcid: 90)
+Current node: 161 Identifier (line: 22, parent: 157, funcid: 90)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Current node: 168 Program (line: 1, parent: 167, funcid: null)
+Make 169 CFG_FUNC_ENTRY Artificial node
+Make 170 CFG_FUNC_EXIT Artificial node
+Current node: 172 FunctionDeclaration (line: 1, parent: 171, funcid: 168)
+Make 173 CFG_FUNC_ENTRY Artificial node
+Make 174 CFG_FUNC_EXIT Artificial node
+Current node: 175 Identifier (line: 1, parent: 172, funcid: 172)
+Current node: 180 Identifier (line: 1, parent: 178, funcid: 172)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 182 BlockStatement (line: 1, parent: 172, funcid: 172)
+Current node: 183 VariableDeclaration (line: 2, parent: 182, funcid: 172)
+Current node: 183 VariableDeclarator (line: 2, parent: 182, funcid: 172)
+Current node: 184 Identifier (line: 2, parent: 183, funcid: 172)
+Current node: 186 Literal (line: 2, parent: 183, funcid: 172)
+Current node: 187 VariableDeclaration (line: 3, parent: 182, funcid: 172)
+Current node: 187 VariableDeclarator (line: 3, parent: 182, funcid: 172)
+Current node: 188 Identifier (line: 3, parent: 187, funcid: 172)
+Current node: 190 Literal (line: 3, parent: 187, funcid: 172)
+Current node: 191 VariableDeclaration (line: 4, parent: 182, funcid: 172)
+Current node: 191 VariableDeclarator (line: 4, parent: 182, funcid: 172)
+Current node: 192 Identifier (line: 4, parent: 191, funcid: 172)
+Current node: 194 Literal (line: 4, parent: 191, funcid: 172)
+Current node: 195 VariableDeclaration (line: 5, parent: 182, funcid: 172)
+Current node: 195 VariableDeclarator (line: 5, parent: 182, funcid: 172)
+Current node: 196 Identifier (line: 5, parent: 195, funcid: 172)
+Current node: 198 Identifier (line: 5, parent: 195, funcid: 172)
+Current node: 200 ExpressionStatement (line: 6, parent: 182, funcid: 172)
+Current node: 200 CallExpression (line: 6, parent: 182, funcid: 172)
+Current node: 202 Identifier (line: 6, parent: 200, funcid: 172)
+Current node: 204 Identifier (line: 6, parent: 203, funcid: 172)
+Current node: 206 ExpressionStatement (line: 7, parent: 182, funcid: 172)
+Current node: 206 CallExpression (line: 7, parent: 182, funcid: 172)
+Current node: 208 Identifier (line: 7, parent: 206, funcid: 172)
+Current node: 210 Identifier (line: 7, parent: 209, funcid: 172)
+Current node: 212 Identifier (line: 7, parent: 209, funcid: 172)
+Current node: 214 Identifier (line: 7, parent: 209, funcid: 172)
+Current node: 216 ExpressionStatement (line: 8, parent: 182, funcid: 172)
+Current node: 216 CallExpression (line: 8, parent: 182, funcid: 172)
+Current node: 218 Identifier (line: 8, parent: 216, funcid: 172)
+Current node: 220 Identifier (line: 8, parent: 219, funcid: 172)
+Current node: 222 Identifier (line: 8, parent: 219, funcid: 172)
+Current node: 224 Identifier (line: 8, parent: 219, funcid: 172)
+Current node: 228 FunctionDeclaration (line: 11, parent: 171, funcid: 168)
+Make 229 CFG_FUNC_ENTRY Artificial node
+Make 230 CFG_FUNC_EXIT Artificial node
+Current node: 231 Identifier (line: 11, parent: 228, funcid: 228)
+Current node: 236 Identifier (line: 11, parent: 234, funcid: 228)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 238 BlockStatement (line: 11, parent: 228, funcid: 228)
+Current node: 239 VariableDeclaration (line: 12, parent: 238, funcid: 228)
+Current node: 239 VariableDeclarator (line: 12, parent: 238, funcid: 228)
+Current node: 240 Identifier (line: 12, parent: 239, funcid: 228)
+Current node: 242 Literal (line: 12, parent: 239, funcid: 228)
+Current node: 243 VariableDeclaration (line: 13, parent: 238, funcid: 228)
+Current node: 243 VariableDeclarator (line: 13, parent: 238, funcid: 228)
+Current node: 244 Identifier (line: 13, parent: 243, funcid: 228)
+Current node: 246 Literal (line: 13, parent: 243, funcid: 228)
+Current node: 247 VariableDeclaration (line: 14, parent: 238, funcid: 228)
+Current node: 247 VariableDeclarator (line: 14, parent: 238, funcid: 228)
+Current node: 248 Identifier (line: 14, parent: 247, funcid: 228)
+Current node: 250 Literal (line: 14, parent: 247, funcid: 228)
+Current node: 251 VariableDeclaration (line: 15, parent: 238, funcid: 228)
+Current node: 251 VariableDeclarator (line: 15, parent: 238, funcid: 228)
+Current node: 252 Identifier (line: 15, parent: 251, funcid: 228)
+Current node: 254 Identifier (line: 15, parent: 251, funcid: 228)
+Current node: 256 ExpressionStatement (line: 16, parent: 238, funcid: 228)
+Current node: 256 CallExpression (line: 16, parent: 238, funcid: 228)
+Current node: 258 Identifier (line: 16, parent: 256, funcid: 228)
+Current node: 260 Identifier (line: 16, parent: 259, funcid: 228)
+Current node: 262 ExpressionStatement (line: 17, parent: 238, funcid: 228)
+Current node: 262 CallExpression (line: 17, parent: 238, funcid: 228)
+Current node: 264 Identifier (line: 17, parent: 262, funcid: 228)
+Current node: 266 Identifier (line: 17, parent: 265, funcid: 228)
+Current node: 268 Identifier (line: 17, parent: 265, funcid: 228)
+Current node: 270 Identifier (line: 17, parent: 265, funcid: 228)
+Current node: 274 FunctionDeclaration (line: 20, parent: 171, funcid: 168)
+Make 275 CFG_FUNC_ENTRY Artificial node
+Make 276 CFG_FUNC_EXIT Artificial node
+Current node: 277 Identifier (line: 20, parent: 274, funcid: 274)
+Current node: 282 Identifier (line: 20, parent: 280, funcid: 274)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 284 BlockStatement (line: 20, parent: 274, funcid: 274)
+Current node: 285 VariableDeclaration (line: 21, parent: 284, funcid: 274)
+Current node: 285 VariableDeclarator (line: 21, parent: 284, funcid: 274)
+Current node: 286 Identifier (line: 21, parent: 285, funcid: 274)
+Current node: 288 Literal (line: 21, parent: 285, funcid: 274)
+Current node: 289 VariableDeclaration (line: 22, parent: 284, funcid: 274)
+Current node: 289 VariableDeclarator (line: 22, parent: 284, funcid: 274)
+Current node: 290 Identifier (line: 22, parent: 289, funcid: 274)
+Current node: 292 Literal (line: 22, parent: 289, funcid: 274)
+Current node: 293 VariableDeclaration (line: 23, parent: 284, funcid: 274)
+Current node: 293 VariableDeclarator (line: 23, parent: 284, funcid: 274)
+Current node: 294 Identifier (line: 23, parent: 293, funcid: 274)
+Current node: 296 Literal (line: 23, parent: 293, funcid: 274)
+Current node: 297 VariableDeclaration (line: 24, parent: 284, funcid: 274)
+Current node: 297 VariableDeclarator (line: 24, parent: 284, funcid: 274)
+Current node: 298 Identifier (line: 24, parent: 297, funcid: 274)
+Current node: 300 Identifier (line: 24, parent: 297, funcid: 274)
+Current node: 302 ExpressionStatement (line: 25, parent: 284, funcid: 274)
+Current node: 302 CallExpression (line: 25, parent: 284, funcid: 274)
+Current node: 304 Identifier (line: 25, parent: 302, funcid: 274)
+Current node: 306 Identifier (line: 25, parent: 305, funcid: 274)
+Current node: 308 ExpressionStatement (line: 26, parent: 284, funcid: 274)
+Current node: 308 CallExpression (line: 26, parent: 284, funcid: 274)
+Current node: 310 Identifier (line: 26, parent: 308, funcid: 274)
+Current node: 312 Identifier (line: 26, parent: 311, funcid: 274)
+Current node: 314 Identifier (line: 26, parent: 311, funcid: 274)
+Current node: 316 Identifier (line: 26, parent: 311, funcid: 274)
+Current node: 320 FunctionDeclaration (line: 29, parent: 171, funcid: 168)
+Make 321 CFG_FUNC_ENTRY Artificial node
+Make 322 CFG_FUNC_EXIT Artificial node
+Current node: 323 Identifier (line: 29, parent: 320, funcid: 320)
+Current node: 328 Identifier (line: 29, parent: 326, funcid: 320)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 330 BlockStatement (line: 29, parent: 320, funcid: 320)
+Current node: 331 ExpressionStatement (line: 30, parent: 330, funcid: 320)
+Current node: 331 CallExpression (line: 30, parent: 330, funcid: 320)
+Current node: 333 Identifier (line: 30, parent: 331, funcid: 320)
+Current node: 335 Identifier (line: 30, parent: 334, funcid: 320)
+Current node: 339 FunctionDeclaration (line: 33, parent: 171, funcid: 168)
+Make 340 CFG_FUNC_ENTRY Artificial node
+Make 341 CFG_FUNC_EXIT Artificial node
+Current node: 342 Identifier (line: 33, parent: 339, funcid: 339)
+Current node: 347 Identifier (line: 33, parent: 345, funcid: 339)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 349 BlockStatement (line: 33, parent: 339, funcid: 339)
+Current node: 350 ExpressionStatement (line: 34, parent: 349, funcid: 339)
+Current node: 350 CallExpression (line: 34, parent: 349, funcid: 339)
+Current node: 352 Identifier (line: 34, parent: 350, funcid: 339)
+Current node: 354 Identifier (line: 34, parent: 353, funcid: 339)
+Current node: 358 ExpressionStatement (line: 38, parent: 171, funcid: 168)
+Current node: 358 AssignmentExpression (line: 38, parent: 171, funcid: 168)
+Current node: 359 MemberExpression (line: 38, parent: 358, funcid: 168)
+Current node: 360 Identifier (line: 38, parent: 359, funcid: 168)
+Current node: 362 Identifier (line: 38, parent: 359, funcid: 168)
+Current node: 363 ObjectExpression (line: 38, parent: 358, funcid: 168)
+Current node: 364 Property (line: 39, parent: 363, funcid: 168)
+Current node: 365 Identifier (line: 39, parent: 364, funcid: 168)
+Current node: 367 Identifier (line: 39, parent: 364, funcid: 168)
+Current node: 368 Property (line: 40, parent: 363, funcid: 168)
+Current node: 369 Identifier (line: 40, parent: 368, funcid: 168)
+Current node: 371 Identifier (line: 40, parent: 368, funcid: 168)
+Current node: 372 Property (line: 41, parent: 363, funcid: 168)
+Current node: 373 Identifier (line: 41, parent: 372, funcid: 168)
+Current node: 375 Identifier (line: 41, parent: 372, funcid: 168)
+Current node: 376 Property (line: 42, parent: 363, funcid: 168)
+Current node: 377 Identifier (line: 42, parent: 376, funcid: 168)
+Current node: 379 Identifier (line: 42, parent: 376, funcid: 168)
+Current node: 380 Property (line: 43, parent: 363, funcid: 168)
+Current node: 381 Identifier (line: 43, parent: 380, funcid: 168)
+Current node: 383 Identifier (line: 43, parent: 380, funcid: 168)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 172 to 168
+REGISTER 228 to 168
+REGISTER 274 to 168
+REGISTER 320 to 168
+REGISTER 339 to 168
+FILE stdin BEGINS
+Declare function stdin as 1544
+FUNCTION 1 stdin STARTS, SCOPE 1561, DECL OBJ 1544, this OBJs ['386'], branches []
+BLOCK 4 STARTS, SCOPE 1572
+Running Line 1 to 1
+Var require handle result -> ['1263']
+	1263: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf4ca85a4b880>}
+9 handle result: obj_nodes=['1263'], name=require, name_nodes=['1270']
+Running Python function 1263 <function handle_require at 0xf4ca85a4b880>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js as 1574
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js STARTS, SCOPE 1591, DECL OBJ 1574, this OBJs ['386'], branches []
+BLOCK 17 STARTS, SCOPE 1602
+Running Line 9 to 9
+Var require handle result -> ['1263']
+	1263: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf4ca85a4b880>}
+23 handle result: obj_nodes=['1263'], name=require, name_nodes=['1270']
+Running Python function 1263 <function handle_require at 0xf4ca85a4b880>...
+[NodeHandleResult(value_sources=[[]], values=['child_process'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js as 1605
+FUNCTION 168 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js STARTS, SCOPE 1622, DECL OBJ 1605, this OBJs ['386'], branches []
+BLOCK 171 STARTS, SCOPE 1633
+Declare function exec as 1634
+Declare function execSync as 1650
+Declare function execFile as 1666
+Declare function spawn as 1682
+Declare function spawnSync as 1698
+Running Line 1 to 9
+Running Line 11 to 18
+Running Line 20 to 27
+Running Line 29 to 31
+Running Line 33 to 35
+Running Line 38 to 44
+Var exec handle result -> ['1634']
+	1634: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '1633'}
+365 handle result: obj_nodes=['1634'], name=exec, name_nodes=['1641']
+Var execFile handle result -> ['1666']
+	1666: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execFile', 'parent_scope': '1633'}
+369 handle result: obj_nodes=['1666'], name=execFile, name_nodes=['1673']
+Var execSync handle result -> ['1650']
+	1650: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execSync', 'parent_scope': '1633'}
+373 handle result: obj_nodes=['1650'], name=execSync, name_nodes=['1657']
+Var spawn handle result -> ['1682']
+	1682: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawn', 'parent_scope': '1633'}
+377 handle result: obj_nodes=['1682'], name=spawn, name_nodes=['1689']
+Var spawnSync handle result -> ['1698']
+	1698: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawnSync', 'parent_scope': '1633'}
+381 handle result: obj_nodes=['1698'], name=spawnSync, name_nodes=['1705']
+Var module handle result -> ['1624']
+	1624: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+360 handle result: obj_nodes=['1624'], name=module, name_nodes=['1623']
+359 handle result: obj_nodes=['1628'], name=module.exports, name_nodes=['1627']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execFile', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawn', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawnSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'exec', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+Trying to require package child_process.
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 18 -> 1258 (Line 9 -> Line ?) require
+22 handle result: obj_nodes=['1714'], name=None, name_nodes=[]
+21 handle result: obj_nodes=['1634'], name=require('child_process').exec, name_nodes=['1717']
+Var exec handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+19 handle result: obj_nodes=['1534'], name=exec, name_nodes=['1603']
+Running Line 10 to 10
+Var require handle result -> ['1263']
+	1263: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf4ca85a4b880>}
+32 handle result: obj_nodes=['1263'], name=require, name_nodes=['1270']
+Running Python function 1263 <function handle_require at 0xf4ca85a4b880>...
+[NodeHandleResult(value_sources=[[]], values=['path'])]
+Trying to require package path.
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 28 -> 1258 (Line 10 -> Line ?) require
+31 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var path handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+29 handle result: obj_nodes=['1534'], name=path, name_nodes=['1604']
+Right side handling error at statement 28
+Running Line 12 to 24
+Declare function {anon} as 1724
+Var module handle result -> ['1593']
+	1593: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+38 handle result: obj_nodes=['1593'], name=module, name_nodes=['1592']
+37 handle result: obj_nodes=['1597'], name=module.exports, name_nodes=['1596']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js.
+Run exported function 1724 module.exports
+1739 marked as tainted [3]
+add arg file <- new obj 1739, scope 1733, ast node 47
+1742 marked as tainted [3]
+add arg cb <- new obj 1742, scope 1733, ast node 51
+1744 marked as tainted [4]
+add arguments[2] <- new obj 1744, scope 1733, ast node None
+FUNCTION 41 {anon} STARTS, SCOPE 1733, DECL OBJ 1724, this OBJs ['1748'], branches []
+BLOCK 56 STARTS, SCOPE 1750
+Running Line 13 to 13
+Var path handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+61 handle result: obj_nodes=['1534'], name=path, name_nodes=['1604']
+PARENT OBJ path NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['403']...
+  path.__proto__.dirname
+Cannot find "direct" property, going into __proto__ ['388']...
+  path.__proto__.__proto__.dirname
+1753 is a wildcard object, creating a wildcard object 1757 for its properties
+60 handle result: obj_nodes=['1757'], name=path.dirname, name_nodes=['1756']
+Var file handle result -> ['1739']
+	1739: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+65 handle result: obj_nodes=['1739'], name=file, name_nodes=['1738']
+add arg arguments[0] <- ['1739'], scope 1768
+add arguments[1] <- new obj 1774, scope 1768, ast node 60
+add arguments[2] <- new obj 1776, scope 1768, ast node 60
+FUNCTION 1758 ? STARTS, SCOPE 1768, DECL OBJ ?, this OBJs ['1534'], branches []
+CALLS 57 -> 1758 (Line 13 -> Line ?) path.dirname
+60 handle result: obj_nodes=['1780'], name=None, name_nodes=[], used_objs=['1534', '1739']
+OBJ REACHES 36 -> 57 (Line 12 -> Line 13), by OBJ 1735
+OBJ REACHES 36 -> 57 (Line 12 -> Line 13), by OBJ 1739
+Var dirname handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+58 handle result: obj_nodes=['1534'], name=dirname, name_nodes=['1751']
+Running Line 14 to 14
+Var path handle result -> ['1534', '1753']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	1753: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+71 handle result: obj_nodes=['1534', '1753'], name=path, name_nodes=['1604']
+Cannot find "direct" property, going into __proto__ ['403']...
+  path.__proto__.basename
+Cannot find "direct" property, going into __proto__ ['388']...
+  path.__proto__.__proto__.basename
+Add prop name node path.basename (1753->1783)
+70 handle result: obj_nodes=['1757'], name=path.basename, name_nodes=['1756', '1783']
+Var file handle result -> ['1739']
+	1739: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+75 handle result: obj_nodes=['1739'], name=file, name_nodes=['1738']
+add arg arguments[0] <- ['1739'], scope 1784
+add arguments[1] <- new obj 1790, scope 1784, ast node 70
+add arguments[2] <- new obj 1792, scope 1784, ast node 70
+FUNCTION 1758 ? STARTS, SCOPE 1784, DECL OBJ ?, this OBJs ['1534', '1753'], branches []
+CALLS 67 -> 1758 (Line 14 -> Line ?) path.basename
+70 handle result: obj_nodes=['1796'], name=None, name_nodes=[], used_objs=['1753', '1534', '1739']
+OBJ REACHES 57 -> 67 (Line 13 -> Line 14), by OBJ 1753
+OBJ REACHES 36 -> 67 (Line 12 -> Line 14), by OBJ 1735
+OBJ REACHES 36 -> 67 (Line 12 -> Line 14), by OBJ 1739
+Var filename handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+68 handle result: obj_nodes=['1534'], name=filename, name_nodes=['1752']
+Running Line 15 to 23
+Var exec handle result -> ['1634']
+	1634: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '1633'}
+78 handle result: obj_nodes=['1634'], name=exec, name_nodes=['1603']
+Var filename handle result -> ['1796']
+	1796: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+83 handle result: obj_nodes=['1796'], name=filename, name_nodes=['1752']
+OBJ REACHES 67 -> 77 (Line 14 -> Line 15), by OBJ 1796
+Var dirname handle result -> ['1780']
+	1780: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+87 handle result: obj_nodes=['1780'], name=dirname, name_nodes=['1751']
+Declare function {anon} as 1805
+add arg command <- ['1819'], scope 1814
+add arg arguments[1] <- ['1799'], scope 1814
+add arg arguments[2] <- ['1805'], scope 1814
+FUNCTION 172 exec STARTS, SCOPE 1814, DECL OBJ 1634, this OBJs ['386'], branches []
+BLOCK 182 STARTS, SCOPE 1830
+Running Line 2 to 2
+Var err handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+184 handle result: obj_nodes=['1534'], name=err, name_nodes=['1831']
+Running Line 3 to 3
+Var stdout handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+188 handle result: obj_nodes=['1534'], name=stdout, name_nodes=['1832']
+Running Line 4 to 4
+Var stderr handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+192 handle result: obj_nodes=['1534'], name=stderr, name_nodes=['1833']
+Running Line 5 to 5
+Var command handle result -> ['1819']
+	1819: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+198 handle result: obj_nodes=['1819'], name=command, name_nodes=['1825']
+Var sink handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+196 handle result: obj_nodes=['1534'], name=sink, name_nodes=['1834']
+Running Line 6 to 6
+Name node sink_hqbpillvul_exec not found, create name node
+Var sink_hqbpillvul_exec handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+201 handle result: obj_nodes=['1534'], name=sink_hqbpillvul_exec, name_nodes=['1850']
+Var sink handle result -> ['1819']
+	1819: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+204 handle result: obj_nodes=['1819'], name=sink, name_nodes=['1834']
+add arg arguments[0] <- ['1819'], scope 1863
+add arguments[1] <- new obj 1869, scope 1863, ast node 200
+add arguments[2] <- new obj 1871, scope 1863, ast node 200
+FUNCTION 1851 {anonymous} STARTS, SCOPE 1863, DECL OBJ 1856, this OBJs ['386'], branches []
+CALLS 200 -> 1851 (Line 6 -> Line ?) sink_hqbpillvul_exec
+200 handle result: obj_nodes=['1875'], name=None, name_nodes=[], used_objs=['1819']
+OBJ REACHES 77 -> 200 (Line 15 -> Line 6), by OBJ 1819
+Running Line 7 to 7
+Name node callback1 not found, create name node
+Var callback1 handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+207 handle result: obj_nodes=['1534'], name=callback1, name_nodes=['1878']
+Var err handle result -> ['1835']
+	1835: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+210 handle result: obj_nodes=['1835'], name=err, name_nodes=['1831']
+Var stdout handle result -> ['1840']
+	1840: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+212 handle result: obj_nodes=['1840'], name=stdout, name_nodes=['1832']
+Var stderr handle result -> ['1845']
+	1845: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+214 handle result: obj_nodes=['1845'], name=stderr, name_nodes=['1833']
+add arg arguments[0] <- ['1835'], scope 1891
+add arg arguments[1] <- ['1840'], scope 1891
+add arg arguments[2] <- ['1845'], scope 1891
+FUNCTION 1879 {anonymous} STARTS, SCOPE 1891, DECL OBJ 1884, this OBJs ['386'], branches []
+CALLS 206 -> 1879 (Line 7 -> Line ?) callback1
+206 handle result: obj_nodes=['1901'], name=None, name_nodes=[], used_objs=['1845', '1835', '1840']
+OBJ REACHES 191 -> 206 (Line 4 -> Line 7), by OBJ 1845
+OBJ REACHES 183 -> 206 (Line 2 -> Line 7), by OBJ 1835
+OBJ REACHES 187 -> 206 (Line 3 -> Line 7), by OBJ 1840
+Running Line 8 to 8
+Name node callback2 not found, create name node
+Var callback2 handle result -> ['1534']
+	1534: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+217 handle result: obj_nodes=['1534'], name=callback2, name_nodes=['1904']
+Var err handle result -> ['1835']
+	1835: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+220 handle result: obj_nodes=['1835'], name=err, name_nodes=['1831']
+Var stdout handle result -> ['1840']
+	1840: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+222 handle result: obj_nodes=['1840'], name=stdout, name_nodes=['1832']
+Var stderr handle result -> ['1845']
+	1845: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+224 handle result: obj_nodes=['1845'], name=stderr, name_nodes=['1833']
+add arg arguments[0] <- ['1835'], scope 1917
+add arg arguments[1] <- ['1840'], scope 1917
+add arg arguments[2] <- ['1845'], scope 1917
+FUNCTION 1905 {anonymous} STARTS, SCOPE 1917, DECL OBJ 1910, this OBJs ['386'], branches []
+CALLS 216 -> 1905 (Line 8 -> Line ?) callback2
+216 handle result: obj_nodes=['1927'], name=None, name_nodes=[], used_objs=['1845', '1835', '1840']
+OBJ REACHES 191 -> 216 (Line 4 -> Line 8), by OBJ 1845
+OBJ REACHES 183 -> 216 (Line 2 -> Line 8), by OBJ 1835
+OBJ REACHES 187 -> 216 (Line 3 -> Line 8), by OBJ 1840
+CALLS 77 -> 172 (Line 15 -> Line 1) exec
+77 handle result: obj_nodes=[], name=None, name_nodes=[]
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 13	  var dirname = path.dirname(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+os_command successfully found in stdin at module.exports(file,cb)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 13	  var dirname = path.dirname(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 5 -> 1258 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1724'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 13	  var dirname = path.dirname(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

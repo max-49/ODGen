@@ -1,0 +1,154 @@
+Traceback (most recent call last):
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/./odgen.py", line 12, in <module>
+    opg.run()
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/core/opgen.py", line 304, in run
+    self.test_nodejs_package(options.input_file, 
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/core/opgen.py", line 212, in test_nodejs_package
+    test_res = self.test_module(entrance_file, vul_type, G, timeout_s=timeout_s, from_nodejs=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/core/opgen.py", line 153, in test_module
+    test_res = func_timeout(timeout_s, self._test_graph, args=(G, vul_type))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/.venv/lib/python3.11/site-packages/func_timeout/dafunc.py", line 108, in func_timeout
+    raise_exception(exception)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/.venv/lib/python3.11/site-packages/func_timeout/py3_raise.py", line 7, in raise_exception
+    raise exception[0] from None
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/core/opgen.py", line 93, in _test_graph
+    generate_obj_graph(G, internal_plugins, entry_nodeid=entry_id)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/core/opgen.py", line 458, in generate_obj_graph
+    internal_plugins.dispatch_node(entry_nodeid)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/file.py", line 24, in process
+    self.internal_manager.dispatch_node(child, self.extra)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/file.py", line 39, in process
+    module_exports_objs = run_toplevel_file(self.G, self.node_id)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/file.py", line 95, in run_toplevel_file
+    simurun_function(G, node_id, block_scope=True)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 189, in simurun_function
+    returned_objs, used_objs = simurun_block(G, child,
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/blocks.py", line 37, in simurun_block
+    handled_res = internal_manager.dispatch_node(stmt, ExtraInfo(branches=branches))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/operators.py", line 144, in process
+    self.internal_manager.dispatch_node(right, ExtraInfo(extra, side='right'))
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 40, in process
+    r = ast_call_function(self.G, self.node_id, self.extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 149, in ast_call_function
+    call_function(G, func_decl_objs, handled_args,
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 738, in call_function
+    h = python_func(G, caller_ast,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 250, in handle_require
+    get_module_exports(G, file_path)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 215, in get_module_exports
+    module_exports_objs = file.run_toplevel_file(G, node)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/file.py", line 95, in run_toplevel_file
+    simurun_function(G, node_id, block_scope=True)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 189, in simurun_function
+    returned_objs, used_objs = simurun_block(G, child,
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/blocks.py", line 37, in simurun_block
+    handled_res = internal_manager.dispatch_node(stmt, ExtraInfo(branches=branches))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/operators.py", line 144, in process
+    self.internal_manager.dispatch_node(right, ExtraInfo(extra, side='right'))
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 40, in process
+    r = ast_call_function(self.G, self.node_id, self.extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 149, in ast_call_function
+    call_function(G, func_decl_objs, handled_args,
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 738, in call_function
+    h = python_func(G, caller_ast,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 250, in handle_require
+    get_module_exports(G, file_path)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 215, in get_module_exports
+    module_exports_objs = file.run_toplevel_file(G, node)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/file.py", line 95, in run_toplevel_file
+    simurun_function(G, node_id, block_scope=True)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 189, in simurun_function
+    returned_objs, used_objs = simurun_block(G, child,
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/blocks.py", line 37, in simurun_block
+    handled_res = internal_manager.dispatch_node(stmt, ExtraInfo(branches=branches))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/operators.py", line 144, in process
+    self.internal_manager.dispatch_node(right, ExtraInfo(extra, side='right'))
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 40, in process
+    r = ast_call_function(self.G, self.node_id, self.extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 149, in ast_call_function
+    call_function(G, func_decl_objs, handled_args,
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 738, in call_function
+    h = python_func(G, caller_ast,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 250, in handle_require
+    get_module_exports(G, file_path)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 215, in get_module_exports
+    module_exports_objs = file.run_toplevel_file(G, node)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/file.py", line 95, in run_toplevel_file
+    simurun_function(G, node_id, block_scope=True)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 189, in simurun_function
+    returned_objs, used_objs = simurun_block(G, child,
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/blocks.py", line 37, in simurun_block
+    handled_res = internal_manager.dispatch_node(stmt, ExtraInfo(branches=branches))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/operators.py", line 144, in process
+    self.internal_manager.dispatch_node(right, ExtraInfo(extra, side='right'))
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/manager.py", line 147, in dispatch_node
+    handle_res = handle_obj.process()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 40, in process
+    r = ast_call_function(self.G, self.node_id, self.extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 149, in ast_call_function
+    call_function(G, func_decl_objs, handled_args,
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 738, in call_function
+    h = python_func(G, caller_ast,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 297, in handle_require
+    run_exported_functions(G, returned_objs, extra)
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/plugins/internal/handlers/functions.py", line 510, in run_exported_functions
+    cur_entry_node = G.get_successors(cur_func_ast, edge_type='ENTRY')[0]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/core/graph.py", line 540, in get_child_nodes
+    edges = self.get_out_edges(node_id, edge_type=edge_type)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/src/core/graph.py", line 279, in get_out_edges
+    assert node_id is not None
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,496 @@
+[92m|Checker| success: [['153', '172', '96', '110', '337'], ['142', '172', '96', '110', '337'], ['67', '96', '110', '337'], ['153', '172', '110', '337'], ['142', '172', '110', '337'], ['82', '110', '337'], ['67', '110', '337']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 7	  var compassCommand = options.compassCommand;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['153', '172', '96', '110', '337'], ['142', '172', '96', '110', '337'], ['67', '96', '110', '337'], ['153', '172', '110', '337'], ['142', '172', '110', '337'], ['82', '110', '337'], ['67', '110', '337']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 7	  var compassCommand = options.compassCommand;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['153', '172', '96', '110', '337'], ['142', '172', '96', '110', '337'], ['67', '96', '110', '337'], ['153', '172', '110', '337'], ['142', '172', '110', '337'], ['82', '110', '337'], ['67', '110', '337']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 7	  var compassCommand = options.compassCommand;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['153', '172', '96', '110', '337'], ['142', '172', '96', '110', '337'], ['67', '96', '110', '337'], ['153', '172', '110', '337'], ['142', '172', '110', '337'], ['82', '110', '337'], ['67', '110', '337']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 9	  var args = dargs(options, { excludes: excludes });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 20	Compass.prototype.compile = function(options) {
+  var compassOptions = merge(this.defaultOptions, options || {});
+  var command = generateCommand(compassOptions);
+
+  return new RSVP.Promise(function(resolve, reject) {
+    exec(command, function(error, stdout, stderr) {
+      if (error) {
+        if (stdout) { console.log(stdout); }
+        if (stderr) { console.log(stderr); }
+        reject(error);
+      } else {
+        resolve(compassOptions.cssDir);
+      }
+    });
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 15	  this.defaultOptions = {
+    compassCommand: 'compass'
+  };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 21	  var compassOptions = merge(this.defaultOptions, options || {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 7	  var compassCommand = options.compassCommand;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 6	var generateCommand = function(options) {
+  var compassCommand = options.compassCommand;
+  var excludes = ['compassCommand'];
+  var args = dargs(options, { excludes: excludes });
+  var command = [compassCommand, 'compile'].concat(args).join(' ');
+  return command;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/compass-compile@0.0.1/package/lib/compass.js
+Line 10	  var command = [compassCommand, 'compile'].concat(args).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

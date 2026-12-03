@@ -1,0 +1,72 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/google-cloudstorage-commands@0.0.1/package/index.js
+Line 18	    function cors(bucket) {
+        return new Promise((yes, no) => {
+            let _c = `gsutil cors set ${path.join(__dirname,'google-storage-cors.json')} ${bucket}`
+            console.log(_c);
+            let _cmd = exec(_c, (code, stdout, stderr) => {
+              /*
+              The output is in stderr for some reason
+              */
+                    yes()
+                /*if (stderr) {
+                    no(stderr)
+                } else {
+                }*/
+            });
+        })
+    }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/google-cloudstorage-commands@0.0.1/package/index.js
+Line 20	            let _c = `gsutil cors set ${path.join(__dirname,'google-storage-cors.json')} ${bucket}`
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/google-cloudstorage-commands@0.0.1/package/index.js
+Line 18	    function cors(bucket) {
+        return new Promise((yes, no) => {
+            let _c = `gsutil cors set ${path.join(__dirname,'google-storage-cors.json')} ${bucket}`
+            console.log(_c);
+            let _cmd = exec(_c, (code, stdout, stderr) => {
+              /*
+              The output is in stderr for some reason
+              */
+                    yes()
+                /*if (stderr) {
+                    no(stderr)
+                } else {
+                }*/
+            });
+        })
+    }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/google-cloudstorage-commands@0.0.1/package/index.js
+Line 20	            let _c = `gsutil cors set ${path.join(__dirname,'google-storage-cors.json')} ${bucket}`
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/google-cloudstorage-commands@0.0.1/package/index.js
+Line 18	    function cors(bucket) {
+        return new Promise((yes, no) => {
+            let _c = `gsutil cors set ${path.join(__dirname,'google-storage-cors.json')} ${bucket}`
+            console.log(_c);
+            let _cmd = exec(_c, (code, stdout, stderr) => {
+              /*
+              The output is in stderr for some reason
+              */
+                    yes()
+                /*if (stderr) {
+                    no(stderr)
+                } else {
+                }*/
+            });
+        })
+    }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/google-cloudstorage-commands@0.0.1/package/index.js
+Line 20	            let _c = `gsutil cors set ${path.join(__dirname,'google-storage-cors.json')} ${bucket}`
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+

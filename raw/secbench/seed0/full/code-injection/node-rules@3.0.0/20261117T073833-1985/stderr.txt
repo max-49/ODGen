@@ -1,0 +1,5476 @@
+[92m|Checker| success: [['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195'], ['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92m|Checker| success: [['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195'], ['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92m|Checker| success: [['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195'], ['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92m|Checker| success: [['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195'], ['1045', '1080', '1098', '1118'], ['1045', '1098', '1118'], ['1045', '1080', '1098', '1118', '1135'], ['1045', '1098', '1118', '1135'], ['1045', '1080', '1098', '1135'], ['1045', '1098', '1135'], ['1045', '1080', '1098', '1178'], ['1045', '1098', '1178'], ['1045', '1080', '1178'], ['1045', '1178'], ['1045', '1080', '1098', '1178', '1195'], ['1045', '1098', '1178', '1195'], ['1045', '1080', '1178', '1195'], ['1045', '1178', '1195'], ['1045', '1080', '1195'], ['1045', '1195']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 236	                rule.condition = eval("("+rule.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 237	                rule.consequence = eval("("+rule.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 234	            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 244	            rules.condition = eval("("+rules.condition+")");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 228	            rules = JSON.parse(rules);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 222	    RuleEngine.prototype.fromJSON = function(rules) {
+
+        this.init();
+
+        if(typeof(rules) == "string") {
+
+            rules = JSON.parse(rules);
+
+        }
+
+        if(rules instanceof Array) {
+
+            rules = rules.map(function(rule){
+
+                rule.condition = eval("("+rule.condition+")");
+                rule.consequence = eval("("+rule.consequence+")");
+                return rule;
+
+            });
+
+        } else if(rules !== null && typeof(rules) == "object") {
+
+            rules.condition = eval("("+rules.condition+")");
+            rules.consequence = eval("("+rules.consequence+")");
+
+        }
+
+        this.register(rules);
+
+    };
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-rules@3.0.0/package/lib/node-rules.js
+Line 245	            rules.consequence = eval("("+rules.consequence+")");
+ [0m

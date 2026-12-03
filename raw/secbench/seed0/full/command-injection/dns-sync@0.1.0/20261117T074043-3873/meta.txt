@@ -1,0 +1,23 @@
+config=full
+pythonhashseed=0
+await_mode=full
+case_id=command-injection/dns-sync@0.1.0
+package_dir=/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/dns-sync@0.1.0/package
+vul_type=os_command
+command=ODGEN_AWAIT_MODE=full uv run --frozen python ./odgen.py /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/dns-sync@0.1.0/package --nodejs -a -q -t os_command --timeout 60
+odgen_dir=/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4
+odgen_commit=badd8184bf4c6fe6886e12d796ba4a2f2631b468
+odgen_diff_vs_c5157ee_sha256=f1d9068d8cd5a5f39bd676860effb4b43f4f227f1c0f6046fa5b257ac93df609
+odgen_modified_files=0
+python=Python 3.11.17
+node=v22.23.4
+host=Linux aarch64
+timeout_s=60
+wall_limit_s=75
+rc=0
+status=ok
+verdict=NOT_DETECTED
+wall_s=0.312
+peak_rss_kb=84648
+graph_size=3267
+await_decisions=

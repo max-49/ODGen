@@ -1,0 +1,1056 @@
+[92m|Checker| success: [['1677', '1790', '1805', '1830', '5539'], ['1715', '1754', '1830', '5539'], ['1702', '1754', '1830', '5539'], ['1677', '1805', '1830', '5539'], ['1677', '1790', '1830', '5539'], ['1820', '1830', '5539'], ['1742', '1830', '5539']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 58	  var i = 0;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 57	  var uuid = crypto.randomBytes(16).toString("hex");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 72	      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 62	      file.originalPath = file.path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['1677', '1790', '1805', '1830', '5539'], ['1715', '1754', '1830', '5539'], ['1702', '1754', '1830', '5539'], ['1677', '1805', '1830', '5539'], ['1677', '1790', '1830', '5539'], ['1820', '1830', '5539'], ['1742', '1830', '5539']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 58	  var i = 0;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 57	  var uuid = crypto.randomBytes(16).toString("hex");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 72	      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 62	      file.originalPath = file.path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['1677', '1790', '1805', '1830', '5539'], ['1715', '1754', '1830', '5539'], ['1702', '1754', '1830', '5539'], ['1677', '1805', '1830', '5539'], ['1677', '1790', '1830', '5539'], ['1820', '1830', '5539'], ['1742', '1830', '5539']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 58	  var i = 0;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 57	  var uuid = crypto.randomBytes(16).toString("hex");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 72	      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 62	      file.originalPath = file.path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['1677', '1790', '1805', '1830', '5539'], ['1715', '1754', '1830', '5539'], ['1702', '1754', '1830', '5539'], ['1677', '1805', '1830', '5539'], ['1677', '1790', '1830', '5539'], ['1820', '1830', '5539'], ['1742', '1830', '5539']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 58	  var i = 0;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 57	  var uuid = crypto.randomBytes(16).toString("hex");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 64	      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 70	      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 54	exports.treatImages = function (files, options, callback) {
+  // if (!options.trim) return callback(null);
+
+  var uuid = crypto.randomBytes(16).toString("hex");
+  var i = 0;
+  async.eachSeries(
+    files,
+    function (file, next) {
+      file.originalPath = file.path;
+      i++;
+      file.path = path.join(
+        os.tmpdir(),
+        "spritesheet_js_" + uuid + "_" + new Date().getTime() + "_image_" + i + ".png",
+      );
+
+      var resize = options.scale ? " -resize " + options.scale : "";
+      var fuzz = options.fuzz ? " -fuzz " + options.fuzz : "";
+      //have to add 1px transparent border because imagemagick does trimming based on border pixel's color
+      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+      exec(command, next);
+    },
+    callback,
+  );
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 69	      var resize = options.scale ? " -resize " + options.scale : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 72	      var trim = options.trim ? " -bordercolor transparent -border 1 -trim " : "";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 62	      file.originalPath = file.path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/lycwed-spritesheetjs@1.2.5/package/lib/generator.js
+Line 73	      var command =
+        "convert" +
+        fuzz +
+        ' -define png:exclude-chunks=date "' +
+        file.originalPath +
+        '"' +
+        trim +
+        "" +
+        resize +
+        ' "' +
+        file.path +
+        '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

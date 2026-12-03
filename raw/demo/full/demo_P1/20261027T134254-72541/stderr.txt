@@ -1,0 +1,44 @@
+warning: Ignoring existing virtual environment linked to non-existent Python interpreter: .venv/bin/python -> /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/.local/share/uv/python/cpython-3.11-linux-aarch64-gnu/bin/python3.11
+Using CPython 3.11.16
+Removed virtual environment at: .venv
+Creating virtual environment at: .venv
+Installed 4 packages in 20ms
+[92m|Checker| success: [['42', '68', '112']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 4	module.exports = async function listDir(dir) {
+  var target = await normalize(dir);
+  cp.exec('ls ' + target);
+};
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 6	  cp.exec('ls ' + target);
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['42', '68', '112']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 4	module.exports = async function listDir(dir) {
+  var target = await normalize(dir);
+  cp.exec('ls ' + target);
+};
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 6	  cp.exec('ls ' + target);
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['42', '68', '112']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 4	module.exports = async function listDir(dir) {
+  var target = await normalize(dir);
+  cp.exec('ls ' + target);
+};
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 6	  cp.exec('ls ' + target);
+$FilePath$/Users/massimo/Downloads/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

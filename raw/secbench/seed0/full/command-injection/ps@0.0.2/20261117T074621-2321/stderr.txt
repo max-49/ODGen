@@ -1,0 +1,177 @@
+[92m|Checker| success: [['26', '60', '69', '486'], ['26', '69', '486']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 4	module.exports = exports = function(args, callback) {
+	if (Array.isArray(args)) {
+		args = args.join(' ');
+	}
+	cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 6			args = args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 8		cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 4	module.exports = exports = function(args, callback) {
+	if (Array.isArray(args)) {
+		args = args.join(' ');
+	}
+	cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 8		cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['26', '60', '69', '486'], ['26', '69', '486']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 4	module.exports = exports = function(args, callback) {
+	if (Array.isArray(args)) {
+		args = args.join(' ');
+	}
+	cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 6			args = args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 8		cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 4	module.exports = exports = function(args, callback) {
+	if (Array.isArray(args)) {
+		args = args.join(' ');
+	}
+	cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 8		cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['26', '60', '69', '486'], ['26', '69', '486']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 4	module.exports = exports = function(args, callback) {
+	if (Array.isArray(args)) {
+		args = args.join(' ');
+	}
+	cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 6			args = args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 8		cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 4	module.exports = exports = function(args, callback) {
+	if (Array.isArray(args)) {
+		args = args.join(' ');
+	}
+	cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ps@0.0.2/package/lib/index.js
+Line 8		cp.exec('ps ' + args, function(err, stdout, stderr) {
+		stdout = stdout.toString('utf8');
+		stderr = stderr.toString('utf8');
+		if (err || stderr) {
+			return callback(stderr || err);
+		}
+		callback(null, stdout.trim() || false);
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

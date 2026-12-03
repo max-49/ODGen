@@ -1,0 +1,26 @@
+config=full
+await_mode=full
+case_id=demo_P1
+case_file=/Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+case_sha256=244b1fa12b662159339c8e69c03c58bc0ded507daf7dd96ce2eb47eab0d05f6f
+vul_type=os_command
+command=ODGEN_AWAIT_MODE=full uv run --frozen python ./odgen.py /Users/massimo/Downloads/csec-759-assignment-3/submission/cases/P1_await_async_helper.js -m -a -q -t os_command --timeout 120
+odgen_dir=/Users/massimo/Downloads/csec-759-assignment-3/ODGen
+odgen_commit=990e91ff8542ab4b4b074eda87848b4b4923f423
+odgen_branch=a3-await-sync
+odgen_diff_vs_c5157ee_sha256=f1d9068d8cd5a5f39bd676860effb4b43f4f227f1c0f6046fa5b257ac93df609
+odgen_modified_files=1
+python=Python 3.11.16
+node=v24.22.1
+babel=7.29.7
+uv_lock_sha256=82c942d7a111a943909f69213b2d4dff61a74aa05663bc0174358d1c999846a4
+host=Darwin arm64
+start_epoch=1793126287.413404
+end_epoch=1793126287.61319
+wall_s=0.2
+peak_rss_kb=72304
+graph_size=2637
+await_sync_decisions=B2_nonpromise:1 
+exit_status=0
+status=ok
+verdict=DETECTED

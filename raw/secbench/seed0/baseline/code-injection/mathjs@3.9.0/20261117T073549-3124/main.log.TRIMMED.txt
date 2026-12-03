@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=16587422
+original_sha256=d3ac66d4689625509ae6eeb2c165cd89280720fa3c87f4bfd7ce1ae4d20b0c22
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 1, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 1, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 1, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 1, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 1, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 1, parent: 24, funcid: 14)
+Searching ./core in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./core found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/core.js
+Current node: 26 FunctionDeclaration (line: 26, parent: 17, funcid: 14)
+Make 27 CFG_FUNC_ENTRY Artificial node
+Make 28 CFG_FUNC_EXIT Artificial node
+Current node: 29 Identifier (line: 26, parent: 26, funcid: 26)
+Current node: 34 Identifier (line: 26, parent: 32, funcid: 26)
+Current node: 36 BlockStatement (line: 26, parent: 26, funcid: 26)
+Current node: 37 VariableDeclaration (line: 28, parent: 36, funcid: 26)
+Current node: 37 VariableDeclarator (line: 28, parent: 36, funcid: 26)
+Current node: 38 Identifier (line: 28, parent: 37, funcid: 26)
+Current node: 40 CallExpression (line: 28, parent: 37, funcid: 26)
+Current node: 41 Identifier (line: 28, parent: 40, funcid: 26)
+Current node: 43 Identifier (line: 28, parent: 40, funcid: 26)
+Current node: 45 Identifier (line: 28, parent: 44, funcid: 26)
+Current node: 47 ExpressionStatement (line: 29, parent: 36, funcid: 26)
+Current node: 47 AssignmentExpression (line: 29, parent: 36, funcid: 26)
+Current node: 48 MemberExpression (line: 29, parent: 47, funcid: 26)
+Current node: 49 Identifier (line: 29, parent: 48, funcid: 26)
+Current node: 51 Identifier (line: 29, parent: 48, funcid: 26)
+Current node: 52 Identifier (line: 29, parent: 47, funcid: 26)
+Current node: 54 ExpressionStatement (line: 32, parent: 36, funcid: 26)
+Current node: 54 CallExpression (line: 32, parent: 36, funcid: 26)
+Current node: 55 Identifier (line: 32, parent: 54, funcid: 26)
+Current node: 57 Literal (line: 32, parent: 54, funcid: 26)
+Current node: 59 CallExpression (line: 32, parent: 58, funcid: 26)
+Current node: 61 Identifier (line: 32, parent: 59, funcid: 26)
+Current node: 63 Literal (line: 32, parent: 62, funcid: 26)
+Searching ./lib in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./lib found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/lib/index.js.
+Current node: 64 ReturnStatement (line: 34, parent: 36, funcid: 26)
+Current node: 65 Identifier (line: 34, parent: 64, funcid: 26)
+Current node: 69 ExpressionStatement (line: 38, parent: 17, funcid: 14)
+Current node: 69 AssignmentExpression (line: 38, parent: 17, funcid: 14)
+Current node: 70 MemberExpression (line: 38, parent: 69, funcid: 14)
+Current node: 71 Identifier (line: 38, parent: 70, funcid: 14)
+Current node: 73 Identifier (line: 38, parent: 70, funcid: 14)
+Current node: 74 CallExpression (line: 38, parent: 69, funcid: 14)
+Current node: 76 Identifier (line: 38, parent: 74, funcid: 14)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mathjs@3.9.0/package/core.js
+Current node: 79 Program (line: 1, parent: 78, funcid: null)
+
+## last 100 lines
+__proto__ 203072 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+__proto__ 194701 is tainted.
+entries found in prototype chain
+__proto__ 194701 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+entries found in prototype chain
+entries found in prototype chain
+entries found in prototype chain
+__proto__ 198495 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+__proto__ 194701 is tainted.
+entries found in prototype chain
+__proto__ 194701 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+entries found in prototype chain
+entries found in prototype chain
+entries found in prototype chain
+__proto__ 196394 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+__proto__ 194701 is tainted.
+entries found in prototype chain
+__proto__ 194701 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+entries found in prototype chain
+entries found in prototype chain
+entries found in prototype chain
+__proto__ 198854 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+__proto__ 194701 is tainted.
+entries found in prototype chain
+__proto__ 194701 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+entries found in prototype chain
+entries found in prototype chain
+entries found in prototype chain
+__proto__ 199285 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 203072 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690', '194701']...
+  b.__proto__.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+__proto__ 194701 is tainted.
+entries found in prototype chain
+__proto__ 194701 is tainted.
+Cannot find "direct" property, going into __proto__ ['194690']...
+  b.__proto__.__proto__.__proto__.entries
+__proto__ 194690 is tainted.
+Cannot find "direct" property, going into __proto__ ['194675', '203072']...
+  b.__proto__.__proto__.__proto__.__proto__.entries

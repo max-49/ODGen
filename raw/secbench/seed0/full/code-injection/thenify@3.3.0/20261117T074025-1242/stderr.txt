@@ -1,0 +1,1173 @@
+[92m|Checker| success: [['346', '361', '424', '68'], ['41', '361', '424', '68'], ['346', '398', '424', '68'], ['41', '398', '424', '68'], ['380', '398', '424', '68'], ['412', '424', '68'], ['346', '361', '424', '68'], ['41', '361', '424', '68'], ['346', '398', '424', '68'], ['41', '398', '424', '68'], ['380', '398', '424', '68'], ['412', '424', '68']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92m|Checker| success: [['346', '361', '424', '68'], ['41', '361', '424', '68'], ['346', '398', '424', '68'], ['41', '398', '424', '68'], ['380', '398', '424', '68'], ['412', '424', '68'], ['346', '361', '424', '68'], ['41', '361', '424', '68'], ['346', '398', '424', '68'], ['41', '398', '424', '68'], ['380', '398', '424', '68'], ['412', '424', '68']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92m|Checker| success: [['346', '361', '424', '68'], ['41', '361', '424', '68'], ['346', '398', '424', '68'], ['41', '398', '424', '68'], ['380', '398', '424', '68'], ['412', '424', '68'], ['346', '361', '424', '68'], ['41', '361', '424', '68'], ['346', '398', '424', '68'], ['41', '398', '424', '68'], ['380', '398', '424', '68'], ['412', '424', '68']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+ [0m

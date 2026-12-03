@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=1321530
+original_sha256=50babf83f0a7c18103873588877fcc0a51ab012957461d2d75fe62b3770ab341
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/index.js
+Current node: 14 Program (line: 13, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 13, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 13, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 13, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 13, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 13, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 13, parent: 24, funcid: 14)
+Searching strong-globalize in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package strong-globalize not found.
+Current node: 26 ExpressionStatement (line: 14, parent: 17, funcid: 14)
+Current node: 26 CallExpression (line: 14, parent: 17, funcid: 14)
+Current node: 27 Identifier (line: 14, parent: 26, funcid: 14)
+Current node: 29 Identifier (line: 14, parent: 26, funcid: 14)
+Current node: 31 Identifier (line: 14, parent: 30, funcid: 14)
+Current node: 33 ExpressionStatement (line: 16, parent: 17, funcid: 14)
+Current node: 33 AssignmentExpression (line: 16, parent: 17, funcid: 14)
+Current node: 34 MemberExpression (line: 16, parent: 33, funcid: 14)
+Current node: 35 Identifier (line: 16, parent: 34, funcid: 14)
+Current node: 37 Identifier (line: 16, parent: 34, funcid: 14)
+Current node: 38 MemberExpression (line: 16, parent: 33, funcid: 14)
+Current node: 39 CallExpression (line: 16, parent: 38, funcid: 14)
+Current node: 41 Identifier (line: 16, parent: 39, funcid: 14)
+Current node: 43 Literal (line: 16, parent: 42, funcid: 14)
+Searching ./lib/plugin-loader in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./lib/plugin-loader found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Current node: 44 Identifier (line: 16, parent: 38, funcid: 14)
+Current node: 45 ExpressionStatement (line: 17, parent: 17, funcid: 14)
+Current node: 45 AssignmentExpression (line: 17, parent: 17, funcid: 14)
+Current node: 46 MemberExpression (line: 17, parent: 45, funcid: 14)
+Current node: 47 Identifier (line: 17, parent: 46, funcid: 14)
+Current node: 49 Identifier (line: 17, parent: 46, funcid: 14)
+Current node: 50 CallExpression (line: 17, parent: 45, funcid: 14)
+Current node: 52 Identifier (line: 17, parent: 50, funcid: 14)
+Current node: 54 Literal (line: 17, parent: 53, funcid: 14)
+Searching ./lib/plugins in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./lib/plugins found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugins.js
+Current node: 55 ExpressionStatement (line: 18, parent: 17, funcid: 14)
+Current node: 55 AssignmentExpression (line: 18, parent: 17, funcid: 14)
+Current node: 56 MemberExpression (line: 18, parent: 55, funcid: 14)
+Current node: 57 Identifier (line: 18, parent: 56, funcid: 14)
+Current node: 59 Identifier (line: 18, parent: 56, funcid: 14)
+Current node: 60 MemberExpression (line: 18, parent: 55, funcid: 14)
+Current node: 61 CallExpression (line: 18, parent: 60, funcid: 14)
+Current node: 63 Identifier (line: 18, parent: 61, funcid: 14)
+Current node: 65 Literal (line: 18, parent: 64, funcid: 14)
+Searching ./lib/plugins in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./lib/plugins found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugins.js
+Current node: 66 Identifier (line: 18, parent: 60, funcid: 14)
+
+## last 100 lines
+        throw new Error(g.f('The plugin is invalid.'));
+      }
+      return copyPluginIntoPlace(pluginDir);
+    });
+
+  function copyPluginIntoPlace(srcDir) {
+    var pluginName = path.basename(srcDir);
+    var destDir = path.join(userPluginBaseDir, pluginName);
+    d('copy plugin from %s to %s', srcDir, destDir);
+    return fsExtra.copyAsync(srcDir, destDir, { dereference: true });
+  }
+
+  function installPluginInDir(dir) {
+    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+    if (registryUri) {
+      installCmd = format('%s --registry=%s', installCmd, registryUri);
+    }
+    d(installCmd);
+    return new Promise(function(resolve, reject) {
+      var proc = exec(installCmd, function(err) {
+        if (err) {
+          d('Error running npm install: %s', err.message);
+          return reject(err);
+        }
+        // npm will append a lib directory on unix machine, but not windows
+        // https://docs.npmjs.com/files/folders
+        var isWindows = /^win/.test(process.platform);
+        var pluginBase;
+        if (isWindows) {
+          pluginBase = path.join(dir, 'node_modules');
+        } else {
+          pluginBase = path.join(dir, 'lib', 'node_modules');
+        }
+        var pluginDirs = fs.readdirSync(pluginBase);
+        d('tmp install dir listing %j', pluginDirs);
+        if (pluginDirs[0] === '.bin') { pluginDirs.shift(); }
+        if (pluginDirs.length < 1) {
+          return reject(g.f('NPM installation failed'));
+        }
+
+        var pluginDir = path.join(pluginBase, pluginDirs[0]);
+        return loadPlugins().then(function(plugins) {
+          var pkg = require(path.join(pluginDir, 'package.json'));
+          var pluginInfo = _(plugins).find({ name: pkg.name });
+          if (pluginInfo && pluginInfo.isBuiltin) {
+            var err = new Error(g.f('The built-in plugin %s %s is already installed.',
+              pluginInfo.name, pluginInfo.version));
+            return reject(err);
+          }
+
+          d('found installed plugin in %s', pluginDirs[0]);
+          return resolve(pluginDir);
+        });
+      });
+      proc.stdout.pipe(process.stdout);
+      proc.stderr.pipe(process.stderr);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/apiconnect-cli-plugins@6.0.2/package/lib/plugin-loader.js
+Line 172	    var installCmd = format(
+      '"%s" --prefix "%s" install %s -g --silent --no-spin --no-progress',
+      npmScript, dir, pluginUri
+    );
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 1	function exec(command, callback1='nobk',callback2='nobk') {
+  var err = 'err';
+  var stdout = 'stdout';
+  var stderr = 'stderr';
+  var sink = command;
+  sink_hqbpillvul_exec(sink);
+  callback1(err, stdout, stderr);
+  callback2(err, stdout, stderr);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

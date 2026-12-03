@@ -1,0 +1,1440 @@
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Current node: 14 Program (line: 3, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 3, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 3, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 3, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 3, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 3, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 3, parent: 24, funcid: 14)
+Searching filesize-parser in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package filesize-parser not found.
+Current node: 26 VariableDeclaration (line: 4, parent: 17, funcid: 14)
+Current node: 26 VariableDeclarator (line: 4, parent: 17, funcid: 14)
+Current node: 27 Identifier (line: 4, parent: 26, funcid: 14)
+Current node: 29 MemberExpression (line: 4, parent: 26, funcid: 14)
+Current node: 30 CallExpression (line: 4, parent: 29, funcid: 14)
+Current node: 32 Identifier (line: 4, parent: 30, funcid: 14)
+Current node: 34 Literal (line: 4, parent: 33, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js.
+Current node: 35 Identifier (line: 4, parent: 29, funcid: 14)
+Current node: 36 VariableDeclarator (line: 4, parent: 17, funcid: 14)
+Current node: 37 Identifier (line: 4, parent: 36, funcid: 14)
+Current node: 39 ExpressionStatement (line: 6, parent: 17, funcid: 14)
+Current node: 39 AssignmentExpression (line: 6, parent: 17, funcid: 14)
+Current node: 40 MemberExpression (line: 6, parent: 39, funcid: 14)
+Current node: 41 Identifier (line: 6, parent: 40, funcid: 14)
+Current node: 43 Identifier (line: 6, parent: 40, funcid: 14)
+Current node: 44 FunctionExpression (line: 6, parent: 39, funcid: 14)
+Make 45 CFG_FUNC_ENTRY Artificial node
+Make 46 CFG_FUNC_EXIT Artificial node
+Current node: 52 Identifier (line: 6, parent: 50, funcid: 44)
+Current node: 56 Identifier (line: 6, parent: 54, funcid: 44)
+Current node: 60 Identifier (line: 6, parent: 58, funcid: 44)
+Current node: 63 BlockStatement (line: 6, parent: 44, funcid: 44)
+Current node: 64 IfStatement (line: 7, parent: 63, funcid: 44)
+Current node: 66 UnaryExpression (line: 7, parent: 65, funcid: 44)
+Current node: 67 Identifier (line: 7, parent: 66, funcid: 44)
+Current node: 69 BlockStatement (line: 7, parent: 65, funcid: 44)
+Current node: 70 ExpressionStatement (line: 8, parent: 69, funcid: 44)
+Current node: 70 AssignmentExpression (line: 8, parent: 69, funcid: 44)
+Current node: 71 Identifier (line: 8, parent: 70, funcid: 44)
+Current node: 73 Identifier (line: 8, parent: 70, funcid: 44)
+Current node: 75 ExpressionStatement (line: 9, parent: 69, funcid: 44)
+Current node: 75 AssignmentExpression (line: 9, parent: 69, funcid: 44)
+Current node: 76 Identifier (line: 9, parent: 75, funcid: 44)
+Current node: 78 ObjectExpression (line: 9, parent: 75, funcid: 44)
+Current node: 79 VariableDeclaration (line: 12, parent: 63, funcid: 44)
+Current node: 79 VariableDeclarator (line: 12, parent: 63, funcid: 44)
+Current node: 80 Identifier (line: 12, parent: 79, funcid: 44)
+Current node: 82 CallExpression (line: 12, parent: 79, funcid: 44)
+Current node: 83 MemberExpression (line: 12, parent: 82, funcid: 44)
+Current node: 84 Identifier (line: 12, parent: 83, funcid: 44)
+Current node: 86 Identifier (line: 12, parent: 83, funcid: 44)
+Current node: 87 Identifier (line: 12, parent: 82, funcid: 44)
+Current node: 89 Identifier (line: 12, parent: 88, funcid: 44)
+Current node: 91 Identifier (line: 12, parent: 88, funcid: 44)
+Current node: 93 ExpressionStatement (line: 13, parent: 63, funcid: 44)
+Current node: 93 AssignmentExpression (line: 13, parent: 63, funcid: 44)
+Current node: 94 MemberExpression (line: 13, parent: 93, funcid: 44)
+Current node: 95 Identifier (line: 13, parent: 94, funcid: 44)
+Current node: 97 Identifier (line: 13, parent: 94, funcid: 44)
+Current node: 98 LogicalExpression (line: 13, parent: 93, funcid: 44)
+Current node: 99 MemberExpression (line: 13, parent: 98, funcid: 44)
+Current node: 100 Identifier (line: 13, parent: 99, funcid: 44)
+Current node: 102 Identifier (line: 13, parent: 99, funcid: 44)
+Current node: 103 Literal (line: 13, parent: 98, funcid: 44)
+Current node: 104 ExpressionStatement (line: 15, parent: 63, funcid: 44)
+Current node: 104 CallExpression (line: 15, parent: 63, funcid: 44)
+Current node: 106 Identifier (line: 15, parent: 104, funcid: 44)
+Current node: 108 Identifier (line: 15, parent: 107, funcid: 44)
+Current node: 110 Identifier (line: 15, parent: 107, funcid: 44)
+Current node: 112 FunctionExpression (line: 15, parent: 107, funcid: 44)
+Make 113 CFG_FUNC_ENTRY Artificial node
+Make 114 CFG_FUNC_EXIT Artificial node
+Current node: 120 Identifier (line: 15, parent: 118, funcid: 112)
+Current node: 124 Identifier (line: 15, parent: 122, funcid: 112)
+Current node: 128 Identifier (line: 15, parent: 126, funcid: 112)
+Current node: 131 BlockStatement (line: 15, parent: 112, funcid: 112)
+Current node: 132 IfStatement (line: 16, parent: 131, funcid: 112)
+Current node: 134 Identifier (line: 16, parent: 133, funcid: 112)
+Current node: 136 BlockStatement (line: 16, parent: 133, funcid: 112)
+Current node: 137 ReturnStatement (line: 16, parent: 136, funcid: 112)
+Current node: 138 CallExpression (line: 16, parent: 137, funcid: 112)
+Current node: 140 Identifier (line: 16, parent: 138, funcid: 112)
+Current node: 142 Identifier (line: 16, parent: 141, funcid: 112)
+Current node: 144 IfStatement (line: 17, parent: 131, funcid: 112)
+Current node: 146 Identifier (line: 17, parent: 145, funcid: 112)
+Current node: 148 BlockStatement (line: 17, parent: 145, funcid: 112)
+Current node: 149 ReturnStatement (line: 17, parent: 148, funcid: 112)
+Current node: 150 CallExpression (line: 17, parent: 149, funcid: 112)
+Current node: 152 Identifier (line: 17, parent: 150, funcid: 112)
+Current node: 154 NewExpression (line: 17, parent: 153, funcid: 112)
+Current node: 156 Identifier (line: 17, parent: 154, funcid: 112)
+Current node: 158 Identifier (line: 17, parent: 157, funcid: 112)
+Current node: 160 ReturnStatement (line: 19, parent: 131, funcid: 112)
+Current node: 161 CallExpression (line: 19, parent: 160, funcid: 112)
+Current node: 163 Identifier (line: 19, parent: 161, funcid: 112)
+Current node: 165 Literal (line: 19, parent: 164, funcid: 112)
+Current node: 168 CallExpression (line: 19, parent: 164, funcid: 112)
+Current node: 169 MemberExpression (line: 19, parent: 168, funcid: 112)
+Current node: 170 Identifier (line: 19, parent: 169, funcid: 112)
+Current node: 172 Identifier (line: 19, parent: 169, funcid: 112)
+Current node: 173 Identifier (line: 19, parent: 168, funcid: 112)
+Current node: 175 Identifier (line: 19, parent: 174, funcid: 112)
+Current node: 177 Identifier (line: 19, parent: 174, funcid: 112)
+Current node: 179 Identifier (line: 19, parent: 174, funcid: 112)
+Current node: 185 ExpressionStatement (line: 23, parent: 17, funcid: 14)
+Current node: 185 AssignmentExpression (line: 23, parent: 17, funcid: 14)
+Current node: 186 MemberExpression (line: 23, parent: 185, funcid: 14)
+Current node: 187 MemberExpression (line: 23, parent: 186, funcid: 14)
+Current node: 188 Identifier (line: 23, parent: 187, funcid: 14)
+Current node: 190 Identifier (line: 23, parent: 187, funcid: 14)
+Current node: 191 Identifier (line: 23, parent: 186, funcid: 14)
+Current node: 192 FunctionExpression (line: 23, parent: 185, funcid: 14)
+Make 193 CFG_FUNC_ENTRY Artificial node
+Make 194 CFG_FUNC_EXIT Artificial node
+Current node: 200 Identifier (line: 23, parent: 198, funcid: 192)
+Current node: 204 Identifier (line: 23, parent: 202, funcid: 192)
+Current node: 207 BlockStatement (line: 23, parent: 192, funcid: 192)
+Current node: 208 ExpressionStatement (line: 24, parent: 207, funcid: 192)
+Current node: 208 AssignmentExpression (line: 24, parent: 207, funcid: 192)
+Current node: 209 Identifier (line: 24, parent: 208, funcid: 192)
+Current node: 211 LogicalExpression (line: 24, parent: 208, funcid: 192)
+Current node: 212 Identifier (line: 24, parent: 211, funcid: 192)
+Current node: 214 ObjectExpression (line: 24, parent: 211, funcid: 192)
+Current node: 215 VariableDeclaration (line: 25, parent: 207, funcid: 192)
+Current node: 215 VariableDeclarator (line: 25, parent: 207, funcid: 192)
+Current node: 216 Identifier (line: 25, parent: 215, funcid: 192)
+Current node: 218 CallExpression (line: 25, parent: 215, funcid: 192)
+Current node: 219 ArrayExpression (line: 25, parent: 218, funcid: 192)
+Current node: 221 Literal (line: 26, parent: 219, funcid: 192)
+Current node: 224 Literal (line: 27, parent: 219, funcid: 192)
+Current node: 227 Literal (line: 28, parent: 219, funcid: 192)
+Current node: 230 Literal (line: 29, parent: 219, funcid: 192)
+Current node: 233 Literal (line: 30, parent: 219, funcid: 192)
+Current node: 236 Literal (line: 31, parent: 219, funcid: 192)
+Current node: 239 Literal (line: 32, parent: 219, funcid: 192)
+Current node: 242 ConditionalExpression (line: 33, parent: 219, funcid: 192)
+Current node: 243 MemberExpression (line: 33, parent: 242, funcid: 192)
+Current node: 244 Identifier (line: 33, parent: 243, funcid: 192)
+Current node: 246 Identifier (line: 33, parent: 243, funcid: 192)
+Current node: 247 Literal (line: 33, parent: 242, funcid: 192)
+Current node: 248 Literal (line: 33, parent: 242, funcid: 192)
+Current node: 250 Identifier (line: 34, parent: 218, funcid: 192)
+Current node: 252 Literal (line: 34, parent: 251, funcid: 192)
+Current node: 253 ReturnStatement (line: 36, parent: 207, funcid: 192)
+Current node: 254 BinaryExpression (line: 36, parent: 253, funcid: 192)
+Current node: 255 BinaryExpression (line: 36, parent: 254, funcid: 192)
+Current node: 256 BinaryExpression (line: 36, parent: 255, funcid: 192)
+Current node: 257 Literal (line: 36, parent: 256, funcid: 192)
+Current node: 258 Identifier (line: 36, parent: 256, funcid: 192)
+Current node: 260 Literal (line: 36, parent: 255, funcid: 192)
+Current node: 261 Identifier (line: 36, parent: 254, funcid: 192)
+Current node: 265 ExpressionStatement (line: 39, parent: 17, funcid: 14)
+Current node: 265 AssignmentExpression (line: 39, parent: 17, funcid: 14)
+Current node: 266 MemberExpression (line: 39, parent: 265, funcid: 14)
+Current node: 267 MemberExpression (line: 39, parent: 266, funcid: 14)
+Current node: 268 Identifier (line: 39, parent: 267, funcid: 14)
+Current node: 270 Identifier (line: 39, parent: 267, funcid: 14)
+Current node: 271 Identifier (line: 39, parent: 266, funcid: 14)
+Current node: 272 FunctionExpression (line: 39, parent: 265, funcid: 14)
+Make 273 CFG_FUNC_ENTRY Artificial node
+Make 274 CFG_FUNC_EXIT Artificial node
+Current node: 280 Identifier (line: 39, parent: 278, funcid: 272)
+Current node: 284 Identifier (line: 39, parent: 282, funcid: 272)
+Current node: 288 Identifier (line: 39, parent: 286, funcid: 272)
+Current node: 291 BlockStatement (line: 39, parent: 272, funcid: 272)
+Current node: 292 VariableDeclaration (line: 40, parent: 291, funcid: 272)
+Current node: 292 VariableDeclarator (line: 40, parent: 291, funcid: 272)
+Current node: 293 Identifier (line: 40, parent: 292, funcid: 272)
+Current node: 295 CallExpression (line: 40, parent: 292, funcid: 272)
+Current node: 296 Identifier (line: 40, parent: 295, funcid: 272)
+Current node: 298 Identifier (line: 40, parent: 295, funcid: 272)
+Current node: 300 Literal (line: 40, parent: 299, funcid: 272)
+Current node: 301 VariableDeclaration (line: 41, parent: 291, funcid: 272)
+Current node: 301 VariableDeclarator (line: 41, parent: 291, funcid: 272)
+Current node: 302 Identifier (line: 41, parent: 301, funcid: 272)
+Current node: 304 ObjectExpression (line: 41, parent: 301, funcid: 272)
+Current node: 305 Property (line: 41, parent: 304, funcid: 272)
+Current node: 306 Identifier (line: 41, parent: 305, funcid: 272)
+Current node: 308 Identifier (line: 41, parent: 305, funcid: 272)
+Current node: 309 VariableDeclaration (line: 42, parent: 291, funcid: 272)
+Current node: 309 VariableDeclarator (line: 42, parent: 291, funcid: 272)
+Current node: 310 Identifier (line: 42, parent: 309, funcid: 272)
+Current node: 312 ForStatement (line: 44, parent: 291, funcid: 272)
+Current node: 313 AssignmentExpression (line: 44, parent: 312, funcid: 272)
+Current node: 314 Identifier (line: 44, parent: 313, funcid: 272)
+Current node: 316 Literal (line: 44, parent: 313, funcid: 272)
+Current node: 318 BinaryExpression (line: 44, parent: 317, funcid: 272)
+Current node: 319 Identifier (line: 44, parent: 318, funcid: 272)
+Current node: 321 MemberExpression (line: 44, parent: 318, funcid: 272)
+Current node: 322 Identifier (line: 44, parent: 321, funcid: 272)
+Current node: 324 Identifier (line: 44, parent: 321, funcid: 272)
+Current node: 326 UpdateExpression (line: 44, parent: 325, funcid: 272)
+Current node: 327 Identifier (line: 44, parent: 326, funcid: 272)
+Current node: 329 BlockStatement (line: 44, parent: 312, funcid: 272)
+Current node: 330 IfStatement (line: 45, parent: 329, funcid: 272)
+Current node: 332 MemberExpression (line: 45, parent: 331, funcid: 272)
+Current node: 333 Identifier (line: 45, parent: 332, funcid: 272)
+Current node: 335 Identifier (line: 45, parent: 332, funcid: 272)
+Current node: 337 BlockStatement (line: 45, parent: 331, funcid: 272)
+Current node: 338 ExpressionStatement (line: 46, parent: 337, funcid: 272)
+Current node: 338 AssignmentExpression (line: 46, parent: 337, funcid: 272)
+Current node: 339 MemberExpression (line: 46, parent: 338, funcid: 272)
+Current node: 340 Identifier (line: 46, parent: 339, funcid: 272)
+Current node: 342 Identifier (line: 46, parent: 339, funcid: 272)
+Current node: 344 CallExpression (line: 46, parent: 338, funcid: 272)
+Current node: 345 MemberExpression (line: 46, parent: 344, funcid: 272)
+Current node: 346 Identifier (line: 46, parent: 345, funcid: 272)
+Current node: 348 Identifier (line: 46, parent: 345, funcid: 272)
+Current node: 350 Identifier (line: 46, parent: 344, funcid: 272)
+Current node: 352 Literal (line: 46, parent: 351, funcid: 272)
+Current node: 353 IfStatement (line: 49, parent: 337, funcid: 272)
+Current node: 355 BinaryExpression (line: 49, parent: 354, funcid: 272)
+Current node: 356 CallExpression (line: 49, parent: 355, funcid: 272)
+Current node: 357 MemberExpression (line: 49, parent: 356, funcid: 272)
+Current node: 358 MemberExpression (line: 49, parent: 357, funcid: 272)
+Current node: 359 Identifier (line: 49, parent: 358, funcid: 272)
+Current node: 361 Identifier (line: 49, parent: 358, funcid: 272)
+Current node: 363 Literal (line: 49, parent: 357, funcid: 272)
+Current node: 364 Identifier (line: 49, parent: 356, funcid: 272)
+Current node: 366 Literal (line: 49, parent: 365, funcid: 272)
+Current node: 367 Literal (line: 49, parent: 365, funcid: 272)
+Current node: 368 Literal (line: 49, parent: 355, funcid: 272)
+Current node: 369 BlockStatement (line: 49, parent: 354, funcid: 272)
+Current node: 370 IfStatement (line: 50, parent: 369, funcid: 272)
+Current node: 372 UnaryExpression (line: 50, parent: 371, funcid: 272)
+Current node: 373 MemberExpression (line: 50, parent: 372, funcid: 272)
+Current node: 374 Identifier (line: 50, parent: 373, funcid: 272)
+Current node: 376 Identifier (line: 50, parent: 373, funcid: 272)
+Current node: 377 BlockStatement (line: 50, parent: 371, funcid: 272)
+Current node: 378 ExpressionStatement (line: 51, parent: 377, funcid: 272)
+Current node: 378 AssignmentExpression (line: 51, parent: 377, funcid: 272)
+Current node: 379 MemberExpression (line: 51, parent: 378, funcid: 272)
+Current node: 380 Identifier (line: 51, parent: 379, funcid: 272)
+Current node: 382 Identifier (line: 51, parent: 379, funcid: 272)
+Current node: 383 ObjectExpression (line: 51, parent: 378, funcid: 272)
+Current node: 384 ExpressionStatement (line: 54, parent: 369, funcid: 272)
+Current node: 384 AssignmentExpression (line: 54, parent: 369, funcid: 272)
+Current node: 385 MemberExpression (line: 54, parent: 384, funcid: 272)
+Current node: 386 MemberExpression (line: 54, parent: 385, funcid: 272)
+Current node: 387 Identifier (line: 54, parent: 386, funcid: 272)
+Current node: 389 Identifier (line: 54, parent: 386, funcid: 272)
+Current node: 390 CallExpression (line: 54, parent: 385, funcid: 272)
+Current node: 391 MemberExpression (line: 54, parent: 390, funcid: 272)
+Current node: 392 MemberExpression (line: 54, parent: 391, funcid: 272)
+Current node: 393 Identifier (line: 54, parent: 392, funcid: 272)
+Current node: 395 Identifier (line: 54, parent: 392, funcid: 272)
+Current node: 397 Literal (line: 54, parent: 391, funcid: 272)
+Current node: 398 Identifier (line: 54, parent: 390, funcid: 272)
+Current node: 400 Literal (line: 54, parent: 399, funcid: 272)
+Current node: 401 MemberExpression (line: 54, parent: 384, funcid: 272)
+Current node: 402 MemberExpression (line: 54, parent: 401, funcid: 272)
+Current node: 403 Identifier (line: 54, parent: 402, funcid: 272)
+Current node: 405 Identifier (line: 54, parent: 402, funcid: 272)
+Current node: 407 Literal (line: 54, parent: 401, funcid: 272)
+Current node: 410 BlockStatement (line: 57, parent: 408, funcid: 272)
+Current node: 411 ExpressionStatement (line: 58, parent: 410, funcid: 272)
+Current node: 411 AssignmentExpression (line: 58, parent: 410, funcid: 272)
+Current node: 412 MemberExpression (line: 58, parent: 411, funcid: 272)
+Current node: 413 Identifier (line: 58, parent: 412, funcid: 272)
+Current node: 415 MemberExpression (line: 58, parent: 412, funcid: 272)
+Current node: 416 MemberExpression (line: 58, parent: 415, funcid: 272)
+Current node: 417 Identifier (line: 58, parent: 416, funcid: 272)
+Current node: 419 Identifier (line: 58, parent: 416, funcid: 272)
+Current node: 421 Literal (line: 58, parent: 415, funcid: 272)
+Current node: 422 MemberExpression (line: 58, parent: 411, funcid: 272)
+Current node: 423 MemberExpression (line: 58, parent: 422, funcid: 272)
+Current node: 424 Identifier (line: 58, parent: 423, funcid: 272)
+Current node: 426 Identifier (line: 58, parent: 423, funcid: 272)
+Current node: 428 Literal (line: 58, parent: 422, funcid: 272)
+Current node: 429 IfStatement (line: 63, parent: 291, funcid: 272)
+Current node: 431 MemberExpression (line: 63, parent: 430, funcid: 272)
+Current node: 432 Identifier (line: 63, parent: 431, funcid: 272)
+Current node: 434 Identifier (line: 63, parent: 431, funcid: 272)
+Current node: 435 BlockStatement (line: 63, parent: 430, funcid: 272)
+Current node: 436 ExpressionStatement (line: 63, parent: 435, funcid: 272)
+Current node: 436 AssignmentExpression (line: 63, parent: 435, funcid: 272)
+Current node: 437 MemberExpression (line: 63, parent: 436, funcid: 272)
+Current node: 438 Identifier (line: 63, parent: 437, funcid: 272)
+Current node: 440 Identifier (line: 63, parent: 437, funcid: 272)
+Current node: 441 CallExpression (line: 63, parent: 436, funcid: 272)
+Current node: 443 Identifier (line: 63, parent: 441, funcid: 272)
+Current node: 445 MemberExpression (line: 63, parent: 444, funcid: 272)
+Current node: 446 Identifier (line: 63, parent: 445, funcid: 272)
+Current node: 448 Identifier (line: 63, parent: 445, funcid: 272)
+Current node: 449 Literal (line: 63, parent: 444, funcid: 272)
+Current node: 450 IfStatement (line: 64, parent: 291, funcid: 272)
+Current node: 452 MemberExpression (line: 64, parent: 451, funcid: 272)
+Current node: 453 Identifier (line: 64, parent: 452, funcid: 272)
+Current node: 455 Identifier (line: 64, parent: 452, funcid: 272)
+Current node: 456 BlockStatement (line: 64, parent: 451, funcid: 272)
+Current node: 457 ExpressionStatement (line: 64, parent: 456, funcid: 272)
+Current node: 457 AssignmentExpression (line: 64, parent: 456, funcid: 272)
+Current node: 458 MemberExpression (line: 64, parent: 457, funcid: 272)
+Current node: 459 Identifier (line: 64, parent: 458, funcid: 272)
+Current node: 461 Identifier (line: 64, parent: 458, funcid: 272)
+Current node: 462 CallExpression (line: 64, parent: 457, funcid: 272)
+Current node: 464 Identifier (line: 64, parent: 462, funcid: 272)
+Current node: 466 MemberExpression (line: 64, parent: 465, funcid: 272)
+Current node: 467 Identifier (line: 64, parent: 466, funcid: 272)
+Current node: 469 Identifier (line: 64, parent: 466, funcid: 272)
+Current node: 470 Literal (line: 64, parent: 465, funcid: 272)
+Current node: 471 IfStatement (line: 66, parent: 291, funcid: 272)
+Current node: 473 MemberExpression (line: 66, parent: 472, funcid: 272)
+Current node: 474 Identifier (line: 66, parent: 473, funcid: 272)
+Current node: 476 Identifier (line: 66, parent: 473, funcid: 272)
+Current node: 477 BlockStatement (line: 66, parent: 472, funcid: 272)
+Current node: 478 IfStatement (line: 67, parent: 477, funcid: 272)
+Current node: 480 BinaryExpression (line: 67, parent: 479, funcid: 272)
+Current node: 481 CallExpression (line: 67, parent: 480, funcid: 272)
+Current node: 482 MemberExpression (line: 67, parent: 481, funcid: 272)
+Current node: 483 Identifier (line: 67, parent: 482, funcid: 272)
+Current node: 485 Identifier (line: 67, parent: 482, funcid: 272)
+Current node: 486 Identifier (line: 67, parent: 481, funcid: 272)
+Current node: 488 BinaryExpression (line: 67, parent: 487, funcid: 272)
+Current node: 489 MemberExpression (line: 67, parent: 488, funcid: 272)
+Current node: 490 MemberExpression (line: 67, parent: 489, funcid: 272)
+Current node: 491 Identifier (line: 67, parent: 490, funcid: 272)
+Current node: 493 Identifier (line: 67, parent: 490, funcid: 272)
+Current node: 494 Identifier (line: 67, parent: 489, funcid: 272)
+Current node: 495 Literal (line: 67, parent: 488, funcid: 272)
+Current node: 496 Literal (line: 67, parent: 480, funcid: 272)
+Current node: 497 BlockStatement (line: 67, parent: 479, funcid: 272)
+Current node: 498 ExpressionStatement (line: 68, parent: 497, funcid: 272)
+Current node: 498 AssignmentExpression (line: 68, parent: 497, funcid: 272)
+Current node: 499 MemberExpression (line: 68, parent: 498, funcid: 272)
+Current node: 500 Identifier (line: 68, parent: 499, funcid: 272)
+Current node: 502 Identifier (line: 68, parent: 499, funcid: 272)
+Current node: 503 CallExpression (line: 68, parent: 498, funcid: 272)
+Current node: 504 MemberExpression (line: 68, parent: 503, funcid: 272)
+Current node: 505 Identifier (line: 68, parent: 504, funcid: 272)
+Current node: 507 Identifier (line: 68, parent: 504, funcid: 272)
+Current node: 508 Identifier (line: 68, parent: 503, funcid: 272)
+Current node: 510 Literal (line: 68, parent: 509, funcid: 272)
+Current node: 511 BinaryExpression (line: 68, parent: 509, funcid: 272)
+Current node: 512 MemberExpression (line: 68, parent: 511, funcid: 272)
+Current node: 513 MemberExpression (line: 68, parent: 512, funcid: 272)
+Current node: 514 Identifier (line: 68, parent: 513, funcid: 272)
+Current node: 516 Identifier (line: 68, parent: 513, funcid: 272)
+Current node: 517 Identifier (line: 68, parent: 512, funcid: 272)
+Current node: 518 Literal (line: 68, parent: 511, funcid: 272)
+Current node: 519 ExpressionStatement (line: 71, parent: 477, funcid: 272)
+Current node: 519 AssignmentExpression (line: 71, parent: 477, funcid: 272)
+Current node: 520 MemberExpression (line: 71, parent: 519, funcid: 272)
+Current node: 521 Identifier (line: 71, parent: 520, funcid: 272)
+Current node: 523 Identifier (line: 71, parent: 520, funcid: 272)
+Current node: 524 CallExpression (line: 71, parent: 519, funcid: 272)
+Current node: 526 Identifier (line: 71, parent: 524, funcid: 272)
+Current node: 528 CallExpression (line: 71, parent: 527, funcid: 272)
+Current node: 530 Identifier (line: 71, parent: 528, funcid: 272)
+Current node: 532 MemberExpression (line: 71, parent: 531, funcid: 272)
+Current node: 533 Identifier (line: 71, parent: 532, funcid: 272)
+Current node: 535 Identifier (line: 71, parent: 532, funcid: 272)
+Current node: 536 IfStatement (line: 74, parent: 291, funcid: 272)
+Current node: 538 LogicalExpression (line: 74, parent: 537, funcid: 272)
+Current node: 539 MemberExpression (line: 74, parent: 538, funcid: 272)
+Current node: 540 Identifier (line: 74, parent: 539, funcid: 272)
+Current node: 542 Identifier (line: 74, parent: 539, funcid: 272)
+Current node: 543 BinaryExpression (line: 74, parent: 538, funcid: 272)
+Current node: 544 MemberExpression (line: 74, parent: 543, funcid: 272)
+Current node: 545 Identifier (line: 74, parent: 544, funcid: 272)
+Current node: 547 Identifier (line: 74, parent: 544, funcid: 272)
+Current node: 548 Literal (line: 74, parent: 543, funcid: 272)
+Current node: 549 BlockStatement (line: 74, parent: 537, funcid: 272)
+Current node: 550 ExpressionStatement (line: 75, parent: 549, funcid: 272)
+Current node: 550 AssignmentExpression (line: 75, parent: 549, funcid: 272)
+Current node: 551 MemberExpression (line: 75, parent: 550, funcid: 272)
+Current node: 552 Identifier (line: 75, parent: 551, funcid: 272)
+Current node: 554 Identifier (line: 75, parent: 551, funcid: 272)
+Current node: 555 Literal (line: 75, parent: 550, funcid: 272)
+Current node: 556 IfStatement (line: 78, parent: 291, funcid: 272)
+Current node: 558 BinaryExpression (line: 78, parent: 557, funcid: 272)
+Current node: 559 MemberExpression (line: 78, parent: 558, funcid: 272)
+Current node: 560 Identifier (line: 78, parent: 559, funcid: 272)
+Current node: 562 Identifier (line: 78, parent: 559, funcid: 272)
+Current node: 563 Literal (line: 78, parent: 558, funcid: 272)
+Current node: 564 BlockStatement (line: 78, parent: 557, funcid: 272)
+Current node: 565 ExpressionStatement (line: 79, parent: 564, funcid: 272)
+Current node: 565 AssignmentExpression (line: 79, parent: 564, funcid: 272)
+Current node: 566 MemberExpression (line: 79, parent: 565, funcid: 272)
+Current node: 567 Identifier (line: 79, parent: 566, funcid: 272)
+Current node: 569 Identifier (line: 79, parent: 566, funcid: 272)
+Current node: 570 Literal (line: 79, parent: 565, funcid: 272)
+Current node: 571 IfStatement (line: 82, parent: 291, funcid: 272)
+Current node: 573 LogicalExpression (line: 82, parent: 572, funcid: 272)
+Current node: 574 LogicalExpression (line: 82, parent: 573, funcid: 272)
+Current node: 575 Identifier (line: 82, parent: 574, funcid: 272)
+Current node: 577 MemberExpression (line: 82, parent: 574, funcid: 272)
+Current node: 578 Identifier (line: 82, parent: 577, funcid: 272)
+Current node: 580 Identifier (line: 82, parent: 577, funcid: 272)
+Current node: 581 LogicalExpression (line: 83, parent: 573, funcid: 272)
+Current node: 582 LogicalExpression (line: 83, parent: 581, funcid: 272)
+Current node: 583 LogicalExpression (line: 83, parent: 582, funcid: 272)
+Current node: 584 BinaryExpression (line: 83, parent: 583, funcid: 272)
+Current node: 585 MemberExpression (line: 83, parent: 584, funcid: 272)
+Current node: 586 Identifier (line: 83, parent: 585, funcid: 272)
+Current node: 588 Identifier (line: 83, parent: 585, funcid: 272)
+Current node: 589 Literal (line: 83, parent: 584, funcid: 272)
+Current node: 590 BinaryExpression (line: 84, parent: 583, funcid: 272)
+Current node: 591 MemberExpression (line: 84, parent: 590, funcid: 272)
+Current node: 592 Identifier (line: 84, parent: 591, funcid: 272)
+Current node: 594 Identifier (line: 84, parent: 591, funcid: 272)
+Current node: 595 Literal (line: 84, parent: 590, funcid: 272)
+Current node: 596 BinaryExpression (line: 85, parent: 582, funcid: 272)
+Current node: 597 MemberExpression (line: 85, parent: 596, funcid: 272)
+Current node: 598 Identifier (line: 85, parent: 597, funcid: 272)
+Current node: 600 Identifier (line: 85, parent: 597, funcid: 272)
+Current node: 601 Literal (line: 85, parent: 596, funcid: 272)
+Current node: 602 BinaryExpression (line: 86, parent: 581, funcid: 272)
+Current node: 603 MemberExpression (line: 86, parent: 602, funcid: 272)
+Current node: 604 Identifier (line: 86, parent: 603, funcid: 272)
+Current node: 606 Identifier (line: 86, parent: 603, funcid: 272)
+Current node: 607 Literal (line: 86, parent: 602, funcid: 272)
+Current node: 608 BlockStatement (line: 86, parent: 572, funcid: 272)
+Current node: 609 ExpressionStatement (line: 88, parent: 608, funcid: 272)
+Current node: 609 AssignmentExpression (line: 88, parent: 608, funcid: 272)
+Current node: 610 MemberExpression (line: 88, parent: 609, funcid: 272)
+Current node: 611 Identifier (line: 88, parent: 610, funcid: 272)
+Current node: 613 Identifier (line: 88, parent: 610, funcid: 272)
+Current node: 614 BinaryExpression (line: 88, parent: 609, funcid: 272)
+Current node: 615 MemberExpression (line: 88, parent: 614, funcid: 272)
+Current node: 616 Identifier (line: 88, parent: 615, funcid: 272)
+Current node: 618 Identifier (line: 88, parent: 615, funcid: 272)
+Current node: 619 MemberExpression (line: 88, parent: 614, funcid: 272)
+Current node: 620 Identifier (line: 88, parent: 619, funcid: 272)
+Current node: 622 Identifier (line: 88, parent: 619, funcid: 272)
+Current node: 623 ExpressionStatement (line: 89, parent: 608, funcid: 272)
+Current node: 623 AssignmentExpression (line: 89, parent: 608, funcid: 272)
+Current node: 624 MemberExpression (line: 89, parent: 623, funcid: 272)
+Current node: 625 Identifier (line: 89, parent: 624, funcid: 272)
+Current node: 627 Identifier (line: 89, parent: 624, funcid: 272)
+Current node: 628 BinaryExpression (line: 89, parent: 623, funcid: 272)
+Current node: 629 MemberExpression (line: 89, parent: 628, funcid: 272)
+Current node: 630 Identifier (line: 89, parent: 629, funcid: 272)
+Current node: 632 Identifier (line: 89, parent: 629, funcid: 272)
+Current node: 633 MemberExpression (line: 89, parent: 628, funcid: 272)
+Current node: 634 Identifier (line: 89, parent: 633, funcid: 272)
+Current node: 636 Identifier (line: 89, parent: 633, funcid: 272)
+Current node: 637 ExpressionStatement (line: 90, parent: 608, funcid: 272)
+Current node: 637 AssignmentExpression (line: 90, parent: 608, funcid: 272)
+Current node: 638 MemberExpression (line: 90, parent: 637, funcid: 272)
+Current node: 639 Identifier (line: 90, parent: 638, funcid: 272)
+Current node: 641 Identifier (line: 90, parent: 638, funcid: 272)
+Current node: 642 BinaryExpression (line: 90, parent: 637, funcid: 272)
+Current node: 643 MemberExpression (line: 90, parent: 642, funcid: 272)
+Current node: 644 Identifier (line: 90, parent: 643, funcid: 272)
+Current node: 646 Identifier (line: 90, parent: 643, funcid: 272)
+Current node: 647 MemberExpression (line: 90, parent: 642, funcid: 272)
+Current node: 648 Identifier (line: 90, parent: 647, funcid: 272)
+Current node: 650 Identifier (line: 90, parent: 647, funcid: 272)
+Current node: 651 ReturnStatement (line: 93, parent: 291, funcid: 272)
+Current node: 652 Identifier (line: 93, parent: 651, funcid: 272)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Current node: 657 Program (line: 1, parent: 656, funcid: null)
+Make 658 CFG_FUNC_ENTRY Artificial node
+Make 659 CFG_FUNC_EXIT Artificial node
+Current node: 661 FunctionDeclaration (line: 1, parent: 660, funcid: 657)
+Make 662 CFG_FUNC_ENTRY Artificial node
+Make 663 CFG_FUNC_EXIT Artificial node
+Current node: 664 Identifier (line: 1, parent: 661, funcid: 661)
+Current node: 669 Identifier (line: 1, parent: 667, funcid: 661)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 671 BlockStatement (line: 1, parent: 661, funcid: 661)
+Current node: 672 VariableDeclaration (line: 2, parent: 671, funcid: 661)
+Current node: 672 VariableDeclarator (line: 2, parent: 671, funcid: 661)
+Current node: 673 Identifier (line: 2, parent: 672, funcid: 661)
+Current node: 675 Literal (line: 2, parent: 672, funcid: 661)
+Current node: 676 VariableDeclaration (line: 3, parent: 671, funcid: 661)
+Current node: 676 VariableDeclarator (line: 3, parent: 671, funcid: 661)
+Current node: 677 Identifier (line: 3, parent: 676, funcid: 661)
+Current node: 679 Literal (line: 3, parent: 676, funcid: 661)
+Current node: 680 VariableDeclaration (line: 4, parent: 671, funcid: 661)
+Current node: 680 VariableDeclarator (line: 4, parent: 671, funcid: 661)
+Current node: 681 Identifier (line: 4, parent: 680, funcid: 661)
+Current node: 683 Literal (line: 4, parent: 680, funcid: 661)
+Current node: 684 VariableDeclaration (line: 5, parent: 671, funcid: 661)
+Current node: 684 VariableDeclarator (line: 5, parent: 671, funcid: 661)
+Current node: 685 Identifier (line: 5, parent: 684, funcid: 661)
+Current node: 687 Identifier (line: 5, parent: 684, funcid: 661)
+Current node: 689 ExpressionStatement (line: 6, parent: 671, funcid: 661)
+Current node: 689 CallExpression (line: 6, parent: 671, funcid: 661)
+Current node: 691 Identifier (line: 6, parent: 689, funcid: 661)
+Current node: 693 Identifier (line: 6, parent: 692, funcid: 661)
+Current node: 695 ExpressionStatement (line: 7, parent: 671, funcid: 661)
+Current node: 695 CallExpression (line: 7, parent: 671, funcid: 661)
+Current node: 697 Identifier (line: 7, parent: 695, funcid: 661)
+Current node: 699 Identifier (line: 7, parent: 698, funcid: 661)
+Current node: 701 Identifier (line: 7, parent: 698, funcid: 661)
+Current node: 703 Identifier (line: 7, parent: 698, funcid: 661)
+Current node: 705 ExpressionStatement (line: 8, parent: 671, funcid: 661)
+Current node: 705 CallExpression (line: 8, parent: 671, funcid: 661)
+Current node: 707 Identifier (line: 8, parent: 705, funcid: 661)
+Current node: 709 Identifier (line: 8, parent: 708, funcid: 661)
+Current node: 711 Identifier (line: 8, parent: 708, funcid: 661)
+Current node: 713 Identifier (line: 8, parent: 708, funcid: 661)
+Current node: 717 FunctionDeclaration (line: 11, parent: 660, funcid: 657)
+Make 718 CFG_FUNC_ENTRY Artificial node
+Make 719 CFG_FUNC_EXIT Artificial node
+Current node: 720 Identifier (line: 11, parent: 717, funcid: 717)
+Current node: 725 Identifier (line: 11, parent: 723, funcid: 717)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 727 BlockStatement (line: 11, parent: 717, funcid: 717)
+Current node: 728 VariableDeclaration (line: 12, parent: 727, funcid: 717)
+Current node: 728 VariableDeclarator (line: 12, parent: 727, funcid: 717)
+Current node: 729 Identifier (line: 12, parent: 728, funcid: 717)
+Current node: 731 Literal (line: 12, parent: 728, funcid: 717)
+Current node: 732 VariableDeclaration (line: 13, parent: 727, funcid: 717)
+Current node: 732 VariableDeclarator (line: 13, parent: 727, funcid: 717)
+Current node: 733 Identifier (line: 13, parent: 732, funcid: 717)
+Current node: 735 Literal (line: 13, parent: 732, funcid: 717)
+Current node: 736 VariableDeclaration (line: 14, parent: 727, funcid: 717)
+Current node: 736 VariableDeclarator (line: 14, parent: 727, funcid: 717)
+Current node: 737 Identifier (line: 14, parent: 736, funcid: 717)
+Current node: 739 Literal (line: 14, parent: 736, funcid: 717)
+Current node: 740 VariableDeclaration (line: 15, parent: 727, funcid: 717)
+Current node: 740 VariableDeclarator (line: 15, parent: 727, funcid: 717)
+Current node: 741 Identifier (line: 15, parent: 740, funcid: 717)
+Current node: 743 Identifier (line: 15, parent: 740, funcid: 717)
+Current node: 745 ExpressionStatement (line: 16, parent: 727, funcid: 717)
+Current node: 745 CallExpression (line: 16, parent: 727, funcid: 717)
+Current node: 747 Identifier (line: 16, parent: 745, funcid: 717)
+Current node: 749 Identifier (line: 16, parent: 748, funcid: 717)
+Current node: 751 ExpressionStatement (line: 17, parent: 727, funcid: 717)
+Current node: 751 CallExpression (line: 17, parent: 727, funcid: 717)
+Current node: 753 Identifier (line: 17, parent: 751, funcid: 717)
+Current node: 755 Identifier (line: 17, parent: 754, funcid: 717)
+Current node: 757 Identifier (line: 17, parent: 754, funcid: 717)
+Current node: 759 Identifier (line: 17, parent: 754, funcid: 717)
+Current node: 763 FunctionDeclaration (line: 20, parent: 660, funcid: 657)
+Make 764 CFG_FUNC_ENTRY Artificial node
+Make 765 CFG_FUNC_EXIT Artificial node
+Current node: 766 Identifier (line: 20, parent: 763, funcid: 763)
+Current node: 771 Identifier (line: 20, parent: 769, funcid: 763)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 773 BlockStatement (line: 20, parent: 763, funcid: 763)
+Current node: 774 VariableDeclaration (line: 21, parent: 773, funcid: 763)
+Current node: 774 VariableDeclarator (line: 21, parent: 773, funcid: 763)
+Current node: 775 Identifier (line: 21, parent: 774, funcid: 763)
+Current node: 777 Literal (line: 21, parent: 774, funcid: 763)
+Current node: 778 VariableDeclaration (line: 22, parent: 773, funcid: 763)
+Current node: 778 VariableDeclarator (line: 22, parent: 773, funcid: 763)
+Current node: 779 Identifier (line: 22, parent: 778, funcid: 763)
+Current node: 781 Literal (line: 22, parent: 778, funcid: 763)
+Current node: 782 VariableDeclaration (line: 23, parent: 773, funcid: 763)
+Current node: 782 VariableDeclarator (line: 23, parent: 773, funcid: 763)
+Current node: 783 Identifier (line: 23, parent: 782, funcid: 763)
+Current node: 785 Literal (line: 23, parent: 782, funcid: 763)
+Current node: 786 VariableDeclaration (line: 24, parent: 773, funcid: 763)
+Current node: 786 VariableDeclarator (line: 24, parent: 773, funcid: 763)
+Current node: 787 Identifier (line: 24, parent: 786, funcid: 763)
+Current node: 789 Identifier (line: 24, parent: 786, funcid: 763)
+Current node: 791 ExpressionStatement (line: 25, parent: 773, funcid: 763)
+Current node: 791 CallExpression (line: 25, parent: 773, funcid: 763)
+Current node: 793 Identifier (line: 25, parent: 791, funcid: 763)
+Current node: 795 Identifier (line: 25, parent: 794, funcid: 763)
+Current node: 797 ExpressionStatement (line: 26, parent: 773, funcid: 763)
+Current node: 797 CallExpression (line: 26, parent: 773, funcid: 763)
+Current node: 799 Identifier (line: 26, parent: 797, funcid: 763)
+Current node: 801 Identifier (line: 26, parent: 800, funcid: 763)
+Current node: 803 Identifier (line: 26, parent: 800, funcid: 763)
+Current node: 805 Identifier (line: 26, parent: 800, funcid: 763)
+Current node: 809 FunctionDeclaration (line: 29, parent: 660, funcid: 657)
+Make 810 CFG_FUNC_ENTRY Artificial node
+Make 811 CFG_FUNC_EXIT Artificial node
+Current node: 812 Identifier (line: 29, parent: 809, funcid: 809)
+Current node: 817 Identifier (line: 29, parent: 815, funcid: 809)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 819 BlockStatement (line: 29, parent: 809, funcid: 809)
+Current node: 820 ExpressionStatement (line: 30, parent: 819, funcid: 809)
+Current node: 820 CallExpression (line: 30, parent: 819, funcid: 809)
+Current node: 822 Identifier (line: 30, parent: 820, funcid: 809)
+Current node: 824 Identifier (line: 30, parent: 823, funcid: 809)
+Current node: 828 FunctionDeclaration (line: 33, parent: 660, funcid: 657)
+Make 829 CFG_FUNC_ENTRY Artificial node
+Make 830 CFG_FUNC_EXIT Artificial node
+Current node: 831 Identifier (line: 33, parent: 828, funcid: 828)
+Current node: 836 Identifier (line: 33, parent: 834, funcid: 828)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 838 BlockStatement (line: 33, parent: 828, funcid: 828)
+Current node: 839 ExpressionStatement (line: 34, parent: 838, funcid: 828)
+Current node: 839 CallExpression (line: 34, parent: 838, funcid: 828)
+Current node: 841 Identifier (line: 34, parent: 839, funcid: 828)
+Current node: 843 Identifier (line: 34, parent: 842, funcid: 828)
+Current node: 847 ExpressionStatement (line: 38, parent: 660, funcid: 657)
+Current node: 847 AssignmentExpression (line: 38, parent: 660, funcid: 657)
+Current node: 848 MemberExpression (line: 38, parent: 847, funcid: 657)
+Current node: 849 Identifier (line: 38, parent: 848, funcid: 657)
+Current node: 851 Identifier (line: 38, parent: 848, funcid: 657)
+Current node: 852 ObjectExpression (line: 38, parent: 847, funcid: 657)
+Current node: 853 Property (line: 39, parent: 852, funcid: 657)
+Current node: 854 Identifier (line: 39, parent: 853, funcid: 657)
+Current node: 856 Identifier (line: 39, parent: 853, funcid: 657)
+Current node: 857 Property (line: 40, parent: 852, funcid: 657)
+Current node: 858 Identifier (line: 40, parent: 857, funcid: 657)
+Current node: 860 Identifier (line: 40, parent: 857, funcid: 657)
+Current node: 861 Property (line: 41, parent: 852, funcid: 657)
+Current node: 862 Identifier (line: 41, parent: 861, funcid: 657)
+Current node: 864 Identifier (line: 41, parent: 861, funcid: 657)
+Current node: 865 Property (line: 42, parent: 852, funcid: 657)
+Current node: 866 Identifier (line: 42, parent: 865, funcid: 657)
+Current node: 868 Identifier (line: 42, parent: 865, funcid: 657)
+Current node: 869 Property (line: 43, parent: 852, funcid: 657)
+Current node: 870 Identifier (line: 43, parent: 869, funcid: 657)
+Current node: 872 Identifier (line: 43, parent: 869, funcid: 657)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 661 to 657
+REGISTER 717 to 657
+REGISTER 763 to 657
+REGISTER 809 to 657
+REGISTER 828 to 657
+FILE stdin BEGINS
+Declare function stdin as 2033
+FUNCTION 1 stdin STARTS, SCOPE 2050, DECL OBJ 2033, this OBJs ['875'], branches []
+BLOCK 4 STARTS, SCOPE 2061
+Running Line 1 to 1
+Var require handle result -> ['1752']
+	1752: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf5a3daf2e700>}
+9 handle result: obj_nodes=['1752'], name=require, name_nodes=['1759']
+Running Python function 1752 <function handle_require at 0xf5a3daf2e700>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js as 2063
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js STARTS, SCOPE 2080, DECL OBJ 2063, this OBJs ['875'], branches []
+BLOCK 17 STARTS, SCOPE 2091
+Running Line 3 to 3
+Var require handle result -> ['1752']
+	1752: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf5a3daf2e700>}
+22 handle result: obj_nodes=['1752'], name=require, name_nodes=['1759']
+Running Python function 1752 <function handle_require at 0xf5a3daf2e700>...
+[NodeHandleResult(value_sources=[[]], values=['filesize-parser'])]
+Trying to require package filesize-parser.
+Searching filesize-parser in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package filesize-parser not found.
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 18 -> 1747 (Line 3 -> Line ?) require
+21 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var sizeParser handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+19 handle result: obj_nodes=['2023'], name=sizeParser, name_nodes=['2092']
+Right side handling error at statement 18
+Running Line 4 to 4
+Var require handle result -> ['1752']
+	1752: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf5a3daf2e700>}
+31 handle result: obj_nodes=['1752'], name=require, name_nodes=['1759']
+Running Python function 1752 <function handle_require at 0xf5a3daf2e700>...
+[NodeHandleResult(value_sources=[[]], values=['child_process'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js as 2095
+FUNCTION 657 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js STARTS, SCOPE 2112, DECL OBJ 2095, this OBJs ['875'], branches []
+BLOCK 660 STARTS, SCOPE 2123
+Declare function exec as 2124
+Declare function execSync as 2140
+Declare function execFile as 2156
+Declare function spawn as 2172
+Declare function spawnSync as 2188
+Running Line 1 to 9
+Running Line 11 to 18
+Running Line 20 to 27
+Running Line 29 to 31
+Running Line 33 to 35
+Running Line 38 to 44
+Var exec handle result -> ['2124']
+	2124: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '2123'}
+854 handle result: obj_nodes=['2124'], name=exec, name_nodes=['2131']
+Var execFile handle result -> ['2156']
+	2156: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execFile', 'parent_scope': '2123'}
+858 handle result: obj_nodes=['2156'], name=execFile, name_nodes=['2163']
+Var execSync handle result -> ['2140']
+	2140: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execSync', 'parent_scope': '2123'}
+862 handle result: obj_nodes=['2140'], name=execSync, name_nodes=['2147']
+Var spawn handle result -> ['2172']
+	2172: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawn', 'parent_scope': '2123'}
+866 handle result: obj_nodes=['2172'], name=spawn, name_nodes=['2179']
+Var spawnSync handle result -> ['2188']
+	2188: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawnSync', 'parent_scope': '2123'}
+870 handle result: obj_nodes=['2188'], name=spawnSync, name_nodes=['2195']
+Var module handle result -> ['2114']
+	2114: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+849 handle result: obj_nodes=['2114'], name=module, name_nodes=['2113']
+848 handle result: obj_nodes=['2118'], name=module.exports, name_nodes=['2117']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'exec', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawn', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawnSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execFile', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+Trying to require package child_process.
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 26 -> 1747 (Line 4 -> Line ?) require
+30 handle result: obj_nodes=['2204'], name=None, name_nodes=[]
+29 handle result: obj_nodes=['2124'], name=require('child_process').exec, name_nodes=['2207']
+Var exec handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+27 handle result: obj_nodes=['2023'], name=exec, name_nodes=['2093']
+Running Line 4 to 4
+Var child handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+37 handle result: obj_nodes=['2023'], name=child, name_nodes=['2094']
+Running Line 6 to 21
+Declare function {anon} as 2214
+Var module handle result -> ['2082']
+	2082: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+41 handle result: obj_nodes=['2082'], name=module, name_nodes=['2081']
+40 handle result: obj_nodes=['2086'], name=module.exports, name_nodes=['2085']
+Running Line 23 to 37
+Declare function {anon} as 2223
+Var module handle result -> ['2082']
+	2082: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+188 handle result: obj_nodes=['2082'], name=module, name_nodes=['2081']
+187 handle result: obj_nodes=['2214'], name=module.exports, name_nodes=['2085']
+Cannot find "direct" property, going into __proto__ ['903']...
+  module.exports.__proto__.cmd
+Cannot find "direct" property, going into __proto__ ['892']...
+  module.exports.__proto__.__proto__.cmd
+Cannot find "direct" property, going into __proto__ ['877']...
+  module.exports.__proto__.__proto__.__proto__.cmd
+Add prop name node module.exports.cmd (2214->2232)
+186 handle result: obj_nodes=['2023'], name=module.exports.cmd, name_nodes=['2232']
+Running Line 39 to 94
+Declare function {anon} as 2233
+Var module handle result -> ['2082']
+	2082: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+268 handle result: obj_nodes=['2082'], name=module, name_nodes=['2081']
+267 handle result: obj_nodes=['2214'], name=module.exports, name_nodes=['2085']
+Cannot find "direct" property, going into __proto__ ['903']...
+  module.exports.__proto__.parse
+Cannot find "direct" property, going into __proto__ ['892']...
+  module.exports.__proto__.__proto__.parse
+Cannot find "direct" property, going into __proto__ ['877']...
+  module.exports.__proto__.__proto__.__proto__.parse
+Add prop name node module.exports.parse (2214->2242)
+266 handle result: obj_nodes=['2023'], name=module.exports.parse, name_nodes=['2242']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'parse', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'cmd', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js.
+Run exported function 2214 module.exports
+2249 marked as tainted [3]
+add arg path <- new obj 2249, scope 2243, ast node 50
+2252 marked as tainted [3]
+add arg opts <- new obj 2252, scope 2243, ast node 54
+2255 marked as tainted [3]
+add arg cb <- new obj 2255, scope 2243, ast node 58
+FUNCTION 44 {anon} STARTS, SCOPE 2243, DECL OBJ 2214, this OBJs ['2259'], branches []
+BLOCK 63 STARTS, SCOPE 2261
+Running Line 7 to 10
+Var cb handle result -> ['2255']
+	2255: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+67 handle result: obj_nodes=['2255'], name=cb, name_nodes=['2254']
+OBJ REACHES 39 -> 67 (Line 6 -> Line 7), by OBJ 2245
+OBJ REACHES 39 -> 67 (Line 6 -> Line 7), by OBJ 2255
+Check condition !cb result: 0.5 False
+BLOCK 69 STARTS, SCOPE 2263
+Running Line 8 to 8
+Var opts handle result -> ['2252']
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+73 handle result: obj_nodes=['2252'], name=opts, name_nodes=['2251']
+Var cb handle result -> ['2255']
+	2255: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+71 handle result: obj_nodes=['2255'], name=cb, name_nodes=['2254']
+Running Line 9 to 9
+Var opts handle result -> ['2252']
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+76 handle result: obj_nodes=['2252'], name=opts, name_nodes=['2251']
+Merging branches in If64-3865cf
+Running Line 12 to 12
+Var module handle result -> ['2082']
+	2082: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+84 handle result: obj_nodes=['2082'], name=module, name_nodes=['2081']
+83 handle result: obj_nodes=['2214'], name=module.exports, name_nodes=['2085']
+82 handle result: obj_nodes=['2223'], name=module.exports.cmd, name_nodes=['2232']
+Var path handle result -> ['2249']
+	2249: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+89 handle result: obj_nodes=['2249'], name=path, name_nodes=['2248']
+Var opts handle result -> ['2264', '2252']
+	2264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+91 handle result: obj_nodes=['2264', '2252'], name=opts, name_nodes=['2251']
+add arg path <- ['2249'], scope 2269
+add arg opts <- ['2264', '2252'], scope 2269
+add arguments[2] <- new obj 2278, scope 2269, ast node 82
+FUNCTION 192 {anon} STARTS, SCOPE 2269, DECL OBJ 2223, this OBJs ['2214'], branches []
+BLOCK 207 STARTS, SCOPE 2282
+Running Line 24 to 24
+Var opts handle result -> ['2264', '2252']
+	2264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+212 handle result: obj_nodes=['2264', '2252'], name=opts, name_nodes=['2277']
+Var opts handle result -> ['2264', '2252']
+	2264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+209 handle result: obj_nodes=['2264', '2252'], name=opts, name_nodes=['2277']
+Running Line 25 to 34
+Ternary operator: 243 ? 247 : 248
+Var opts handle result -> ['2264', '2284', '2252']
+	2264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2284: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+244 handle result: obj_nodes=['2264', '2284', '2252'], name=opts, name_nodes=['2277']
+Cannot find "direct" property, going into __proto__ ['892']...
+  opts.__proto__.exif
+Cannot find "direct" property, going into __proto__ ['877']...
+  opts.__proto__.__proto__.exif
+Add prop name node opts.exif (2264->2334)
+Cannot find "direct" property, going into __proto__ ['892']...
+  opts.__proto__.exif
+Cannot find "direct" property, going into __proto__ ['877']...
+  opts.__proto__.__proto__.exif
+Add prop name node opts.exif (2284->2335)
+2252 is a wildcard object, creating a wildcard object 2337 for its properties
+2337 marked as tainted 1
+243 handle result: obj_nodes=['2337'], name=opts.exif, name_nodes=['2336', '2334', '2335']
+OBJ REACHES 215 -> 243 (Line 25 -> Line 33), by OBJ 2337
+OBJ REACHES 39 -> 243 (Line 6 -> Line 33), by OBJ 2245
+OBJ REACHES 39 -> 243 (Line 6 -> Line 33), by OBJ 2252
+OBJ REACHES 185 -> 243 (Line 23 -> Line 33), by OBJ 2271
+242 handle result: obj_nodes=[], name=None, name_nodes=[], values=['%[exif:*]', '']
+Cannot find "direct" property, going into __proto__ ['1322']...
+  [    'name=',    'size=%[size]',    'format=%m',    'colorspace=%[colorspace]',    'height=%[height]',    'width=%[width]',    'orientation=%[orientation]',    (opts.exif ? '%[exif:*]' : '')  ].__proto__.join
+join found in prototype chain
+join found in prototype chain
+218 handle result: obj_nodes=['1399'], name=[    'name=',    'size=%[size]',    'format=%m',    'colorspace=%[colorspace]',    'height=%[height]',    'width=%[width]',    'orientation=%[orientation]',    (opts.exif ? '%[exif:*]' : '')  ].join, name_nodes=['1406']
+Running Python function 1399 <function array_p_join_3 at 0xf5a3daf5eac0>...
+[NodeHandleResult(value_sources=[[]], values=['\\n'])]
+Object 2292('name=') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 0), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 1), tainted: False
+Object 2298('size=%[size]') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 2), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 3), tainted: False
+Object 2304('format=%m') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 4), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 5), tainted: False
+Object 2310('colorspace=%[colorspace]') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 6), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 7), tainted: False
+Object 2316('height=%[height]') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 8), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 9), tainted: False
+Object 2322('width=%[width]') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 10), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 11), tainted: False
+Object 2328('orientation=%[orientation]') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 12), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 13), tainted: False
+Object 2338('%[exif:*]') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 14), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 15), tainted: False
+Object 1320(None) CONTRIBUTES TO 2356(*) (Operation: string_concat, Index: 16), tainted: False
+Object 2289(None) CONTRIBUTES TO 2356(*) (Operation: array_join, Index: 0), tainted: False
+Object 2292('name=') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 0), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 1), tainted: False
+Object 2298('size=%[size]') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 2), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 3), tainted: False
+Object 2304('format=%m') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 4), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 5), tainted: False
+Object 2310('colorspace=%[colorspace]') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 6), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 7), tainted: False
+Object 2316('height=%[height]') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 8), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 9), tainted: False
+Object 2322('width=%[width]') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 10), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 11), tainted: False
+Object 2328('orientation=%[orientation]') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 12), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 13), tainted: False
+Object 2338('%[exif:*]') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 14), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 15), tainted: False
+Object 2350(8) CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: string_concat, Index: 16), tainted: False
+Object 2289(None) CONTRIBUTES TO 2361('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8') (Operation: array_join, Index: 0), tainted: False
+Object 2292('name=') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 0), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 1), tainted: False
+Object 2298('size=%[size]') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 2), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 3), tainted: False
+Object 2304('format=%m') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 4), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 5), tainted: False
+Object 2310('colorspace=%[colorspace]') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 6), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 7), tainted: False
+Object 2316('height=%[height]') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 8), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 9), tainted: False
+Object 2322('width=%[width]') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 10), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 11), tainted: False
+Object 2328('orientation=%[orientation]') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 12), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 13), tainted: False
+Object 2338('%[exif:*]') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 14), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 15), tainted: False
+Object 1322('Array.prototype') CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: string_concat, Index: 16), tainted: False
+Object 2289(None) CONTRIBUTES TO 2366('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype') (Operation: array_join, Index: 0), tainted: False
+Object 2292('name=') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 0), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 1), tainted: False
+Object 2298('size=%[size]') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 2), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 3), tainted: False
+Object 2304('format=%m') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 4), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 5), tainted: False
+Object 2310('colorspace=%[colorspace]') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 6), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 7), tainted: False
+Object 2316('height=%[height]') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 8), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 9), tainted: False
+Object 2322('width=%[width]') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 10), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 11), tainted: False
+Object 2328('orientation=%[orientation]') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 12), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 13), tainted: False
+Object 2343('') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 14), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 15), tainted: False
+Object 1320(None) CONTRIBUTES TO 2371(*) (Operation: string_concat, Index: 16), tainted: False
+Object 2289(None) CONTRIBUTES TO 2371(*) (Operation: array_join, Index: 0), tainted: False
+Object 2292('name=') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 0), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 1), tainted: False
+Object 2298('size=%[size]') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 2), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 3), tainted: False
+Object 2304('format=%m') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 4), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 5), tainted: False
+Object 2310('colorspace=%[colorspace]') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 6), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 7), tainted: False
+Object 2316('height=%[height]') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 8), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 9), tainted: False
+Object 2322('width=%[width]') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 10), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 11), tainted: False
+Object 2328('orientation=%[orientation]') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 12), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 13), tainted: False
+Object 2343('') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 14), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 15), tainted: False
+Object 2350(8) CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: string_concat, Index: 16), tainted: False
+Object 2289(None) CONTRIBUTES TO 2376('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8') (Operation: array_join, Index: 0), tainted: False
+Object 2292('name=') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 0), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 1), tainted: False
+Object 2298('size=%[size]') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 2), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 3), tainted: False
+Object 2304('format=%m') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 4), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 5), tainted: False
+Object 2310('colorspace=%[colorspace]') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 6), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 7), tainted: False
+Object 2316('height=%[height]') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 8), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 9), tainted: False
+Object 2322('width=%[width]') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 10), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 11), tainted: False
+Object 2328('orientation=%[orientation]') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 12), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 13), tainted: False
+Object 2343('') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 14), tainted: False
+Object 2351('\\n') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 15), tainted: False
+Object 1322('Array.prototype') CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: string_concat, Index: 16), tainted: False
+Object 2289(None) CONTRIBUTES TO 2381('name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype') (Operation: array_join, Index: 0), tainted: False
+CALLS 215 -> 1394 (Line 25 -> Line ?) [    'name=',    'size=%[size]',    'format=%m',    'colorspace=%[colorspace]',    'height=%[height]',    'width=%[width]',    'orientation=%[orientation]',    (opts.exif ? '%[exif:*]' : '')  ].join
+218 handle result: obj_nodes=['2361', '2376', '2381', '2371', '2356', '2366'], name=None, name_nodes=[], used_objs=['2350', '2310', '2351', '2322', '2343', '2289', '2328', '2304', '2298', '2292', '1320', '1322', '2338', '2316']
+Var format handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+216 handle result: obj_nodes=['2023'], name=format, name_nodes=['2283']
+Running Line 36 to 36
+Var format handle result -> ['2361', '2376', '2381', '2371', '2356', '2366']
+	2361: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\n8'}
+	2376: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\n8'}
+	2381: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n\\nArray.prototype'}
+	2371: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+	2356: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+	2366: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'name=\\nsize=%[size]\\nformat=%m\\ncolorspace=%[colorspace]\\nheight=%[height]\\nwidth=%[width]\\norientation=%[orientation]\\n%[exif:*]\\nArray.prototype'}
+258 handle result: obj_nodes=['2361', '2376', '2381', '2371', '2356', '2366'], name=format, name_nodes=['2283']
+OBJ REACHES 215 -> 253 (Line 25 -> Line 36), by OBJ 2361
+OBJ REACHES 215 -> 253 (Line 25 -> Line 36), by OBJ 2376
+OBJ REACHES 215 -> 253 (Line 25 -> Line 36), by OBJ 2381
+OBJ REACHES 215 -> 253 (Line 25 -> Line 36), by OBJ 2371
+OBJ REACHES 215 -> 253 (Line 25 -> Line 36), by OBJ 2356
+OBJ REACHES 215 -> 253 (Line 25 -> Line 36), by OBJ 2366
+Var path handle result -> ['2249']
+	2249: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+261 handle result: obj_nodes=['2249'], name=path, name_nodes=['2275']
+OBJ REACHES 39 -> 253 (Line 6 -> Line 36), by OBJ 2249
+OBJ REACHES 39 -> 253 (Line 6 -> Line 36), by OBJ 2245
+OBJ REACHES 185 -> 253 (Line 23 -> Line 36), by OBJ 2271
+CALLS 79 -> 192 (Line 12 -> Line 23) module.exports.cmd
+82 handle result: obj_nodes=['2386', '2396', '2406', '2391', '2401'], name=None, name_nodes=[]
+Var cmd handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+80 handle result: obj_nodes=['2023'], name=cmd, name_nodes=['2262']
+Running Line 13 to 13
+Var opts handle result -> ['2264', '2252']
+	2264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+100 handle result: obj_nodes=['2264', '2252'], name=opts, name_nodes=['2251']
+Cannot find "direct" property, going into __proto__ ['892']...
+  opts.__proto__.timeout
+Cannot find "direct" property, going into __proto__ ['877']...
+  opts.__proto__.__proto__.timeout
+Add prop name node opts.timeout (2264->2411)
+Add prop name node opts.timeout (2252->2412)
+99 handle result: obj_nodes=['2337'], name=opts.timeout, name_nodes=['2336', '2412', '2411']
+Var opts handle result -> ['2264', '2252']
+	2264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+95 handle result: obj_nodes=['2264', '2252'], name=opts, name_nodes=['2251']
+94 handle result: obj_nodes=['2337'], name=opts.timeout, name_nodes=['2336', '2412', '2411']
+Running Line 15 to 20
+Var exec handle result -> ['2124']
+	2124: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '2123'}
+105 handle result: obj_nodes=['2124'], name=exec, name_nodes=['2093']
+Var cmd handle result -> ['2386', '2396', '2406', '2391', '2401']
+	2386: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2396: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2406: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2391: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2401: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+108 handle result: obj_nodes=['2386', '2396', '2406', '2391', '2401'], name=cmd, name_nodes=['2262']
+Var opts handle result -> ['2264', '2252']
+	2264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2252: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+110 handle result: obj_nodes=['2264', '2252'], name=opts, name_nodes=['2251']
+Declare function {anon} as 2414
+add arg command <- ['2386', '2396', '2406', '2391', '2401'], scope 2423
+add arg arguments[1] <- ['2264', '2252'], scope 2423
+add arg arguments[2] <- ['2414'], scope 2423
+FUNCTION 661 exec STARTS, SCOPE 2423, DECL OBJ 2124, this OBJs ['875'], branches []
+BLOCK 671 STARTS, SCOPE 2434
+Running Line 2 to 2
+Var err handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+673 handle result: obj_nodes=['2023'], name=err, name_nodes=['2435']
+Running Line 3 to 3
+Var stdout handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+677 handle result: obj_nodes=['2023'], name=stdout, name_nodes=['2436']
+Running Line 4 to 4
+Var stderr handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+681 handle result: obj_nodes=['2023'], name=stderr, name_nodes=['2437']
+Running Line 5 to 5
+Var command handle result -> ['2386', '2396', '2406', '2391', '2401']
+	2386: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2396: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2406: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2391: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2401: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+687 handle result: obj_nodes=['2386', '2396', '2406', '2391', '2401'], name=command, name_nodes=['2429']
+Var sink handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+685 handle result: obj_nodes=['2023'], name=sink, name_nodes=['2438']
+Running Line 6 to 6
+Name node sink_hqbpillvul_exec not found, create name node
+Var sink_hqbpillvul_exec handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+690 handle result: obj_nodes=['2023'], name=sink_hqbpillvul_exec, name_nodes=['2454']
+Var sink handle result -> ['2386', '2396', '2406', '2391', '2401']
+	2386: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2396: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2406: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2391: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2401: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+693 handle result: obj_nodes=['2386', '2396', '2406', '2391', '2401'], name=sink, name_nodes=['2438']
+add arg arguments[0] <- ['2386', '2396', '2406', '2391', '2401'], scope 2467
+add arguments[1] <- new obj 2473, scope 2467, ast node 689
+add arguments[2] <- new obj 2475, scope 2467, ast node 689
+FUNCTION 2455 {anonymous} STARTS, SCOPE 2467, DECL OBJ 2460, this OBJs ['875'], branches []
+CALLS 689 -> 2455 (Line 6 -> Line ?) sink_hqbpillvul_exec
+689 handle result: obj_nodes=['2479'], name=None, name_nodes=[], used_objs=['2386', '2396', '2406', '2391', '2401']
+OBJ REACHES 253 -> 689 (Line 36 -> Line 6), by OBJ 2386
+OBJ REACHES 253 -> 689 (Line 36 -> Line 6), by OBJ 2396
+OBJ REACHES 253 -> 689 (Line 36 -> Line 6), by OBJ 2406
+OBJ REACHES 253 -> 689 (Line 36 -> Line 6), by OBJ 2391
+OBJ REACHES 253 -> 689 (Line 36 -> Line 6), by OBJ 2401
+Running Line 7 to 7
+Name node callback1 not found, create name node
+Var callback1 handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+696 handle result: obj_nodes=['2023'], name=callback1, name_nodes=['2482']
+Var err handle result -> ['2439']
+	2439: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+699 handle result: obj_nodes=['2439'], name=err, name_nodes=['2435']
+Var stdout handle result -> ['2444']
+	2444: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+701 handle result: obj_nodes=['2444'], name=stdout, name_nodes=['2436']
+Var stderr handle result -> ['2449']
+	2449: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+703 handle result: obj_nodes=['2449'], name=stderr, name_nodes=['2437']
+add arg arguments[0] <- ['2439'], scope 2495
+add arg arguments[1] <- ['2444'], scope 2495
+add arg arguments[2] <- ['2449'], scope 2495
+FUNCTION 2483 {anonymous} STARTS, SCOPE 2495, DECL OBJ 2488, this OBJs ['875'], branches []
+CALLS 695 -> 2483 (Line 7 -> Line ?) callback1
+695 handle result: obj_nodes=['2505'], name=None, name_nodes=[], used_objs=['2449', '2439', '2444']
+OBJ REACHES 680 -> 695 (Line 4 -> Line 7), by OBJ 2449
+OBJ REACHES 672 -> 695 (Line 2 -> Line 7), by OBJ 2439
+OBJ REACHES 676 -> 695 (Line 3 -> Line 7), by OBJ 2444
+Running Line 8 to 8
+Name node callback2 not found, create name node
+Var callback2 handle result -> ['2023']
+	2023: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+706 handle result: obj_nodes=['2023'], name=callback2, name_nodes=['2508']
+Var err handle result -> ['2439']
+	2439: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+709 handle result: obj_nodes=['2439'], name=err, name_nodes=['2435']
+Var stdout handle result -> ['2444']
+	2444: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+711 handle result: obj_nodes=['2444'], name=stdout, name_nodes=['2436']
+Var stderr handle result -> ['2449']
+	2449: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+713 handle result: obj_nodes=['2449'], name=stderr, name_nodes=['2437']
+add arg arguments[0] <- ['2439'], scope 2521
+add arg arguments[1] <- ['2444'], scope 2521
+add arg arguments[2] <- ['2449'], scope 2521
+FUNCTION 2509 {anonymous} STARTS, SCOPE 2521, DECL OBJ 2514, this OBJs ['875'], branches []
+CALLS 705 -> 2509 (Line 8 -> Line ?) callback2
+705 handle result: obj_nodes=['2531'], name=None, name_nodes=[], used_objs=['2449', '2439', '2444']
+OBJ REACHES 680 -> 705 (Line 4 -> Line 8), by OBJ 2449
+OBJ REACHES 672 -> 705 (Line 2 -> Line 8), by OBJ 2439
+OBJ REACHES 676 -> 705 (Line 3 -> Line 8), by OBJ 2444
+CALLS 104 -> 661 (Line 15 -> Line 1) exec
+104 handle result: obj_nodes=[], name=None, name_nodes=[]
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 23	module.exports.cmd = function(path, opts) {
+  opts = opts || {};
+  var format = [
+    'name=',
+    'size=%[size]',
+    'format=%m',
+    'colorspace=%[colorspace]',
+    'height=%[height]',
+    'width=%[width]',
+    'orientation=%[orientation]',
+    (opts.exif ? '%[exif:*]' : '')
+  ].join("\n");
+
+  return 'identify -format "' + format + '" ' + path;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 25	  var format = [
+    'name=',
+    'size=%[size]',
+    'format=%m',
+    'colorspace=%[colorspace]',
+    'height=%[height]',
+    'width=%[width]',
+    'orientation=%[orientation]',
+    (opts.exif ? '%[exif:*]' : '')
+  ].join("\n");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 6	module.exports = function(path, opts, cb) {
+  if (!cb) {
+    cb = opts;
+    opts = {};
+  }
+
+  var cmd = module.exports.cmd(path, opts);
+  opts.timeout = opts.timeout || 5000;
+
+  exec(cmd, opts, function(e, stdout, stderr) {
+    if (e) { return cb(e); }
+    if (stderr) { return cb(new Error(stderr)); }
+
+    return cb(null, module.exports.parse(path, stdout, opts));
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+os_command successfully found in stdin at module.exports(path,opts,cb)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 23	module.exports.cmd = function(path, opts) {
+  opts = opts || {};
+  var format = [
+    'name=',
+    'size=%[size]',
+    'format=%m',
+    'colorspace=%[colorspace]',
+    'height=%[height]',
+    'width=%[width]',
+    'orientation=%[orientation]',
+    (opts.exif ? '%[exif:*]' : '')
+  ].join("\n");
+
+  return 'identify -format "' + format + '" ' + path;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 25	  var format = [
+    'name=',
+    'size=%[size]',
+    'format=%m',
+    'colorspace=%[colorspace]',
+    'height=%[height]',
+    'width=%[width]',
+    'orientation=%[orientation]',
+    (opts.exif ? '%[exif:*]' : '')
+  ].join("\n");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 6	module.exports = function(path, opts, cb) {
+  if (!cb) {
+    cb = opts;
+    opts = {};
+  }
+
+  var cmd = module.exports.cmd(path, opts);
+  opts.timeout = opts.timeout || 5000;
+
+  exec(cmd, opts, function(e, stdout, stderr) {
+    if (e) { return cb(e); }
+    if (stderr) { return cb(new Error(stderr)); }
+
+    return cb(null, module.exports.parse(path, stdout, opts));
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 5 -> 1747 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['2214'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 23	module.exports.cmd = function(path, opts) {
+  opts = opts || {};
+  var format = [
+    'name=',
+    'size=%[size]',
+    'format=%m',
+    'colorspace=%[colorspace]',
+    'height=%[height]',
+    'width=%[width]',
+    'orientation=%[orientation]',
+    (opts.exif ? '%[exif:*]' : '')
+  ].join("\n");
+
+  return 'identify -format "' + format + '" ' + path;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 25	  var format = [
+    'name=',
+    'size=%[size]',
+    'format=%m',
+    'colorspace=%[colorspace]',
+    'height=%[height]',
+    'width=%[width]',
+    'orientation=%[orientation]',
+    (opts.exif ? '%[exif:*]' : '')
+  ].join("\n");
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 6	module.exports = function(path, opts, cb) {
+  if (!cb) {
+    cb = opts;
+    opts = {};
+  }
+
+  var cmd = module.exports.cmd(path, opts);
+  opts.timeout = opts.timeout || 5000;
+
+  exec(cmd, opts, function(e, stdout, stderr) {
+    if (e) { return cb(e); }
+    if (stderr) { return cb(new Error(stderr)); }
+
+    return cb(null, module.exports.parse(path, stdout, opts));
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/im-metadata@3.0.1/package/index.js
+Line 36	  return 'identify -format "' + format + '" ' + path;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

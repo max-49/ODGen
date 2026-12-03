@@ -1,0 +1,702 @@
+[92m|Checker| success: [['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248'], ['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92m|Checker| success: [['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248'], ['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92m|Checker| success: [['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248'], ['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92m|Checker| success: [['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248'], ['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92m|Checker| success: [['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248'], ['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92m|Checker| success: [['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248'], ['4181', '4202', '4212', '4248'], ['4137', '4202', '4212', '4248'], ['4137', '4212', '4248']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 65	        , code = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 67	        code += ', ' + arguments[i];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 60	function makeFunction(arg1, arg2, funcBody) {
+    var name = this
+        , count = arguments.length - 1
+        , funcBody = arguments[count]
+        , func
+        , code = '';
+    for (var i = 0; i < count; i++)
+        code += ', ' + arguments[i];
+    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+    eval(code);
+    return func;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 68	    code = ['func = function ', name, '(', code.slice(2), ') {\n'
+                , funcBody, '\n}'].join('');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mol-proto@^0.1.3/package/lib/proto_function.js
+Line 70	    eval(code);
+ [0m

@@ -1,0 +1,205 @@
+All args:
+print: False
+vul_type: proto_pollution
+prototype_pollution: False
+module: True
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 120
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: False
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js in /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/.node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/.node_libraries,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/packagecrawler
+Package /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js found at /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js
+Analyzing /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 FunctionDeclaration (line: 1, parent: 17, funcid: 14)
+Make 19 CFG_FUNC_ENTRY Artificial node
+Make 20 CFG_FUNC_EXIT Artificial node
+Current node: 21 Identifier (line: 1, parent: 18, funcid: 18)
+Current node: 26 Identifier (line: 1, parent: 24, funcid: 18)
+Current node: 28 BlockStatement (line: 1, parent: 18, funcid: 18)
+Current node: 29 ReturnStatement (line: 1, parent: 28, funcid: 18)
+Current node: 30 Identifier (line: 1, parent: 29, funcid: 18)
+Current node: 34 ExpressionStatement (line: 2, parent: 17, funcid: 14)
+Current node: 34 AssignmentExpression (line: 2, parent: 17, funcid: 14)
+Current node: 35 MemberExpression (line: 2, parent: 34, funcid: 14)
+Current node: 36 Identifier (line: 2, parent: 35, funcid: 14)
+Current node: 38 Identifier (line: 2, parent: 35, funcid: 14)
+Current node: 39 FunctionExpression (line: 2, parent: 34, funcid: 14)
+Make 40 CFG_FUNC_ENTRY Artificial node
+Make 41 CFG_FUNC_EXIT Artificial node
+Current node: 42 Identifier (line: 2, parent: 39, funcid: 39)
+Current node: 47 Identifier (line: 2, parent: 45, funcid: 39)
+Current node: 51 Identifier (line: 2, parent: 49, funcid: 39)
+Current node: 55 Identifier (line: 2, parent: 53, funcid: 39)
+Current node: 59 Identifier (line: 2, parent: 57, funcid: 39)
+Current node: 61 BlockStatement (line: 2, parent: 39, funcid: 39)
+Current node: 62 VariableDeclaration (line: 3, parent: 61, funcid: 39)
+Current node: 62 VariableDeclarator (line: 3, parent: 61, funcid: 39)
+Current node: 63 Identifier (line: 3, parent: 62, funcid: 39)
+Current node: 65 CallExpression (line: 3, parent: 62, funcid: 39)
+Current node: 67 Identifier (line: 3, parent: 65, funcid: 39)
+Current node: 69 Identifier (line: 3, parent: 68, funcid: 39)
+Current node: 71 ExpressionStatement (line: 4, parent: 61, funcid: 39)
+Current node: 71 AssignmentExpression (line: 4, parent: 61, funcid: 39)
+Current node: 72 MemberExpression (line: 4, parent: 71, funcid: 39)
+Current node: 73 MemberExpression (line: 4, parent: 72, funcid: 39)
+Current node: 74 Identifier (line: 4, parent: 73, funcid: 39)
+Current node: 76 Identifier (line: 4, parent: 73, funcid: 39)
+Current node: 78 Identifier (line: 4, parent: 72, funcid: 39)
+Current node: 80 Identifier (line: 4, parent: 71, funcid: 39)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 18 to 14
+REGISTER 39 to 17
+FILE stdin BEGINS
+Declare function stdin as 1244
+FUNCTION 1 stdin STARTS, SCOPE 1261, DECL OBJ 1244, this OBJs ['86'], branches []
+BLOCK 4 STARTS, SCOPE 1272
+Running Line 1 to 1
+Var require handle result -> ['963']
+	963: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xebea6bf51080>}
+9 handle result: obj_nodes=['963'], name=require, name_nodes=['970']
+Running Python function 963 <function handle_require at 0xebea6bf51080>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js'])]
+FILE /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js BEGINS
+Declare function /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js as 1274
+FUNCTION 14 /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js STARTS, SCOPE 1291, DECL OBJ 1274, this OBJs ['86'], branches []
+BLOCK 17 STARTS, SCOPE 1302
+Declare function getKey as 1303
+Running Line 1 to 1
+Running Line 2 to 5
+Declare function setPath as 1319
+Var module handle result -> ['1293']
+	1293: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+36 handle result: obj_nodes=['1293'], name=module, name_nodes=['1292']
+35 handle result: obj_nodes=['1297'], name=module.exports, name_nodes=['1296']
+Checking proto pollution, name tainted: False parent is proto: False
+/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'name', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js.
+CALLS 5 -> 958 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1319'], name=None, name_nodes=[]
+Var main_func handle result -> ['1234']
+	1234: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+6 handle result: obj_nodes=['1234'], name=main_func, name_nodes=['1273']
+Checking proto pollution, name tainted: None parent is proto: None
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+Run exported function 1319 module.exports
+1341 marked as tainted [3]
+add arg obj <- new obj 1341, scope 1335, ast node 45
+1346 marked as tainted [3]
+add arg k1 <- new obj 1346, scope 1335, ast node 49
+1351 marked as tainted [3]
+add arg k2 <- new obj 1351, scope 1335, ast node 53
+1356 marked as tainted [3]
+add arg v <- new obj 1356, scope 1335, ast node 57
+FUNCTION 39 setPath STARTS, SCOPE 1335, DECL OBJ 1319, this OBJs ['1362'], branches []
+BLOCK 61 STARTS, SCOPE 1364
+Running Line 3 to 3
+Var getKey handle result -> ['1303']
+	1303: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'getKey', 'parent_scope': '1302'}
+66 handle result: obj_nodes=['1303'], name=getKey, name_nodes=['1310']
+Var k1 handle result -> ['1346']
+	1346: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+69 handle result: obj_nodes=['1346'], name=k1, name_nodes=['1345']
+add arg k <- ['1346'], scope 1366
+add arguments[1] <- new obj 1373, scope 1366, ast node 65
+add arguments[2] <- new obj 1377, scope 1366, ast node 65
+FUNCTION 18 getKey STARTS, SCOPE 1366, DECL OBJ 1303, this OBJs ['86'], branches []
+BLOCK 28 STARTS, SCOPE 1383
+Running Line 1 to 1
+Var k handle result -> ['1346']
+	1346: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+30 handle result: obj_nodes=['1346'], name=k, name_nodes=['1372']
+CALLS 62 -> 18 (Line 3 -> Line 1) getKey
+65 handle result: obj_nodes=['1346'], name=None, name_nodes=[]
+Var a handle result -> ['1234']
+	1234: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+63 handle result: obj_nodes=['1234'], name=a, name_nodes=['1365']
+Checking proto pollution, name tainted: None parent is proto: None
+Running Line 4 to 4
+Var v handle result -> ['1356']
+	1356: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+80 handle result: obj_nodes=['1356'], name=v, name_nodes=['1355']
+Var obj handle result -> ['1341']
+	1341: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+74 handle result: obj_nodes=['1341'], name=obj, name_nodes=['1340']
+Var a handle result -> ['1346']
+	1346: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+76 handle result: obj_nodes=['1346'], name=a, name_nodes=['1365']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1343', '1342'}
+1341 is a wildcard object, creating a wildcard object 1385 for its properties
+1385 marked as tainted 1
+73 handle result: obj_nodes=['1385', '101', '531', '103', '517'], name=obj.*, name_nodes=['1343', '1342', '1384'], name_tainted=True
+Var k2 handle result -> ['1351']
+	1351: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+78 handle result: obj_nodes=['1351'], name=k2, name_nodes=['1350']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1386', '1387'}
+1385 is a wildcard object, creating a wildcard object 1389 for its properties
+1389 marked as tainted 1
+prop name is wildcard, fetch all the name nodes
+fetch res {'211', '1386', '1388', '197', '158', '102', '184', '1387', '171', '210', '145', '119', '132'}
+Add prop name node obj.*.* (101->1392)
+prop name is wildcard, fetch all the name nodes
+fetch res {'536', '211', '1386', '1388', '197', '1392', '158', '532', '102', '552', '184', '537', '1387', '171', '210', '145', '119', '132'}
+Add prop name node obj.*.* (531->1393)
+prop name is wildcard, fetch all the name nodes
+fetch res {'1388', '537', '552', '184', '237', '1393', '1392', '145', '532', '250', '1386', '210', '158', '536', '211', '106', '102', '263', '1387', '132', '197', '171', '224', '119'}
+Trying to add prop name node under 103
+prop name is wildcard, fetch all the name nodes
+fetch res {'1388', '537', '552', '184', '237', '1393', '1392', '518', '145', '532', '250', '1386', '210', '158', '536', '211', '522', '106', '102', '263', '1387', '132', '197', '523', '171', '224', '119'}
+Add prop name node obj.*.* (517->1394)
+72 handle result: obj_nodes=['230', '112', '256', '101', '203', '243', '531', '164', '190', '103', '138', '177', '125', '114', '217', '1389', '517', '151', '88', '93', '545', '519', '533'], name=obj.*.*, name_nodes=['536', '211', '1388', '522', '537', '552', '106', '184', '237', '102', '263', '1393', '1387', '1392', '518', '145', '532', '250', '132', '1386', '197', '523', '171', '210', '1394', '224', '119', '158'], name_tainted=True
+Checking proto pollution, name tainted: True parent is proto: True
+right tainted: True
+Possible prototype pollution at node 71 (Line 4), trying to assign ['1356'] to name node 536: '__proto__', 211: 'getOwnPropertySymbols', 1388: *, 522: '__proto__', 537: 'constructor', 552: 'isArray', 106: '__proto__', 184: 'defineProperties', 237: 'toLocaleString', 102: 'prototype', 263: 'hasOwnProperty', 1393: *, 1387: 'constructor', 1392: *, 518: 'prototype', 145: 'values', 532: 'prototype', 250: 'valueOf', 132: 'keys', 1386: '__proto__', 197: 'assign', 523: 'constructor', 171: 'defineProperty', 210: 'create', 1394: *, 224: 'toString', 119: '__proto__', 158: 'entries'
+Pollutable objs: {'230', '335', '610', '256', '623', '361', '649', '374', '491', '243', '714', '740', '597', '727', '426', '217', '465', '269', '400', '295', '558', '584', '322', '571', '701', '1097', '452', '675', '413', '504', '636', '1084', '478', '282', '662', '348', '439', '688', '387'}
+Pollutable NN: {'472', '368', '329', '459', '695', '420', '520', '1074', '237', '669', '643', '355', '682', '1073', '630', '250', '617', '535', '485', '747', '118', '521', '721', '407', '708', '578', '1104', '1091', '394', '511', '565', '289', '534', '106', '302', '734', '446', '263', '276', '312', '498', '381', '342', '433', '757', '756', '656', '591', '224', '604', '311'}

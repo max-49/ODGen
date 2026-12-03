@@ -1,0 +1,1818 @@
+id:ID	labels:label	type	flags:string[]	lineno:int	code	childnum:int	funcid:int	classname	namespace	endlineno:int	name	doccomment	export	tainted
+0	Filesystem	File									stdin		True	
+1	AST	AST_TOPLEVEL	TOPLEVEL_FILE	1					1::1:132	1	stdin		True	
+2	Artificial	CFG_FUNC_ENTRY					1				stdin		True	
+3	Artificial	CFG_FUNC_EXIT					1				stdin		True	
+4	AST	AST_STMT_LIST		1		0	1		1::1:132	1			True	
+5	AST	AST_ASSIGN		1	main_func=require('/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js')	0	1		1:4:1:131	1			True	
+6	AST	AST_VAR	JS_DECL_VAR	1		0	1		1:4:1:13	1			True	
+7	AST	string		1	main_func	0	1		1:4:1:13	1	main_func		True	
+8	AST	AST_CALL	JS_REQUIRE_EXTERNAL	1		1	1		1:14:1:131	1	/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+9	AST	AST_NAME	NAME_NOT_FQ	1		0	1		1:14:1:131	1			True	
+10	AST	string		1	require	0	1		1:14:1:21	1			True	
+11	AST	AST_ARG_LIST		1	('/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js')	1	1		1:14:1:131	1			True	
+12	AST	string		1	/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js	0	1		1:22:1:130	1			True	
+13	Filesystem	File									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+14	AST	AST_TOPLEVEL	TOPLEVEL_FILE	2					2::7:2	7	/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+15	Artificial	CFG_FUNC_ENTRY					14				/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+16	Artificial	CFG_FUNC_EXIT					14				/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+17	AST	AST_STMT_LIST		2		0	14		2::7:2	7			True	
+18	AST	AST_ASSIGN		2	cp = require('child_process')	0	14		2:4:2:33	2		P1 primary failed case: tainted arg flows through `await` of an async helper into child_process.exec	True	
+19	AST	AST_VAR	JS_DECL_VAR	2		0	14		2:4:2:6	2			True	
+20	AST	string		2	cp	0	14		2:4:2:6	2	cp		True	
+21	AST	AST_CALL	JS_REQUIRE_BUILTIN	2	require('child_process')	1	14		2:9:2:33	2	/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+22	AST	AST_NAME	NAME_NOT_FQ	2		0	14		2:9:2:33	2			True	
+23	AST	string		2	require	0	14		2:9:2:16	2			True	
+24	AST	AST_ARG_LIST		2	('child_process')	1	14		2:9:2:33	2			True	
+25	AST	string		2	child_process	0	14		2:17:2:32	2			True	
+26	AST	AST_FUNC_DECL		3	normalize	1	14		3::3:47	3			True	
+27	Artificial	CFG_FUNC_ENTRY					26						True	
+28	Artificial	CFG_FUNC_EXIT					26						True	
+29	AST	string		3	normalize	0	26		3:15:3:24	3			True	
+30	AST	NULL		3		1	26		3::3:				True	
+31	AST	AST_PARAM_LIST		3	name	2	26		3::3:47	3			True	
+32	AST	AST_PARAM		3	name	0	26		3::3:				True	
+33	AST	NULL		3	any	0	26		3::3:				True	
+34	AST	string		3	name	1	26		3:25:3:29	3			True	
+35	AST	NULL		3	any	2	26		3::3:				True	
+36	AST	AST_STMT_LIST		3		3	26		3:31:3:47	3			True	
+37	AST	AST_RETURN		3	return name;	0	26		3:33:3:45	3			True	
+38	AST	AST_VAR		3		0	26		3:40:3:44	3			True	
+39	AST	string		3	name	0	26		3:40:3:44	3	name		True	
+40	AST	NULL		3		4	26		3::3:				True	
+41	AST	NULL		3		5	26		3::3:				True	
+42	AST	AST_ASSIGN		4	module.exports = async function listDir(dir) {  var target = await normalize(dir);  cp.exec('ls ' + target);}	2	14		4::7:1	7			True	
+43	AST	AST_PROP		4	module.exports	0	14		4::4:14	4			True	
+44	AST	AST_VAR		4		0	14		4::4:6	4			True	
+45	AST	string		4	module	0	14		4::4:6	4	module		True	
+46	AST	string		4	exports	1	14		4:7:4:14	4			True	
+47	AST	AST_FUNC_DECL		4	listDir	1	14		4:17:7:1	7			True	
+48	Artificial	CFG_FUNC_ENTRY					47						True	
+49	Artificial	CFG_FUNC_EXIT					47						True	
+50	AST	string		4	listDir	0	47		4:32:4:39	4			True	
+51	AST	NULL		4		1	47		4::4:				True	
+52	AST	AST_PARAM_LIST		4	dir	2	47		4:17:7:1	7			True	
+53	AST	AST_PARAM		4	dir	0	47		4::4:				True	
+54	AST	NULL		4	any	0	47		4::4:				True	
+55	AST	string		4	dir	1	47		4:40:4:43	4			True	
+56	AST	NULL		4	any	2	47		4::4:				True	
+57	AST	AST_STMT_LIST		4		3	47		4:45:7:1	7			True	
+58	AST	AST_ASSIGN		5	target = await normalize(dir)	0	47		5:6:5:35	5			True	
+59	AST	AST_VAR	JS_DECL_VAR	5		0	47		5:6:5:12	5			True	
+60	AST	string		5	target	0	47		5:6:5:12	5	target		True	
+61	AST	AST_YIELD	JS_AWAIT_EXPRESSION	5	await normalize(dir)	1	47		5:15:5:35	5			True	
+62	AST	AST_CALL		5	normalize(dir)	0	47		5:21:5:35	5			True	
+63	AST	AST_NAME	NAME_NOT_FQ	5		0	47		5:21:5:35	5			True	
+64	AST	string		5	normalize	0	47		5:21:5:30	5			True	
+65	AST	AST_ARG_LIST		5	(dir)	1	47		5:21:5:35	5			True	
+66	AST	AST_VAR		5		0	47		5:31:5:34	5			True	
+67	AST	string		5	dir	0	47		5:31:5:34	5	dir		True	
+68	AST	AST_METHOD_CALL		6	cp.exec('ls ' + target)	1	47		6:2:6:25	6			True	
+69	AST	AST_VAR		6		0	47		6:2:6:4	6			True	
+70	AST	string		6	cp	0	47		6:2:6:4	6	cp		True	
+71	AST	string		6	exec	1	47		6:5:6:9	6			True	
+72	AST	AST_ARG_LIST		6	('ls ' + target)	2	47		6:2:6:25	6			True	
+73	AST	AST_BINARY_OP	BINARY_ADD	6	'ls ' + target	0	47		6:10:6:24	6			True	
+74	AST	string		6	ls 	0	47		6:10:6:15	6			True	
+75	AST	AST_VAR		6		1	47		6:18:6:24	6			True	
+76	AST	string		6	target	0	47		6:18:6:24	6	target		True	
+77	AST	NULL		4		4	47		4::4:				True	
+78	AST	NULL		4		5	47		4::4:				True	
+79	Filesystem	File									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+80	AST	AST_TOPLEVEL	TOPLEVEL_FILE	1					1::44:1	44	/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+81	Artificial	CFG_FUNC_ENTRY					80				/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+82	Artificial	CFG_FUNC_EXIT					80				/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+83	AST	AST_STMT_LIST		1		0	80		1::44:1	44			True	
+84	AST	AST_FUNC_DECL		1	exec	0	80		1::9:1	9			True	
+85	Artificial	CFG_FUNC_ENTRY					84						True	
+86	Artificial	CFG_FUNC_EXIT					84						True	
+87	AST	string		1	exec	0	84		1:9:1:13	1			True	
+88	AST	NULL		1		1	84		1::1:				True	
+89	AST	AST_PARAM_LIST		1	command, , 	2	84		1::9:1	9			True	
+90	AST	AST_PARAM		1	command	0	84		1::1:				True	
+91	AST	NULL		1	any	0	84		1::1:				True	
+92	AST	string		1	command	1	84		1:14:1:21	1			True	
+93	AST	NULL		1	any	2	84		1::1:				True	
+94	AST	AST_STMT_LIST		1		3	84		1:58:9:1	9			True	
+95	AST	AST_ASSIGN		2	err = 'err'	0	84		2:6:2:17	2			True	
+96	AST	AST_VAR	JS_DECL_VAR	2		0	84		2:6:2:9	2			True	
+97	AST	string		2	err	0	84		2:6:2:9	2	err		True	
+98	AST	string		2	err	1	84		2:12:2:17	2			True	
+99	AST	AST_ASSIGN		3	stdout = 'stdout'	1	84		3:6:3:23	3			True	
+100	AST	AST_VAR	JS_DECL_VAR	3		0	84		3:6:3:12	3			True	
+101	AST	string		3	stdout	0	84		3:6:3:12	3	stdout		True	
+102	AST	string		3	stdout	1	84		3:15:3:23	3			True	
+103	AST	AST_ASSIGN		4	stderr = 'stderr'	2	84		4:6:4:23	4			True	
+104	AST	AST_VAR	JS_DECL_VAR	4		0	84		4:6:4:12	4			True	
+105	AST	string		4	stderr	0	84		4:6:4:12	4	stderr		True	
+106	AST	string		4	stderr	1	84		4:15:4:23	4			True	
+107	AST	AST_ASSIGN		5	sink = command	3	84		5:6:5:20	5			True	
+108	AST	AST_VAR	JS_DECL_VAR	5		0	84		5:6:5:10	5			True	
+109	AST	string		5	sink	0	84		5:6:5:10	5	sink		True	
+110	AST	AST_VAR		5		1	84		5:13:5:20	5			True	
+111	AST	string		5	command	0	84		5:13:5:20	5	command		True	
+112	AST	AST_CALL		6	sink_hqbpillvul_exec(sink)	4	84		6:2:6:28	6			True	
+113	AST	AST_NAME	NAME_NOT_FQ	6		0	84		6:2:6:28	6			True	
+114	AST	string		6	sink_hqbpillvul_exec	0	84		6:2:6:22	6			True	
+115	AST	AST_ARG_LIST		6	(sink)	1	84		6:2:6:28	6			True	
+116	AST	AST_VAR		6		0	84		6:23:6:27	6			True	
+117	AST	string		6	sink	0	84		6:23:6:27	6	sink		True	
+118	AST	AST_CALL		7	callback1(err, stdout, stderr)	5	84		7:2:7:32	7			True	
+119	AST	AST_NAME	NAME_NOT_FQ	7		0	84		7:2:7:32	7			True	
+120	AST	string		7	callback1	0	84		7:2:7:11	7			True	
+121	AST	AST_ARG_LIST		7	(err, stdout, stderr)	1	84		7:2:7:32	7			True	
+122	AST	AST_VAR		7		0	84		7:12:7:15	7			True	
+123	AST	string		7	err	0	84		7:12:7:15	7	err		True	
+124	AST	AST_VAR		7		1	84		7:17:7:23	7			True	
+125	AST	string		7	stdout	0	84		7:17:7:23	7	stdout		True	
+126	AST	AST_VAR		7		2	84		7:25:7:31	7			True	
+127	AST	string		7	stderr	0	84		7:25:7:31	7	stderr		True	
+128	AST	AST_CALL		8	callback2(err, stdout, stderr)	6	84		8:2:8:32	8			True	
+129	AST	AST_NAME	NAME_NOT_FQ	8		0	84		8:2:8:32	8			True	
+130	AST	string		8	callback2	0	84		8:2:8:11	8			True	
+131	AST	AST_ARG_LIST		8	(err, stdout, stderr)	1	84		8:2:8:32	8			True	
+132	AST	AST_VAR		8		0	84		8:12:8:15	8			True	
+133	AST	string		8	err	0	84		8:12:8:15	8	err		True	
+134	AST	AST_VAR		8		1	84		8:17:8:23	8			True	
+135	AST	string		8	stdout	0	84		8:17:8:23	8	stdout		True	
+136	AST	AST_VAR		8		2	84		8:25:8:31	8			True	
+137	AST	string		8	stderr	0	84		8:25:8:31	8	stderr		True	
+138	AST	NULL		1		4	84		1::1:				True	
+139	AST	NULL		1		5	84		1::1:				True	
+140	AST	AST_FUNC_DECL		11	execSync	1	80		11::18:1	18			True	
+141	Artificial	CFG_FUNC_ENTRY					140						True	
+142	Artificial	CFG_FUNC_EXIT					140						True	
+143	AST	string		11	execSync	0	140		11:9:11:17	11			True	
+144	AST	NULL		11		1	140		11::11:				True	
+145	AST	AST_PARAM_LIST		11	command, , 	2	140		11::18:1	18			True	
+146	AST	AST_PARAM		11	command	0	140		11::11:				True	
+147	AST	NULL		11	any	0	140		11::11:				True	
+148	AST	string		11	command	1	140		11:18:11:25	11			True	
+149	AST	NULL		11	any	2	140		11::11:				True	
+150	AST	AST_STMT_LIST		11		3	140		11:62:18:1	18			True	
+151	AST	AST_ASSIGN		12	err = 'err'	0	140		12:6:12:17	12			True	
+152	AST	AST_VAR	JS_DECL_VAR	12		0	140		12:6:12:9	12			True	
+153	AST	string		12	err	0	140		12:6:12:9	12	err		True	
+154	AST	string		12	err	1	140		12:12:12:17	12			True	
+155	AST	AST_ASSIGN		13	stdout = 'stdout'	1	140		13:6:13:23	13			True	
+156	AST	AST_VAR	JS_DECL_VAR	13		0	140		13:6:13:12	13			True	
+157	AST	string		13	stdout	0	140		13:6:13:12	13	stdout		True	
+158	AST	string		13	stdout	1	140		13:15:13:23	13			True	
+159	AST	AST_ASSIGN		14	stderr = 'stderr'	2	140		14:6:14:23	14			True	
+160	AST	AST_VAR	JS_DECL_VAR	14		0	140		14:6:14:12	14			True	
+161	AST	string		14	stderr	0	140		14:6:14:12	14	stderr		True	
+162	AST	string		14	stderr	1	140		14:15:14:23	14			True	
+163	AST	AST_ASSIGN		15	sink = command	3	140		15:6:15:20	15			True	
+164	AST	AST_VAR	JS_DECL_VAR	15		0	140		15:6:15:10	15			True	
+165	AST	string		15	sink	0	140		15:6:15:10	15	sink		True	
+166	AST	AST_VAR		15		1	140		15:13:15:20	15			True	
+167	AST	string		15	command	0	140		15:13:15:20	15	command		True	
+168	AST	AST_CALL		16	sink_hqbpillvul_execSync(sink)	4	140		16:2:16:32	16			True	
+169	AST	AST_NAME	NAME_NOT_FQ	16		0	140		16:2:16:32	16			True	
+170	AST	string		16	sink_hqbpillvul_execSync	0	140		16:2:16:26	16			True	
+171	AST	AST_ARG_LIST		16	(sink)	1	140		16:2:16:32	16			True	
+172	AST	AST_VAR		16		0	140		16:27:16:31	16			True	
+173	AST	string		16	sink	0	140		16:27:16:31	16	sink		True	
+174	AST	AST_CALL		17	callback(err, stdout, stderr)	5	140		17:2:17:31	17			True	
+175	AST	AST_NAME	NAME_NOT_FQ	17		0	140		17:2:17:31	17			True	
+176	AST	string		17	callback	0	140		17:2:17:10	17			True	
+177	AST	AST_ARG_LIST		17	(err, stdout, stderr)	1	140		17:2:17:31	17			True	
+178	AST	AST_VAR		17		0	140		17:11:17:14	17			True	
+179	AST	string		17	err	0	140		17:11:17:14	17	err		True	
+180	AST	AST_VAR		17		1	140		17:16:17:22	17			True	
+181	AST	string		17	stdout	0	140		17:16:17:22	17	stdout		True	
+182	AST	AST_VAR		17		2	140		17:24:17:30	17			True	
+183	AST	string		17	stderr	0	140		17:24:17:30	17	stderr		True	
+184	AST	NULL		11		4	140		11::11:				True	
+185	AST	NULL		11		5	140		11::11:				True	
+186	AST	AST_FUNC_DECL		20	execFile	2	80		20::27:1	27			True	
+187	Artificial	CFG_FUNC_ENTRY					186						True	
+188	Artificial	CFG_FUNC_EXIT					186						True	
+189	AST	string		20	execFile	0	186		20:9:20:17	20			True	
+190	AST	NULL		20		1	186		20::20:				True	
+191	AST	AST_PARAM_LIST		20	command, , , 	2	186		20::27:1	27			True	
+192	AST	AST_PARAM		20	command	0	186		20::20:				True	
+193	AST	NULL		20	any	0	186		20::20:				True	
+194	AST	string		20	command	1	186		20:18:20:25	20			True	
+195	AST	NULL		20	any	2	186		20::20:				True	
+196	AST	AST_STMT_LIST		20		3	186		20:79:27:1	27			True	
+197	AST	AST_ASSIGN		21	err = 'err'	0	186		21:6:21:17	21			True	
+198	AST	AST_VAR	JS_DECL_VAR	21		0	186		21:6:21:9	21			True	
+199	AST	string		21	err	0	186		21:6:21:9	21	err		True	
+200	AST	string		21	err	1	186		21:12:21:17	21			True	
+201	AST	AST_ASSIGN		22	stdout = 'stdout'	1	186		22:6:22:23	22			True	
+202	AST	AST_VAR	JS_DECL_VAR	22		0	186		22:6:22:12	22			True	
+203	AST	string		22	stdout	0	186		22:6:22:12	22	stdout		True	
+204	AST	string		22	stdout	1	186		22:15:22:23	22			True	
+205	AST	AST_ASSIGN		23	stderr = 'stderr'	2	186		23:6:23:23	23			True	
+206	AST	AST_VAR	JS_DECL_VAR	23		0	186		23:6:23:12	23			True	
+207	AST	string		23	stderr	0	186		23:6:23:12	23	stderr		True	
+208	AST	string		23	stderr	1	186		23:15:23:23	23			True	
+209	AST	AST_ASSIGN		24	sink = command	3	186		24:6:24:20	24			True	
+210	AST	AST_VAR	JS_DECL_VAR	24		0	186		24:6:24:10	24			True	
+211	AST	string		24	sink	0	186		24:6:24:10	24	sink		True	
+212	AST	AST_VAR		24		1	186		24:13:24:20	24			True	
+213	AST	string		24	command	0	186		24:13:24:20	24	command		True	
+214	AST	AST_CALL		25	sink_hqbpillvul_execFile(sink)	4	186		25:2:25:32	25			True	
+215	AST	AST_NAME	NAME_NOT_FQ	25		0	186		25:2:25:32	25			True	
+216	AST	string		25	sink_hqbpillvul_execFile	0	186		25:2:25:26	25			True	
+217	AST	AST_ARG_LIST		25	(sink)	1	186		25:2:25:32	25			True	
+218	AST	AST_VAR		25		0	186		25:27:25:31	25			True	
+219	AST	string		25	sink	0	186		25:27:25:31	25	sink		True	
+220	AST	AST_CALL		26	callback(err, stdout, stderr)	5	186		26:2:26:31	26			True	
+221	AST	AST_NAME	NAME_NOT_FQ	26		0	186		26:2:26:31	26			True	
+222	AST	string		26	callback	0	186		26:2:26:10	26			True	
+223	AST	AST_ARG_LIST		26	(err, stdout, stderr)	1	186		26:2:26:31	26			True	
+224	AST	AST_VAR		26		0	186		26:11:26:14	26			True	
+225	AST	string		26	err	0	186		26:11:26:14	26	err		True	
+226	AST	AST_VAR		26		1	186		26:16:26:22	26			True	
+227	AST	string		26	stdout	0	186		26:16:26:22	26	stdout		True	
+228	AST	AST_VAR		26		2	186		26:24:26:30	26			True	
+229	AST	string		26	stderr	0	186		26:24:26:30	26	stderr		True	
+230	AST	NULL		20		4	186		20::20:				True	
+231	AST	NULL		20		5	186		20::20:				True	
+232	AST	AST_FUNC_DECL		29	spawn	3	80		29::31:1	31			True	
+233	Artificial	CFG_FUNC_ENTRY					232						True	
+234	Artificial	CFG_FUNC_EXIT					232						True	
+235	AST	string		29	spawn	0	232		29:9:29:14	29			True	
+236	AST	NULL		29		1	232		29::29:				True	
+237	AST	AST_PARAM_LIST		29	command, , 	2	232		29::31:1	31			True	
+238	AST	AST_PARAM		29	command	0	232		29::29:				True	
+239	AST	NULL		29	any	0	232		29::29:				True	
+240	AST	string		29	command	1	232		29:15:29:22	29			True	
+241	AST	NULL		29	any	2	232		29::29:				True	
+242	AST	AST_STMT_LIST		29		3	232		29:59:31:1	31			True	
+243	AST	AST_CALL		30	sink_hqbpillvul_spawn(command)	0	232		30:2:30:32	30			True	
+244	AST	AST_NAME	NAME_NOT_FQ	30		0	232		30:2:30:32	30			True	
+245	AST	string		30	sink_hqbpillvul_spawn	0	232		30:2:30:23	30			True	
+246	AST	AST_ARG_LIST		30	(command)	1	232		30:2:30:32	30			True	
+247	AST	AST_VAR		30		0	232		30:24:30:31	30			True	
+248	AST	string		30	command	0	232		30:24:30:31	30	command		True	
+249	AST	NULL		29		4	232		29::29:				True	
+250	AST	NULL		29		5	232		29::29:				True	
+251	AST	AST_FUNC_DECL		33	spawnSync	4	80		33::35:1	35			True	
+252	Artificial	CFG_FUNC_ENTRY					251						True	
+253	Artificial	CFG_FUNC_EXIT					251						True	
+254	AST	string		33	spawnSync	0	251		33:9:33:18	33			True	
+255	AST	NULL		33		1	251		33::33:				True	
+256	AST	AST_PARAM_LIST		33	command, , 	2	251		33::35:1	35			True	
+257	AST	AST_PARAM		33	command	0	251		33::33:				True	
+258	AST	NULL		33	any	0	251		33::33:				True	
+259	AST	string		33	command	1	251		33:19:33:26	33			True	
+260	AST	NULL		33	any	2	251		33::33:				True	
+261	AST	AST_STMT_LIST		33		3	251		33:63:35:1	35			True	
+262	AST	AST_CALL		34	sink_hqbpillvul_spawnSync(command)	0	251		34:2:34:36	34			True	
+263	AST	AST_NAME	NAME_NOT_FQ	34		0	251		34:2:34:36	34			True	
+264	AST	string		34	sink_hqbpillvul_spawnSync	0	251		34:2:34:27	34			True	
+265	AST	AST_ARG_LIST		34	(command)	1	251		34:2:34:36	34			True	
+266	AST	AST_VAR		34		0	251		34:28:34:35	34			True	
+267	AST	string		34	command	0	251		34:28:34:35	34	command		True	
+268	AST	NULL		33		4	251		33::33:				True	
+269	AST	NULL		33		5	251		33::33:				True	
+270	AST	AST_ASSIGN		38	module.exports = {  exec,  execFile,  execSync,  spawn,  spawnSync}	5	80		38::44:1	44			True	
+271	AST	AST_PROP		38	module.exports	0	80		38::38:14	38			True	
+272	AST	AST_VAR		38		0	80		38::38:6	38			True	
+273	AST	string		38	module	0	80		38::38:6	38	module		True	
+274	AST	string		38	exports	1	80		38:7:38:14	38			True	
+275	AST	AST_ARRAY	JS_OBJECT	38		1	80		38:17:44:1	44			True	
+276	AST	AST_ARRAY_ELEM		39		0	80		39:2:39:6	39			True	
+277	AST	AST_VAR		39		0	80		39:2:39:6	39			True	
+278	AST	string		39	exec	0	80		39:2:39:6	39	exec		True	
+279	AST	string		39	exec	1	80		39:2:39:6	39			True	
+280	AST	AST_ARRAY_ELEM		40		1	80		40:2:40:10	40			True	
+281	AST	AST_VAR		40		0	80		40:2:40:10	40			True	
+282	AST	string		40	execFile	0	80		40:2:40:10	40	execFile		True	
+283	AST	string		40	execFile	1	80		40:2:40:10	40			True	
+284	AST	AST_ARRAY_ELEM		41		2	80		41:2:41:10	41			True	
+285	AST	AST_VAR		41		0	80		41:2:41:10	41			True	
+286	AST	string		41	execSync	0	80		41:2:41:10	41	execSync		True	
+287	AST	string		41	execSync	1	80		41:2:41:10	41			True	
+288	AST	AST_ARRAY_ELEM		42		3	80		42:2:42:7	42			True	
+289	AST	AST_VAR		42		0	80		42:2:42:7	42			True	
+290	AST	string		42	spawn	0	80		42:2:42:7	42	spawn		True	
+291	AST	string		42	spawn	1	80		42:2:42:7	42			True	
+292	AST	AST_ARRAY_ELEM		43		4	80		43:2:43:11	43			True	
+293	AST	AST_VAR		43		0	80		43:2:43:11	43			True	
+294	AST	string		43	spawnSync	0	80		43:2:43:11	43	spawnSync		True	
+295	AST	string		43	spawnSync	1	80		43:2:43:11	43			True	
+296	Scope	BASE_SCOPE									Base		True	
+297	Name	NAMENODE									global		True	
+298	Object	object											True	
+299	Name	NAMENODE									null		True	
+300	Object	object			null								True	
+301	Name	NAMENODE									null		True	
+302	Object	boolean			true								True	
+303	Name	NAMENODE									true		True	
+304	Name	NAMENODE									true		True	
+305	Object	boolean			false								True	
+306	Name	NAMENODE									false		True	
+307	Name	NAMENODE									false		True	
+308	Artificial_AST	AST_CLOSURE											False	
+309	Artificial_AST	string				0					Object		False	
+310	Artificial	CFG_FUNC_ENTRY											False	
+311	Artificial	CFG_FUNC_EXIT											False	
+312	Artificial_AST	AST_PARAM_LIST				1							False	
+313	Object	function											False	
+314	Name	NAMENODE									prototype		False	
+315	Object	object			Object.prototype								False	
+316	Name	NAMENODE									Object		False	
+317	Name	NAMENODE									Object		False	
+318	Name	NAMENODE									__proto__		False	
+319	Artificial_AST	AST_CLOSURE											False	
+320	Artificial_AST	string				0					Function		False	
+321	Artificial	CFG_FUNC_ENTRY											False	
+322	Artificial	CFG_FUNC_EXIT											False	
+323	Artificial_AST	AST_PARAM_LIST				1							False	
+324	Object	function											False	
+325	Name	NAMENODE									prototype		False	
+326	Object	object			Function.prototype								False	
+327	Name	NAMENODE									Function		False	
+328	Name	NAMENODE									Function		False	
+329	Name	NAMENODE									__proto__		False	
+330	Name	NAMENODE									__proto__		False	
+331	Name	NAMENODE									__proto__		False	
+332	Artificial_AST	AST_CLOSURE											False	
+333	Artificial_AST	string				0					keys		False	
+334	Artificial	CFG_FUNC_ENTRY											False	
+335	Artificial	CFG_FUNC_EXIT											False	
+336	Artificial_AST	AST_PARAM_LIST				1							False	
+337	Object	function											False	
+338	Name	NAMENODE									prototype		False	
+339	Object	object											False	
+340	Name	NAMENODE									__proto__		False	
+341	Name	NAMENODE									constructor		False	
+342	Name	NAMENODE									__proto__		False	
+343	Name	NAMENODE									constructor		False	
+344	Name	NAMENODE									keys		False	
+345	Artificial_AST	AST_CLOSURE											False	
+346	Artificial_AST	string				0					values		False	
+347	Artificial	CFG_FUNC_ENTRY											False	
+348	Artificial	CFG_FUNC_EXIT											False	
+349	Artificial_AST	AST_PARAM_LIST				1							False	
+350	Object	function											False	
+351	Name	NAMENODE									prototype		False	
+352	Object	object											False	
+353	Name	NAMENODE									__proto__		False	
+354	Name	NAMENODE									constructor		False	
+355	Name	NAMENODE									__proto__		False	
+356	Name	NAMENODE									constructor		False	
+357	Name	NAMENODE									values		False	
+358	Artificial_AST	AST_CLOSURE											False	
+359	Artificial_AST	string				0					entries		False	
+360	Artificial	CFG_FUNC_ENTRY											False	
+361	Artificial	CFG_FUNC_EXIT											False	
+362	Artificial_AST	AST_PARAM_LIST				1							False	
+363	Object	function											False	
+364	Name	NAMENODE									prototype		False	
+365	Object	object											False	
+366	Name	NAMENODE									__proto__		False	
+367	Name	NAMENODE									constructor		False	
+368	Name	NAMENODE									__proto__		False	
+369	Name	NAMENODE									constructor		False	
+370	Name	NAMENODE									entries		False	
+371	Artificial_AST	AST_CLOSURE											False	
+372	Artificial_AST	string				0					defineProperty		False	
+373	Artificial	CFG_FUNC_ENTRY											False	
+374	Artificial	CFG_FUNC_EXIT											False	
+375	Artificial_AST	AST_PARAM_LIST				1							False	
+376	Object	function											False	
+377	Name	NAMENODE									prototype		False	
+378	Object	object											False	
+379	Name	NAMENODE									__proto__		False	
+380	Name	NAMENODE									constructor		False	
+381	Name	NAMENODE									__proto__		False	
+382	Name	NAMENODE									constructor		False	
+383	Name	NAMENODE									defineProperty		False	
+384	Artificial_AST	AST_CLOSURE											False	
+385	Artificial_AST	string				0					defineProperties		False	
+386	Artificial	CFG_FUNC_ENTRY											False	
+387	Artificial	CFG_FUNC_EXIT											False	
+388	Artificial_AST	AST_PARAM_LIST				1							False	
+389	Object	function											False	
+390	Name	NAMENODE									prototype		False	
+391	Object	object											False	
+392	Name	NAMENODE									__proto__		False	
+393	Name	NAMENODE									constructor		False	
+394	Name	NAMENODE									__proto__		False	
+395	Name	NAMENODE									constructor		False	
+396	Name	NAMENODE									defineProperties		False	
+397	Artificial_AST	AST_CLOSURE											False	
+398	Artificial_AST	string				0					assign		False	
+399	Artificial	CFG_FUNC_ENTRY											False	
+400	Artificial	CFG_FUNC_EXIT											False	
+401	Artificial_AST	AST_PARAM_LIST				1							False	
+402	Object	function											False	
+403	Name	NAMENODE									prototype		False	
+404	Object	object											False	
+405	Name	NAMENODE									__proto__		False	
+406	Name	NAMENODE									constructor		False	
+407	Name	NAMENODE									__proto__		False	
+408	Name	NAMENODE									constructor		False	
+409	Name	NAMENODE									assign		False	
+410	Artificial_AST	AST_CLOSURE											False	
+411	Artificial_AST	string				0					create		False	
+412	Artificial	CFG_FUNC_ENTRY											False	
+413	Artificial	CFG_FUNC_EXIT											False	
+414	Artificial_AST	AST_PARAM_LIST				1							False	
+415	Object	function											False	
+416	Name	NAMENODE									prototype		False	
+417	Object	object											False	
+418	Name	NAMENODE									__proto__		False	
+419	Name	NAMENODE									constructor		False	
+420	Name	NAMENODE									__proto__		False	
+421	Name	NAMENODE									constructor		False	
+422	Name	NAMENODE									create		False	
+423	Name	NAMENODE									getOwnPropertySymbols		False	
+424	Artificial_AST	AST_CLOSURE											False	
+425	Artificial_AST	string				0					toString		False	
+426	Artificial	CFG_FUNC_ENTRY											False	
+427	Artificial	CFG_FUNC_EXIT											False	
+428	Artificial_AST	AST_PARAM_LIST				1							False	
+429	Object	function											False	
+430	Name	NAMENODE									prototype		False	
+431	Object	object											False	
+432	Name	NAMENODE									__proto__		False	
+433	Name	NAMENODE									constructor		False	
+434	Name	NAMENODE									__proto__		False	
+435	Name	NAMENODE									constructor		False	
+436	Name	NAMENODE									toString		False	
+437	Artificial_AST	AST_CLOSURE											False	
+438	Artificial_AST	string				0					toLocaleString		False	
+439	Artificial	CFG_FUNC_ENTRY											False	
+440	Artificial	CFG_FUNC_EXIT											False	
+441	Artificial_AST	AST_PARAM_LIST				1							False	
+442	Object	function											False	
+443	Name	NAMENODE									prototype		False	
+444	Object	object											False	
+445	Name	NAMENODE									__proto__		False	
+446	Name	NAMENODE									constructor		False	
+447	Name	NAMENODE									__proto__		False	
+448	Name	NAMENODE									constructor		False	
+449	Name	NAMENODE									toLocaleString		False	
+450	Artificial_AST	AST_CLOSURE											False	
+451	Artificial_AST	string				0					valueOf		False	
+452	Artificial	CFG_FUNC_ENTRY											False	
+453	Artificial	CFG_FUNC_EXIT											False	
+454	Artificial_AST	AST_PARAM_LIST				1							False	
+455	Object	function											False	
+456	Name	NAMENODE									prototype		False	
+457	Object	object											False	
+458	Name	NAMENODE									__proto__		False	
+459	Name	NAMENODE									constructor		False	
+460	Name	NAMENODE									__proto__		False	
+461	Name	NAMENODE									constructor		False	
+462	Name	NAMENODE									valueOf		False	
+463	Artificial_AST	AST_CLOSURE											False	
+464	Artificial_AST	string				0					hasOwnProperty		False	
+465	Artificial	CFG_FUNC_ENTRY											False	
+466	Artificial	CFG_FUNC_EXIT											False	
+467	Artificial_AST	AST_PARAM_LIST				1							False	
+468	Object	function											False	
+469	Name	NAMENODE									prototype		False	
+470	Object	object											False	
+471	Name	NAMENODE									__proto__		False	
+472	Name	NAMENODE									constructor		False	
+473	Name	NAMENODE									__proto__		False	
+474	Name	NAMENODE									constructor		False	
+475	Name	NAMENODE									hasOwnProperty		False	
+476	Artificial_AST	AST_CLOSURE											False	
+477	Artificial_AST	string				0					call		False	
+478	Artificial	CFG_FUNC_ENTRY											False	
+479	Artificial	CFG_FUNC_EXIT											False	
+480	Artificial_AST	AST_PARAM_LIST				1							False	
+481	Object	function											False	
+482	Name	NAMENODE									prototype		False	
+483	Object	object											False	
+484	Name	NAMENODE									__proto__		False	
+485	Name	NAMENODE									constructor		False	
+486	Name	NAMENODE									__proto__		False	
+487	Name	NAMENODE									constructor		False	
+488	Name	NAMENODE									call		False	
+489	Artificial_AST	AST_CLOSURE											False	
+490	Artificial_AST	string				0					apply		False	
+491	Artificial	CFG_FUNC_ENTRY											False	
+492	Artificial	CFG_FUNC_EXIT											False	
+493	Artificial_AST	AST_PARAM_LIST				1							False	
+494	Object	function											False	
+495	Name	NAMENODE									prototype		False	
+496	Object	object											False	
+497	Name	NAMENODE									__proto__		False	
+498	Name	NAMENODE									constructor		False	
+499	Name	NAMENODE									__proto__		False	
+500	Name	NAMENODE									constructor		False	
+501	Name	NAMENODE									apply		False	
+502	Artificial_AST	AST_CLOSURE											False	
+503	Artificial_AST	string				0					bind		False	
+504	Artificial	CFG_FUNC_ENTRY											False	
+505	Artificial	CFG_FUNC_EXIT											False	
+506	Artificial_AST	AST_PARAM_LIST				1							False	
+507	Object	function											False	
+508	Name	NAMENODE									prototype		False	
+509	Object	object											False	
+510	Name	NAMENODE									__proto__		False	
+511	Name	NAMENODE									constructor		False	
+512	Name	NAMENODE									__proto__		False	
+513	Name	NAMENODE									constructor		False	
+514	Name	NAMENODE									bind		False	
+515	Artificial_AST	AST_CLOSURE											False	
+516	Artificial_AST	string				0					String		False	
+517	Artificial	CFG_FUNC_ENTRY											False	
+518	Artificial	CFG_FUNC_EXIT											False	
+519	Artificial_AST	AST_PARAM_LIST				1							False	
+520	Object	function											False	
+521	Name	NAMENODE									prototype		False	
+522	Object	object			String.prototype								False	
+523	Name	NAMENODE									__proto__		False	
+524	Name	NAMENODE									constructor		False	
+525	Name	NAMENODE									__proto__		False	
+526	Name	NAMENODE									constructor		False	
+527	Name	NAMENODE									String		False	
+528	Name	NAMENODE									String		False	
+529	Artificial_AST	AST_CLOSURE											False	
+530	Artificial_AST	string				0					match		False	
+531	Artificial	CFG_FUNC_ENTRY											False	
+532	Artificial	CFG_FUNC_EXIT											False	
+533	Artificial_AST	AST_PARAM_LIST				1							False	
+534	Object	function											False	
+535	Name	NAMENODE									prototype		False	
+536	Object	object											False	
+537	Name	NAMENODE									__proto__		False	
+538	Name	NAMENODE									constructor		False	
+539	Name	NAMENODE									__proto__		False	
+540	Name	NAMENODE									constructor		False	
+541	Name	NAMENODE									match		False	
+542	Artificial_AST	AST_CLOSURE											False	
+543	Artificial_AST	string				0					matchAll		False	
+544	Artificial	CFG_FUNC_ENTRY											False	
+545	Artificial	CFG_FUNC_EXIT											False	
+546	Artificial_AST	AST_PARAM_LIST				1							False	
+547	Object	function											False	
+548	Name	NAMENODE									prototype		False	
+549	Object	object											False	
+550	Name	NAMENODE									__proto__		False	
+551	Name	NAMENODE									constructor		False	
+552	Name	NAMENODE									__proto__		False	
+553	Name	NAMENODE									constructor		False	
+554	Name	NAMENODE									matchAll		False	
+555	Artificial_AST	AST_CLOSURE											False	
+556	Artificial_AST	string				0					replace		False	
+557	Artificial	CFG_FUNC_ENTRY											False	
+558	Artificial	CFG_FUNC_EXIT											False	
+559	Artificial_AST	AST_PARAM_LIST				1							False	
+560	Object	function											False	
+561	Name	NAMENODE									prototype		False	
+562	Object	object											False	
+563	Name	NAMENODE									__proto__		False	
+564	Name	NAMENODE									constructor		False	
+565	Name	NAMENODE									__proto__		False	
+566	Name	NAMENODE									constructor		False	
+567	Name	NAMENODE									replace		False	
+568	Artificial_AST	AST_CLOSURE											False	
+569	Artificial_AST	string				0					search		False	
+570	Artificial	CFG_FUNC_ENTRY											False	
+571	Artificial	CFG_FUNC_EXIT											False	
+572	Artificial_AST	AST_PARAM_LIST				1							False	
+573	Object	function											False	
+574	Name	NAMENODE									prototype		False	
+575	Object	object											False	
+576	Name	NAMENODE									__proto__		False	
+577	Name	NAMENODE									constructor		False	
+578	Name	NAMENODE									__proto__		False	
+579	Name	NAMENODE									constructor		False	
+580	Name	NAMENODE									search		False	
+581	Artificial_AST	AST_CLOSURE											False	
+582	Artificial_AST	string				0					split		False	
+583	Artificial	CFG_FUNC_ENTRY											False	
+584	Artificial	CFG_FUNC_EXIT											False	
+585	Artificial_AST	AST_PARAM_LIST				1							False	
+586	Object	function											False	
+587	Name	NAMENODE									prototype		False	
+588	Object	object											False	
+589	Name	NAMENODE									__proto__		False	
+590	Name	NAMENODE									constructor		False	
+591	Name	NAMENODE									__proto__		False	
+592	Name	NAMENODE									constructor		False	
+593	Name	NAMENODE									split		False	
+594	Artificial_AST	AST_CLOSURE											False	
+595	Artificial_AST	string				0					substr		False	
+596	Artificial	CFG_FUNC_ENTRY											False	
+597	Artificial	CFG_FUNC_EXIT											False	
+598	Artificial_AST	AST_PARAM_LIST				1							False	
+599	Object	function											False	
+600	Name	NAMENODE									prototype		False	
+601	Object	object											False	
+602	Name	NAMENODE									__proto__		False	
+603	Name	NAMENODE									constructor		False	
+604	Name	NAMENODE									__proto__		False	
+605	Name	NAMENODE									constructor		False	
+606	Name	NAMENODE									substr		False	
+607	Artificial_AST	AST_CLOSURE											False	
+608	Artificial_AST	string				0					substring		False	
+609	Artificial	CFG_FUNC_ENTRY											False	
+610	Artificial	CFG_FUNC_EXIT											False	
+611	Artificial_AST	AST_PARAM_LIST				1							False	
+612	Object	function											False	
+613	Name	NAMENODE									prototype		False	
+614	Object	object											False	
+615	Name	NAMENODE									__proto__		False	
+616	Name	NAMENODE									constructor		False	
+617	Name	NAMENODE									__proto__		False	
+618	Name	NAMENODE									constructor		False	
+619	Name	NAMENODE									substring		False	
+620	Artificial_AST	AST_CLOSURE											False	
+621	Artificial_AST	string				0					reverse		False	
+622	Artificial	CFG_FUNC_ENTRY											False	
+623	Artificial	CFG_FUNC_EXIT											False	
+624	Artificial_AST	AST_PARAM_LIST				1							False	
+625	Object	function											False	
+626	Name	NAMENODE									prototype		False	
+627	Object	object											False	
+628	Name	NAMENODE									__proto__		False	
+629	Name	NAMENODE									constructor		False	
+630	Name	NAMENODE									__proto__		False	
+631	Name	NAMENODE									constructor		False	
+632	Name	NAMENODE									reverse		False	
+633	Artificial_AST	AST_CLOSURE											False	
+634	Artificial_AST	string				0					toLowerCase		False	
+635	Artificial	CFG_FUNC_ENTRY											False	
+636	Artificial	CFG_FUNC_EXIT											False	
+637	Artificial_AST	AST_PARAM_LIST				1							False	
+638	Object	function											False	
+639	Name	NAMENODE									prototype		False	
+640	Object	object											False	
+641	Name	NAMENODE									__proto__		False	
+642	Name	NAMENODE									constructor		False	
+643	Name	NAMENODE									__proto__		False	
+644	Name	NAMENODE									constructor		False	
+645	Name	NAMENODE									toLowerCase		False	
+646	Artificial_AST	AST_CLOSURE											False	
+647	Artificial_AST	string				0					toUpperCase		False	
+648	Artificial	CFG_FUNC_ENTRY											False	
+649	Artificial	CFG_FUNC_EXIT											False	
+650	Artificial_AST	AST_PARAM_LIST				1							False	
+651	Object	function											False	
+652	Name	NAMENODE									prototype		False	
+653	Object	object											False	
+654	Name	NAMENODE									__proto__		False	
+655	Name	NAMENODE									constructor		False	
+656	Name	NAMENODE									__proto__		False	
+657	Name	NAMENODE									constructor		False	
+658	Name	NAMENODE									toUpperCase		False	
+659	Artificial_AST	AST_CLOSURE											False	
+660	Artificial_AST	string				0					trim		False	
+661	Artificial	CFG_FUNC_ENTRY											False	
+662	Artificial	CFG_FUNC_EXIT											False	
+663	Artificial_AST	AST_PARAM_LIST				1							False	
+664	Object	function											False	
+665	Name	NAMENODE									prototype		False	
+666	Object	object											False	
+667	Name	NAMENODE									__proto__		False	
+668	Name	NAMENODE									constructor		False	
+669	Name	NAMENODE									__proto__		False	
+670	Name	NAMENODE									constructor		False	
+671	Name	NAMENODE									trim		False	
+672	Artificial_AST	AST_CLOSURE											False	
+673	Artificial_AST	string				0					trimEnd		False	
+674	Artificial	CFG_FUNC_ENTRY											False	
+675	Artificial	CFG_FUNC_EXIT											False	
+676	Artificial_AST	AST_PARAM_LIST				1							False	
+677	Object	function											False	
+678	Name	NAMENODE									prototype		False	
+679	Object	object											False	
+680	Name	NAMENODE									__proto__		False	
+681	Name	NAMENODE									constructor		False	
+682	Name	NAMENODE									__proto__		False	
+683	Name	NAMENODE									constructor		False	
+684	Name	NAMENODE									trimEnd		False	
+685	Artificial_AST	AST_CLOSURE											False	
+686	Artificial_AST	string				0					trimStart		False	
+687	Artificial	CFG_FUNC_ENTRY											False	
+688	Artificial	CFG_FUNC_EXIT											False	
+689	Artificial_AST	AST_PARAM_LIST				1							False	
+690	Object	function											False	
+691	Name	NAMENODE									prototype		False	
+692	Object	object											False	
+693	Name	NAMENODE									__proto__		False	
+694	Name	NAMENODE									constructor		False	
+695	Name	NAMENODE									__proto__		False	
+696	Name	NAMENODE									constructor		False	
+697	Name	NAMENODE									trimStart		False	
+698	Artificial_AST	AST_CLOSURE											False	
+699	Artificial_AST	string				0					charAt		False	
+700	Artificial	CFG_FUNC_ENTRY											False	
+701	Artificial	CFG_FUNC_EXIT											False	
+702	Artificial_AST	AST_PARAM_LIST				1							False	
+703	Object	function											False	
+704	Name	NAMENODE									prototype		False	
+705	Object	object											False	
+706	Name	NAMENODE									__proto__		False	
+707	Name	NAMENODE									constructor		False	
+708	Name	NAMENODE									__proto__		False	
+709	Name	NAMENODE									constructor		False	
+710	Name	NAMENODE									charAt		False	
+711	Artificial_AST	AST_CLOSURE											False	
+712	Artificial_AST	string				0					slice		False	
+713	Artificial	CFG_FUNC_ENTRY											False	
+714	Artificial	CFG_FUNC_EXIT											False	
+715	Artificial_AST	AST_PARAM_LIST				1							False	
+716	Object	function											False	
+717	Name	NAMENODE									prototype		False	
+718	Object	object											False	
+719	Name	NAMENODE									__proto__		False	
+720	Name	NAMENODE									constructor		False	
+721	Name	NAMENODE									__proto__		False	
+722	Name	NAMENODE									constructor		False	
+723	Name	NAMENODE									slice		False	
+724	Artificial_AST	AST_CLOSURE											False	
+725	Artificial_AST	string				0					Number		False	
+726	Artificial	CFG_FUNC_ENTRY											False	
+727	Artificial	CFG_FUNC_EXIT											False	
+728	Artificial_AST	AST_PARAM_LIST				1							False	
+729	Object	function											False	
+730	Name	NAMENODE									prototype		False	
+731	Object	object			Number.prototype								False	
+732	Name	NAMENODE									__proto__		False	
+733	Name	NAMENODE									constructor		False	
+734	Name	NAMENODE									__proto__		False	
+735	Name	NAMENODE									constructor		False	
+736	Name	NAMENODE									Number		False	
+737	Name	NAMENODE									Number		False	
+738	Artificial_AST	AST_CLOSURE											False	
+739	Artificial_AST	string				0					Array		False	
+740	Artificial	CFG_FUNC_ENTRY											False	
+741	Artificial	CFG_FUNC_EXIT											False	
+742	Artificial_AST	AST_PARAM_LIST				1							False	
+743	Object	function											False	
+744	Name	NAMENODE									prototype		False	
+745	Object	object			Array.prototype								False	
+746	Name	NAMENODE									__proto__		False	
+747	Name	NAMENODE									constructor		False	
+748	Name	NAMENODE									__proto__		False	
+749	Name	NAMENODE									constructor		False	
+750	Name	NAMENODE									Array		False	
+751	Name	NAMENODE									Array		False	
+752	Artificial_AST	AST_CLOSURE											False	
+753	Artificial_AST	string				0					isArray		False	
+754	Artificial	CFG_FUNC_ENTRY											False	
+755	Artificial	CFG_FUNC_EXIT											False	
+756	Artificial_AST	AST_PARAM_LIST				1							False	
+757	Object	function											False	
+758	Name	NAMENODE									prototype		False	
+759	Object	object											False	
+760	Name	NAMENODE									__proto__		False	
+761	Name	NAMENODE									constructor		False	
+762	Name	NAMENODE									__proto__		False	
+763	Name	NAMENODE									constructor		False	
+764	Name	NAMENODE									isArray		False	
+765	Artificial_AST	AST_CLOSURE											False	
+766	Artificial_AST	string				0					push		False	
+767	Artificial	CFG_FUNC_ENTRY											False	
+768	Artificial	CFG_FUNC_EXIT											False	
+769	Artificial_AST	AST_PARAM_LIST				1							False	
+770	Object	function											False	
+771	Name	NAMENODE									prototype		False	
+772	Object	object											False	
+773	Name	NAMENODE									__proto__		False	
+774	Name	NAMENODE									constructor		False	
+775	Name	NAMENODE									__proto__		False	
+776	Name	NAMENODE									constructor		False	
+777	Name	NAMENODE									push		False	
+778	Artificial_AST	AST_CLOSURE											False	
+779	Artificial_AST	string				0					pop		False	
+780	Artificial	CFG_FUNC_ENTRY											False	
+781	Artificial	CFG_FUNC_EXIT											False	
+782	Artificial_AST	AST_PARAM_LIST				1							False	
+783	Object	function											False	
+784	Name	NAMENODE									prototype		False	
+785	Object	object											False	
+786	Name	NAMENODE									__proto__		False	
+787	Name	NAMENODE									constructor		False	
+788	Name	NAMENODE									__proto__		False	
+789	Name	NAMENODE									constructor		False	
+790	Name	NAMENODE									pop		False	
+791	Artificial_AST	AST_CLOSURE											False	
+792	Artificial_AST	string				0					unshift		False	
+793	Artificial	CFG_FUNC_ENTRY											False	
+794	Artificial	CFG_FUNC_EXIT											False	
+795	Artificial_AST	AST_PARAM_LIST				1							False	
+796	Object	function											False	
+797	Name	NAMENODE									prototype		False	
+798	Object	object											False	
+799	Name	NAMENODE									__proto__		False	
+800	Name	NAMENODE									constructor		False	
+801	Name	NAMENODE									__proto__		False	
+802	Name	NAMENODE									constructor		False	
+803	Name	NAMENODE									unshift		False	
+804	Artificial_AST	AST_CLOSURE											False	
+805	Artificial_AST	string				0					shift		False	
+806	Artificial	CFG_FUNC_ENTRY											False	
+807	Artificial	CFG_FUNC_EXIT											False	
+808	Artificial_AST	AST_PARAM_LIST				1							False	
+809	Object	function											False	
+810	Name	NAMENODE									prototype		False	
+811	Object	object											False	
+812	Name	NAMENODE									__proto__		False	
+813	Name	NAMENODE									constructor		False	
+814	Name	NAMENODE									__proto__		False	
+815	Name	NAMENODE									constructor		False	
+816	Name	NAMENODE									shift		False	
+817	Artificial_AST	AST_CLOSURE											False	
+818	Artificial_AST	string				0					join		False	
+819	Artificial	CFG_FUNC_ENTRY											False	
+820	Artificial	CFG_FUNC_EXIT											False	
+821	Artificial_AST	AST_PARAM_LIST				1							False	
+822	Object	function											False	
+823	Name	NAMENODE									prototype		False	
+824	Object	object											False	
+825	Name	NAMENODE									__proto__		False	
+826	Name	NAMENODE									constructor		False	
+827	Name	NAMENODE									__proto__		False	
+828	Name	NAMENODE									constructor		False	
+829	Name	NAMENODE									join		False	
+830	Artificial_AST	AST_CLOSURE											False	
+831	Artificial_AST	string				0					forEach		False	
+832	Artificial	CFG_FUNC_ENTRY											False	
+833	Artificial	CFG_FUNC_EXIT											False	
+834	Artificial_AST	AST_PARAM_LIST				1							False	
+835	Object	function											False	
+836	Name	NAMENODE									prototype		False	
+837	Object	object											False	
+838	Name	NAMENODE									__proto__		False	
+839	Name	NAMENODE									constructor		False	
+840	Name	NAMENODE									__proto__		False	
+841	Name	NAMENODE									constructor		False	
+842	Name	NAMENODE									forEach		False	
+843	Artificial_AST	AST_CLOSURE											False	
+844	Artificial_AST	string				0					keys		False	
+845	Artificial	CFG_FUNC_ENTRY											False	
+846	Artificial	CFG_FUNC_EXIT											False	
+847	Artificial_AST	AST_PARAM_LIST				1							False	
+848	Object	function											False	
+849	Name	NAMENODE									prototype		False	
+850	Object	object											False	
+851	Name	NAMENODE									__proto__		False	
+852	Name	NAMENODE									constructor		False	
+853	Name	NAMENODE									__proto__		False	
+854	Name	NAMENODE									constructor		False	
+855	Name	NAMENODE									keys		False	
+856	Artificial_AST	AST_CLOSURE											False	
+857	Artificial_AST	string				0					values		False	
+858	Artificial	CFG_FUNC_ENTRY											False	
+859	Artificial	CFG_FUNC_EXIT											False	
+860	Artificial_AST	AST_PARAM_LIST				1							False	
+861	Object	function											False	
+862	Name	NAMENODE									prototype		False	
+863	Object	object											False	
+864	Name	NAMENODE									__proto__		False	
+865	Name	NAMENODE									constructor		False	
+866	Name	NAMENODE									__proto__		False	
+867	Name	NAMENODE									constructor		False	
+868	Name	NAMENODE									values		False	
+869	Artificial_AST	AST_CLOSURE											False	
+870	Artificial_AST	string				0					entries		False	
+871	Artificial	CFG_FUNC_ENTRY											False	
+872	Artificial	CFG_FUNC_EXIT											False	
+873	Artificial_AST	AST_PARAM_LIST				1							False	
+874	Object	function											False	
+875	Name	NAMENODE									prototype		False	
+876	Object	object											False	
+877	Name	NAMENODE									__proto__		False	
+878	Name	NAMENODE									constructor		False	
+879	Name	NAMENODE									__proto__		False	
+880	Name	NAMENODE									constructor		False	
+881	Name	NAMENODE									entries		False	
+882	Artificial_AST	AST_CLOSURE											False	
+883	Artificial_AST	string				0					splice		False	
+884	Artificial	CFG_FUNC_ENTRY											False	
+885	Artificial	CFG_FUNC_EXIT											False	
+886	Artificial_AST	AST_PARAM_LIST				1							False	
+887	Object	function											False	
+888	Name	NAMENODE									prototype		False	
+889	Object	object											False	
+890	Name	NAMENODE									__proto__		False	
+891	Name	NAMENODE									constructor		False	
+892	Name	NAMENODE									__proto__		False	
+893	Name	NAMENODE									constructor		False	
+894	Name	NAMENODE									splice		False	
+895	Artificial_AST	AST_CLOSURE											False	
+896	Artificial_AST	string				0					slice		False	
+897	Artificial	CFG_FUNC_ENTRY											False	
+898	Artificial	CFG_FUNC_EXIT											False	
+899	Artificial_AST	AST_PARAM_LIST				1							False	
+900	Object	function											False	
+901	Name	NAMENODE									prototype		False	
+902	Object	object											False	
+903	Name	NAMENODE									__proto__		False	
+904	Name	NAMENODE									constructor		False	
+905	Name	NAMENODE									__proto__		False	
+906	Name	NAMENODE									constructor		False	
+907	Name	NAMENODE									slice		False	
+908	Artificial_AST	AST_CLOSURE											False	
+909	Artificial_AST	string				0					filter		False	
+910	Artificial	CFG_FUNC_ENTRY											False	
+911	Artificial	CFG_FUNC_EXIT											False	
+912	Artificial_AST	AST_PARAM_LIST				1							False	
+913	Object	function											False	
+914	Name	NAMENODE									prototype		False	
+915	Object	object											False	
+916	Name	NAMENODE									__proto__		False	
+917	Name	NAMENODE									constructor		False	
+918	Name	NAMENODE									__proto__		False	
+919	Name	NAMENODE									constructor		False	
+920	Name	NAMENODE									filter		False	
+921	Artificial_AST	AST_CLOSURE											False	
+922	Artificial_AST	string				0					map		False	
+923	Artificial	CFG_FUNC_ENTRY											False	
+924	Artificial	CFG_FUNC_EXIT											False	
+925	Artificial_AST	AST_PARAM_LIST				1							False	
+926	Object	function											False	
+927	Name	NAMENODE									prototype		False	
+928	Object	object											False	
+929	Name	NAMENODE									__proto__		False	
+930	Name	NAMENODE									constructor		False	
+931	Name	NAMENODE									__proto__		False	
+932	Name	NAMENODE									constructor		False	
+933	Name	NAMENODE									map		False	
+934	Artificial_AST	AST_CLOSURE											False	
+935	Artificial_AST	string				0					reduce		False	
+936	Artificial	CFG_FUNC_ENTRY											False	
+937	Artificial	CFG_FUNC_EXIT											False	
+938	Artificial_AST	AST_PARAM_LIST				1							False	
+939	Object	function											False	
+940	Name	NAMENODE									prototype		False	
+941	Object	object											False	
+942	Name	NAMENODE									__proto__		False	
+943	Name	NAMENODE									constructor		False	
+944	Name	NAMENODE									__proto__		False	
+945	Name	NAMENODE									constructor		False	
+946	Name	NAMENODE									reduce		False	
+947	Artificial_AST	AST_CLOSURE											False	
+948	Artificial_AST	string				0					concat		False	
+949	Artificial	CFG_FUNC_ENTRY											False	
+950	Artificial	CFG_FUNC_EXIT											False	
+951	Artificial_AST	AST_PARAM_LIST				1							False	
+952	Object	function											False	
+953	Name	NAMENODE									prototype		False	
+954	Object	object											False	
+955	Name	NAMENODE									__proto__		False	
+956	Name	NAMENODE									constructor		False	
+957	Name	NAMENODE									__proto__		False	
+958	Name	NAMENODE									constructor		False	
+959	Name	NAMENODE									concat		False	
+960	Artificial_AST	AST_CLOSURE											False	
+961	Artificial_AST	string				0					Boolean		False	
+962	Artificial	CFG_FUNC_ENTRY											False	
+963	Artificial	CFG_FUNC_EXIT											False	
+964	Artificial_AST	AST_PARAM_LIST				1							False	
+965	Object	function											False	
+966	Name	NAMENODE									prototype		False	
+967	Object	object			Boolean.prototype								False	
+968	Name	NAMENODE									__proto__		False	
+969	Name	NAMENODE									constructor		False	
+970	Name	NAMENODE									__proto__		False	
+971	Name	NAMENODE									constructor		False	
+972	Name	NAMENODE									Boolean		False	
+973	Name	NAMENODE									Boolean		False	
+974	Artificial_AST	AST_CLOSURE											False	
+975	Artificial_AST	string				0					Symbol		False	
+976	Artificial	CFG_FUNC_ENTRY											False	
+977	Artificial	CFG_FUNC_EXIT											False	
+978	Artificial_AST	AST_PARAM_LIST				1							False	
+979	Object	function											False	
+980	Name	NAMENODE									prototype		False	
+981	Object	object			Symbol.prototype								False	
+982	Name	NAMENODE									__proto__		False	
+983	Name	NAMENODE									constructor		False	
+984	Name	NAMENODE									__proto__		False	
+985	Name	NAMENODE									constructor		False	
+986	Name	NAMENODE									Symbol		False	
+987	Name	NAMENODE									Symbol		False	
+988	Artificial_AST	AST_CLOSURE											False	
+989	Artificial_AST	string				0					Error		False	
+990	Artificial	CFG_FUNC_ENTRY											False	
+991	Artificial	CFG_FUNC_EXIT											False	
+992	Artificial_AST	AST_PARAM_LIST				1							False	
+993	Object	function											False	
+994	Name	NAMENODE									prototype		False	
+995	Object	object											False	
+996	Name	NAMENODE									__proto__		False	
+997	Name	NAMENODE									constructor		False	
+998	Name	NAMENODE									__proto__		False	
+999	Name	NAMENODE									constructor		False	
+1000	Name	NAMENODE									Error		False	
+1001	Name	NAMENODE									Error		False	
+1002	Artificial_AST	AST_CLOSURE											False	
+1003	Artificial_AST	string				0					parseInt		False	
+1004	Artificial	CFG_FUNC_ENTRY											False	
+1005	Artificial	CFG_FUNC_EXIT											False	
+1006	Artificial_AST	AST_PARAM_LIST				1							False	
+1007	Object	function											False	
+1008	Name	NAMENODE									prototype		False	
+1009	Object	object											False	
+1010	Name	NAMENODE									__proto__		False	
+1011	Name	NAMENODE									constructor		False	
+1012	Name	NAMENODE									__proto__		False	
+1013	Name	NAMENODE									constructor		False	
+1014	Name	NAMENODE									parseInt		False	
+1015	Name	NAMENODE									parseInt		False	
+1016	Artificial_AST	AST_CLOSURE											False	
+1017	Artificial_AST	string				0					parseFloat		False	
+1018	Artificial	CFG_FUNC_ENTRY											False	
+1019	Artificial	CFG_FUNC_EXIT											False	
+1020	Artificial_AST	AST_PARAM_LIST				1							False	
+1021	Object	function											False	
+1022	Name	NAMENODE									prototype		False	
+1023	Object	object											False	
+1024	Name	NAMENODE									__proto__		False	
+1025	Name	NAMENODE									constructor		False	
+1026	Name	NAMENODE									__proto__		False	
+1027	Name	NAMENODE									constructor		False	
+1028	Name	NAMENODE									parseFloat		False	
+1029	Name	NAMENODE									parseFloat		False	
+1030	Artificial_AST	AST_CLOSURE											False	
+1031	Artificial_AST	string				0					decodeURI		False	
+1032	Artificial	CFG_FUNC_ENTRY											False	
+1033	Artificial	CFG_FUNC_EXIT											False	
+1034	Artificial_AST	AST_PARAM_LIST				1							False	
+1035	Object	function											False	
+1036	Name	NAMENODE									prototype		False	
+1037	Object	object											False	
+1038	Name	NAMENODE									__proto__		False	
+1039	Name	NAMENODE									constructor		False	
+1040	Name	NAMENODE									__proto__		False	
+1041	Name	NAMENODE									constructor		False	
+1042	Name	NAMENODE									decodeURI		False	
+1043	Name	NAMENODE									decodeURI		False	
+1044	Artificial_AST	AST_CLOSURE											False	
+1045	Artificial_AST	string				0					decodeURIComponent		False	
+1046	Artificial	CFG_FUNC_ENTRY											False	
+1047	Artificial	CFG_FUNC_EXIT											False	
+1048	Artificial_AST	AST_PARAM_LIST				1							False	
+1049	Object	function											False	
+1050	Name	NAMENODE									prototype		False	
+1051	Object	object											False	
+1052	Name	NAMENODE									__proto__		False	
+1053	Name	NAMENODE									constructor		False	
+1054	Name	NAMENODE									__proto__		False	
+1055	Name	NAMENODE									constructor		False	
+1056	Name	NAMENODE									decodeURIComponent		False	
+1057	Name	NAMENODE									decodeURIComponent		False	
+1058	Artificial_AST	AST_CLOSURE											False	
+1059	Artificial_AST	string				0					encodeURI		False	
+1060	Artificial	CFG_FUNC_ENTRY											False	
+1061	Artificial	CFG_FUNC_EXIT											False	
+1062	Artificial_AST	AST_PARAM_LIST				1							False	
+1063	Object	function											False	
+1064	Name	NAMENODE									prototype		False	
+1065	Object	object											False	
+1066	Name	NAMENODE									__proto__		False	
+1067	Name	NAMENODE									constructor		False	
+1068	Name	NAMENODE									__proto__		False	
+1069	Name	NAMENODE									constructor		False	
+1070	Name	NAMENODE									encodeURI		False	
+1071	Name	NAMENODE									encodeURI		False	
+1072	Artificial_AST	AST_CLOSURE											False	
+1073	Artificial_AST	string				0					encodeURIComponent		False	
+1074	Artificial	CFG_FUNC_ENTRY											False	
+1075	Artificial	CFG_FUNC_EXIT											False	
+1076	Artificial_AST	AST_PARAM_LIST				1							False	
+1077	Object	function											False	
+1078	Name	NAMENODE									prototype		False	
+1079	Object	object											False	
+1080	Name	NAMENODE									__proto__		False	
+1081	Name	NAMENODE									constructor		False	
+1082	Name	NAMENODE									__proto__		False	
+1083	Name	NAMENODE									constructor		False	
+1084	Name	NAMENODE									encodeURIComponent		False	
+1085	Name	NAMENODE									encodeURIComponent		False	
+1086	Artificial_AST	AST_CLOSURE											False	
+1087	Artificial_AST	string				0					escape		False	
+1088	Artificial	CFG_FUNC_ENTRY											False	
+1089	Artificial	CFG_FUNC_EXIT											False	
+1090	Artificial_AST	AST_PARAM_LIST				1							False	
+1091	Object	function											False	
+1092	Name	NAMENODE									prototype		False	
+1093	Object	object											False	
+1094	Name	NAMENODE									__proto__		False	
+1095	Name	NAMENODE									constructor		False	
+1096	Name	NAMENODE									__proto__		False	
+1097	Name	NAMENODE									constructor		False	
+1098	Name	NAMENODE									escape		False	
+1099	Name	NAMENODE									escape		False	
+1100	Artificial_AST	AST_CLOSURE											False	
+1101	Artificial_AST	string				0					unescape		False	
+1102	Artificial	CFG_FUNC_ENTRY											False	
+1103	Artificial	CFG_FUNC_EXIT											False	
+1104	Artificial_AST	AST_PARAM_LIST				1							False	
+1105	Object	function											False	
+1106	Name	NAMENODE									prototype		False	
+1107	Object	object											False	
+1108	Name	NAMENODE									__proto__		False	
+1109	Name	NAMENODE									constructor		False	
+1110	Name	NAMENODE									__proto__		False	
+1111	Name	NAMENODE									constructor		False	
+1112	Name	NAMENODE									unescape		False	
+1113	Name	NAMENODE									unescape		False	
+1114	Artificial_AST	AST_CLOSURE											False	
+1115	Artificial_AST	string				0					setTimeout		False	
+1116	Artificial	CFG_FUNC_ENTRY											False	
+1117	Artificial	CFG_FUNC_EXIT											False	
+1118	Artificial_AST	AST_PARAM_LIST				1							False	
+1119	Object	function											False	
+1120	Name	NAMENODE									prototype		False	
+1121	Object	object											False	
+1122	Name	NAMENODE									__proto__		False	
+1123	Name	NAMENODE									constructor		False	
+1124	Name	NAMENODE									__proto__		False	
+1125	Name	NAMENODE									constructor		False	
+1126	Name	NAMENODE									setTimeout		False	
+1127	Name	NAMENODE									setTimeout		False	
+1128	Artificial_AST	AST_CLOSURE											False	
+1129	Artificial_AST	string				0					clearTimeout		False	
+1130	Artificial	CFG_FUNC_ENTRY											False	
+1131	Artificial	CFG_FUNC_EXIT											False	
+1132	Artificial_AST	AST_PARAM_LIST				1							False	
+1133	Object	function											False	
+1134	Name	NAMENODE									prototype		False	
+1135	Object	object											False	
+1136	Name	NAMENODE									__proto__		False	
+1137	Name	NAMENODE									constructor		False	
+1138	Name	NAMENODE									__proto__		False	
+1139	Name	NAMENODE									constructor		False	
+1140	Name	NAMENODE									clearTimeout		False	
+1141	Name	NAMENODE									clearTimeout		False	
+1142	Artificial_AST	AST_CLOSURE											False	
+1143	Artificial_AST	string				0					setInterval		False	
+1144	Artificial	CFG_FUNC_ENTRY											False	
+1145	Artificial	CFG_FUNC_EXIT											False	
+1146	Artificial_AST	AST_PARAM_LIST				1							False	
+1147	Object	function											False	
+1148	Name	NAMENODE									prototype		False	
+1149	Object	object											False	
+1150	Name	NAMENODE									__proto__		False	
+1151	Name	NAMENODE									constructor		False	
+1152	Name	NAMENODE									__proto__		False	
+1153	Name	NAMENODE									constructor		False	
+1154	Name	NAMENODE									setInterval		False	
+1155	Name	NAMENODE									setInterval		False	
+1156	Artificial_AST	AST_CLOSURE											False	
+1157	Artificial_AST	string				0					clearInterval		False	
+1158	Artificial	CFG_FUNC_ENTRY											False	
+1159	Artificial	CFG_FUNC_EXIT											False	
+1160	Artificial_AST	AST_PARAM_LIST				1							False	
+1161	Object	function											False	
+1162	Name	NAMENODE									prototype		False	
+1163	Object	object											False	
+1164	Name	NAMENODE									__proto__		False	
+1165	Name	NAMENODE									constructor		False	
+1166	Name	NAMENODE									__proto__		False	
+1167	Name	NAMENODE									constructor		False	
+1168	Name	NAMENODE									clearInterval		False	
+1169	Name	NAMENODE									clearInterval		False	
+1170	Artificial_AST	AST_CLOSURE											False	
+1171	Artificial_AST	string				0					require		False	
+1172	Artificial	CFG_FUNC_ENTRY											False	
+1173	Artificial	CFG_FUNC_EXIT											False	
+1174	Artificial_AST	AST_PARAM_LIST				1							False	
+1175	Object	function											False	
+1176	Name	NAMENODE									prototype		False	
+1177	Object	object											False	
+1178	Name	NAMENODE									__proto__		False	
+1179	Name	NAMENODE									constructor		False	
+1180	Name	NAMENODE									__proto__		False	
+1181	Name	NAMENODE									constructor		False	
+1182	Name	NAMENODE									require		False	
+1183	Name	NAMENODE									require		False	
+1184	Name	NAMENODE									console		False	
+1185	Object	object											False	
+1186	Name	NAMENODE									__proto__		False	
+1187	Name	NAMENODE									constructor		False	
+1188	Name	NAMENODE									console		False	
+1189	Artificial_AST	AST_CLOSURE											False	
+1190	Artificial_AST	string				0					log		False	
+1191	Artificial	CFG_FUNC_ENTRY											False	
+1192	Artificial	CFG_FUNC_EXIT											False	
+1193	Artificial_AST	AST_PARAM_LIST				1							False	
+1194	Object	function											False	
+1195	Name	NAMENODE									prototype		False	
+1196	Object	object											False	
+1197	Name	NAMENODE									__proto__		False	
+1198	Name	NAMENODE									constructor		False	
+1199	Name	NAMENODE									__proto__		False	
+1200	Name	NAMENODE									constructor		False	
+1201	Name	NAMENODE									log		False	
+1202	Artificial_AST	AST_CLOSURE											False	
+1203	Artificial_AST	string				0					error		False	
+1204	Artificial	CFG_FUNC_ENTRY											False	
+1205	Artificial	CFG_FUNC_EXIT											False	
+1206	Artificial_AST	AST_PARAM_LIST				1							False	
+1207	Object	function											False	
+1208	Name	NAMENODE									prototype		False	
+1209	Object	object											False	
+1210	Name	NAMENODE									__proto__		False	
+1211	Name	NAMENODE									constructor		False	
+1212	Name	NAMENODE									__proto__		False	
+1213	Name	NAMENODE									constructor		False	
+1214	Name	NAMENODE									error		False	
+1215	Name	NAMENODE									process		False	
+1216	Object	object			*								False	
+1217	Name	NAMENODE									__proto__		False	
+1218	Name	NAMENODE									constructor		False	
+1219	Name	NAMENODE									process		False	
+1220	Name	NAMENODE									argv		False	
+1221	Object	array			*								False	
+1222	Name	NAMENODE									__proto__		False	
+1223	Name	NAMENODE									constructor		False	
+1224	Name	NAMENODE									versions		False	
+1225	Object	object			*								False	
+1226	Name	NAMENODE									__proto__		False	
+1227	Name	NAMENODE									constructor		False	
+1228	Name	NAMENODE									modules		False	
+1229	Object	string			*								False	
+1230	Name	NAMENODE									__proto__		False	
+1231	Name	NAMENODE									constructor		False	
+1232	Name	NAMENODE									length		False	
+1233	Object	number			*								False	
+1234	Name	NAMENODE									platform		False	
+1235	Object	string			*								False	
+1236	Name	NAMENODE									__proto__		False	
+1237	Name	NAMENODE									constructor		False	
+1238	Name	NAMENODE									length		False	
+1239	Object	number			*								False	
+1240	Name	NAMENODE									arch		False	
+1241	Object	string			*								False	
+1242	Name	NAMENODE									__proto__		False	
+1243	Name	NAMENODE									constructor		False	
+1244	Name	NAMENODE									length		False	
+1245	Object	number			*								False	
+1246	Name	NAMENODE									JSON		False	
+1247	Object	object											False	
+1248	Name	NAMENODE									__proto__		False	
+1249	Name	NAMENODE									constructor		False	
+1250	Name	NAMENODE									JSON		False	
+1251	Artificial_AST	AST_CLOSURE											False	
+1252	Artificial_AST	string				0					parse		False	
+1253	Artificial	CFG_FUNC_ENTRY											False	
+1254	Artificial	CFG_FUNC_EXIT											False	
+1255	Artificial_AST	AST_PARAM_LIST				1							False	
+1256	Object	function											False	
+1257	Name	NAMENODE									prototype		False	
+1258	Object	object											False	
+1259	Name	NAMENODE									__proto__		False	
+1260	Name	NAMENODE									constructor		False	
+1261	Name	NAMENODE									__proto__		False	
+1262	Name	NAMENODE									constructor		False	
+1263	Name	NAMENODE									parse		False	
+1264	Artificial_AST	AST_CLOSURE											False	
+1265	Artificial_AST	string				0					stringify		False	
+1266	Artificial	CFG_FUNC_ENTRY											False	
+1267	Artificial	CFG_FUNC_EXIT											False	
+1268	Artificial_AST	AST_PARAM_LIST				1							False	
+1269	Object	function											False	
+1270	Name	NAMENODE									prototype		False	
+1271	Object	object											False	
+1272	Name	NAMENODE									__proto__		False	
+1273	Name	NAMENODE									constructor		False	
+1274	Name	NAMENODE									__proto__		False	
+1275	Name	NAMENODE									constructor		False	
+1276	Name	NAMENODE									stringify		False	
+1277	Artificial_AST	AST_CLOSURE											False	
+1278	Artificial_AST	string				0					RegExp		False	
+1279	Artificial	CFG_FUNC_ENTRY											False	
+1280	Artificial	CFG_FUNC_EXIT											False	
+1281	Artificial_AST	AST_PARAM_LIST				1							False	
+1282	Object	function											False	
+1283	Name	NAMENODE									prototype		False	
+1284	Object	object											False	
+1285	Name	NAMENODE									__proto__		False	
+1286	Name	NAMENODE									constructor		False	
+1287	Name	NAMENODE									__proto__		False	
+1288	Name	NAMENODE									constructor		False	
+1289	Name	NAMENODE									RegExp		False	
+1290	Name	NAMENODE									RegExp		False	
+1291	Artificial_AST	AST_CLOSURE											False	
+1292	Artificial_AST	string				0					exec		False	
+1293	Artificial	CFG_FUNC_ENTRY											False	
+1294	Artificial	CFG_FUNC_EXIT											False	
+1295	Artificial_AST	AST_PARAM_LIST				1							False	
+1296	Object	function											False	
+1297	Name	NAMENODE									prototype		False	
+1298	Object	object											False	
+1299	Name	NAMENODE									__proto__		False	
+1300	Name	NAMENODE									constructor		False	
+1301	Name	NAMENODE									__proto__		False	
+1302	Name	NAMENODE									constructor		False	
+1303	Name	NAMENODE									exec		False	
+1304	Artificial_AST	AST_CLOSURE											False	
+1305	Artificial_AST	string				0					test		False	
+1306	Artificial	CFG_FUNC_ENTRY											False	
+1307	Artificial	CFG_FUNC_EXIT											False	
+1308	Artificial_AST	AST_PARAM_LIST				1							False	
+1309	Object	function											False	
+1310	Name	NAMENODE									prototype		False	
+1311	Object	object											False	
+1312	Name	NAMENODE									__proto__		False	
+1313	Name	NAMENODE									constructor		False	
+1314	Name	NAMENODE									__proto__		False	
+1315	Name	NAMENODE									constructor		False	
+1316	Name	NAMENODE									test		False	
+1317	Name	NAMENODE									Math		False	
+1318	Object	object											False	
+1319	Name	NAMENODE									__proto__		False	
+1320	Name	NAMENODE									constructor		False	
+1321	Name	NAMENODE									Math		False	
+1322	Artificial_AST	AST_CLOSURE											False	
+1323	Artificial_AST	string				0					max		False	
+1324	Artificial	CFG_FUNC_ENTRY											False	
+1325	Artificial	CFG_FUNC_EXIT											False	
+1326	Artificial_AST	AST_PARAM_LIST				1							False	
+1327	Object	function											False	
+1328	Name	NAMENODE									prototype		False	
+1329	Object	object											False	
+1330	Name	NAMENODE									__proto__		False	
+1331	Name	NAMENODE									constructor		False	
+1332	Name	NAMENODE									__proto__		False	
+1333	Name	NAMENODE									constructor		False	
+1334	Name	NAMENODE									max		False	
+1335	Artificial_AST	AST_CLOSURE											False	
+1336	Artificial_AST	string				0					min		False	
+1337	Artificial	CFG_FUNC_ENTRY											False	
+1338	Artificial	CFG_FUNC_EXIT											False	
+1339	Artificial_AST	AST_PARAM_LIST				1							False	
+1340	Object	function											False	
+1341	Name	NAMENODE									prototype		False	
+1342	Object	object											False	
+1343	Name	NAMENODE									__proto__		False	
+1344	Name	NAMENODE									constructor		False	
+1345	Name	NAMENODE									__proto__		False	
+1346	Name	NAMENODE									constructor		False	
+1347	Name	NAMENODE									min		False	
+1348	Artificial_AST	AST_CLOSURE											False	
+1349	Artificial_AST	string				0					sqrt		False	
+1350	Artificial	CFG_FUNC_ENTRY											False	
+1351	Artificial	CFG_FUNC_EXIT											False	
+1352	Artificial_AST	AST_PARAM_LIST				1							False	
+1353	Object	function											False	
+1354	Name	NAMENODE									prototype		False	
+1355	Object	object											False	
+1356	Name	NAMENODE									__proto__		False	
+1357	Name	NAMENODE									constructor		False	
+1358	Name	NAMENODE									__proto__		False	
+1359	Name	NAMENODE									constructor		False	
+1360	Name	NAMENODE									sqrt		False	
+1361	Artificial_AST	AST_CLOSURE											False	
+1362	Artificial_AST	string				0					Promise		False	
+1363	Artificial	CFG_FUNC_ENTRY											False	
+1364	Artificial	CFG_FUNC_EXIT											False	
+1365	Artificial_AST	AST_PARAM_LIST				1							False	
+1366	Object	function											False	
+1367	Name	NAMENODE									prototype		False	
+1368	Object	object											False	
+1369	Name	NAMENODE									__proto__		False	
+1370	Name	NAMENODE									constructor		False	
+1371	Name	NAMENODE									__proto__		False	
+1372	Name	NAMENODE									constructor		False	
+1373	Name	NAMENODE									Promise		False	
+1374	Name	NAMENODE									Promise		False	
+1375	Artificial_AST	AST_CLOSURE											False	
+1376	Artificial_AST	string				0					then		False	
+1377	Artificial	CFG_FUNC_ENTRY											False	
+1378	Artificial	CFG_FUNC_EXIT											False	
+1379	Artificial_AST	AST_PARAM_LIST				1							False	
+1380	Object	function											False	
+1381	Name	NAMENODE									prototype		False	
+1382	Object	object											False	
+1383	Name	NAMENODE									__proto__		False	
+1384	Name	NAMENODE									constructor		False	
+1385	Name	NAMENODE									__proto__		False	
+1386	Name	NAMENODE									constructor		False	
+1387	Name	NAMENODE									then		False	
+1388	Artificial_AST	AST_CLOSURE											False	
+1389	Artificial_AST	string				0					catch		False	
+1390	Artificial	CFG_FUNC_ENTRY											False	
+1391	Artificial	CFG_FUNC_EXIT											False	
+1392	Artificial_AST	AST_PARAM_LIST				1							False	
+1393	Object	function											False	
+1394	Name	NAMENODE									prototype		False	
+1395	Object	object											False	
+1396	Name	NAMENODE									__proto__		False	
+1397	Name	NAMENODE									constructor		False	
+1398	Name	NAMENODE									__proto__		False	
+1399	Name	NAMENODE									constructor		False	
+1400	Name	NAMENODE									catch		False	
+1401	Artificial_AST	AST_CLOSURE											False	
+1402	Artificial_AST	string				0					finally		False	
+1403	Artificial	CFG_FUNC_ENTRY											False	
+1404	Artificial	CFG_FUNC_EXIT											False	
+1405	Artificial_AST	AST_PARAM_LIST				1							False	
+1406	Object	function											False	
+1407	Name	NAMENODE									prototype		False	
+1408	Object	object											False	
+1409	Name	NAMENODE									__proto__		False	
+1410	Name	NAMENODE									constructor		False	
+1411	Name	NAMENODE									__proto__		False	
+1412	Name	NAMENODE									constructor		False	
+1413	Name	NAMENODE									finally		False	
+1414	Artificial_AST	AST_CLOSURE											False	
+1415	Artificial_AST	string				0					resolve		False	
+1416	Artificial	CFG_FUNC_ENTRY											False	
+1417	Artificial	CFG_FUNC_EXIT											False	
+1418	Artificial_AST	AST_PARAM_LIST				1							False	
+1419	Object	function											False	
+1420	Name	NAMENODE									prototype		False	
+1421	Object	object											False	
+1422	Name	NAMENODE									__proto__		False	
+1423	Name	NAMENODE									constructor		False	
+1424	Name	NAMENODE									__proto__		False	
+1425	Name	NAMENODE									constructor		False	
+1426	Name	NAMENODE									resolve		False	
+1427	Artificial_AST	AST_CLOSURE											False	
+1428	Artificial_AST	string				0					Date		False	
+1429	Artificial	CFG_FUNC_ENTRY											False	
+1430	Artificial	CFG_FUNC_EXIT											False	
+1431	Artificial_AST	AST_PARAM_LIST				1							False	
+1432	Object	function											False	
+1433	Name	NAMENODE									prototype		False	
+1434	Object	object											False	
+1435	Name	NAMENODE									__proto__		False	
+1436	Name	NAMENODE									constructor		False	
+1437	Name	NAMENODE									__proto__		False	
+1438	Name	NAMENODE									constructor		False	
+1439	Name	NAMENODE									Date		False	
+1440	Name	NAMENODE									Date		False	
+1441	Name	NAMENODE									__opgWildcard		False	
+1442	Object	object			*								False	
+1443	Name	NAMENODE									__proto__		False	
+1444	Name	NAMENODE									constructor		False	
+1445	Name	NAMENODE									__opgWildcard		False	
+1446	Object	undefined			undefined								True	
+1447	Name	NAMENODE									undefined		True	
+1448	Name	NAMENODE									undefined		True	
+1449	Object	number			Infinity								True	
+1450	Name	NAMENODE									Infinity		True	
+1451	Name	NAMENODE									Infinity		True	
+1452	Object	number			-Infinity								True	
+1453	Object	number			nan								True	
+1454	Name	NAMENODE									NaN		True	
+1455	Name	NAMENODE									NaN		True	
+1456	Object	function									stdin		True	
+1457	Name	NAMENODE									prototype		True	
+1458	Object	object											True	
+1459	Name	NAMENODE									__proto__		True	
+1460	Name	NAMENODE									constructor		True	
+1461	Name	NAMENODE									__proto__		True	
+1462	Name	NAMENODE									constructor		True	
+1463	Name	NAMENODE									stdin		True	
+1464	Name	NAMENODE									stdin		True	
+1465	Name	NAMENODE									name		True	
+1466	Object	string			stdin								True	
+1467	Name	NAMENODE									__proto__		True	
+1468	Name	NAMENODE									constructor		True	
+1469	Name	NAMENODE									length		True	
+1470	Object	number			5								True	
+1471	Name	NAMENODE									length		True	
+1472	Object	number			0								True	
+1473	Scope	FILE_SCOPE									File1:0		True	
+1474	Name	NAMENODE									module		True	
+1475	Object	object											True	
+1476	Name	NAMENODE									__proto__		True	
+1477	Name	NAMENODE									constructor		True	
+1478	Name	NAMENODE									exports		True	
+1479	Object	object											True	
+1480	Name	NAMENODE									__proto__		True	
+1481	Name	NAMENODE									constructor		True	
+1482	Name	NAMENODE									exports		True	
+1483	Name	NAMENODE									this		True	
+1484	Scope	BLOCK_SCOPE									Block4:0		True	
+1485	Name	NAMENODE									main_func		True	
+1486	Object	function									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+1487	Name	NAMENODE									prototype		True	
+1488	Object	object											True	
+1489	Name	NAMENODE									__proto__		True	
+1490	Name	NAMENODE									constructor		True	
+1491	Name	NAMENODE									__proto__		True	
+1492	Name	NAMENODE									constructor		True	
+1493	Name	NAMENODE									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+1494	Name	NAMENODE									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js		True	
+1495	Name	NAMENODE									name		True	
+1496	Object	string			/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js								True	
+1497	Name	NAMENODE									__proto__		True	
+1498	Name	NAMENODE									constructor		True	
+1499	Name	NAMENODE									length		True	
+1500	Object	number			106								True	
+1501	Name	NAMENODE									length		True	
+1502	Object	number			0								True	
+1503	Scope	FILE_SCOPE									File14:0		True	
+1504	Name	NAMENODE									module		True	
+1505	Object	object											True	
+1506	Name	NAMENODE									__proto__		True	
+1507	Name	NAMENODE									constructor		True	
+1508	Name	NAMENODE									exports		True	
+1509	Object	object											True	
+1510	Name	NAMENODE									__proto__		True	
+1511	Name	NAMENODE									constructor		True	
+1512	Name	NAMENODE									exports		True	
+1513	Name	NAMENODE									this		True	
+1514	Scope	BLOCK_SCOPE									Block17:0		True	
+1515	Name	NAMENODE									cp		True	
+1516	Object	function									normalize		True	
+1517	Name	NAMENODE									prototype		True	
+1518	Object	object											True	
+1519	Name	NAMENODE									__proto__		True	
+1520	Name	NAMENODE									constructor		True	
+1521	Name	NAMENODE									__proto__		True	
+1522	Name	NAMENODE									constructor		True	
+1523	Name	NAMENODE									normalize		True	
+1524	Name	NAMENODE									name		True	
+1525	Object	string			normalize								True	
+1526	Name	NAMENODE									__proto__		True	
+1527	Name	NAMENODE									constructor		True	
+1528	Name	NAMENODE									length		True	
+1529	Object	number			9								True	
+1530	Name	NAMENODE									length		True	
+1531	Object	number			1								True	
+1532	Object	function									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+1533	Name	NAMENODE									prototype		True	
+1534	Object	object											True	
+1535	Name	NAMENODE									__proto__		True	
+1536	Name	NAMENODE									constructor		True	
+1537	Name	NAMENODE									__proto__		True	
+1538	Name	NAMENODE									constructor		True	
+1539	Name	NAMENODE									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+1540	Name	NAMENODE									/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js		True	
+1541	Name	NAMENODE									name		True	
+1542	Object	string			/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js								True	
+1543	Name	NAMENODE									__proto__		True	
+1544	Name	NAMENODE									constructor		True	
+1545	Name	NAMENODE									length		True	
+1546	Object	number			104								True	
+1547	Name	NAMENODE									length		True	
+1548	Object	number			0								True	
+1549	Scope	FILE_SCOPE									File80:0		True	
+1550	Name	NAMENODE									module		True	
+1551	Object	object											True	
+1552	Name	NAMENODE									__proto__		True	
+1553	Name	NAMENODE									constructor		True	
+1554	Name	NAMENODE									exports		True	
+1555	Object	object											True	
+1556	Name	NAMENODE									__proto__		True	
+1557	Name	NAMENODE									constructor		True	
+1558	Name	NAMENODE									exports		True	
+1559	Name	NAMENODE									this		True	
+1560	Scope	BLOCK_SCOPE									Block83:0		True	
+1561	Object	function									exec		True	
+1562	Name	NAMENODE									prototype		True	
+1563	Object	object											True	
+1564	Name	NAMENODE									__proto__		True	
+1565	Name	NAMENODE									constructor		True	
+1566	Name	NAMENODE									__proto__		True	
+1567	Name	NAMENODE									constructor		True	
+1568	Name	NAMENODE									exec		True	
+1569	Name	NAMENODE									name		True	
+1570	Object	string			exec								True	
+1571	Name	NAMENODE									__proto__		True	
+1572	Name	NAMENODE									constructor		True	
+1573	Name	NAMENODE									length		True	
+1574	Object	number			4								True	
+1575	Name	NAMENODE									length		True	
+1576	Object	number			1								True	
+1577	Object	function									execSync		True	
+1578	Name	NAMENODE									prototype		True	
+1579	Object	object											True	
+1580	Name	NAMENODE									__proto__		True	
+1581	Name	NAMENODE									constructor		True	
+1582	Name	NAMENODE									__proto__		True	
+1583	Name	NAMENODE									constructor		True	
+1584	Name	NAMENODE									execSync		True	
+1585	Name	NAMENODE									name		True	
+1586	Object	string			execSync								True	
+1587	Name	NAMENODE									__proto__		True	
+1588	Name	NAMENODE									constructor		True	
+1589	Name	NAMENODE									length		True	
+1590	Object	number			8								True	
+1591	Name	NAMENODE									length		True	
+1592	Object	number			1								True	
+1593	Object	function									execFile		True	
+1594	Name	NAMENODE									prototype		True	
+1595	Object	object											True	
+1596	Name	NAMENODE									__proto__		True	
+1597	Name	NAMENODE									constructor		True	
+1598	Name	NAMENODE									__proto__		True	
+1599	Name	NAMENODE									constructor		True	
+1600	Name	NAMENODE									execFile		True	
+1601	Name	NAMENODE									name		True	
+1602	Object	string			execFile								True	
+1603	Name	NAMENODE									__proto__		True	
+1604	Name	NAMENODE									constructor		True	
+1605	Name	NAMENODE									length		True	
+1606	Object	number			8								True	
+1607	Name	NAMENODE									length		True	
+1608	Object	number			1								True	
+1609	Object	function									spawn		True	
+1610	Name	NAMENODE									prototype		True	
+1611	Object	object											True	
+1612	Name	NAMENODE									__proto__		True	
+1613	Name	NAMENODE									constructor		True	
+1614	Name	NAMENODE									__proto__		True	
+1615	Name	NAMENODE									constructor		True	
+1616	Name	NAMENODE									spawn		True	
+1617	Name	NAMENODE									name		True	
+1618	Object	string			spawn								True	
+1619	Name	NAMENODE									__proto__		True	
+1620	Name	NAMENODE									constructor		True	
+1621	Name	NAMENODE									length		True	
+1622	Object	number			5								True	
+1623	Name	NAMENODE									length		True	
+1624	Object	number			1								True	
+1625	Object	function									spawnSync		True	
+1626	Name	NAMENODE									prototype		True	
+1627	Object	object											True	
+1628	Name	NAMENODE									__proto__		True	
+1629	Name	NAMENODE									constructor		True	
+1630	Name	NAMENODE									__proto__		True	
+1631	Name	NAMENODE									constructor		True	
+1632	Name	NAMENODE									spawnSync		True	
+1633	Name	NAMENODE									name		True	
+1634	Object	string			spawnSync								True	
+1635	Name	NAMENODE									__proto__		True	
+1636	Name	NAMENODE									constructor		True	
+1637	Name	NAMENODE									length		True	
+1638	Object	number			9								True	
+1639	Name	NAMENODE									length		True	
+1640	Object	number			1								True	
+1641	Object	object											True	
+1642	Name	NAMENODE									__proto__		True	
+1643	Name	NAMENODE									constructor		True	
+1644	Name	NAMENODE									exec		True	
+1645	Name	NAMENODE									execFile		True	
+1646	Name	NAMENODE									execSync		True	
+1647	Name	NAMENODE									spawn		True	
+1648	Name	NAMENODE									spawnSync		True	
+1649	Name	NAMENODE									length		True	
+1650	Object	number			5								True	
+1651	Object	function									listDir		True	
+1652	Name	NAMENODE									prototype		True	
+1653	Object	object											True	
+1654	Name	NAMENODE									__proto__		True	
+1655	Name	NAMENODE									constructor		True	
+1656	Name	NAMENODE									__proto__		True	
+1657	Name	NAMENODE									constructor		True	
+1658	Name	NAMENODE									listDir		True	
+1659	Name	NAMENODE									name		True	
+1660	Object	string			listDir								True	
+1661	Name	NAMENODE									__proto__		True	
+1662	Name	NAMENODE									constructor		True	
+1663	Name	NAMENODE									length		True	
+1664	Object	number			7								True	
+1665	Name	NAMENODE									length		True	
+1666	Object	number			1								True	
+1667	Scope	FUNC_SCOPE									Function47:None		True	
+1668	Name	NAMENODE									arguments		True	
+1669	Object	array											True	
+1670	Name	NAMENODE									__proto__		True	
+1671	Name	NAMENODE									constructor		True	
+1672	Name	NAMENODE									dir		True	
+1673	Object	object			*								True	True
+1674	Name	NAMENODE									0		True	
+1675	Object	object			*								True	True
+1676	Name	NAMENODE									1		True	
+1677	Object	object			*								True	True
+1678	Name	NAMENODE									2		True	
+1679	Name	NAMENODE									length		True	
+1680	Object	number			3								True	
+1681	Object	object											True	
+1682	Name	NAMENODE									__proto__		True	
+1683	Scope	BLOCK_SCOPE									Block57:0		True	
+1684	Name	NAMENODE									target		True	
+1685	Scope	FUNC_SCOPE									Function26:62		True	
+1686	Name	NAMENODE									arguments		True	
+1687	Object	array											True	
+1688	Name	NAMENODE									__proto__		True	
+1689	Name	NAMENODE									constructor		True	
+1690	Name	NAMENODE									0		True	
+1691	Name	NAMENODE									name		True	
+1692	Object	object			*								True	
+1693	Name	NAMENODE									1		True	
+1694	Object	object			*								True	
+1695	Name	NAMENODE									2		True	
+1696	Name	NAMENODE									length		True	
+1697	Object	number			3								True	
+1698	Scope	BLOCK_SCOPE									Block36:0		True	
+1699	Scope	FUNC_SCOPE									Function84:68		True	
+1700	Name	NAMENODE									arguments		True	
+1701	Object	array											True	
+1702	Name	NAMENODE									__proto__		True	
+1703	Name	NAMENODE									constructor		True	
+1704	Object	string			*								True	True
+1705	Name	NAMENODE									__proto__		True	
+1706	Name	NAMENODE									constructor		True	
+1707	Name	NAMENODE									length		True	
+1708	Object	number			*								True	
+1709	Name	NAMENODE									0		True	
+1710	Name	NAMENODE									command		True	
+1711	Object	object			*								True	
+1712	Name	NAMENODE									1		True	
+1713	Object	object			*								True	
+1714	Name	NAMENODE									2		True	
+1715	Name	NAMENODE									length		True	
+1716	Object	number			3								True	
+1717	Scope	BLOCK_SCOPE									Block94:0		True	
+1718	Name	NAMENODE									err		True	
+1719	Name	NAMENODE									stdout		True	
+1720	Name	NAMENODE									stderr		True	
+1721	Name	NAMENODE									sink		True	
+1722	Object	string			err								True	
+1723	Name	NAMENODE									__proto__		True	
+1724	Name	NAMENODE									constructor		True	
+1725	Name	NAMENODE									length		True	
+1726	Object	number			3								True	
+1727	Object	string			stdout								True	
+1728	Name	NAMENODE									__proto__		True	
+1729	Name	NAMENODE									constructor		True	
+1730	Name	NAMENODE									length		True	
+1731	Object	number			6								True	
+1732	Object	string			stderr								True	
+1733	Name	NAMENODE									__proto__		True	
+1734	Name	NAMENODE									constructor		True	
+1735	Name	NAMENODE									length		True	
+1736	Object	number			6								True	
+1737	Name	NAMENODE									sink_hqbpillvul_exec		True	
+1738	Artificial_AST	AST_CLOSURE											True	
+1739	Artificial_AST	string				0					sink_hqbpillvul_exec		True	
+1740	Artificial	CFG_FUNC_ENTRY											True	
+1741	Artificial	CFG_FUNC_EXIT											True	
+1742	Artificial_AST	AST_PARAM_LIST				1							True	
+1743	Object	function											True	
+1744	Name	NAMENODE									prototype		True	
+1745	Object	object											True	
+1746	Name	NAMENODE									__proto__		True	
+1747	Name	NAMENODE									constructor		True	
+1748	Name	NAMENODE									__proto__		True	
+1749	Name	NAMENODE									constructor		True	
+1750	Scope	FUNC_SCOPE									Function1738:112		True	
+1751	Name	NAMENODE									arguments		True	
+1752	Object	array											True	
+1753	Name	NAMENODE									__proto__		True	
+1754	Name	NAMENODE									constructor		True	
+1755	Name	NAMENODE									0		True	
+1756	Object	object			*								True	
+1757	Name	NAMENODE									1		True	
+1758	Object	object			*								True	
+1759	Name	NAMENODE									2		True	
+1760	Name	NAMENODE									length		True	
+1761	Object	number			3								True	
+1762	Object	object			*								True	True
+1763	Name	NAMENODE									__proto__		True	
+1764	Name	NAMENODE									constructor		True	
+1765	Name	NAMENODE									callback1		True	
+1766	Artificial_AST	AST_CLOSURE											True	
+1767	Artificial_AST	string				0					callback1		True	
+1768	Artificial	CFG_FUNC_ENTRY											True	
+1769	Artificial	CFG_FUNC_EXIT											True	
+1770	Artificial_AST	AST_PARAM_LIST				1							True	
+1771	Object	function											True	
+1772	Name	NAMENODE									prototype		True	
+1773	Object	object											True	
+1774	Name	NAMENODE									__proto__		True	
+1775	Name	NAMENODE									constructor		True	
+1776	Name	NAMENODE									__proto__		True	
+1777	Name	NAMENODE									constructor		True	
+1778	Scope	FUNC_SCOPE									Function1766:118		True	
+1779	Name	NAMENODE									arguments		True	
+1780	Object	array											True	
+1781	Name	NAMENODE									__proto__		True	
+1782	Name	NAMENODE									constructor		True	
+1783	Name	NAMENODE									0		True	
+1784	Name	NAMENODE									1		True	
+1785	Name	NAMENODE									2		True	
+1786	Name	NAMENODE									length		True	
+1787	Object	number			3								True	
+1788	Object	object			*								True	
+1789	Name	NAMENODE									__proto__		True	
+1790	Name	NAMENODE									constructor		True	
+1791	Name	NAMENODE									callback2		True	
+1792	Artificial_AST	AST_CLOSURE											True	
+1793	Artificial_AST	string				0					callback2		True	
+1794	Artificial	CFG_FUNC_ENTRY											True	
+1795	Artificial	CFG_FUNC_EXIT											True	
+1796	Artificial_AST	AST_PARAM_LIST				1							True	
+1797	Object	function											True	
+1798	Name	NAMENODE									prototype		True	
+1799	Object	object											True	
+1800	Name	NAMENODE									__proto__		True	
+1801	Name	NAMENODE									constructor		True	
+1802	Name	NAMENODE									__proto__		True	
+1803	Name	NAMENODE									constructor		True	
+1804	Scope	FUNC_SCOPE									Function1792:128		True	
+1805	Name	NAMENODE									arguments		True	
+1806	Object	array											True	
+1807	Name	NAMENODE									__proto__		True	
+1808	Name	NAMENODE									constructor		True	
+1809	Name	NAMENODE									0		True	
+1810	Name	NAMENODE									1		True	
+1811	Name	NAMENODE									2		True	
+1812	Name	NAMENODE									length		True	
+1813	Object	number			3								True	
+1814	Object	object			*								True	
+1815	Name	NAMENODE									__proto__		True	
+1816	Name	NAMENODE									constructor		True	

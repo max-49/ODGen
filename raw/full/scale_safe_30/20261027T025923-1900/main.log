@@ -1,0 +1,2246 @@
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: True
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 120
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: False
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js in /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/.node_modules,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/.node_libraries,/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/packagecrawler
+Package /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js found at /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js
+Analyzing /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js
+Current node: 14 Program (line: 2, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 2, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 2, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 2, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 2, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 2, parent: 24, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js.
+Current node: 26 FunctionDeclaration (line: 3, parent: 17, funcid: 14)
+Make 27 CFG_FUNC_ENTRY Artificial node
+Make 28 CFG_FUNC_EXIT Artificial node
+Current node: 29 Identifier (line: 3, parent: 26, funcid: 26)
+Current node: 34 Identifier (line: 3, parent: 32, funcid: 26)
+Current node: 36 BlockStatement (line: 3, parent: 26, funcid: 26)
+Current node: 37 ReturnStatement (line: 3, parent: 36, funcid: 26)
+Current node: 38 Identifier (line: 3, parent: 37, funcid: 26)
+Current node: 42 FunctionDeclaration (line: 4, parent: 17, funcid: 14)
+Make 43 CFG_FUNC_ENTRY Artificial node
+Make 44 CFG_FUNC_EXIT Artificial node
+Current node: 45 Identifier (line: 4, parent: 42, funcid: 42)
+Current node: 50 Identifier (line: 4, parent: 48, funcid: 42)
+Current node: 52 BlockStatement (line: 4, parent: 42, funcid: 42)
+Current node: 53 VariableDeclaration (line: 4, parent: 52, funcid: 42)
+Current node: 53 VariableDeclarator (line: 4, parent: 52, funcid: 42)
+Current node: 54 Identifier (line: 4, parent: 53, funcid: 42)
+Current node: 56 AwaitExpression (line: 4, parent: 53, funcid: 42)
+Current node: 57 CallExpression (line: 4, parent: 56, funcid: 42)
+Current node: 59 Identifier (line: 4, parent: 57, funcid: 42)
+Current node: 61 Identifier (line: 4, parent: 60, funcid: 42)
+Current node: 63 ReturnStatement (line: 4, parent: 52, funcid: 42)
+Current node: 64 Identifier (line: 4, parent: 63, funcid: 42)
+Current node: 68 FunctionDeclaration (line: 5, parent: 17, funcid: 14)
+Make 69 CFG_FUNC_ENTRY Artificial node
+Make 70 CFG_FUNC_EXIT Artificial node
+Current node: 71 Identifier (line: 5, parent: 68, funcid: 68)
+Current node: 76 Identifier (line: 5, parent: 74, funcid: 68)
+Current node: 78 BlockStatement (line: 5, parent: 68, funcid: 68)
+Current node: 79 VariableDeclaration (line: 5, parent: 78, funcid: 68)
+Current node: 79 VariableDeclarator (line: 5, parent: 78, funcid: 68)
+Current node: 80 Identifier (line: 5, parent: 79, funcid: 68)
+Current node: 82 AwaitExpression (line: 5, parent: 79, funcid: 68)
+Current node: 83 CallExpression (line: 5, parent: 82, funcid: 68)
+Current node: 85 Identifier (line: 5, parent: 83, funcid: 68)
+Current node: 87 Identifier (line: 5, parent: 86, funcid: 68)
+Current node: 89 ReturnStatement (line: 5, parent: 78, funcid: 68)
+Current node: 90 Identifier (line: 5, parent: 89, funcid: 68)
+Current node: 94 FunctionDeclaration (line: 6, parent: 17, funcid: 14)
+Make 95 CFG_FUNC_ENTRY Artificial node
+Make 96 CFG_FUNC_EXIT Artificial node
+Current node: 97 Identifier (line: 6, parent: 94, funcid: 94)
+Current node: 102 Identifier (line: 6, parent: 100, funcid: 94)
+Current node: 104 BlockStatement (line: 6, parent: 94, funcid: 94)
+Current node: 105 VariableDeclaration (line: 6, parent: 104, funcid: 94)
+Current node: 105 VariableDeclarator (line: 6, parent: 104, funcid: 94)
+Current node: 106 Identifier (line: 6, parent: 105, funcid: 94)
+Current node: 108 AwaitExpression (line: 6, parent: 105, funcid: 94)
+Current node: 109 CallExpression (line: 6, parent: 108, funcid: 94)
+Current node: 111 Identifier (line: 6, parent: 109, funcid: 94)
+Current node: 113 Identifier (line: 6, parent: 112, funcid: 94)
+Current node: 115 ReturnStatement (line: 6, parent: 104, funcid: 94)
+Current node: 116 Identifier (line: 6, parent: 115, funcid: 94)
+Current node: 120 FunctionDeclaration (line: 7, parent: 17, funcid: 14)
+Make 121 CFG_FUNC_ENTRY Artificial node
+Make 122 CFG_FUNC_EXIT Artificial node
+Current node: 123 Identifier (line: 7, parent: 120, funcid: 120)
+Current node: 128 Identifier (line: 7, parent: 126, funcid: 120)
+Current node: 130 BlockStatement (line: 7, parent: 120, funcid: 120)
+Current node: 131 VariableDeclaration (line: 7, parent: 130, funcid: 120)
+Current node: 131 VariableDeclarator (line: 7, parent: 130, funcid: 120)
+Current node: 132 Identifier (line: 7, parent: 131, funcid: 120)
+Current node: 134 AwaitExpression (line: 7, parent: 131, funcid: 120)
+Current node: 135 CallExpression (line: 7, parent: 134, funcid: 120)
+Current node: 137 Identifier (line: 7, parent: 135, funcid: 120)
+Current node: 139 Identifier (line: 7, parent: 138, funcid: 120)
+Current node: 141 ReturnStatement (line: 7, parent: 130, funcid: 120)
+Current node: 142 Identifier (line: 7, parent: 141, funcid: 120)
+Current node: 146 FunctionDeclaration (line: 8, parent: 17, funcid: 14)
+Make 147 CFG_FUNC_ENTRY Artificial node
+Make 148 CFG_FUNC_EXIT Artificial node
+Current node: 149 Identifier (line: 8, parent: 146, funcid: 146)
+Current node: 154 Identifier (line: 8, parent: 152, funcid: 146)
+Current node: 156 BlockStatement (line: 8, parent: 146, funcid: 146)
+Current node: 157 VariableDeclaration (line: 8, parent: 156, funcid: 146)
+Current node: 157 VariableDeclarator (line: 8, parent: 156, funcid: 146)
+Current node: 158 Identifier (line: 8, parent: 157, funcid: 146)
+Current node: 160 AwaitExpression (line: 8, parent: 157, funcid: 146)
+Current node: 161 CallExpression (line: 8, parent: 160, funcid: 146)
+Current node: 163 Identifier (line: 8, parent: 161, funcid: 146)
+Current node: 165 Identifier (line: 8, parent: 164, funcid: 146)
+Current node: 167 ReturnStatement (line: 8, parent: 156, funcid: 146)
+Current node: 168 Identifier (line: 8, parent: 167, funcid: 146)
+Current node: 172 FunctionDeclaration (line: 9, parent: 17, funcid: 14)
+Make 173 CFG_FUNC_ENTRY Artificial node
+Make 174 CFG_FUNC_EXIT Artificial node
+Current node: 175 Identifier (line: 9, parent: 172, funcid: 172)
+Current node: 180 Identifier (line: 9, parent: 178, funcid: 172)
+Current node: 182 BlockStatement (line: 9, parent: 172, funcid: 172)
+Current node: 183 VariableDeclaration (line: 9, parent: 182, funcid: 172)
+Current node: 183 VariableDeclarator (line: 9, parent: 182, funcid: 172)
+Current node: 184 Identifier (line: 9, parent: 183, funcid: 172)
+Current node: 186 AwaitExpression (line: 9, parent: 183, funcid: 172)
+Current node: 187 CallExpression (line: 9, parent: 186, funcid: 172)
+Current node: 189 Identifier (line: 9, parent: 187, funcid: 172)
+Current node: 191 Identifier (line: 9, parent: 190, funcid: 172)
+Current node: 193 ReturnStatement (line: 9, parent: 182, funcid: 172)
+Current node: 194 Identifier (line: 9, parent: 193, funcid: 172)
+Current node: 198 FunctionDeclaration (line: 10, parent: 17, funcid: 14)
+Make 199 CFG_FUNC_ENTRY Artificial node
+Make 200 CFG_FUNC_EXIT Artificial node
+Current node: 201 Identifier (line: 10, parent: 198, funcid: 198)
+Current node: 206 Identifier (line: 10, parent: 204, funcid: 198)
+Current node: 208 BlockStatement (line: 10, parent: 198, funcid: 198)
+Current node: 209 VariableDeclaration (line: 10, parent: 208, funcid: 198)
+Current node: 209 VariableDeclarator (line: 10, parent: 208, funcid: 198)
+Current node: 210 Identifier (line: 10, parent: 209, funcid: 198)
+Current node: 212 AwaitExpression (line: 10, parent: 209, funcid: 198)
+Current node: 213 CallExpression (line: 10, parent: 212, funcid: 198)
+Current node: 215 Identifier (line: 10, parent: 213, funcid: 198)
+Current node: 217 Identifier (line: 10, parent: 216, funcid: 198)
+Current node: 219 ReturnStatement (line: 10, parent: 208, funcid: 198)
+Current node: 220 Identifier (line: 10, parent: 219, funcid: 198)
+Current node: 224 FunctionDeclaration (line: 11, parent: 17, funcid: 14)
+Make 225 CFG_FUNC_ENTRY Artificial node
+Make 226 CFG_FUNC_EXIT Artificial node
+Current node: 227 Identifier (line: 11, parent: 224, funcid: 224)
+Current node: 232 Identifier (line: 11, parent: 230, funcid: 224)
+Current node: 234 BlockStatement (line: 11, parent: 224, funcid: 224)
+Current node: 235 VariableDeclaration (line: 11, parent: 234, funcid: 224)
+Current node: 235 VariableDeclarator (line: 11, parent: 234, funcid: 224)
+Current node: 236 Identifier (line: 11, parent: 235, funcid: 224)
+Current node: 238 AwaitExpression (line: 11, parent: 235, funcid: 224)
+Current node: 239 CallExpression (line: 11, parent: 238, funcid: 224)
+Current node: 241 Identifier (line: 11, parent: 239, funcid: 224)
+Current node: 243 Identifier (line: 11, parent: 242, funcid: 224)
+Current node: 245 ReturnStatement (line: 11, parent: 234, funcid: 224)
+Current node: 246 Identifier (line: 11, parent: 245, funcid: 224)
+Current node: 250 FunctionDeclaration (line: 12, parent: 17, funcid: 14)
+Make 251 CFG_FUNC_ENTRY Artificial node
+Make 252 CFG_FUNC_EXIT Artificial node
+Current node: 253 Identifier (line: 12, parent: 250, funcid: 250)
+Current node: 258 Identifier (line: 12, parent: 256, funcid: 250)
+Current node: 260 BlockStatement (line: 12, parent: 250, funcid: 250)
+Current node: 261 VariableDeclaration (line: 12, parent: 260, funcid: 250)
+Current node: 261 VariableDeclarator (line: 12, parent: 260, funcid: 250)
+Current node: 262 Identifier (line: 12, parent: 261, funcid: 250)
+Current node: 264 AwaitExpression (line: 12, parent: 261, funcid: 250)
+Current node: 265 CallExpression (line: 12, parent: 264, funcid: 250)
+Current node: 267 Identifier (line: 12, parent: 265, funcid: 250)
+Current node: 269 Identifier (line: 12, parent: 268, funcid: 250)
+Current node: 271 ReturnStatement (line: 12, parent: 260, funcid: 250)
+Current node: 272 Identifier (line: 12, parent: 271, funcid: 250)
+Current node: 276 FunctionDeclaration (line: 13, parent: 17, funcid: 14)
+Make 277 CFG_FUNC_ENTRY Artificial node
+Make 278 CFG_FUNC_EXIT Artificial node
+Current node: 279 Identifier (line: 13, parent: 276, funcid: 276)
+Current node: 284 Identifier (line: 13, parent: 282, funcid: 276)
+Current node: 286 BlockStatement (line: 13, parent: 276, funcid: 276)
+Current node: 287 VariableDeclaration (line: 13, parent: 286, funcid: 276)
+Current node: 287 VariableDeclarator (line: 13, parent: 286, funcid: 276)
+Current node: 288 Identifier (line: 13, parent: 287, funcid: 276)
+Current node: 290 AwaitExpression (line: 13, parent: 287, funcid: 276)
+Current node: 291 CallExpression (line: 13, parent: 290, funcid: 276)
+Current node: 293 Identifier (line: 13, parent: 291, funcid: 276)
+Current node: 295 Identifier (line: 13, parent: 294, funcid: 276)
+Current node: 297 ReturnStatement (line: 13, parent: 286, funcid: 276)
+Current node: 298 Identifier (line: 13, parent: 297, funcid: 276)
+Current node: 302 FunctionDeclaration (line: 14, parent: 17, funcid: 14)
+Make 303 CFG_FUNC_ENTRY Artificial node
+Make 304 CFG_FUNC_EXIT Artificial node
+Current node: 305 Identifier (line: 14, parent: 302, funcid: 302)
+Current node: 310 Identifier (line: 14, parent: 308, funcid: 302)
+Current node: 312 BlockStatement (line: 14, parent: 302, funcid: 302)
+Current node: 313 VariableDeclaration (line: 14, parent: 312, funcid: 302)
+Current node: 313 VariableDeclarator (line: 14, parent: 312, funcid: 302)
+Current node: 314 Identifier (line: 14, parent: 313, funcid: 302)
+Current node: 316 AwaitExpression (line: 14, parent: 313, funcid: 302)
+Current node: 317 CallExpression (line: 14, parent: 316, funcid: 302)
+Current node: 319 Identifier (line: 14, parent: 317, funcid: 302)
+Current node: 321 Identifier (line: 14, parent: 320, funcid: 302)
+Current node: 323 ReturnStatement (line: 14, parent: 312, funcid: 302)
+Current node: 324 Identifier (line: 14, parent: 323, funcid: 302)
+Current node: 328 FunctionDeclaration (line: 15, parent: 17, funcid: 14)
+Make 329 CFG_FUNC_ENTRY Artificial node
+Make 330 CFG_FUNC_EXIT Artificial node
+Current node: 331 Identifier (line: 15, parent: 328, funcid: 328)
+Current node: 336 Identifier (line: 15, parent: 334, funcid: 328)
+Current node: 338 BlockStatement (line: 15, parent: 328, funcid: 328)
+Current node: 339 VariableDeclaration (line: 15, parent: 338, funcid: 328)
+Current node: 339 VariableDeclarator (line: 15, parent: 338, funcid: 328)
+Current node: 340 Identifier (line: 15, parent: 339, funcid: 328)
+Current node: 342 AwaitExpression (line: 15, parent: 339, funcid: 328)
+Current node: 343 CallExpression (line: 15, parent: 342, funcid: 328)
+Current node: 345 Identifier (line: 15, parent: 343, funcid: 328)
+Current node: 347 Identifier (line: 15, parent: 346, funcid: 328)
+Current node: 349 ReturnStatement (line: 15, parent: 338, funcid: 328)
+Current node: 350 Identifier (line: 15, parent: 349, funcid: 328)
+Current node: 354 FunctionDeclaration (line: 16, parent: 17, funcid: 14)
+Make 355 CFG_FUNC_ENTRY Artificial node
+Make 356 CFG_FUNC_EXIT Artificial node
+Current node: 357 Identifier (line: 16, parent: 354, funcid: 354)
+Current node: 362 Identifier (line: 16, parent: 360, funcid: 354)
+Current node: 364 BlockStatement (line: 16, parent: 354, funcid: 354)
+Current node: 365 VariableDeclaration (line: 16, parent: 364, funcid: 354)
+Current node: 365 VariableDeclarator (line: 16, parent: 364, funcid: 354)
+Current node: 366 Identifier (line: 16, parent: 365, funcid: 354)
+Current node: 368 AwaitExpression (line: 16, parent: 365, funcid: 354)
+Current node: 369 CallExpression (line: 16, parent: 368, funcid: 354)
+Current node: 371 Identifier (line: 16, parent: 369, funcid: 354)
+Current node: 373 Identifier (line: 16, parent: 372, funcid: 354)
+Current node: 375 ReturnStatement (line: 16, parent: 364, funcid: 354)
+Current node: 376 Identifier (line: 16, parent: 375, funcid: 354)
+Current node: 380 FunctionDeclaration (line: 17, parent: 17, funcid: 14)
+Make 381 CFG_FUNC_ENTRY Artificial node
+Make 382 CFG_FUNC_EXIT Artificial node
+Current node: 383 Identifier (line: 17, parent: 380, funcid: 380)
+Current node: 388 Identifier (line: 17, parent: 386, funcid: 380)
+Current node: 390 BlockStatement (line: 17, parent: 380, funcid: 380)
+Current node: 391 VariableDeclaration (line: 17, parent: 390, funcid: 380)
+Current node: 391 VariableDeclarator (line: 17, parent: 390, funcid: 380)
+Current node: 392 Identifier (line: 17, parent: 391, funcid: 380)
+Current node: 394 AwaitExpression (line: 17, parent: 391, funcid: 380)
+Current node: 395 CallExpression (line: 17, parent: 394, funcid: 380)
+Current node: 397 Identifier (line: 17, parent: 395, funcid: 380)
+Current node: 399 Identifier (line: 17, parent: 398, funcid: 380)
+Current node: 401 ReturnStatement (line: 17, parent: 390, funcid: 380)
+Current node: 402 Identifier (line: 17, parent: 401, funcid: 380)
+Current node: 406 FunctionDeclaration (line: 18, parent: 17, funcid: 14)
+Make 407 CFG_FUNC_ENTRY Artificial node
+Make 408 CFG_FUNC_EXIT Artificial node
+Current node: 409 Identifier (line: 18, parent: 406, funcid: 406)
+Current node: 414 Identifier (line: 18, parent: 412, funcid: 406)
+Current node: 416 BlockStatement (line: 18, parent: 406, funcid: 406)
+Current node: 417 VariableDeclaration (line: 18, parent: 416, funcid: 406)
+Current node: 417 VariableDeclarator (line: 18, parent: 416, funcid: 406)
+Current node: 418 Identifier (line: 18, parent: 417, funcid: 406)
+Current node: 420 AwaitExpression (line: 18, parent: 417, funcid: 406)
+Current node: 421 CallExpression (line: 18, parent: 420, funcid: 406)
+Current node: 423 Identifier (line: 18, parent: 421, funcid: 406)
+Current node: 425 Identifier (line: 18, parent: 424, funcid: 406)
+Current node: 427 ReturnStatement (line: 18, parent: 416, funcid: 406)
+Current node: 428 Identifier (line: 18, parent: 427, funcid: 406)
+Current node: 432 FunctionDeclaration (line: 19, parent: 17, funcid: 14)
+Make 433 CFG_FUNC_ENTRY Artificial node
+Make 434 CFG_FUNC_EXIT Artificial node
+Current node: 435 Identifier (line: 19, parent: 432, funcid: 432)
+Current node: 440 Identifier (line: 19, parent: 438, funcid: 432)
+Current node: 442 BlockStatement (line: 19, parent: 432, funcid: 432)
+Current node: 443 VariableDeclaration (line: 19, parent: 442, funcid: 432)
+Current node: 443 VariableDeclarator (line: 19, parent: 442, funcid: 432)
+Current node: 444 Identifier (line: 19, parent: 443, funcid: 432)
+Current node: 446 AwaitExpression (line: 19, parent: 443, funcid: 432)
+Current node: 447 CallExpression (line: 19, parent: 446, funcid: 432)
+Current node: 449 Identifier (line: 19, parent: 447, funcid: 432)
+Current node: 451 Identifier (line: 19, parent: 450, funcid: 432)
+Current node: 453 ReturnStatement (line: 19, parent: 442, funcid: 432)
+Current node: 454 Identifier (line: 19, parent: 453, funcid: 432)
+Current node: 458 FunctionDeclaration (line: 20, parent: 17, funcid: 14)
+Make 459 CFG_FUNC_ENTRY Artificial node
+Make 460 CFG_FUNC_EXIT Artificial node
+Current node: 461 Identifier (line: 20, parent: 458, funcid: 458)
+Current node: 466 Identifier (line: 20, parent: 464, funcid: 458)
+Current node: 468 BlockStatement (line: 20, parent: 458, funcid: 458)
+Current node: 469 VariableDeclaration (line: 20, parent: 468, funcid: 458)
+Current node: 469 VariableDeclarator (line: 20, parent: 468, funcid: 458)
+Current node: 470 Identifier (line: 20, parent: 469, funcid: 458)
+Current node: 472 AwaitExpression (line: 20, parent: 469, funcid: 458)
+Current node: 473 CallExpression (line: 20, parent: 472, funcid: 458)
+Current node: 475 Identifier (line: 20, parent: 473, funcid: 458)
+Current node: 477 Identifier (line: 20, parent: 476, funcid: 458)
+Current node: 479 ReturnStatement (line: 20, parent: 468, funcid: 458)
+Current node: 480 Identifier (line: 20, parent: 479, funcid: 458)
+Current node: 484 FunctionDeclaration (line: 21, parent: 17, funcid: 14)
+Make 485 CFG_FUNC_ENTRY Artificial node
+Make 486 CFG_FUNC_EXIT Artificial node
+Current node: 487 Identifier (line: 21, parent: 484, funcid: 484)
+Current node: 492 Identifier (line: 21, parent: 490, funcid: 484)
+Current node: 494 BlockStatement (line: 21, parent: 484, funcid: 484)
+Current node: 495 VariableDeclaration (line: 21, parent: 494, funcid: 484)
+Current node: 495 VariableDeclarator (line: 21, parent: 494, funcid: 484)
+Current node: 496 Identifier (line: 21, parent: 495, funcid: 484)
+Current node: 498 AwaitExpression (line: 21, parent: 495, funcid: 484)
+Current node: 499 CallExpression (line: 21, parent: 498, funcid: 484)
+Current node: 501 Identifier (line: 21, parent: 499, funcid: 484)
+Current node: 503 Identifier (line: 21, parent: 502, funcid: 484)
+Current node: 505 ReturnStatement (line: 21, parent: 494, funcid: 484)
+Current node: 506 Identifier (line: 21, parent: 505, funcid: 484)
+Current node: 510 FunctionDeclaration (line: 22, parent: 17, funcid: 14)
+Make 511 CFG_FUNC_ENTRY Artificial node
+Make 512 CFG_FUNC_EXIT Artificial node
+Current node: 513 Identifier (line: 22, parent: 510, funcid: 510)
+Current node: 518 Identifier (line: 22, parent: 516, funcid: 510)
+Current node: 520 BlockStatement (line: 22, parent: 510, funcid: 510)
+Current node: 521 VariableDeclaration (line: 22, parent: 520, funcid: 510)
+Current node: 521 VariableDeclarator (line: 22, parent: 520, funcid: 510)
+Current node: 522 Identifier (line: 22, parent: 521, funcid: 510)
+Current node: 524 AwaitExpression (line: 22, parent: 521, funcid: 510)
+Current node: 525 CallExpression (line: 22, parent: 524, funcid: 510)
+Current node: 527 Identifier (line: 22, parent: 525, funcid: 510)
+Current node: 529 Identifier (line: 22, parent: 528, funcid: 510)
+Current node: 531 ReturnStatement (line: 22, parent: 520, funcid: 510)
+Current node: 532 Identifier (line: 22, parent: 531, funcid: 510)
+Current node: 536 FunctionDeclaration (line: 23, parent: 17, funcid: 14)
+Make 537 CFG_FUNC_ENTRY Artificial node
+Make 538 CFG_FUNC_EXIT Artificial node
+Current node: 539 Identifier (line: 23, parent: 536, funcid: 536)
+Current node: 544 Identifier (line: 23, parent: 542, funcid: 536)
+Current node: 546 BlockStatement (line: 23, parent: 536, funcid: 536)
+Current node: 547 VariableDeclaration (line: 23, parent: 546, funcid: 536)
+Current node: 547 VariableDeclarator (line: 23, parent: 546, funcid: 536)
+Current node: 548 Identifier (line: 23, parent: 547, funcid: 536)
+Current node: 550 AwaitExpression (line: 23, parent: 547, funcid: 536)
+Current node: 551 CallExpression (line: 23, parent: 550, funcid: 536)
+Current node: 553 Identifier (line: 23, parent: 551, funcid: 536)
+Current node: 555 Identifier (line: 23, parent: 554, funcid: 536)
+Current node: 557 ReturnStatement (line: 23, parent: 546, funcid: 536)
+Current node: 558 Identifier (line: 23, parent: 557, funcid: 536)
+Current node: 562 FunctionDeclaration (line: 24, parent: 17, funcid: 14)
+Make 563 CFG_FUNC_ENTRY Artificial node
+Make 564 CFG_FUNC_EXIT Artificial node
+Current node: 565 Identifier (line: 24, parent: 562, funcid: 562)
+Current node: 570 Identifier (line: 24, parent: 568, funcid: 562)
+Current node: 572 BlockStatement (line: 24, parent: 562, funcid: 562)
+Current node: 573 VariableDeclaration (line: 24, parent: 572, funcid: 562)
+Current node: 573 VariableDeclarator (line: 24, parent: 572, funcid: 562)
+Current node: 574 Identifier (line: 24, parent: 573, funcid: 562)
+Current node: 576 AwaitExpression (line: 24, parent: 573, funcid: 562)
+Current node: 577 CallExpression (line: 24, parent: 576, funcid: 562)
+Current node: 579 Identifier (line: 24, parent: 577, funcid: 562)
+Current node: 581 Identifier (line: 24, parent: 580, funcid: 562)
+Current node: 583 ReturnStatement (line: 24, parent: 572, funcid: 562)
+Current node: 584 Identifier (line: 24, parent: 583, funcid: 562)
+Current node: 588 FunctionDeclaration (line: 25, parent: 17, funcid: 14)
+Make 589 CFG_FUNC_ENTRY Artificial node
+Make 590 CFG_FUNC_EXIT Artificial node
+Current node: 591 Identifier (line: 25, parent: 588, funcid: 588)
+Current node: 596 Identifier (line: 25, parent: 594, funcid: 588)
+Current node: 598 BlockStatement (line: 25, parent: 588, funcid: 588)
+Current node: 599 VariableDeclaration (line: 25, parent: 598, funcid: 588)
+Current node: 599 VariableDeclarator (line: 25, parent: 598, funcid: 588)
+Current node: 600 Identifier (line: 25, parent: 599, funcid: 588)
+Current node: 602 AwaitExpression (line: 25, parent: 599, funcid: 588)
+Current node: 603 CallExpression (line: 25, parent: 602, funcid: 588)
+Current node: 605 Identifier (line: 25, parent: 603, funcid: 588)
+Current node: 607 Identifier (line: 25, parent: 606, funcid: 588)
+Current node: 609 ReturnStatement (line: 25, parent: 598, funcid: 588)
+Current node: 610 Identifier (line: 25, parent: 609, funcid: 588)
+Current node: 614 FunctionDeclaration (line: 26, parent: 17, funcid: 14)
+Make 615 CFG_FUNC_ENTRY Artificial node
+Make 616 CFG_FUNC_EXIT Artificial node
+Current node: 617 Identifier (line: 26, parent: 614, funcid: 614)
+Current node: 622 Identifier (line: 26, parent: 620, funcid: 614)
+Current node: 624 BlockStatement (line: 26, parent: 614, funcid: 614)
+Current node: 625 VariableDeclaration (line: 26, parent: 624, funcid: 614)
+Current node: 625 VariableDeclarator (line: 26, parent: 624, funcid: 614)
+Current node: 626 Identifier (line: 26, parent: 625, funcid: 614)
+Current node: 628 AwaitExpression (line: 26, parent: 625, funcid: 614)
+Current node: 629 CallExpression (line: 26, parent: 628, funcid: 614)
+Current node: 631 Identifier (line: 26, parent: 629, funcid: 614)
+Current node: 633 Identifier (line: 26, parent: 632, funcid: 614)
+Current node: 635 ReturnStatement (line: 26, parent: 624, funcid: 614)
+Current node: 636 Identifier (line: 26, parent: 635, funcid: 614)
+Current node: 640 FunctionDeclaration (line: 27, parent: 17, funcid: 14)
+Make 641 CFG_FUNC_ENTRY Artificial node
+Make 642 CFG_FUNC_EXIT Artificial node
+Current node: 643 Identifier (line: 27, parent: 640, funcid: 640)
+Current node: 648 Identifier (line: 27, parent: 646, funcid: 640)
+Current node: 650 BlockStatement (line: 27, parent: 640, funcid: 640)
+Current node: 651 VariableDeclaration (line: 27, parent: 650, funcid: 640)
+Current node: 651 VariableDeclarator (line: 27, parent: 650, funcid: 640)
+Current node: 652 Identifier (line: 27, parent: 651, funcid: 640)
+Current node: 654 AwaitExpression (line: 27, parent: 651, funcid: 640)
+Current node: 655 CallExpression (line: 27, parent: 654, funcid: 640)
+Current node: 657 Identifier (line: 27, parent: 655, funcid: 640)
+Current node: 659 Identifier (line: 27, parent: 658, funcid: 640)
+Current node: 661 ReturnStatement (line: 27, parent: 650, funcid: 640)
+Current node: 662 Identifier (line: 27, parent: 661, funcid: 640)
+Current node: 666 FunctionDeclaration (line: 28, parent: 17, funcid: 14)
+Make 667 CFG_FUNC_ENTRY Artificial node
+Make 668 CFG_FUNC_EXIT Artificial node
+Current node: 669 Identifier (line: 28, parent: 666, funcid: 666)
+Current node: 674 Identifier (line: 28, parent: 672, funcid: 666)
+Current node: 676 BlockStatement (line: 28, parent: 666, funcid: 666)
+Current node: 677 VariableDeclaration (line: 28, parent: 676, funcid: 666)
+Current node: 677 VariableDeclarator (line: 28, parent: 676, funcid: 666)
+Current node: 678 Identifier (line: 28, parent: 677, funcid: 666)
+Current node: 680 AwaitExpression (line: 28, parent: 677, funcid: 666)
+Current node: 681 CallExpression (line: 28, parent: 680, funcid: 666)
+Current node: 683 Identifier (line: 28, parent: 681, funcid: 666)
+Current node: 685 Identifier (line: 28, parent: 684, funcid: 666)
+Current node: 687 ReturnStatement (line: 28, parent: 676, funcid: 666)
+Current node: 688 Identifier (line: 28, parent: 687, funcid: 666)
+Current node: 692 FunctionDeclaration (line: 29, parent: 17, funcid: 14)
+Make 693 CFG_FUNC_ENTRY Artificial node
+Make 694 CFG_FUNC_EXIT Artificial node
+Current node: 695 Identifier (line: 29, parent: 692, funcid: 692)
+Current node: 700 Identifier (line: 29, parent: 698, funcid: 692)
+Current node: 702 BlockStatement (line: 29, parent: 692, funcid: 692)
+Current node: 703 VariableDeclaration (line: 29, parent: 702, funcid: 692)
+Current node: 703 VariableDeclarator (line: 29, parent: 702, funcid: 692)
+Current node: 704 Identifier (line: 29, parent: 703, funcid: 692)
+Current node: 706 AwaitExpression (line: 29, parent: 703, funcid: 692)
+Current node: 707 CallExpression (line: 29, parent: 706, funcid: 692)
+Current node: 709 Identifier (line: 29, parent: 707, funcid: 692)
+Current node: 711 Identifier (line: 29, parent: 710, funcid: 692)
+Current node: 713 ReturnStatement (line: 29, parent: 702, funcid: 692)
+Current node: 714 Identifier (line: 29, parent: 713, funcid: 692)
+Current node: 718 FunctionDeclaration (line: 30, parent: 17, funcid: 14)
+Make 719 CFG_FUNC_ENTRY Artificial node
+Make 720 CFG_FUNC_EXIT Artificial node
+Current node: 721 Identifier (line: 30, parent: 718, funcid: 718)
+Current node: 726 Identifier (line: 30, parent: 724, funcid: 718)
+Current node: 728 BlockStatement (line: 30, parent: 718, funcid: 718)
+Current node: 729 VariableDeclaration (line: 30, parent: 728, funcid: 718)
+Current node: 729 VariableDeclarator (line: 30, parent: 728, funcid: 718)
+Current node: 730 Identifier (line: 30, parent: 729, funcid: 718)
+Current node: 732 AwaitExpression (line: 30, parent: 729, funcid: 718)
+Current node: 733 CallExpression (line: 30, parent: 732, funcid: 718)
+Current node: 735 Identifier (line: 30, parent: 733, funcid: 718)
+Current node: 737 Identifier (line: 30, parent: 736, funcid: 718)
+Current node: 739 ReturnStatement (line: 30, parent: 728, funcid: 718)
+Current node: 740 Identifier (line: 30, parent: 739, funcid: 718)
+Current node: 744 FunctionDeclaration (line: 31, parent: 17, funcid: 14)
+Make 745 CFG_FUNC_ENTRY Artificial node
+Make 746 CFG_FUNC_EXIT Artificial node
+Current node: 747 Identifier (line: 31, parent: 744, funcid: 744)
+Current node: 752 Identifier (line: 31, parent: 750, funcid: 744)
+Current node: 754 BlockStatement (line: 31, parent: 744, funcid: 744)
+Current node: 755 VariableDeclaration (line: 31, parent: 754, funcid: 744)
+Current node: 755 VariableDeclarator (line: 31, parent: 754, funcid: 744)
+Current node: 756 Identifier (line: 31, parent: 755, funcid: 744)
+Current node: 758 AwaitExpression (line: 31, parent: 755, funcid: 744)
+Current node: 759 CallExpression (line: 31, parent: 758, funcid: 744)
+Current node: 761 Identifier (line: 31, parent: 759, funcid: 744)
+Current node: 763 Identifier (line: 31, parent: 762, funcid: 744)
+Current node: 765 ReturnStatement (line: 31, parent: 754, funcid: 744)
+Current node: 766 Identifier (line: 31, parent: 765, funcid: 744)
+Current node: 770 FunctionDeclaration (line: 32, parent: 17, funcid: 14)
+Make 771 CFG_FUNC_ENTRY Artificial node
+Make 772 CFG_FUNC_EXIT Artificial node
+Current node: 773 Identifier (line: 32, parent: 770, funcid: 770)
+Current node: 778 Identifier (line: 32, parent: 776, funcid: 770)
+Current node: 780 BlockStatement (line: 32, parent: 770, funcid: 770)
+Current node: 781 VariableDeclaration (line: 32, parent: 780, funcid: 770)
+Current node: 781 VariableDeclarator (line: 32, parent: 780, funcid: 770)
+Current node: 782 Identifier (line: 32, parent: 781, funcid: 770)
+Current node: 784 AwaitExpression (line: 32, parent: 781, funcid: 770)
+Current node: 785 CallExpression (line: 32, parent: 784, funcid: 770)
+Current node: 787 Identifier (line: 32, parent: 785, funcid: 770)
+Current node: 789 Identifier (line: 32, parent: 788, funcid: 770)
+Current node: 791 ReturnStatement (line: 32, parent: 780, funcid: 770)
+Current node: 792 Identifier (line: 32, parent: 791, funcid: 770)
+Current node: 796 ExpressionStatement (line: 33, parent: 17, funcid: 14)
+Current node: 796 AssignmentExpression (line: 33, parent: 17, funcid: 14)
+Current node: 797 MemberExpression (line: 33, parent: 796, funcid: 14)
+Current node: 798 Identifier (line: 33, parent: 797, funcid: 14)
+Current node: 800 Identifier (line: 33, parent: 797, funcid: 14)
+Current node: 801 FunctionExpression (line: 33, parent: 796, funcid: 14)
+Make 802 CFG_FUNC_ENTRY Artificial node
+Make 803 CFG_FUNC_EXIT Artificial node
+Current node: 804 Identifier (line: 33, parent: 801, funcid: 801)
+Current node: 809 Identifier (line: 33, parent: 807, funcid: 801)
+Current node: 811 BlockStatement (line: 33, parent: 801, funcid: 801)
+Current node: 812 VariableDeclaration (line: 34, parent: 811, funcid: 801)
+Current node: 812 VariableDeclarator (line: 34, parent: 811, funcid: 801)
+Current node: 813 Identifier (line: 34, parent: 812, funcid: 801)
+Current node: 815 AwaitExpression (line: 34, parent: 812, funcid: 801)
+Current node: 816 CallExpression (line: 34, parent: 815, funcid: 801)
+Current node: 818 Identifier (line: 34, parent: 816, funcid: 801)
+Current node: 820 Identifier (line: 34, parent: 819, funcid: 801)
+Current node: 822 ExpressionStatement (line: 35, parent: 811, funcid: 801)
+Current node: 822 CallExpression (line: 35, parent: 811, funcid: 801)
+Current node: 823 Identifier (line: 35, parent: 822, funcid: 801)
+Current node: 825 Identifier (line: 35, parent: 822, funcid: 801)
+Current node: 827 BinaryExpression (line: 35, parent: 826, funcid: 801)
+Current node: 828 Literal (line: 35, parent: 827, funcid: 801)
+Current node: 829 Literal (line: 35, parent: 827, funcid: 801)
+Analyzing /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Current node: 833 Program (line: 1, parent: 832, funcid: null)
+Make 834 CFG_FUNC_ENTRY Artificial node
+Make 835 CFG_FUNC_EXIT Artificial node
+Current node: 837 FunctionDeclaration (line: 1, parent: 836, funcid: 833)
+Make 838 CFG_FUNC_ENTRY Artificial node
+Make 839 CFG_FUNC_EXIT Artificial node
+Current node: 840 Identifier (line: 1, parent: 837, funcid: 837)
+Current node: 845 Identifier (line: 1, parent: 843, funcid: 837)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 847 BlockStatement (line: 1, parent: 837, funcid: 837)
+Current node: 848 VariableDeclaration (line: 2, parent: 847, funcid: 837)
+Current node: 848 VariableDeclarator (line: 2, parent: 847, funcid: 837)
+Current node: 849 Identifier (line: 2, parent: 848, funcid: 837)
+Current node: 851 Literal (line: 2, parent: 848, funcid: 837)
+Current node: 852 VariableDeclaration (line: 3, parent: 847, funcid: 837)
+Current node: 852 VariableDeclarator (line: 3, parent: 847, funcid: 837)
+Current node: 853 Identifier (line: 3, parent: 852, funcid: 837)
+Current node: 855 Literal (line: 3, parent: 852, funcid: 837)
+Current node: 856 VariableDeclaration (line: 4, parent: 847, funcid: 837)
+Current node: 856 VariableDeclarator (line: 4, parent: 847, funcid: 837)
+Current node: 857 Identifier (line: 4, parent: 856, funcid: 837)
+Current node: 859 Literal (line: 4, parent: 856, funcid: 837)
+Current node: 860 VariableDeclaration (line: 5, parent: 847, funcid: 837)
+Current node: 860 VariableDeclarator (line: 5, parent: 847, funcid: 837)
+Current node: 861 Identifier (line: 5, parent: 860, funcid: 837)
+Current node: 863 Identifier (line: 5, parent: 860, funcid: 837)
+Current node: 865 ExpressionStatement (line: 6, parent: 847, funcid: 837)
+Current node: 865 CallExpression (line: 6, parent: 847, funcid: 837)
+Current node: 867 Identifier (line: 6, parent: 865, funcid: 837)
+Current node: 869 Identifier (line: 6, parent: 868, funcid: 837)
+Current node: 871 ExpressionStatement (line: 7, parent: 847, funcid: 837)
+Current node: 871 CallExpression (line: 7, parent: 847, funcid: 837)
+Current node: 873 Identifier (line: 7, parent: 871, funcid: 837)
+Current node: 875 Identifier (line: 7, parent: 874, funcid: 837)
+Current node: 877 Identifier (line: 7, parent: 874, funcid: 837)
+Current node: 879 Identifier (line: 7, parent: 874, funcid: 837)
+Current node: 881 ExpressionStatement (line: 8, parent: 847, funcid: 837)
+Current node: 881 CallExpression (line: 8, parent: 847, funcid: 837)
+Current node: 883 Identifier (line: 8, parent: 881, funcid: 837)
+Current node: 885 Identifier (line: 8, parent: 884, funcid: 837)
+Current node: 887 Identifier (line: 8, parent: 884, funcid: 837)
+Current node: 889 Identifier (line: 8, parent: 884, funcid: 837)
+Current node: 893 FunctionDeclaration (line: 11, parent: 836, funcid: 833)
+Make 894 CFG_FUNC_ENTRY Artificial node
+Make 895 CFG_FUNC_EXIT Artificial node
+Current node: 896 Identifier (line: 11, parent: 893, funcid: 893)
+Current node: 901 Identifier (line: 11, parent: 899, funcid: 893)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 903 BlockStatement (line: 11, parent: 893, funcid: 893)
+Current node: 904 VariableDeclaration (line: 12, parent: 903, funcid: 893)
+Current node: 904 VariableDeclarator (line: 12, parent: 903, funcid: 893)
+Current node: 905 Identifier (line: 12, parent: 904, funcid: 893)
+Current node: 907 Literal (line: 12, parent: 904, funcid: 893)
+Current node: 908 VariableDeclaration (line: 13, parent: 903, funcid: 893)
+Current node: 908 VariableDeclarator (line: 13, parent: 903, funcid: 893)
+Current node: 909 Identifier (line: 13, parent: 908, funcid: 893)
+Current node: 911 Literal (line: 13, parent: 908, funcid: 893)
+Current node: 912 VariableDeclaration (line: 14, parent: 903, funcid: 893)
+Current node: 912 VariableDeclarator (line: 14, parent: 903, funcid: 893)
+Current node: 913 Identifier (line: 14, parent: 912, funcid: 893)
+Current node: 915 Literal (line: 14, parent: 912, funcid: 893)
+Current node: 916 VariableDeclaration (line: 15, parent: 903, funcid: 893)
+Current node: 916 VariableDeclarator (line: 15, parent: 903, funcid: 893)
+Current node: 917 Identifier (line: 15, parent: 916, funcid: 893)
+Current node: 919 Identifier (line: 15, parent: 916, funcid: 893)
+Current node: 921 ExpressionStatement (line: 16, parent: 903, funcid: 893)
+Current node: 921 CallExpression (line: 16, parent: 903, funcid: 893)
+Current node: 923 Identifier (line: 16, parent: 921, funcid: 893)
+Current node: 925 Identifier (line: 16, parent: 924, funcid: 893)
+Current node: 927 ExpressionStatement (line: 17, parent: 903, funcid: 893)
+Current node: 927 CallExpression (line: 17, parent: 903, funcid: 893)
+Current node: 929 Identifier (line: 17, parent: 927, funcid: 893)
+Current node: 931 Identifier (line: 17, parent: 930, funcid: 893)
+Current node: 933 Identifier (line: 17, parent: 930, funcid: 893)
+Current node: 935 Identifier (line: 17, parent: 930, funcid: 893)
+Current node: 939 FunctionDeclaration (line: 20, parent: 836, funcid: 833)
+Make 940 CFG_FUNC_ENTRY Artificial node
+Make 941 CFG_FUNC_EXIT Artificial node
+Current node: 942 Identifier (line: 20, parent: 939, funcid: 939)
+Current node: 947 Identifier (line: 20, parent: 945, funcid: 939)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 949 BlockStatement (line: 20, parent: 939, funcid: 939)
+Current node: 950 VariableDeclaration (line: 21, parent: 949, funcid: 939)
+Current node: 950 VariableDeclarator (line: 21, parent: 949, funcid: 939)
+Current node: 951 Identifier (line: 21, parent: 950, funcid: 939)
+Current node: 953 Literal (line: 21, parent: 950, funcid: 939)
+Current node: 954 VariableDeclaration (line: 22, parent: 949, funcid: 939)
+Current node: 954 VariableDeclarator (line: 22, parent: 949, funcid: 939)
+Current node: 955 Identifier (line: 22, parent: 954, funcid: 939)
+Current node: 957 Literal (line: 22, parent: 954, funcid: 939)
+Current node: 958 VariableDeclaration (line: 23, parent: 949, funcid: 939)
+Current node: 958 VariableDeclarator (line: 23, parent: 949, funcid: 939)
+Current node: 959 Identifier (line: 23, parent: 958, funcid: 939)
+Current node: 961 Literal (line: 23, parent: 958, funcid: 939)
+Current node: 962 VariableDeclaration (line: 24, parent: 949, funcid: 939)
+Current node: 962 VariableDeclarator (line: 24, parent: 949, funcid: 939)
+Current node: 963 Identifier (line: 24, parent: 962, funcid: 939)
+Current node: 965 Identifier (line: 24, parent: 962, funcid: 939)
+Current node: 967 ExpressionStatement (line: 25, parent: 949, funcid: 939)
+Current node: 967 CallExpression (line: 25, parent: 949, funcid: 939)
+Current node: 969 Identifier (line: 25, parent: 967, funcid: 939)
+Current node: 971 Identifier (line: 25, parent: 970, funcid: 939)
+Current node: 973 ExpressionStatement (line: 26, parent: 949, funcid: 939)
+Current node: 973 CallExpression (line: 26, parent: 949, funcid: 939)
+Current node: 975 Identifier (line: 26, parent: 973, funcid: 939)
+Current node: 977 Identifier (line: 26, parent: 976, funcid: 939)
+Current node: 979 Identifier (line: 26, parent: 976, funcid: 939)
+Current node: 981 Identifier (line: 26, parent: 976, funcid: 939)
+Current node: 985 FunctionDeclaration (line: 29, parent: 836, funcid: 833)
+Make 986 CFG_FUNC_ENTRY Artificial node
+Make 987 CFG_FUNC_EXIT Artificial node
+Current node: 988 Identifier (line: 29, parent: 985, funcid: 985)
+Current node: 993 Identifier (line: 29, parent: 991, funcid: 985)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 995 BlockStatement (line: 29, parent: 985, funcid: 985)
+Current node: 996 ExpressionStatement (line: 30, parent: 995, funcid: 985)
+Current node: 996 CallExpression (line: 30, parent: 995, funcid: 985)
+Current node: 998 Identifier (line: 30, parent: 996, funcid: 985)
+Current node: 1000 Identifier (line: 30, parent: 999, funcid: 985)
+Current node: 1004 FunctionDeclaration (line: 33, parent: 836, funcid: 833)
+Make 1005 CFG_FUNC_ENTRY Artificial node
+Make 1006 CFG_FUNC_EXIT Artificial node
+Current node: 1007 Identifier (line: 33, parent: 1004, funcid: 1004)
+Current node: 1012 Identifier (line: 33, parent: 1010, funcid: 1004)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 1014 BlockStatement (line: 33, parent: 1004, funcid: 1004)
+Current node: 1015 ExpressionStatement (line: 34, parent: 1014, funcid: 1004)
+Current node: 1015 CallExpression (line: 34, parent: 1014, funcid: 1004)
+Current node: 1017 Identifier (line: 34, parent: 1015, funcid: 1004)
+Current node: 1019 Identifier (line: 34, parent: 1018, funcid: 1004)
+Current node: 1023 ExpressionStatement (line: 38, parent: 836, funcid: 833)
+Current node: 1023 AssignmentExpression (line: 38, parent: 836, funcid: 833)
+Current node: 1024 MemberExpression (line: 38, parent: 1023, funcid: 833)
+Current node: 1025 Identifier (line: 38, parent: 1024, funcid: 833)
+Current node: 1027 Identifier (line: 38, parent: 1024, funcid: 833)
+Current node: 1028 ObjectExpression (line: 38, parent: 1023, funcid: 833)
+Current node: 1029 Property (line: 39, parent: 1028, funcid: 833)
+Current node: 1030 Identifier (line: 39, parent: 1029, funcid: 833)
+Current node: 1032 Identifier (line: 39, parent: 1029, funcid: 833)
+Current node: 1033 Property (line: 40, parent: 1028, funcid: 833)
+Current node: 1034 Identifier (line: 40, parent: 1033, funcid: 833)
+Current node: 1036 Identifier (line: 40, parent: 1033, funcid: 833)
+Current node: 1037 Property (line: 41, parent: 1028, funcid: 833)
+Current node: 1038 Identifier (line: 41, parent: 1037, funcid: 833)
+Current node: 1040 Identifier (line: 41, parent: 1037, funcid: 833)
+Current node: 1041 Property (line: 42, parent: 1028, funcid: 833)
+Current node: 1042 Identifier (line: 42, parent: 1041, funcid: 833)
+Current node: 1044 Identifier (line: 42, parent: 1041, funcid: 833)
+Current node: 1045 Property (line: 43, parent: 1028, funcid: 833)
+Current node: 1046 Identifier (line: 43, parent: 1045, funcid: 833)
+Current node: 1048 Identifier (line: 43, parent: 1045, funcid: 833)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 26 to 14
+REGISTER 42 to 14
+REGISTER 68 to 14
+REGISTER 94 to 14
+REGISTER 120 to 14
+REGISTER 146 to 14
+REGISTER 172 to 14
+REGISTER 198 to 14
+REGISTER 224 to 14
+REGISTER 250 to 14
+REGISTER 276 to 14
+REGISTER 302 to 14
+REGISTER 328 to 14
+REGISTER 354 to 14
+REGISTER 380 to 14
+REGISTER 406 to 14
+REGISTER 432 to 14
+REGISTER 458 to 14
+REGISTER 484 to 14
+REGISTER 510 to 14
+REGISTER 536 to 14
+REGISTER 562 to 14
+REGISTER 588 to 14
+REGISTER 614 to 14
+REGISTER 640 to 14
+REGISTER 666 to 14
+REGISTER 692 to 14
+REGISTER 718 to 14
+REGISTER 744 to 14
+REGISTER 770 to 14
+REGISTER 801 to 17
+REGISTER 837 to 833
+REGISTER 893 to 833
+REGISTER 939 to 833
+REGISTER 985 to 833
+REGISTER 1004 to 833
+FILE stdin BEGINS
+Declare function stdin as 2209
+FUNCTION 1 stdin STARTS, SCOPE 2226, DECL OBJ 2209, this OBJs ['1051'], branches []
+BLOCK 4 STARTS, SCOPE 2237
+Running Line 1 to 1
+Var require handle result -> ['1928']
+	1928: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xe4caebc75080>}
+9 handle result: obj_nodes=['1928'], name=require, name_nodes=['1935']
+Running Python function 1928 <function handle_require at 0xe4caebc75080>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js'])]
+FILE /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js BEGINS
+Declare function /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js as 2239
+FUNCTION 14 /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js STARTS, SCOPE 2256, DECL OBJ 2239, this OBJs ['1051'], branches []
+BLOCK 17 STARTS, SCOPE 2267
+Declare function h1 as 2269
+Declare function h2 as 2285
+Declare function h3 as 2301
+Declare function h4 as 2317
+Declare function h5 as 2333
+Declare function h6 as 2349
+Declare function h7 as 2365
+Declare function h8 as 2381
+Declare function h9 as 2397
+Declare function h10 as 2413
+Declare function h11 as 2429
+Declare function h12 as 2445
+Declare function h13 as 2461
+Declare function h14 as 2477
+Declare function h15 as 2493
+Declare function h16 as 2509
+Declare function h17 as 2525
+Declare function h18 as 2541
+Declare function h19 as 2557
+Declare function h20 as 2573
+Declare function h21 as 2589
+Declare function h22 as 2605
+Declare function h23 as 2621
+Declare function h24 as 2637
+Declare function h25 as 2653
+Declare function h26 as 2669
+Declare function h27 as 2685
+Declare function h28 as 2701
+Declare function h29 as 2717
+Declare function h30 as 2733
+Running Line 2 to 2
+Var require handle result -> ['1928']
+	1928: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xe4caebc75080>}
+22 handle result: obj_nodes=['1928'], name=require, name_nodes=['1935']
+Running Python function 1928 <function handle_require at 0xe4caebc75080>...
+[NodeHandleResult(value_sources=[[]], values=['child_process'])]
+FILE /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js BEGINS
+Declare function /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js as 2749
+FUNCTION 833 /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js STARTS, SCOPE 2766, DECL OBJ 2749, this OBJs ['1051'], branches []
+BLOCK 836 STARTS, SCOPE 2777
+Declare function exec as 2778
+Declare function execSync as 2794
+Declare function execFile as 2810
+Declare function spawn as 2826
+Declare function spawnSync as 2842
+Running Line 1 to 9
+Running Line 11 to 18
+Running Line 20 to 27
+Running Line 29 to 31
+Running Line 33 to 35
+Running Line 38 to 44
+Var exec handle result -> ['2778']
+	2778: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '2777'}
+1030 handle result: obj_nodes=['2778'], name=exec, name_nodes=['2785']
+Var execFile handle result -> ['2810']
+	2810: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execFile', 'parent_scope': '2777'}
+1034 handle result: obj_nodes=['2810'], name=execFile, name_nodes=['2817']
+Var execSync handle result -> ['2794']
+	2794: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execSync', 'parent_scope': '2777'}
+1038 handle result: obj_nodes=['2794'], name=execSync, name_nodes=['2801']
+Var spawn handle result -> ['2826']
+	2826: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawn', 'parent_scope': '2777'}
+1042 handle result: obj_nodes=['2826'], name=spawn, name_nodes=['2833']
+Var spawnSync handle result -> ['2842']
+	2842: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawnSync', 'parent_scope': '2777'}
+1046 handle result: obj_nodes=['2842'], name=spawnSync, name_nodes=['2849']
+Var module handle result -> ['2768']
+	2768: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+1025 handle result: obj_nodes=['2768'], name=module, name_nodes=['2767']
+1024 handle result: obj_nodes=['2772'], name=module.exports, name_nodes=['2771']
+/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execFile', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'exec', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawnSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawn', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execSync', 'type': 'NAMENODE'}
+Trying to require package child_process.
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 18 -> 1923 (Line 2 -> Line ?) require
+21 handle result: obj_nodes=['2858'], name=None, name_nodes=[]
+Var cp handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+19 handle result: obj_nodes=['2199'], name=cp, name_nodes=['2268']
+Running Line 3 to 3
+Running Line 4 to 4
+Running Line 5 to 5
+Running Line 6 to 6
+Running Line 7 to 7
+Running Line 8 to 8
+Running Line 9 to 9
+Running Line 10 to 10
+Running Line 11 to 11
+Running Line 12 to 12
+Running Line 13 to 13
+Running Line 14 to 14
+Running Line 15 to 15
+Running Line 16 to 16
+Running Line 17 to 17
+Running Line 18 to 18
+Running Line 19 to 19
+Running Line 20 to 20
+Running Line 21 to 21
+Running Line 22 to 22
+Running Line 23 to 23
+Running Line 24 to 24
+Running Line 25 to 25
+Running Line 26 to 26
+Running Line 27 to 27
+Running Line 28 to 28
+Running Line 29 to 29
+Running Line 30 to 30
+Running Line 31 to 31
+Running Line 32 to 32
+Running Line 33 to 36
+Declare function listDir as 2868
+Var module handle result -> ['2258']
+	2258: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+798 handle result: obj_nodes=['2258'], name=module, name_nodes=['2257']
+797 handle result: obj_nodes=['2262'], name=module.exports, name_nodes=['2261']
+/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'name', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js.
+Run exported function 2868 module.exports
+2890 marked as tainted [3]
+add arg dir <- new obj 2890, scope 2884, ast node 807
+2892 marked as tainted [4]
+add arguments[1] <- new obj 2892, scope 2884, ast node None
+2894 marked as tainted [4]
+add arguments[2] <- new obj 2894, scope 2884, ast node None
+FUNCTION 801 listDir STARTS, SCOPE 2884, DECL OBJ 2868, this OBJs ['2898'], branches []
+BLOCK 811 STARTS, SCOPE 2900
+Running Line 34 to 34
+Var h30 handle result -> ['2733']
+	2733: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h30', 'parent_scope': '2267'}
+817 handle result: obj_nodes=['2733'], name=h30, name_nodes=['2740']
+Var dir handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+820 handle result: obj_nodes=['2890'], name=dir, name_nodes=['2889']
+add arg x <- ['2890'], scope 2902
+add arguments[1] <- new obj 2909, scope 2902, ast node 816
+add arguments[2] <- new obj 2911, scope 2902, ast node 816
+FUNCTION 770 h30 STARTS, SCOPE 2902, DECL OBJ 2733, this OBJs ['1051'], branches []
+BLOCK 780 STARTS, SCOPE 2915
+Running Line 32 to 32
+Var h29 handle result -> ['2717']
+	2717: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h29', 'parent_scope': '2267'}
+786 handle result: obj_nodes=['2717'], name=h29, name_nodes=['2724']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+789 handle result: obj_nodes=['2890'], name=x, name_nodes=['2908']
+add arg x <- ['2890'], scope 2917
+add arguments[1] <- new obj 2924, scope 2917, ast node 785
+add arguments[2] <- new obj 2926, scope 2917, ast node 785
+FUNCTION 744 h29 STARTS, SCOPE 2917, DECL OBJ 2717, this OBJs ['1051'], branches []
+BLOCK 754 STARTS, SCOPE 2930
+Running Line 31 to 31
+Var h28 handle result -> ['2701']
+	2701: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h28', 'parent_scope': '2267'}
+760 handle result: obj_nodes=['2701'], name=h28, name_nodes=['2708']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+763 handle result: obj_nodes=['2890'], name=x, name_nodes=['2923']
+add arg x <- ['2890'], scope 2932
+add arguments[1] <- new obj 2939, scope 2932, ast node 759
+add arguments[2] <- new obj 2941, scope 2932, ast node 759
+FUNCTION 718 h28 STARTS, SCOPE 2932, DECL OBJ 2701, this OBJs ['1051'], branches []
+BLOCK 728 STARTS, SCOPE 2945
+Running Line 30 to 30
+Var h27 handle result -> ['2685']
+	2685: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h27', 'parent_scope': '2267'}
+734 handle result: obj_nodes=['2685'], name=h27, name_nodes=['2692']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+737 handle result: obj_nodes=['2890'], name=x, name_nodes=['2938']
+add arg x <- ['2890'], scope 2947
+add arguments[1] <- new obj 2954, scope 2947, ast node 733
+add arguments[2] <- new obj 2956, scope 2947, ast node 733
+FUNCTION 692 h27 STARTS, SCOPE 2947, DECL OBJ 2685, this OBJs ['1051'], branches []
+BLOCK 702 STARTS, SCOPE 2960
+Running Line 29 to 29
+Var h26 handle result -> ['2669']
+	2669: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h26', 'parent_scope': '2267'}
+708 handle result: obj_nodes=['2669'], name=h26, name_nodes=['2676']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+711 handle result: obj_nodes=['2890'], name=x, name_nodes=['2953']
+add arg x <- ['2890'], scope 2962
+add arguments[1] <- new obj 2969, scope 2962, ast node 707
+add arguments[2] <- new obj 2971, scope 2962, ast node 707
+FUNCTION 666 h26 STARTS, SCOPE 2962, DECL OBJ 2669, this OBJs ['1051'], branches []
+BLOCK 676 STARTS, SCOPE 2975
+Running Line 28 to 28
+Var h25 handle result -> ['2653']
+	2653: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h25', 'parent_scope': '2267'}
+682 handle result: obj_nodes=['2653'], name=h25, name_nodes=['2660']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+685 handle result: obj_nodes=['2890'], name=x, name_nodes=['2968']
+add arg x <- ['2890'], scope 2977
+add arguments[1] <- new obj 2984, scope 2977, ast node 681
+add arguments[2] <- new obj 2986, scope 2977, ast node 681
+FUNCTION 640 h25 STARTS, SCOPE 2977, DECL OBJ 2653, this OBJs ['1051'], branches []
+BLOCK 650 STARTS, SCOPE 2990
+Running Line 27 to 27
+Var h24 handle result -> ['2637']
+	2637: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h24', 'parent_scope': '2267'}
+656 handle result: obj_nodes=['2637'], name=h24, name_nodes=['2644']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+659 handle result: obj_nodes=['2890'], name=x, name_nodes=['2983']
+add arg x <- ['2890'], scope 2992
+add arguments[1] <- new obj 2999, scope 2992, ast node 655
+add arguments[2] <- new obj 3001, scope 2992, ast node 655
+FUNCTION 614 h24 STARTS, SCOPE 2992, DECL OBJ 2637, this OBJs ['1051'], branches []
+BLOCK 624 STARTS, SCOPE 3005
+Running Line 26 to 26
+Var h23 handle result -> ['2621']
+	2621: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h23', 'parent_scope': '2267'}
+630 handle result: obj_nodes=['2621'], name=h23, name_nodes=['2628']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+633 handle result: obj_nodes=['2890'], name=x, name_nodes=['2998']
+add arg x <- ['2890'], scope 3007
+add arguments[1] <- new obj 3014, scope 3007, ast node 629
+add arguments[2] <- new obj 3016, scope 3007, ast node 629
+FUNCTION 588 h23 STARTS, SCOPE 3007, DECL OBJ 2621, this OBJs ['1051'], branches []
+BLOCK 598 STARTS, SCOPE 3020
+Running Line 25 to 25
+Var h22 handle result -> ['2605']
+	2605: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h22', 'parent_scope': '2267'}
+604 handle result: obj_nodes=['2605'], name=h22, name_nodes=['2612']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+607 handle result: obj_nodes=['2890'], name=x, name_nodes=['3013']
+add arg x <- ['2890'], scope 3022
+add arguments[1] <- new obj 3029, scope 3022, ast node 603
+add arguments[2] <- new obj 3031, scope 3022, ast node 603
+FUNCTION 562 h22 STARTS, SCOPE 3022, DECL OBJ 2605, this OBJs ['1051'], branches []
+BLOCK 572 STARTS, SCOPE 3035
+Running Line 24 to 24
+Var h21 handle result -> ['2589']
+	2589: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h21', 'parent_scope': '2267'}
+578 handle result: obj_nodes=['2589'], name=h21, name_nodes=['2596']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+581 handle result: obj_nodes=['2890'], name=x, name_nodes=['3028']
+add arg x <- ['2890'], scope 3037
+add arguments[1] <- new obj 3044, scope 3037, ast node 577
+add arguments[2] <- new obj 3046, scope 3037, ast node 577
+FUNCTION 536 h21 STARTS, SCOPE 3037, DECL OBJ 2589, this OBJs ['1051'], branches []
+BLOCK 546 STARTS, SCOPE 3050
+Running Line 23 to 23
+Var h20 handle result -> ['2573']
+	2573: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h20', 'parent_scope': '2267'}
+552 handle result: obj_nodes=['2573'], name=h20, name_nodes=['2580']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+555 handle result: obj_nodes=['2890'], name=x, name_nodes=['3043']
+add arg x <- ['2890'], scope 3052
+add arguments[1] <- new obj 3059, scope 3052, ast node 551
+add arguments[2] <- new obj 3061, scope 3052, ast node 551
+FUNCTION 510 h20 STARTS, SCOPE 3052, DECL OBJ 2573, this OBJs ['1051'], branches []
+BLOCK 520 STARTS, SCOPE 3065
+Running Line 22 to 22
+Var h19 handle result -> ['2557']
+	2557: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h19', 'parent_scope': '2267'}
+526 handle result: obj_nodes=['2557'], name=h19, name_nodes=['2564']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+529 handle result: obj_nodes=['2890'], name=x, name_nodes=['3058']
+add arg x <- ['2890'], scope 3067
+add arguments[1] <- new obj 3074, scope 3067, ast node 525
+add arguments[2] <- new obj 3076, scope 3067, ast node 525
+FUNCTION 484 h19 STARTS, SCOPE 3067, DECL OBJ 2557, this OBJs ['1051'], branches []
+BLOCK 494 STARTS, SCOPE 3080
+Running Line 21 to 21
+Var h18 handle result -> ['2541']
+	2541: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h18', 'parent_scope': '2267'}
+500 handle result: obj_nodes=['2541'], name=h18, name_nodes=['2548']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+503 handle result: obj_nodes=['2890'], name=x, name_nodes=['3073']
+add arg x <- ['2890'], scope 3082
+add arguments[1] <- new obj 3089, scope 3082, ast node 499
+add arguments[2] <- new obj 3091, scope 3082, ast node 499
+FUNCTION 458 h18 STARTS, SCOPE 3082, DECL OBJ 2541, this OBJs ['1051'], branches []
+BLOCK 468 STARTS, SCOPE 3095
+Running Line 20 to 20
+Var h17 handle result -> ['2525']
+	2525: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h17', 'parent_scope': '2267'}
+474 handle result: obj_nodes=['2525'], name=h17, name_nodes=['2532']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+477 handle result: obj_nodes=['2890'], name=x, name_nodes=['3088']
+add arg x <- ['2890'], scope 3097
+add arguments[1] <- new obj 3104, scope 3097, ast node 473
+add arguments[2] <- new obj 3106, scope 3097, ast node 473
+FUNCTION 432 h17 STARTS, SCOPE 3097, DECL OBJ 2525, this OBJs ['1051'], branches []
+BLOCK 442 STARTS, SCOPE 3110
+Running Line 19 to 19
+Var h16 handle result -> ['2509']
+	2509: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h16', 'parent_scope': '2267'}
+448 handle result: obj_nodes=['2509'], name=h16, name_nodes=['2516']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+451 handle result: obj_nodes=['2890'], name=x, name_nodes=['3103']
+add arg x <- ['2890'], scope 3112
+add arguments[1] <- new obj 3119, scope 3112, ast node 447
+add arguments[2] <- new obj 3121, scope 3112, ast node 447
+FUNCTION 406 h16 STARTS, SCOPE 3112, DECL OBJ 2509, this OBJs ['1051'], branches []
+BLOCK 416 STARTS, SCOPE 3125
+Running Line 18 to 18
+Var h15 handle result -> ['2493']
+	2493: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h15', 'parent_scope': '2267'}
+422 handle result: obj_nodes=['2493'], name=h15, name_nodes=['2500']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+425 handle result: obj_nodes=['2890'], name=x, name_nodes=['3118']
+add arg x <- ['2890'], scope 3127
+add arguments[1] <- new obj 3134, scope 3127, ast node 421
+add arguments[2] <- new obj 3136, scope 3127, ast node 421
+FUNCTION 380 h15 STARTS, SCOPE 3127, DECL OBJ 2493, this OBJs ['1051'], branches []
+BLOCK 390 STARTS, SCOPE 3140
+Running Line 17 to 17
+Var h14 handle result -> ['2477']
+	2477: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h14', 'parent_scope': '2267'}
+396 handle result: obj_nodes=['2477'], name=h14, name_nodes=['2484']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+399 handle result: obj_nodes=['2890'], name=x, name_nodes=['3133']
+add arg x <- ['2890'], scope 3142
+add arguments[1] <- new obj 3149, scope 3142, ast node 395
+add arguments[2] <- new obj 3151, scope 3142, ast node 395
+FUNCTION 354 h14 STARTS, SCOPE 3142, DECL OBJ 2477, this OBJs ['1051'], branches []
+BLOCK 364 STARTS, SCOPE 3155
+Running Line 16 to 16
+Var h13 handle result -> ['2461']
+	2461: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h13', 'parent_scope': '2267'}
+370 handle result: obj_nodes=['2461'], name=h13, name_nodes=['2468']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+373 handle result: obj_nodes=['2890'], name=x, name_nodes=['3148']
+add arg x <- ['2890'], scope 3157
+add arguments[1] <- new obj 3164, scope 3157, ast node 369
+add arguments[2] <- new obj 3166, scope 3157, ast node 369
+FUNCTION 328 h13 STARTS, SCOPE 3157, DECL OBJ 2461, this OBJs ['1051'], branches []
+BLOCK 338 STARTS, SCOPE 3170
+Running Line 15 to 15
+Var h12 handle result -> ['2445']
+	2445: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h12', 'parent_scope': '2267'}
+344 handle result: obj_nodes=['2445'], name=h12, name_nodes=['2452']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+347 handle result: obj_nodes=['2890'], name=x, name_nodes=['3163']
+add arg x <- ['2890'], scope 3172
+add arguments[1] <- new obj 3179, scope 3172, ast node 343
+add arguments[2] <- new obj 3181, scope 3172, ast node 343
+FUNCTION 302 h12 STARTS, SCOPE 3172, DECL OBJ 2445, this OBJs ['1051'], branches []
+BLOCK 312 STARTS, SCOPE 3185
+Running Line 14 to 14
+Var h11 handle result -> ['2429']
+	2429: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h11', 'parent_scope': '2267'}
+318 handle result: obj_nodes=['2429'], name=h11, name_nodes=['2436']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+321 handle result: obj_nodes=['2890'], name=x, name_nodes=['3178']
+add arg x <- ['2890'], scope 3187
+add arguments[1] <- new obj 3194, scope 3187, ast node 317
+add arguments[2] <- new obj 3196, scope 3187, ast node 317
+FUNCTION 276 h11 STARTS, SCOPE 3187, DECL OBJ 2429, this OBJs ['1051'], branches []
+BLOCK 286 STARTS, SCOPE 3200
+Running Line 13 to 13
+Var h10 handle result -> ['2413']
+	2413: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h10', 'parent_scope': '2267'}
+292 handle result: obj_nodes=['2413'], name=h10, name_nodes=['2420']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+295 handle result: obj_nodes=['2890'], name=x, name_nodes=['3193']
+add arg x <- ['2890'], scope 3202
+add arguments[1] <- new obj 3209, scope 3202, ast node 291
+add arguments[2] <- new obj 3211, scope 3202, ast node 291
+FUNCTION 250 h10 STARTS, SCOPE 3202, DECL OBJ 2413, this OBJs ['1051'], branches []
+BLOCK 260 STARTS, SCOPE 3215
+Running Line 12 to 12
+Var h9 handle result -> ['2397']
+	2397: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h9', 'parent_scope': '2267'}
+266 handle result: obj_nodes=['2397'], name=h9, name_nodes=['2404']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+269 handle result: obj_nodes=['2890'], name=x, name_nodes=['3208']
+add arg x <- ['2890'], scope 3217
+add arguments[1] <- new obj 3224, scope 3217, ast node 265
+add arguments[2] <- new obj 3226, scope 3217, ast node 265
+FUNCTION 224 h9 STARTS, SCOPE 3217, DECL OBJ 2397, this OBJs ['1051'], branches []
+BLOCK 234 STARTS, SCOPE 3230
+Running Line 11 to 11
+Var h8 handle result -> ['2381']
+	2381: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h8', 'parent_scope': '2267'}
+240 handle result: obj_nodes=['2381'], name=h8, name_nodes=['2388']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+243 handle result: obj_nodes=['2890'], name=x, name_nodes=['3223']
+add arg x <- ['2890'], scope 3232
+add arguments[1] <- new obj 3239, scope 3232, ast node 239
+add arguments[2] <- new obj 3241, scope 3232, ast node 239
+FUNCTION 198 h8 STARTS, SCOPE 3232, DECL OBJ 2381, this OBJs ['1051'], branches []
+BLOCK 208 STARTS, SCOPE 3245
+Running Line 10 to 10
+Var h7 handle result -> ['2365']
+	2365: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h7', 'parent_scope': '2267'}
+214 handle result: obj_nodes=['2365'], name=h7, name_nodes=['2372']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+217 handle result: obj_nodes=['2890'], name=x, name_nodes=['3238']
+add arg x <- ['2890'], scope 3247
+add arguments[1] <- new obj 3254, scope 3247, ast node 213
+add arguments[2] <- new obj 3256, scope 3247, ast node 213
+FUNCTION 172 h7 STARTS, SCOPE 3247, DECL OBJ 2365, this OBJs ['1051'], branches []
+BLOCK 182 STARTS, SCOPE 3260
+Running Line 9 to 9
+Var h6 handle result -> ['2349']
+	2349: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h6', 'parent_scope': '2267'}
+188 handle result: obj_nodes=['2349'], name=h6, name_nodes=['2356']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+191 handle result: obj_nodes=['2890'], name=x, name_nodes=['3253']
+add arg x <- ['2890'], scope 3262
+add arguments[1] <- new obj 3269, scope 3262, ast node 187
+add arguments[2] <- new obj 3271, scope 3262, ast node 187
+FUNCTION 146 h6 STARTS, SCOPE 3262, DECL OBJ 2349, this OBJs ['1051'], branches []
+BLOCK 156 STARTS, SCOPE 3275
+Running Line 8 to 8
+Var h5 handle result -> ['2333']
+	2333: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h5', 'parent_scope': '2267'}
+162 handle result: obj_nodes=['2333'], name=h5, name_nodes=['2340']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+165 handle result: obj_nodes=['2890'], name=x, name_nodes=['3268']
+add arg x <- ['2890'], scope 3277
+add arguments[1] <- new obj 3284, scope 3277, ast node 161
+add arguments[2] <- new obj 3286, scope 3277, ast node 161
+FUNCTION 120 h5 STARTS, SCOPE 3277, DECL OBJ 2333, this OBJs ['1051'], branches []
+BLOCK 130 STARTS, SCOPE 3290
+Running Line 7 to 7
+Var h4 handle result -> ['2317']
+	2317: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h4', 'parent_scope': '2267'}
+136 handle result: obj_nodes=['2317'], name=h4, name_nodes=['2324']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+139 handle result: obj_nodes=['2890'], name=x, name_nodes=['3283']
+add arg x <- ['2890'], scope 3292
+add arguments[1] <- new obj 3299, scope 3292, ast node 135
+add arguments[2] <- new obj 3301, scope 3292, ast node 135
+FUNCTION 94 h4 STARTS, SCOPE 3292, DECL OBJ 2317, this OBJs ['1051'], branches []
+BLOCK 104 STARTS, SCOPE 3305
+Running Line 6 to 6
+Var h3 handle result -> ['2301']
+	2301: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h3', 'parent_scope': '2267'}
+110 handle result: obj_nodes=['2301'], name=h3, name_nodes=['2308']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+113 handle result: obj_nodes=['2890'], name=x, name_nodes=['3298']
+add arg x <- ['2890'], scope 3307
+add arguments[1] <- new obj 3314, scope 3307, ast node 109
+add arguments[2] <- new obj 3316, scope 3307, ast node 109
+FUNCTION 68 h3 STARTS, SCOPE 3307, DECL OBJ 2301, this OBJs ['1051'], branches []
+BLOCK 78 STARTS, SCOPE 3320
+Running Line 5 to 5
+Var h2 handle result -> ['2285']
+	2285: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h2', 'parent_scope': '2267'}
+84 handle result: obj_nodes=['2285'], name=h2, name_nodes=['2292']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+87 handle result: obj_nodes=['2890'], name=x, name_nodes=['3313']
+add arg x <- ['2890'], scope 3322
+add arguments[1] <- new obj 3329, scope 3322, ast node 83
+add arguments[2] <- new obj 3331, scope 3322, ast node 83
+FUNCTION 42 h2 STARTS, SCOPE 3322, DECL OBJ 2285, this OBJs ['1051'], branches []
+BLOCK 52 STARTS, SCOPE 3335
+Running Line 4 to 4
+Var h1 handle result -> ['2269']
+	2269: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'h1', 'parent_scope': '2267'}
+58 handle result: obj_nodes=['2269'], name=h1, name_nodes=['2276']
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+61 handle result: obj_nodes=['2890'], name=x, name_nodes=['3328']
+add arg x <- ['2890'], scope 3337
+add arguments[1] <- new obj 3344, scope 3337, ast node 57
+add arguments[2] <- new obj 3346, scope 3337, ast node 57
+FUNCTION 26 h1 STARTS, SCOPE 3337, DECL OBJ 2269, this OBJs ['1051'], branches []
+BLOCK 36 STARTS, SCOPE 3350
+Running Line 3 to 3
+Var x handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+38 handle result: obj_nodes=['2890'], name=x, name_nodes=['3343']
+CALLS 53 -> 26 (Line 4 -> Line 3) h1
+57 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=56 line=4 obj=2890 branch=B2_nonpromise
+56 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 53 (Line 22 -> Line 4), by OBJ 3054
+OBJ REACHES 744 -> 53 (Line 31 -> Line 4), by OBJ 2919
+OBJ REACHES 276 -> 53 (Line 13 -> Line 4), by OBJ 3189
+OBJ REACHES 146 -> 53 (Line 8 -> Line 4), by OBJ 3264
+OBJ REACHES 770 -> 53 (Line 32 -> Line 4), by OBJ 2904
+OBJ REACHES 718 -> 53 (Line 30 -> Line 4), by OBJ 2934
+OBJ REACHES 120 -> 53 (Line 7 -> Line 4), by OBJ 3279
+OBJ REACHES 302 -> 53 (Line 14 -> Line 4), by OBJ 3174
+OBJ REACHES 328 -> 53 (Line 15 -> Line 4), by OBJ 3159
+OBJ REACHES 640 -> 53 (Line 27 -> Line 4), by OBJ 2979
+OBJ REACHES 796 -> 53 (Line 33 -> Line 4), by OBJ 2886
+OBJ REACHES 380 -> 53 (Line 17 -> Line 4), by OBJ 3129
+OBJ REACHES 484 -> 53 (Line 21 -> Line 4), by OBJ 3069
+OBJ REACHES 692 -> 53 (Line 29 -> Line 4), by OBJ 2949
+OBJ REACHES 536 -> 53 (Line 23 -> Line 4), by OBJ 3039
+OBJ REACHES 224 -> 53 (Line 11 -> Line 4), by OBJ 3219
+OBJ REACHES 250 -> 53 (Line 12 -> Line 4), by OBJ 3204
+OBJ REACHES 614 -> 53 (Line 26 -> Line 4), by OBJ 2994
+OBJ REACHES 458 -> 53 (Line 20 -> Line 4), by OBJ 3084
+OBJ REACHES 432 -> 53 (Line 19 -> Line 4), by OBJ 3099
+OBJ REACHES 172 -> 53 (Line 9 -> Line 4), by OBJ 3249
+OBJ REACHES 588 -> 53 (Line 25 -> Line 4), by OBJ 3009
+OBJ REACHES 94 -> 53 (Line 6 -> Line 4), by OBJ 3294
+OBJ REACHES 42 -> 53 (Line 4 -> Line 4), by OBJ 3324
+OBJ REACHES 666 -> 53 (Line 28 -> Line 4), by OBJ 2964
+OBJ REACHES 406 -> 53 (Line 18 -> Line 4), by OBJ 3114
+OBJ REACHES 562 -> 53 (Line 24 -> Line 4), by OBJ 3024
+OBJ REACHES 198 -> 53 (Line 10 -> Line 4), by OBJ 3234
+OBJ REACHES 796 -> 53 (Line 33 -> Line 4), by OBJ 2890
+OBJ REACHES 68 -> 53 (Line 5 -> Line 4), by OBJ 3309
+OBJ REACHES 354 -> 53 (Line 16 -> Line 4), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+54 handle result: obj_nodes=['2199'], name=v, name_nodes=['3336']
+Running Line 4 to 4
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+64 handle result: obj_nodes=['2890'], name=v, name_nodes=['3336']
+CALLS 79 -> 42 (Line 5 -> Line 4) h2
+83 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=82 line=5 obj=2890 branch=B2_nonpromise
+82 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 79 (Line 22 -> Line 5), by OBJ 3054
+OBJ REACHES 744 -> 79 (Line 31 -> Line 5), by OBJ 2919
+OBJ REACHES 276 -> 79 (Line 13 -> Line 5), by OBJ 3189
+OBJ REACHES 146 -> 79 (Line 8 -> Line 5), by OBJ 3264
+OBJ REACHES 770 -> 79 (Line 32 -> Line 5), by OBJ 2904
+OBJ REACHES 718 -> 79 (Line 30 -> Line 5), by OBJ 2934
+OBJ REACHES 120 -> 79 (Line 7 -> Line 5), by OBJ 3279
+OBJ REACHES 302 -> 79 (Line 14 -> Line 5), by OBJ 3174
+OBJ REACHES 328 -> 79 (Line 15 -> Line 5), by OBJ 3159
+OBJ REACHES 640 -> 79 (Line 27 -> Line 5), by OBJ 2979
+OBJ REACHES 796 -> 79 (Line 33 -> Line 5), by OBJ 2886
+OBJ REACHES 380 -> 79 (Line 17 -> Line 5), by OBJ 3129
+OBJ REACHES 484 -> 79 (Line 21 -> Line 5), by OBJ 3069
+OBJ REACHES 692 -> 79 (Line 29 -> Line 5), by OBJ 2949
+OBJ REACHES 536 -> 79 (Line 23 -> Line 5), by OBJ 3039
+OBJ REACHES 224 -> 79 (Line 11 -> Line 5), by OBJ 3219
+OBJ REACHES 250 -> 79 (Line 12 -> Line 5), by OBJ 3204
+OBJ REACHES 614 -> 79 (Line 26 -> Line 5), by OBJ 2994
+OBJ REACHES 458 -> 79 (Line 20 -> Line 5), by OBJ 3084
+OBJ REACHES 432 -> 79 (Line 19 -> Line 5), by OBJ 3099
+OBJ REACHES 172 -> 79 (Line 9 -> Line 5), by OBJ 3249
+OBJ REACHES 588 -> 79 (Line 25 -> Line 5), by OBJ 3009
+OBJ REACHES 94 -> 79 (Line 6 -> Line 5), by OBJ 3294
+OBJ REACHES 666 -> 79 (Line 28 -> Line 5), by OBJ 2964
+OBJ REACHES 406 -> 79 (Line 18 -> Line 5), by OBJ 3114
+OBJ REACHES 562 -> 79 (Line 24 -> Line 5), by OBJ 3024
+OBJ REACHES 198 -> 79 (Line 10 -> Line 5), by OBJ 3234
+OBJ REACHES 796 -> 79 (Line 33 -> Line 5), by OBJ 2890
+OBJ REACHES 68 -> 79 (Line 5 -> Line 5), by OBJ 3309
+OBJ REACHES 354 -> 79 (Line 16 -> Line 5), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+80 handle result: obj_nodes=['2199'], name=v, name_nodes=['3321']
+Running Line 5 to 5
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+90 handle result: obj_nodes=['2890'], name=v, name_nodes=['3321']
+CALLS 105 -> 68 (Line 6 -> Line 5) h3
+109 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=108 line=6 obj=2890 branch=B2_nonpromise
+108 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 105 (Line 22 -> Line 6), by OBJ 3054
+OBJ REACHES 744 -> 105 (Line 31 -> Line 6), by OBJ 2919
+OBJ REACHES 276 -> 105 (Line 13 -> Line 6), by OBJ 3189
+OBJ REACHES 146 -> 105 (Line 8 -> Line 6), by OBJ 3264
+OBJ REACHES 770 -> 105 (Line 32 -> Line 6), by OBJ 2904
+OBJ REACHES 718 -> 105 (Line 30 -> Line 6), by OBJ 2934
+OBJ REACHES 120 -> 105 (Line 7 -> Line 6), by OBJ 3279
+OBJ REACHES 302 -> 105 (Line 14 -> Line 6), by OBJ 3174
+OBJ REACHES 328 -> 105 (Line 15 -> Line 6), by OBJ 3159
+OBJ REACHES 640 -> 105 (Line 27 -> Line 6), by OBJ 2979
+OBJ REACHES 796 -> 105 (Line 33 -> Line 6), by OBJ 2886
+OBJ REACHES 380 -> 105 (Line 17 -> Line 6), by OBJ 3129
+OBJ REACHES 484 -> 105 (Line 21 -> Line 6), by OBJ 3069
+OBJ REACHES 692 -> 105 (Line 29 -> Line 6), by OBJ 2949
+OBJ REACHES 536 -> 105 (Line 23 -> Line 6), by OBJ 3039
+OBJ REACHES 224 -> 105 (Line 11 -> Line 6), by OBJ 3219
+OBJ REACHES 250 -> 105 (Line 12 -> Line 6), by OBJ 3204
+OBJ REACHES 614 -> 105 (Line 26 -> Line 6), by OBJ 2994
+OBJ REACHES 458 -> 105 (Line 20 -> Line 6), by OBJ 3084
+OBJ REACHES 432 -> 105 (Line 19 -> Line 6), by OBJ 3099
+OBJ REACHES 172 -> 105 (Line 9 -> Line 6), by OBJ 3249
+OBJ REACHES 588 -> 105 (Line 25 -> Line 6), by OBJ 3009
+OBJ REACHES 94 -> 105 (Line 6 -> Line 6), by OBJ 3294
+OBJ REACHES 666 -> 105 (Line 28 -> Line 6), by OBJ 2964
+OBJ REACHES 406 -> 105 (Line 18 -> Line 6), by OBJ 3114
+OBJ REACHES 562 -> 105 (Line 24 -> Line 6), by OBJ 3024
+OBJ REACHES 198 -> 105 (Line 10 -> Line 6), by OBJ 3234
+OBJ REACHES 796 -> 105 (Line 33 -> Line 6), by OBJ 2890
+OBJ REACHES 354 -> 105 (Line 16 -> Line 6), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+106 handle result: obj_nodes=['2199'], name=v, name_nodes=['3306']
+Running Line 6 to 6
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+116 handle result: obj_nodes=['2890'], name=v, name_nodes=['3306']
+CALLS 131 -> 94 (Line 7 -> Line 6) h4
+135 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=134 line=7 obj=2890 branch=B2_nonpromise
+134 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 131 (Line 22 -> Line 7), by OBJ 3054
+OBJ REACHES 744 -> 131 (Line 31 -> Line 7), by OBJ 2919
+OBJ REACHES 276 -> 131 (Line 13 -> Line 7), by OBJ 3189
+OBJ REACHES 146 -> 131 (Line 8 -> Line 7), by OBJ 3264
+OBJ REACHES 770 -> 131 (Line 32 -> Line 7), by OBJ 2904
+OBJ REACHES 718 -> 131 (Line 30 -> Line 7), by OBJ 2934
+OBJ REACHES 120 -> 131 (Line 7 -> Line 7), by OBJ 3279
+OBJ REACHES 302 -> 131 (Line 14 -> Line 7), by OBJ 3174
+OBJ REACHES 328 -> 131 (Line 15 -> Line 7), by OBJ 3159
+OBJ REACHES 640 -> 131 (Line 27 -> Line 7), by OBJ 2979
+OBJ REACHES 796 -> 131 (Line 33 -> Line 7), by OBJ 2886
+OBJ REACHES 380 -> 131 (Line 17 -> Line 7), by OBJ 3129
+OBJ REACHES 484 -> 131 (Line 21 -> Line 7), by OBJ 3069
+OBJ REACHES 692 -> 131 (Line 29 -> Line 7), by OBJ 2949
+OBJ REACHES 536 -> 131 (Line 23 -> Line 7), by OBJ 3039
+OBJ REACHES 224 -> 131 (Line 11 -> Line 7), by OBJ 3219
+OBJ REACHES 250 -> 131 (Line 12 -> Line 7), by OBJ 3204
+OBJ REACHES 614 -> 131 (Line 26 -> Line 7), by OBJ 2994
+OBJ REACHES 458 -> 131 (Line 20 -> Line 7), by OBJ 3084
+OBJ REACHES 432 -> 131 (Line 19 -> Line 7), by OBJ 3099
+OBJ REACHES 172 -> 131 (Line 9 -> Line 7), by OBJ 3249
+OBJ REACHES 588 -> 131 (Line 25 -> Line 7), by OBJ 3009
+OBJ REACHES 666 -> 131 (Line 28 -> Line 7), by OBJ 2964
+OBJ REACHES 406 -> 131 (Line 18 -> Line 7), by OBJ 3114
+OBJ REACHES 562 -> 131 (Line 24 -> Line 7), by OBJ 3024
+OBJ REACHES 198 -> 131 (Line 10 -> Line 7), by OBJ 3234
+OBJ REACHES 796 -> 131 (Line 33 -> Line 7), by OBJ 2890
+OBJ REACHES 354 -> 131 (Line 16 -> Line 7), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+132 handle result: obj_nodes=['2199'], name=v, name_nodes=['3291']
+Running Line 7 to 7
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+142 handle result: obj_nodes=['2890'], name=v, name_nodes=['3291']
+CALLS 157 -> 120 (Line 8 -> Line 7) h5
+161 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=160 line=8 obj=2890 branch=B2_nonpromise
+160 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 157 (Line 22 -> Line 8), by OBJ 3054
+OBJ REACHES 744 -> 157 (Line 31 -> Line 8), by OBJ 2919
+OBJ REACHES 276 -> 157 (Line 13 -> Line 8), by OBJ 3189
+OBJ REACHES 146 -> 157 (Line 8 -> Line 8), by OBJ 3264
+OBJ REACHES 770 -> 157 (Line 32 -> Line 8), by OBJ 2904
+OBJ REACHES 718 -> 157 (Line 30 -> Line 8), by OBJ 2934
+OBJ REACHES 302 -> 157 (Line 14 -> Line 8), by OBJ 3174
+OBJ REACHES 328 -> 157 (Line 15 -> Line 8), by OBJ 3159
+OBJ REACHES 640 -> 157 (Line 27 -> Line 8), by OBJ 2979
+OBJ REACHES 796 -> 157 (Line 33 -> Line 8), by OBJ 2886
+OBJ REACHES 380 -> 157 (Line 17 -> Line 8), by OBJ 3129
+OBJ REACHES 484 -> 157 (Line 21 -> Line 8), by OBJ 3069
+OBJ REACHES 692 -> 157 (Line 29 -> Line 8), by OBJ 2949
+OBJ REACHES 536 -> 157 (Line 23 -> Line 8), by OBJ 3039
+OBJ REACHES 224 -> 157 (Line 11 -> Line 8), by OBJ 3219
+OBJ REACHES 250 -> 157 (Line 12 -> Line 8), by OBJ 3204
+OBJ REACHES 614 -> 157 (Line 26 -> Line 8), by OBJ 2994
+OBJ REACHES 458 -> 157 (Line 20 -> Line 8), by OBJ 3084
+OBJ REACHES 432 -> 157 (Line 19 -> Line 8), by OBJ 3099
+OBJ REACHES 172 -> 157 (Line 9 -> Line 8), by OBJ 3249
+OBJ REACHES 588 -> 157 (Line 25 -> Line 8), by OBJ 3009
+OBJ REACHES 666 -> 157 (Line 28 -> Line 8), by OBJ 2964
+OBJ REACHES 406 -> 157 (Line 18 -> Line 8), by OBJ 3114
+OBJ REACHES 562 -> 157 (Line 24 -> Line 8), by OBJ 3024
+OBJ REACHES 198 -> 157 (Line 10 -> Line 8), by OBJ 3234
+OBJ REACHES 796 -> 157 (Line 33 -> Line 8), by OBJ 2890
+OBJ REACHES 354 -> 157 (Line 16 -> Line 8), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+158 handle result: obj_nodes=['2199'], name=v, name_nodes=['3276']
+Running Line 8 to 8
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+168 handle result: obj_nodes=['2890'], name=v, name_nodes=['3276']
+CALLS 183 -> 146 (Line 9 -> Line 8) h6
+187 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=186 line=9 obj=2890 branch=B2_nonpromise
+186 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 183 (Line 22 -> Line 9), by OBJ 3054
+OBJ REACHES 744 -> 183 (Line 31 -> Line 9), by OBJ 2919
+OBJ REACHES 276 -> 183 (Line 13 -> Line 9), by OBJ 3189
+OBJ REACHES 770 -> 183 (Line 32 -> Line 9), by OBJ 2904
+OBJ REACHES 718 -> 183 (Line 30 -> Line 9), by OBJ 2934
+OBJ REACHES 302 -> 183 (Line 14 -> Line 9), by OBJ 3174
+OBJ REACHES 328 -> 183 (Line 15 -> Line 9), by OBJ 3159
+OBJ REACHES 640 -> 183 (Line 27 -> Line 9), by OBJ 2979
+OBJ REACHES 796 -> 183 (Line 33 -> Line 9), by OBJ 2886
+OBJ REACHES 380 -> 183 (Line 17 -> Line 9), by OBJ 3129
+OBJ REACHES 484 -> 183 (Line 21 -> Line 9), by OBJ 3069
+OBJ REACHES 692 -> 183 (Line 29 -> Line 9), by OBJ 2949
+OBJ REACHES 536 -> 183 (Line 23 -> Line 9), by OBJ 3039
+OBJ REACHES 224 -> 183 (Line 11 -> Line 9), by OBJ 3219
+OBJ REACHES 250 -> 183 (Line 12 -> Line 9), by OBJ 3204
+OBJ REACHES 614 -> 183 (Line 26 -> Line 9), by OBJ 2994
+OBJ REACHES 458 -> 183 (Line 20 -> Line 9), by OBJ 3084
+OBJ REACHES 432 -> 183 (Line 19 -> Line 9), by OBJ 3099
+OBJ REACHES 172 -> 183 (Line 9 -> Line 9), by OBJ 3249
+OBJ REACHES 588 -> 183 (Line 25 -> Line 9), by OBJ 3009
+OBJ REACHES 666 -> 183 (Line 28 -> Line 9), by OBJ 2964
+OBJ REACHES 406 -> 183 (Line 18 -> Line 9), by OBJ 3114
+OBJ REACHES 562 -> 183 (Line 24 -> Line 9), by OBJ 3024
+OBJ REACHES 198 -> 183 (Line 10 -> Line 9), by OBJ 3234
+OBJ REACHES 796 -> 183 (Line 33 -> Line 9), by OBJ 2890
+OBJ REACHES 354 -> 183 (Line 16 -> Line 9), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+184 handle result: obj_nodes=['2199'], name=v, name_nodes=['3261']
+Running Line 9 to 9
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+194 handle result: obj_nodes=['2890'], name=v, name_nodes=['3261']
+CALLS 209 -> 172 (Line 10 -> Line 9) h7
+213 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=212 line=10 obj=2890 branch=B2_nonpromise
+212 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 209 (Line 22 -> Line 10), by OBJ 3054
+OBJ REACHES 744 -> 209 (Line 31 -> Line 10), by OBJ 2919
+OBJ REACHES 276 -> 209 (Line 13 -> Line 10), by OBJ 3189
+OBJ REACHES 770 -> 209 (Line 32 -> Line 10), by OBJ 2904
+OBJ REACHES 718 -> 209 (Line 30 -> Line 10), by OBJ 2934
+OBJ REACHES 302 -> 209 (Line 14 -> Line 10), by OBJ 3174
+OBJ REACHES 328 -> 209 (Line 15 -> Line 10), by OBJ 3159
+OBJ REACHES 640 -> 209 (Line 27 -> Line 10), by OBJ 2979
+OBJ REACHES 796 -> 209 (Line 33 -> Line 10), by OBJ 2886
+OBJ REACHES 380 -> 209 (Line 17 -> Line 10), by OBJ 3129
+OBJ REACHES 484 -> 209 (Line 21 -> Line 10), by OBJ 3069
+OBJ REACHES 692 -> 209 (Line 29 -> Line 10), by OBJ 2949
+OBJ REACHES 536 -> 209 (Line 23 -> Line 10), by OBJ 3039
+OBJ REACHES 224 -> 209 (Line 11 -> Line 10), by OBJ 3219
+OBJ REACHES 250 -> 209 (Line 12 -> Line 10), by OBJ 3204
+OBJ REACHES 614 -> 209 (Line 26 -> Line 10), by OBJ 2994
+OBJ REACHES 458 -> 209 (Line 20 -> Line 10), by OBJ 3084
+OBJ REACHES 432 -> 209 (Line 19 -> Line 10), by OBJ 3099
+OBJ REACHES 588 -> 209 (Line 25 -> Line 10), by OBJ 3009
+OBJ REACHES 666 -> 209 (Line 28 -> Line 10), by OBJ 2964
+OBJ REACHES 406 -> 209 (Line 18 -> Line 10), by OBJ 3114
+OBJ REACHES 562 -> 209 (Line 24 -> Line 10), by OBJ 3024
+OBJ REACHES 198 -> 209 (Line 10 -> Line 10), by OBJ 3234
+OBJ REACHES 796 -> 209 (Line 33 -> Line 10), by OBJ 2890
+OBJ REACHES 354 -> 209 (Line 16 -> Line 10), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+210 handle result: obj_nodes=['2199'], name=v, name_nodes=['3246']
+Running Line 10 to 10
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+220 handle result: obj_nodes=['2890'], name=v, name_nodes=['3246']
+CALLS 235 -> 198 (Line 11 -> Line 10) h8
+239 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=238 line=11 obj=2890 branch=B2_nonpromise
+238 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 235 (Line 22 -> Line 11), by OBJ 3054
+OBJ REACHES 744 -> 235 (Line 31 -> Line 11), by OBJ 2919
+OBJ REACHES 276 -> 235 (Line 13 -> Line 11), by OBJ 3189
+OBJ REACHES 770 -> 235 (Line 32 -> Line 11), by OBJ 2904
+OBJ REACHES 718 -> 235 (Line 30 -> Line 11), by OBJ 2934
+OBJ REACHES 302 -> 235 (Line 14 -> Line 11), by OBJ 3174
+OBJ REACHES 328 -> 235 (Line 15 -> Line 11), by OBJ 3159
+OBJ REACHES 640 -> 235 (Line 27 -> Line 11), by OBJ 2979
+OBJ REACHES 796 -> 235 (Line 33 -> Line 11), by OBJ 2886
+OBJ REACHES 380 -> 235 (Line 17 -> Line 11), by OBJ 3129
+OBJ REACHES 484 -> 235 (Line 21 -> Line 11), by OBJ 3069
+OBJ REACHES 692 -> 235 (Line 29 -> Line 11), by OBJ 2949
+OBJ REACHES 536 -> 235 (Line 23 -> Line 11), by OBJ 3039
+OBJ REACHES 224 -> 235 (Line 11 -> Line 11), by OBJ 3219
+OBJ REACHES 250 -> 235 (Line 12 -> Line 11), by OBJ 3204
+OBJ REACHES 614 -> 235 (Line 26 -> Line 11), by OBJ 2994
+OBJ REACHES 458 -> 235 (Line 20 -> Line 11), by OBJ 3084
+OBJ REACHES 432 -> 235 (Line 19 -> Line 11), by OBJ 3099
+OBJ REACHES 588 -> 235 (Line 25 -> Line 11), by OBJ 3009
+OBJ REACHES 666 -> 235 (Line 28 -> Line 11), by OBJ 2964
+OBJ REACHES 406 -> 235 (Line 18 -> Line 11), by OBJ 3114
+OBJ REACHES 562 -> 235 (Line 24 -> Line 11), by OBJ 3024
+OBJ REACHES 796 -> 235 (Line 33 -> Line 11), by OBJ 2890
+OBJ REACHES 354 -> 235 (Line 16 -> Line 11), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+236 handle result: obj_nodes=['2199'], name=v, name_nodes=['3231']
+Running Line 11 to 11
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+246 handle result: obj_nodes=['2890'], name=v, name_nodes=['3231']
+CALLS 261 -> 224 (Line 12 -> Line 11) h9
+265 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=264 line=12 obj=2890 branch=B2_nonpromise
+264 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 261 (Line 22 -> Line 12), by OBJ 3054
+OBJ REACHES 744 -> 261 (Line 31 -> Line 12), by OBJ 2919
+OBJ REACHES 276 -> 261 (Line 13 -> Line 12), by OBJ 3189
+OBJ REACHES 770 -> 261 (Line 32 -> Line 12), by OBJ 2904
+OBJ REACHES 718 -> 261 (Line 30 -> Line 12), by OBJ 2934
+OBJ REACHES 302 -> 261 (Line 14 -> Line 12), by OBJ 3174
+OBJ REACHES 328 -> 261 (Line 15 -> Line 12), by OBJ 3159
+OBJ REACHES 640 -> 261 (Line 27 -> Line 12), by OBJ 2979
+OBJ REACHES 796 -> 261 (Line 33 -> Line 12), by OBJ 2886
+OBJ REACHES 380 -> 261 (Line 17 -> Line 12), by OBJ 3129
+OBJ REACHES 484 -> 261 (Line 21 -> Line 12), by OBJ 3069
+OBJ REACHES 692 -> 261 (Line 29 -> Line 12), by OBJ 2949
+OBJ REACHES 536 -> 261 (Line 23 -> Line 12), by OBJ 3039
+OBJ REACHES 250 -> 261 (Line 12 -> Line 12), by OBJ 3204
+OBJ REACHES 614 -> 261 (Line 26 -> Line 12), by OBJ 2994
+OBJ REACHES 458 -> 261 (Line 20 -> Line 12), by OBJ 3084
+OBJ REACHES 432 -> 261 (Line 19 -> Line 12), by OBJ 3099
+OBJ REACHES 588 -> 261 (Line 25 -> Line 12), by OBJ 3009
+OBJ REACHES 666 -> 261 (Line 28 -> Line 12), by OBJ 2964
+OBJ REACHES 406 -> 261 (Line 18 -> Line 12), by OBJ 3114
+OBJ REACHES 562 -> 261 (Line 24 -> Line 12), by OBJ 3024
+OBJ REACHES 796 -> 261 (Line 33 -> Line 12), by OBJ 2890
+OBJ REACHES 354 -> 261 (Line 16 -> Line 12), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+262 handle result: obj_nodes=['2199'], name=v, name_nodes=['3216']
+Running Line 12 to 12
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+272 handle result: obj_nodes=['2890'], name=v, name_nodes=['3216']
+CALLS 287 -> 250 (Line 13 -> Line 12) h10
+291 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=290 line=13 obj=2890 branch=B2_nonpromise
+290 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 287 (Line 22 -> Line 13), by OBJ 3054
+OBJ REACHES 744 -> 287 (Line 31 -> Line 13), by OBJ 2919
+OBJ REACHES 276 -> 287 (Line 13 -> Line 13), by OBJ 3189
+OBJ REACHES 770 -> 287 (Line 32 -> Line 13), by OBJ 2904
+OBJ REACHES 718 -> 287 (Line 30 -> Line 13), by OBJ 2934
+OBJ REACHES 302 -> 287 (Line 14 -> Line 13), by OBJ 3174
+OBJ REACHES 328 -> 287 (Line 15 -> Line 13), by OBJ 3159
+OBJ REACHES 640 -> 287 (Line 27 -> Line 13), by OBJ 2979
+OBJ REACHES 796 -> 287 (Line 33 -> Line 13), by OBJ 2886
+OBJ REACHES 380 -> 287 (Line 17 -> Line 13), by OBJ 3129
+OBJ REACHES 484 -> 287 (Line 21 -> Line 13), by OBJ 3069
+OBJ REACHES 692 -> 287 (Line 29 -> Line 13), by OBJ 2949
+OBJ REACHES 536 -> 287 (Line 23 -> Line 13), by OBJ 3039
+OBJ REACHES 614 -> 287 (Line 26 -> Line 13), by OBJ 2994
+OBJ REACHES 458 -> 287 (Line 20 -> Line 13), by OBJ 3084
+OBJ REACHES 432 -> 287 (Line 19 -> Line 13), by OBJ 3099
+OBJ REACHES 588 -> 287 (Line 25 -> Line 13), by OBJ 3009
+OBJ REACHES 666 -> 287 (Line 28 -> Line 13), by OBJ 2964
+OBJ REACHES 406 -> 287 (Line 18 -> Line 13), by OBJ 3114
+OBJ REACHES 562 -> 287 (Line 24 -> Line 13), by OBJ 3024
+OBJ REACHES 796 -> 287 (Line 33 -> Line 13), by OBJ 2890
+OBJ REACHES 354 -> 287 (Line 16 -> Line 13), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+288 handle result: obj_nodes=['2199'], name=v, name_nodes=['3201']
+Running Line 13 to 13
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+298 handle result: obj_nodes=['2890'], name=v, name_nodes=['3201']
+CALLS 313 -> 276 (Line 14 -> Line 13) h11
+317 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=316 line=14 obj=2890 branch=B2_nonpromise
+316 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 313 (Line 22 -> Line 14), by OBJ 3054
+OBJ REACHES 744 -> 313 (Line 31 -> Line 14), by OBJ 2919
+OBJ REACHES 770 -> 313 (Line 32 -> Line 14), by OBJ 2904
+OBJ REACHES 718 -> 313 (Line 30 -> Line 14), by OBJ 2934
+OBJ REACHES 302 -> 313 (Line 14 -> Line 14), by OBJ 3174
+OBJ REACHES 328 -> 313 (Line 15 -> Line 14), by OBJ 3159
+OBJ REACHES 640 -> 313 (Line 27 -> Line 14), by OBJ 2979
+OBJ REACHES 796 -> 313 (Line 33 -> Line 14), by OBJ 2886
+OBJ REACHES 380 -> 313 (Line 17 -> Line 14), by OBJ 3129
+OBJ REACHES 484 -> 313 (Line 21 -> Line 14), by OBJ 3069
+OBJ REACHES 692 -> 313 (Line 29 -> Line 14), by OBJ 2949
+OBJ REACHES 536 -> 313 (Line 23 -> Line 14), by OBJ 3039
+OBJ REACHES 614 -> 313 (Line 26 -> Line 14), by OBJ 2994
+OBJ REACHES 458 -> 313 (Line 20 -> Line 14), by OBJ 3084
+OBJ REACHES 432 -> 313 (Line 19 -> Line 14), by OBJ 3099
+OBJ REACHES 588 -> 313 (Line 25 -> Line 14), by OBJ 3009
+OBJ REACHES 666 -> 313 (Line 28 -> Line 14), by OBJ 2964
+OBJ REACHES 406 -> 313 (Line 18 -> Line 14), by OBJ 3114
+OBJ REACHES 562 -> 313 (Line 24 -> Line 14), by OBJ 3024
+OBJ REACHES 796 -> 313 (Line 33 -> Line 14), by OBJ 2890
+OBJ REACHES 354 -> 313 (Line 16 -> Line 14), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+314 handle result: obj_nodes=['2199'], name=v, name_nodes=['3186']
+Running Line 14 to 14
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+324 handle result: obj_nodes=['2890'], name=v, name_nodes=['3186']
+CALLS 339 -> 302 (Line 15 -> Line 14) h12
+343 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=342 line=15 obj=2890 branch=B2_nonpromise
+342 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 339 (Line 22 -> Line 15), by OBJ 3054
+OBJ REACHES 744 -> 339 (Line 31 -> Line 15), by OBJ 2919
+OBJ REACHES 770 -> 339 (Line 32 -> Line 15), by OBJ 2904
+OBJ REACHES 718 -> 339 (Line 30 -> Line 15), by OBJ 2934
+OBJ REACHES 328 -> 339 (Line 15 -> Line 15), by OBJ 3159
+OBJ REACHES 640 -> 339 (Line 27 -> Line 15), by OBJ 2979
+OBJ REACHES 796 -> 339 (Line 33 -> Line 15), by OBJ 2886
+OBJ REACHES 380 -> 339 (Line 17 -> Line 15), by OBJ 3129
+OBJ REACHES 484 -> 339 (Line 21 -> Line 15), by OBJ 3069
+OBJ REACHES 692 -> 339 (Line 29 -> Line 15), by OBJ 2949
+OBJ REACHES 536 -> 339 (Line 23 -> Line 15), by OBJ 3039
+OBJ REACHES 614 -> 339 (Line 26 -> Line 15), by OBJ 2994
+OBJ REACHES 458 -> 339 (Line 20 -> Line 15), by OBJ 3084
+OBJ REACHES 432 -> 339 (Line 19 -> Line 15), by OBJ 3099
+OBJ REACHES 588 -> 339 (Line 25 -> Line 15), by OBJ 3009
+OBJ REACHES 666 -> 339 (Line 28 -> Line 15), by OBJ 2964
+OBJ REACHES 406 -> 339 (Line 18 -> Line 15), by OBJ 3114
+OBJ REACHES 562 -> 339 (Line 24 -> Line 15), by OBJ 3024
+OBJ REACHES 796 -> 339 (Line 33 -> Line 15), by OBJ 2890
+OBJ REACHES 354 -> 339 (Line 16 -> Line 15), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+340 handle result: obj_nodes=['2199'], name=v, name_nodes=['3171']
+Running Line 15 to 15
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+350 handle result: obj_nodes=['2890'], name=v, name_nodes=['3171']
+CALLS 365 -> 328 (Line 16 -> Line 15) h13
+369 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=368 line=16 obj=2890 branch=B2_nonpromise
+368 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 510 -> 365 (Line 22 -> Line 16), by OBJ 3054
+OBJ REACHES 744 -> 365 (Line 31 -> Line 16), by OBJ 2919
+OBJ REACHES 770 -> 365 (Line 32 -> Line 16), by OBJ 2904
+OBJ REACHES 718 -> 365 (Line 30 -> Line 16), by OBJ 2934
+OBJ REACHES 640 -> 365 (Line 27 -> Line 16), by OBJ 2979
+OBJ REACHES 796 -> 365 (Line 33 -> Line 16), by OBJ 2886
+OBJ REACHES 380 -> 365 (Line 17 -> Line 16), by OBJ 3129
+OBJ REACHES 484 -> 365 (Line 21 -> Line 16), by OBJ 3069
+OBJ REACHES 692 -> 365 (Line 29 -> Line 16), by OBJ 2949
+OBJ REACHES 536 -> 365 (Line 23 -> Line 16), by OBJ 3039
+OBJ REACHES 614 -> 365 (Line 26 -> Line 16), by OBJ 2994
+OBJ REACHES 458 -> 365 (Line 20 -> Line 16), by OBJ 3084
+OBJ REACHES 432 -> 365 (Line 19 -> Line 16), by OBJ 3099
+OBJ REACHES 588 -> 365 (Line 25 -> Line 16), by OBJ 3009
+OBJ REACHES 666 -> 365 (Line 28 -> Line 16), by OBJ 2964
+OBJ REACHES 406 -> 365 (Line 18 -> Line 16), by OBJ 3114
+OBJ REACHES 562 -> 365 (Line 24 -> Line 16), by OBJ 3024
+OBJ REACHES 796 -> 365 (Line 33 -> Line 16), by OBJ 2890
+OBJ REACHES 354 -> 365 (Line 16 -> Line 16), by OBJ 3144
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+366 handle result: obj_nodes=['2199'], name=v, name_nodes=['3156']
+Running Line 16 to 16
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+376 handle result: obj_nodes=['2890'], name=v, name_nodes=['3156']
+CALLS 391 -> 354 (Line 17 -> Line 16) h14
+395 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=394 line=17 obj=2890 branch=B2_nonpromise
+394 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 391 (Line 26 -> Line 17), by OBJ 2994
+OBJ REACHES 744 -> 391 (Line 31 -> Line 17), by OBJ 2919
+OBJ REACHES 510 -> 391 (Line 22 -> Line 17), by OBJ 3054
+OBJ REACHES 458 -> 391 (Line 20 -> Line 17), by OBJ 3084
+OBJ REACHES 432 -> 391 (Line 19 -> Line 17), by OBJ 3099
+OBJ REACHES 770 -> 391 (Line 32 -> Line 17), by OBJ 2904
+OBJ REACHES 666 -> 391 (Line 28 -> Line 17), by OBJ 2964
+OBJ REACHES 640 -> 391 (Line 27 -> Line 17), by OBJ 2979
+OBJ REACHES 796 -> 391 (Line 33 -> Line 17), by OBJ 2886
+OBJ REACHES 562 -> 391 (Line 24 -> Line 17), by OBJ 3024
+OBJ REACHES 718 -> 391 (Line 30 -> Line 17), by OBJ 2934
+OBJ REACHES 406 -> 391 (Line 18 -> Line 17), by OBJ 3114
+OBJ REACHES 380 -> 391 (Line 17 -> Line 17), by OBJ 3129
+OBJ REACHES 484 -> 391 (Line 21 -> Line 17), by OBJ 3069
+OBJ REACHES 796 -> 391 (Line 33 -> Line 17), by OBJ 2890
+OBJ REACHES 692 -> 391 (Line 29 -> Line 17), by OBJ 2949
+OBJ REACHES 588 -> 391 (Line 25 -> Line 17), by OBJ 3009
+OBJ REACHES 536 -> 391 (Line 23 -> Line 17), by OBJ 3039
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+392 handle result: obj_nodes=['2199'], name=v, name_nodes=['3141']
+Running Line 17 to 17
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+402 handle result: obj_nodes=['2890'], name=v, name_nodes=['3141']
+CALLS 417 -> 380 (Line 18 -> Line 17) h15
+421 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=420 line=18 obj=2890 branch=B2_nonpromise
+420 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 417 (Line 26 -> Line 18), by OBJ 2994
+OBJ REACHES 744 -> 417 (Line 31 -> Line 18), by OBJ 2919
+OBJ REACHES 510 -> 417 (Line 22 -> Line 18), by OBJ 3054
+OBJ REACHES 458 -> 417 (Line 20 -> Line 18), by OBJ 3084
+OBJ REACHES 432 -> 417 (Line 19 -> Line 18), by OBJ 3099
+OBJ REACHES 770 -> 417 (Line 32 -> Line 18), by OBJ 2904
+OBJ REACHES 666 -> 417 (Line 28 -> Line 18), by OBJ 2964
+OBJ REACHES 640 -> 417 (Line 27 -> Line 18), by OBJ 2979
+OBJ REACHES 796 -> 417 (Line 33 -> Line 18), by OBJ 2886
+OBJ REACHES 562 -> 417 (Line 24 -> Line 18), by OBJ 3024
+OBJ REACHES 718 -> 417 (Line 30 -> Line 18), by OBJ 2934
+OBJ REACHES 406 -> 417 (Line 18 -> Line 18), by OBJ 3114
+OBJ REACHES 484 -> 417 (Line 21 -> Line 18), by OBJ 3069
+OBJ REACHES 796 -> 417 (Line 33 -> Line 18), by OBJ 2890
+OBJ REACHES 692 -> 417 (Line 29 -> Line 18), by OBJ 2949
+OBJ REACHES 588 -> 417 (Line 25 -> Line 18), by OBJ 3009
+OBJ REACHES 536 -> 417 (Line 23 -> Line 18), by OBJ 3039
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+418 handle result: obj_nodes=['2199'], name=v, name_nodes=['3126']
+Running Line 18 to 18
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+428 handle result: obj_nodes=['2890'], name=v, name_nodes=['3126']
+CALLS 443 -> 406 (Line 19 -> Line 18) h16
+447 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=446 line=19 obj=2890 branch=B2_nonpromise
+446 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 443 (Line 26 -> Line 19), by OBJ 2994
+OBJ REACHES 744 -> 443 (Line 31 -> Line 19), by OBJ 2919
+OBJ REACHES 510 -> 443 (Line 22 -> Line 19), by OBJ 3054
+OBJ REACHES 458 -> 443 (Line 20 -> Line 19), by OBJ 3084
+OBJ REACHES 432 -> 443 (Line 19 -> Line 19), by OBJ 3099
+OBJ REACHES 770 -> 443 (Line 32 -> Line 19), by OBJ 2904
+OBJ REACHES 666 -> 443 (Line 28 -> Line 19), by OBJ 2964
+OBJ REACHES 640 -> 443 (Line 27 -> Line 19), by OBJ 2979
+OBJ REACHES 796 -> 443 (Line 33 -> Line 19), by OBJ 2886
+OBJ REACHES 562 -> 443 (Line 24 -> Line 19), by OBJ 3024
+OBJ REACHES 718 -> 443 (Line 30 -> Line 19), by OBJ 2934
+OBJ REACHES 484 -> 443 (Line 21 -> Line 19), by OBJ 3069
+OBJ REACHES 796 -> 443 (Line 33 -> Line 19), by OBJ 2890
+OBJ REACHES 692 -> 443 (Line 29 -> Line 19), by OBJ 2949
+OBJ REACHES 588 -> 443 (Line 25 -> Line 19), by OBJ 3009
+OBJ REACHES 536 -> 443 (Line 23 -> Line 19), by OBJ 3039
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+444 handle result: obj_nodes=['2199'], name=v, name_nodes=['3111']
+Running Line 19 to 19
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+454 handle result: obj_nodes=['2890'], name=v, name_nodes=['3111']
+CALLS 469 -> 432 (Line 20 -> Line 19) h17
+473 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=472 line=20 obj=2890 branch=B2_nonpromise
+472 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 469 (Line 26 -> Line 20), by OBJ 2994
+OBJ REACHES 744 -> 469 (Line 31 -> Line 20), by OBJ 2919
+OBJ REACHES 510 -> 469 (Line 22 -> Line 20), by OBJ 3054
+OBJ REACHES 458 -> 469 (Line 20 -> Line 20), by OBJ 3084
+OBJ REACHES 770 -> 469 (Line 32 -> Line 20), by OBJ 2904
+OBJ REACHES 666 -> 469 (Line 28 -> Line 20), by OBJ 2964
+OBJ REACHES 640 -> 469 (Line 27 -> Line 20), by OBJ 2979
+OBJ REACHES 796 -> 469 (Line 33 -> Line 20), by OBJ 2886
+OBJ REACHES 562 -> 469 (Line 24 -> Line 20), by OBJ 3024
+OBJ REACHES 718 -> 469 (Line 30 -> Line 20), by OBJ 2934
+OBJ REACHES 484 -> 469 (Line 21 -> Line 20), by OBJ 3069
+OBJ REACHES 796 -> 469 (Line 33 -> Line 20), by OBJ 2890
+OBJ REACHES 692 -> 469 (Line 29 -> Line 20), by OBJ 2949
+OBJ REACHES 588 -> 469 (Line 25 -> Line 20), by OBJ 3009
+OBJ REACHES 536 -> 469 (Line 23 -> Line 20), by OBJ 3039
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+470 handle result: obj_nodes=['2199'], name=v, name_nodes=['3096']
+Running Line 20 to 20
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+480 handle result: obj_nodes=['2890'], name=v, name_nodes=['3096']
+CALLS 495 -> 458 (Line 21 -> Line 20) h18
+499 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=498 line=21 obj=2890 branch=B2_nonpromise
+498 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 495 (Line 26 -> Line 21), by OBJ 2994
+OBJ REACHES 744 -> 495 (Line 31 -> Line 21), by OBJ 2919
+OBJ REACHES 510 -> 495 (Line 22 -> Line 21), by OBJ 3054
+OBJ REACHES 770 -> 495 (Line 32 -> Line 21), by OBJ 2904
+OBJ REACHES 666 -> 495 (Line 28 -> Line 21), by OBJ 2964
+OBJ REACHES 640 -> 495 (Line 27 -> Line 21), by OBJ 2979
+OBJ REACHES 796 -> 495 (Line 33 -> Line 21), by OBJ 2886
+OBJ REACHES 562 -> 495 (Line 24 -> Line 21), by OBJ 3024
+OBJ REACHES 718 -> 495 (Line 30 -> Line 21), by OBJ 2934
+OBJ REACHES 484 -> 495 (Line 21 -> Line 21), by OBJ 3069
+OBJ REACHES 796 -> 495 (Line 33 -> Line 21), by OBJ 2890
+OBJ REACHES 692 -> 495 (Line 29 -> Line 21), by OBJ 2949
+OBJ REACHES 588 -> 495 (Line 25 -> Line 21), by OBJ 3009
+OBJ REACHES 536 -> 495 (Line 23 -> Line 21), by OBJ 3039
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+496 handle result: obj_nodes=['2199'], name=v, name_nodes=['3081']
+Running Line 21 to 21
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+506 handle result: obj_nodes=['2890'], name=v, name_nodes=['3081']
+CALLS 521 -> 484 (Line 22 -> Line 21) h19
+525 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=524 line=22 obj=2890 branch=B2_nonpromise
+524 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 521 (Line 26 -> Line 22), by OBJ 2994
+OBJ REACHES 744 -> 521 (Line 31 -> Line 22), by OBJ 2919
+OBJ REACHES 510 -> 521 (Line 22 -> Line 22), by OBJ 3054
+OBJ REACHES 770 -> 521 (Line 32 -> Line 22), by OBJ 2904
+OBJ REACHES 666 -> 521 (Line 28 -> Line 22), by OBJ 2964
+OBJ REACHES 640 -> 521 (Line 27 -> Line 22), by OBJ 2979
+OBJ REACHES 796 -> 521 (Line 33 -> Line 22), by OBJ 2886
+OBJ REACHES 562 -> 521 (Line 24 -> Line 22), by OBJ 3024
+OBJ REACHES 718 -> 521 (Line 30 -> Line 22), by OBJ 2934
+OBJ REACHES 796 -> 521 (Line 33 -> Line 22), by OBJ 2890
+OBJ REACHES 692 -> 521 (Line 29 -> Line 22), by OBJ 2949
+OBJ REACHES 588 -> 521 (Line 25 -> Line 22), by OBJ 3009
+OBJ REACHES 536 -> 521 (Line 23 -> Line 22), by OBJ 3039
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+522 handle result: obj_nodes=['2199'], name=v, name_nodes=['3066']
+Running Line 22 to 22
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+532 handle result: obj_nodes=['2890'], name=v, name_nodes=['3066']
+CALLS 547 -> 510 (Line 23 -> Line 22) h20
+551 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=550 line=23 obj=2890 branch=B2_nonpromise
+550 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 547 (Line 26 -> Line 23), by OBJ 2994
+OBJ REACHES 744 -> 547 (Line 31 -> Line 23), by OBJ 2919
+OBJ REACHES 770 -> 547 (Line 32 -> Line 23), by OBJ 2904
+OBJ REACHES 666 -> 547 (Line 28 -> Line 23), by OBJ 2964
+OBJ REACHES 640 -> 547 (Line 27 -> Line 23), by OBJ 2979
+OBJ REACHES 796 -> 547 (Line 33 -> Line 23), by OBJ 2886
+OBJ REACHES 562 -> 547 (Line 24 -> Line 23), by OBJ 3024
+OBJ REACHES 718 -> 547 (Line 30 -> Line 23), by OBJ 2934
+OBJ REACHES 796 -> 547 (Line 33 -> Line 23), by OBJ 2890
+OBJ REACHES 692 -> 547 (Line 29 -> Line 23), by OBJ 2949
+OBJ REACHES 588 -> 547 (Line 25 -> Line 23), by OBJ 3009
+OBJ REACHES 536 -> 547 (Line 23 -> Line 23), by OBJ 3039
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+548 handle result: obj_nodes=['2199'], name=v, name_nodes=['3051']
+Running Line 23 to 23
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+558 handle result: obj_nodes=['2890'], name=v, name_nodes=['3051']
+CALLS 573 -> 536 (Line 24 -> Line 23) h21
+577 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=576 line=24 obj=2890 branch=B2_nonpromise
+576 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 573 (Line 26 -> Line 24), by OBJ 2994
+OBJ REACHES 744 -> 573 (Line 31 -> Line 24), by OBJ 2919
+OBJ REACHES 770 -> 573 (Line 32 -> Line 24), by OBJ 2904
+OBJ REACHES 666 -> 573 (Line 28 -> Line 24), by OBJ 2964
+OBJ REACHES 640 -> 573 (Line 27 -> Line 24), by OBJ 2979
+OBJ REACHES 796 -> 573 (Line 33 -> Line 24), by OBJ 2886
+OBJ REACHES 562 -> 573 (Line 24 -> Line 24), by OBJ 3024
+OBJ REACHES 718 -> 573 (Line 30 -> Line 24), by OBJ 2934
+OBJ REACHES 796 -> 573 (Line 33 -> Line 24), by OBJ 2890
+OBJ REACHES 692 -> 573 (Line 29 -> Line 24), by OBJ 2949
+OBJ REACHES 588 -> 573 (Line 25 -> Line 24), by OBJ 3009
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+574 handle result: obj_nodes=['2199'], name=v, name_nodes=['3036']
+Running Line 24 to 24
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+584 handle result: obj_nodes=['2890'], name=v, name_nodes=['3036']
+CALLS 599 -> 562 (Line 25 -> Line 24) h22
+603 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=602 line=25 obj=2890 branch=B2_nonpromise
+602 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 599 (Line 26 -> Line 25), by OBJ 2994
+OBJ REACHES 744 -> 599 (Line 31 -> Line 25), by OBJ 2919
+OBJ REACHES 770 -> 599 (Line 32 -> Line 25), by OBJ 2904
+OBJ REACHES 666 -> 599 (Line 28 -> Line 25), by OBJ 2964
+OBJ REACHES 640 -> 599 (Line 27 -> Line 25), by OBJ 2979
+OBJ REACHES 796 -> 599 (Line 33 -> Line 25), by OBJ 2886
+OBJ REACHES 718 -> 599 (Line 30 -> Line 25), by OBJ 2934
+OBJ REACHES 796 -> 599 (Line 33 -> Line 25), by OBJ 2890
+OBJ REACHES 692 -> 599 (Line 29 -> Line 25), by OBJ 2949
+OBJ REACHES 588 -> 599 (Line 25 -> Line 25), by OBJ 3009
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+600 handle result: obj_nodes=['2199'], name=v, name_nodes=['3021']
+Running Line 25 to 25
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+610 handle result: obj_nodes=['2890'], name=v, name_nodes=['3021']
+CALLS 625 -> 588 (Line 26 -> Line 25) h23
+629 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=628 line=26 obj=2890 branch=B2_nonpromise
+628 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 614 -> 625 (Line 26 -> Line 26), by OBJ 2994
+OBJ REACHES 744 -> 625 (Line 31 -> Line 26), by OBJ 2919
+OBJ REACHES 770 -> 625 (Line 32 -> Line 26), by OBJ 2904
+OBJ REACHES 666 -> 625 (Line 28 -> Line 26), by OBJ 2964
+OBJ REACHES 640 -> 625 (Line 27 -> Line 26), by OBJ 2979
+OBJ REACHES 796 -> 625 (Line 33 -> Line 26), by OBJ 2886
+OBJ REACHES 718 -> 625 (Line 30 -> Line 26), by OBJ 2934
+OBJ REACHES 796 -> 625 (Line 33 -> Line 26), by OBJ 2890
+OBJ REACHES 692 -> 625 (Line 29 -> Line 26), by OBJ 2949
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+626 handle result: obj_nodes=['2199'], name=v, name_nodes=['3006']
+Running Line 26 to 26
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+636 handle result: obj_nodes=['2890'], name=v, name_nodes=['3006']
+CALLS 651 -> 614 (Line 27 -> Line 26) h24
+655 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=654 line=27 obj=2890 branch=B2_nonpromise
+654 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 744 -> 651 (Line 31 -> Line 27), by OBJ 2919
+OBJ REACHES 770 -> 651 (Line 32 -> Line 27), by OBJ 2904
+OBJ REACHES 666 -> 651 (Line 28 -> Line 27), by OBJ 2964
+OBJ REACHES 640 -> 651 (Line 27 -> Line 27), by OBJ 2979
+OBJ REACHES 796 -> 651 (Line 33 -> Line 27), by OBJ 2886
+OBJ REACHES 718 -> 651 (Line 30 -> Line 27), by OBJ 2934
+OBJ REACHES 796 -> 651 (Line 33 -> Line 27), by OBJ 2890
+OBJ REACHES 692 -> 651 (Line 29 -> Line 27), by OBJ 2949
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+652 handle result: obj_nodes=['2199'], name=v, name_nodes=['2991']
+Running Line 27 to 27
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+662 handle result: obj_nodes=['2890'], name=v, name_nodes=['2991']
+CALLS 677 -> 640 (Line 28 -> Line 27) h25
+681 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=680 line=28 obj=2890 branch=B2_nonpromise
+680 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 744 -> 677 (Line 31 -> Line 28), by OBJ 2919
+OBJ REACHES 770 -> 677 (Line 32 -> Line 28), by OBJ 2904
+OBJ REACHES 666 -> 677 (Line 28 -> Line 28), by OBJ 2964
+OBJ REACHES 796 -> 677 (Line 33 -> Line 28), by OBJ 2886
+OBJ REACHES 718 -> 677 (Line 30 -> Line 28), by OBJ 2934
+OBJ REACHES 796 -> 677 (Line 33 -> Line 28), by OBJ 2890
+OBJ REACHES 692 -> 677 (Line 29 -> Line 28), by OBJ 2949
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+678 handle result: obj_nodes=['2199'], name=v, name_nodes=['2976']
+Running Line 28 to 28
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+688 handle result: obj_nodes=['2890'], name=v, name_nodes=['2976']
+CALLS 703 -> 666 (Line 29 -> Line 28) h26
+707 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=706 line=29 obj=2890 branch=B2_nonpromise
+706 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 744 -> 703 (Line 31 -> Line 29), by OBJ 2919
+OBJ REACHES 770 -> 703 (Line 32 -> Line 29), by OBJ 2904
+OBJ REACHES 796 -> 703 (Line 33 -> Line 29), by OBJ 2886
+OBJ REACHES 718 -> 703 (Line 30 -> Line 29), by OBJ 2934
+OBJ REACHES 796 -> 703 (Line 33 -> Line 29), by OBJ 2890
+OBJ REACHES 692 -> 703 (Line 29 -> Line 29), by OBJ 2949
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+704 handle result: obj_nodes=['2199'], name=v, name_nodes=['2961']
+Running Line 29 to 29
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+714 handle result: obj_nodes=['2890'], name=v, name_nodes=['2961']
+CALLS 729 -> 692 (Line 30 -> Line 29) h27
+733 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=732 line=30 obj=2890 branch=B2_nonpromise
+732 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 744 -> 729 (Line 31 -> Line 30), by OBJ 2919
+OBJ REACHES 770 -> 729 (Line 32 -> Line 30), by OBJ 2904
+OBJ REACHES 796 -> 729 (Line 33 -> Line 30), by OBJ 2886
+OBJ REACHES 718 -> 729 (Line 30 -> Line 30), by OBJ 2934
+OBJ REACHES 796 -> 729 (Line 33 -> Line 30), by OBJ 2890
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+730 handle result: obj_nodes=['2199'], name=v, name_nodes=['2946']
+Running Line 30 to 30
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+740 handle result: obj_nodes=['2890'], name=v, name_nodes=['2946']
+CALLS 755 -> 718 (Line 31 -> Line 30) h28
+759 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=758 line=31 obj=2890 branch=B2_nonpromise
+758 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 770 -> 755 (Line 32 -> Line 31), by OBJ 2904
+OBJ REACHES 796 -> 755 (Line 33 -> Line 31), by OBJ 2886
+OBJ REACHES 796 -> 755 (Line 33 -> Line 31), by OBJ 2890
+OBJ REACHES 744 -> 755 (Line 31 -> Line 31), by OBJ 2919
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+756 handle result: obj_nodes=['2199'], name=v, name_nodes=['2931']
+Running Line 31 to 31
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+766 handle result: obj_nodes=['2890'], name=v, name_nodes=['2931']
+CALLS 781 -> 744 (Line 32 -> Line 31) h29
+785 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=784 line=32 obj=2890 branch=B2_nonpromise
+784 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 770 -> 781 (Line 32 -> Line 32), by OBJ 2904
+OBJ REACHES 796 -> 781 (Line 33 -> Line 32), by OBJ 2886
+OBJ REACHES 796 -> 781 (Line 33 -> Line 32), by OBJ 2890
+Var v handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+782 handle result: obj_nodes=['2199'], name=v, name_nodes=['2916']
+Running Line 32 to 32
+Var v handle result -> ['2890']
+	2890: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+792 handle result: obj_nodes=['2890'], name=v, name_nodes=['2916']
+CALLS 812 -> 770 (Line 34 -> Line 32) h30
+816 handle result: obj_nodes=['2890'], name=None, name_nodes=[]
+AWAIT-SYNC mode=full ast=815 line=34 obj=2890 branch=B2_nonpromise
+815 handle result: obj_nodes=['2890'], name=None, name_nodes=[], used_objs=['2890']
+OBJ REACHES 796 -> 812 (Line 33 -> Line 34), by OBJ 2886
+OBJ REACHES 796 -> 812 (Line 33 -> Line 34), by OBJ 2890
+Var target handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+813 handle result: obj_nodes=['2199'], name=target, name_nodes=['2901']
+Running Line 35 to 35
+Var cp handle result -> ['2858']
+	2858: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+823 handle result: obj_nodes=['2858'], name=cp, name_nodes=['2268']
+822 handle result: obj_nodes=['2778'], name=cp.exec, name_nodes=['2861']
+add arg command <- ['3356'], scope 3351
+add arguments[1] <- new obj 3363, scope 3351, ast node 822
+add arguments[2] <- new obj 3365, scope 3351, ast node 822
+FUNCTION 837 exec STARTS, SCOPE 3351, DECL OBJ 2778, this OBJs ['2858'], branches []
+BLOCK 847 STARTS, SCOPE 3369
+Running Line 2 to 2
+Var err handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+849 handle result: obj_nodes=['2199'], name=err, name_nodes=['3370']
+Running Line 3 to 3
+Var stdout handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+853 handle result: obj_nodes=['2199'], name=stdout, name_nodes=['3371']
+Running Line 4 to 4
+Var stderr handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+857 handle result: obj_nodes=['2199'], name=stderr, name_nodes=['3372']
+Running Line 5 to 5
+Var command handle result -> ['3356']
+	3356: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'ls /tmp'}
+863 handle result: obj_nodes=['3356'], name=command, name_nodes=['3362']
+Var sink handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+861 handle result: obj_nodes=['2199'], name=sink, name_nodes=['3373']
+Running Line 6 to 6
+Name node sink_hqbpillvul_exec not found, create name node
+Var sink_hqbpillvul_exec handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+866 handle result: obj_nodes=['2199'], name=sink_hqbpillvul_exec, name_nodes=['3389']
+Var sink handle result -> ['3356']
+	3356: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'ls /tmp'}
+869 handle result: obj_nodes=['3356'], name=sink, name_nodes=['3373']
+add arg arguments[0] <- ['3356'], scope 3402
+add arguments[1] <- new obj 3408, scope 3402, ast node 865
+add arguments[2] <- new obj 3410, scope 3402, ast node 865
+FUNCTION 3390 {anonymous} STARTS, SCOPE 3402, DECL OBJ 3395, this OBJs ['1051'], branches []
+CALLS 865 -> 3390 (Line 6 -> Line ?) sink_hqbpillvul_exec
+865 handle result: obj_nodes=['3414'], name=None, name_nodes=[], used_objs=['3356']
+OBJ REACHES 822 -> 865 (Line 35 -> Line 6), by OBJ 3356
+Running Line 7 to 7
+Name node callback1 not found, create name node
+Var callback1 handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+872 handle result: obj_nodes=['2199'], name=callback1, name_nodes=['3417']
+Var err handle result -> ['3374']
+	3374: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+875 handle result: obj_nodes=['3374'], name=err, name_nodes=['3370']
+Var stdout handle result -> ['3379']
+	3379: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+877 handle result: obj_nodes=['3379'], name=stdout, name_nodes=['3371']
+Var stderr handle result -> ['3384']
+	3384: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+879 handle result: obj_nodes=['3384'], name=stderr, name_nodes=['3372']
+add arg arguments[0] <- ['3374'], scope 3430
+add arg arguments[1] <- ['3379'], scope 3430
+add arg arguments[2] <- ['3384'], scope 3430
+FUNCTION 3418 {anonymous} STARTS, SCOPE 3430, DECL OBJ 3423, this OBJs ['1051'], branches []
+CALLS 871 -> 3418 (Line 7 -> Line ?) callback1
+871 handle result: obj_nodes=['3440'], name=None, name_nodes=[], used_objs=['3374', '3384', '3379']
+OBJ REACHES 848 -> 871 (Line 2 -> Line 7), by OBJ 3374
+OBJ REACHES 856 -> 871 (Line 4 -> Line 7), by OBJ 3384
+OBJ REACHES 852 -> 871 (Line 3 -> Line 7), by OBJ 3379
+Running Line 8 to 8
+Name node callback2 not found, create name node
+Var callback2 handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+882 handle result: obj_nodes=['2199'], name=callback2, name_nodes=['3443']
+Var err handle result -> ['3374']
+	3374: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+885 handle result: obj_nodes=['3374'], name=err, name_nodes=['3370']
+Var stdout handle result -> ['3379']
+	3379: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+887 handle result: obj_nodes=['3379'], name=stdout, name_nodes=['3371']
+Var stderr handle result -> ['3384']
+	3384: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+889 handle result: obj_nodes=['3384'], name=stderr, name_nodes=['3372']
+add arg arguments[0] <- ['3374'], scope 3456
+add arg arguments[1] <- ['3379'], scope 3456
+add arg arguments[2] <- ['3384'], scope 3456
+FUNCTION 3444 {anonymous} STARTS, SCOPE 3456, DECL OBJ 3449, this OBJs ['1051'], branches []
+CALLS 881 -> 3444 (Line 8 -> Line ?) callback2
+881 handle result: obj_nodes=['3466'], name=None, name_nodes=[], used_objs=['3374', '3384', '3379']
+OBJ REACHES 848 -> 881 (Line 2 -> Line 8), by OBJ 3374
+OBJ REACHES 856 -> 881 (Line 4 -> Line 8), by OBJ 3384
+OBJ REACHES 852 -> 881 (Line 3 -> Line 8), by OBJ 3379
+CALLS 822 -> 837 (Line 35 -> Line 1) cp.exec
+822 handle result: obj_nodes=[], name=None, name_nodes=[]
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js
+Line 35	  cp.exec('ls ' + '/tmp');
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js
+Line 35	  cp.exec('ls ' + '/tmp');
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 5 -> 1923 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['2868'], name=None, name_nodes=[]
+Var main_func handle result -> ['2199']
+	2199: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+6 handle result: obj_nodes=['2199'], name=main_func, name_nodes=['2238']
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/scale/chain_safe_30.js
+Line 35	  cp.exec('ls ' + '/tmp');
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

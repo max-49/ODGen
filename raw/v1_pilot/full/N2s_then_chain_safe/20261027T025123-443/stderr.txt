@@ -1,0 +1,45 @@
+[92m|Checker| success: [['26', '42', '72', '116']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 3	module.exports = async function listDir(dir) {
+  var target = await Promise.resolve(dir).then(function (x) { return '/tmp'; });
+  cp.exec('ls ' + target);
+};
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 4	  var target = await Promise.resolve(dir).then(function (x) { return '/tmp'; });
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 5	  cp.exec('ls ' + target);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['26', '42', '72', '116']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 3	module.exports = async function listDir(dir) {
+  var target = await Promise.resolve(dir).then(function (x) { return '/tmp'; });
+  cp.exec('ls ' + target);
+};
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 4	  var target = await Promise.resolve(dir).then(function (x) { return '/tmp'; });
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 5	  cp.exec('ls ' + target);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['26', '42', '72', '116']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 3	module.exports = async function listDir(dir) {
+  var target = await Promise.resolve(dir).then(function (x) { return '/tmp'; });
+  cp.exec('ls ' + target);
+};
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 4	  var target = await Promise.resolve(dir).then(function (x) { return '/tmp'; });
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/N2s_then_chain_safe.js
+Line 5	  cp.exec('ls ' + target);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

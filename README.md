@@ -1,96 +1,132 @@
-# ODGen
-ODGen is a JavaScript static analysis tool to detect vulnerabilities in Node.js packages. This project is written in Python and JavaScript and the source code is included in the repository. 
+# When `await` breaks the graph: restoring data flow through async code in ODGen
 
-## Hello Reviewers
-If you are the AE reviewer, please come here first! [README\_for\_AE\_reviewers.md](./README_for_AE_reviewers.md)
+CSEC 759 (Advanced Software Security Analysis, RIT, Fall 2026) final project — Massimo (mrm8990).
 
-## Installation
-Please check out [INSTALL.md](./INSTALL.md) for the detailed instruction of the installation.
+[ODGen](https://github.com/Song-Li/ODGen) (Li et al., USENIX Security 2022) finds Node.js package vulnerabilities by
+building an Object Dependence Graph and querying it for data flow from attacker input to sinks. It loses a tainted
+value whenever the value passes through `await`:
 
-## Usage
-Use the following arugments to run the tool:
+```js
+var cp = require('child_process');
+async function normalize(name) { return name; }
+module.exports = async function listDir(dir) {
+  var target = await normalize(dir);   // ODGen: target -> undefined
+  cp.exec('ls ' + target);             // injectable in Node, not reported by ODGen
+};
+```
+
+This project changes one ODGen handler so that `await` evaluates immediately when its value is already determined:
+to a settled promise's fulfilled value (**B1**) or to a non-promise operand itself (**B2**); pending promises keep the
+original path (**B3**). No sink list, checker or query changes (+110/−1 lines in two files).
+
+| Result | Baseline (c5157ee) | Fix |
+|---|---|---|
+| Pilot, 19 vulnerable cases detected | 7 | 14 |
+| Pilot, 4 safe cases flagged | 1 | 1 (same case) |
+| SecBench.js, 136 real packages detected | 87 | 87 (0 verdicts changed) |
+| SecBench.js mean wall time (112 packages) | 1.41 s | 1.40 s |
+| Await chains detected (N = 1–75, 8 lengths) | 0/8 | 8/8 |
+
+Full write-up: [`report/final_report.pdf`](report/final_report.pdf) · slides: [`slides/final_presentation.pdf`](slides/final_presentation.pdf)
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `ODGen/` | The modified ODGen (upstream c5157ee + this project's change). The change itself: `ODGen/src/plugins/internal/handlers/await_.py` and `ODGen/src/plugins/internal/modeled_js_builtins.py` (lines ~1930, ~1957); the same change as a patch in `patches/a3-await-sync.patch`. |
+| `scripts/` | Setup, experiment runners and table builders (see below) |
+| `tests/smoke_test.sh` | 9-check reproduction path (~1 minute) |
+| `cases/` | 23 pilot cases (`cases.csv` lists role, checker and expected label) and generated scaling chains (`cases/scale/`) |
+| `secbench/` | SecBench.js package list used (`secbench_list.tsv`) and the `await` prevalence scan (`secbench_await_scan.csv`) |
+| `environment/` | Pinned Python (`pyproject.toml`, `uv.lock`) and Node (`node/`) dependencies, and `notes.txt` on deviations from the artifact's installer |
+| `raw/` | One directory per run with `meta.txt` (command, commit, diff hash, versions, host, status, verdict, time, RSS, graph size, await decisions), stdout/stderr and ODGen logs. Failed, timed-out and interrupted runs are kept (`raw/_dev/`). |
+| `derived/` | Tables built from `raw/` only: `summary.md`, `pilot_table.md`, `ablation_table.md`, `scaling_table.md`, `graph_diff_P1.md`, `secbench_summary.md`, `secbench_runs.csv` |
+| `notes/` | Decision log (`decisions.md`), predictions written before runs (`prediction_before_runs.md`, `prediction_secbench.md`), AI-use log (`ai-use.md`) |
+| `patches/` | Final patch, v1 patch and v1→v2 patch |
+| `docs/a3/` | Assignment 3 report and README (prototype milestone) |
+| `report/`, `slides/` | Final report and presentation |
+
+## Requirements
+
+git, [uv](https://docs.astral.sh/uv/) (installs Python 3.11 itself), Node.js ≥ 18 with npm, GNU `time` (`/usr/bin/time`).
+All reported runs: Linux aarch64 VM (4 vCPU, 3 GB RAM) on Apple Silicon, Python 3.11.17, Node 22.23.4,
+networkx 3.6.1, esprima 4.0.1, Babel 7.29.7. ODGen needs roughly 100 MB RAM per pilot case; a few SecBench.js
+packages need up to 3 GB.
+
+## Setup (~3 minutes)
 
 ```bash
-python3 odgen.py	[-h] [-p] [-m] [-q] [-s] [-a] [--timeout TIMEOUT] [-l LIST] [--install] 
-		[--max-rep MAX_REP] [--nodejs] [--pre-timeout PRE_TIMEOUT]
-		[--max-file-stack MAX_FILE_STACK] [--skip-func SKIP_FUNC] [--run-env RUN_ENV] 
-		[--no-file-based] [--parallel PARALLEL] [input_file]
+scripts/setup_a3.sh
 ```
 
-| Argument | Description |
-| -------- | ----------- |
-| `input_file` | The path to the input file. It can be a Node.js package directory or a JavaScript file |
-| `-t VUL_TYPE, --vul-type VUL_TYPE` | Set the vulneralbility type, for now, it can be "os\_command", "code\_exec", "proto\_pollution", "ipt", "xss" and "path\_traversal"|
-| `-p, --print` | Print logs to console, instead of files. |
-| `-m, --module` | Module mode. Indicate the input is a module, instead of a script. |
-| `-q, --exit` | Exit the analysis immediately when vulnerability is found. Do not use this if you need a complete graph. |
-| `-s, --single-branch` | Single branch mode (or single execution). If set, ODGen will disable the branch-sensitive mode. |
-| `-a, --run-all` | Run all exported functions in module.exports of **all** analyzed files even if the file is not the entrance file.|
-| `--timeout TIMEOUT`| The timeout(in seconds) of running a single module for one time. (Optimizations may run a module multiple times. This is the timeout for a single run.)|
-| `-l, --list LIST`| Run a list of files/packages. Each line of the file contains the path to a file/package. |
-| `--install`| Download the source code of a list of packages to the --run-env location. |
-| `--max-rep MAX_REP`| If set, every function can only exsits in the call stack for at most MAX_REP times. (To prevent too many levels of recursive calls)| 
-| `--nodejs`| Node.js mode. Indicate the input is a Node.js package. |
-| `--pre-timeout PRE_TIMEOUT`| The timeout(in seconds) for preparing the environment before running the prioritized functions. Defaults to 30.|
-| `--max-file-stack MAX_FILE_STACK`| The max depth of the required file stack. |
-| `--skip-func SKIP_FUNC`| Skip a list of functions, separated by "," .|
-| `--run-env ENV_DIR` | Set the running environment location.|
-| `--add-sinks SINK_FUNCS` | If set, ODGen will treat the added function names as sink functions, separated by ","|
-| `--no-file-based`| Only detect the vulnerabilities that can be directly accessed from the main entrance of the package. |
-| `--parallel PARALLEL`| Run a list of packages parallelly in PARALLEL threads. Only works together with --list argument. |
+This clones the pristine baseline into `ODGen-baseline/` (Song-Li/ODGen @ c5157ee, never modified; the harness refuses to
+run it if tracked files change), installs the pinned dependencies into both checkouts, and runs the authors' 6 tests in
+each (expected: `Ran 6 tests ... OK`).
 
-Once the command is finished, the tool will output the detecting result, and if any vulnerability is found, it will also output the location of the vulnerability and the attack path. 
-
-### Command-line example
-Here is an example to show how to use our command-line based tool:
-
-```shell
-$ python3 ./odgen.py ./tests/packages/command_injection/os_command.js -m -a -q -t os_command
-```
-
-Or to analyze a Node.js package, you can run a command like:
-
-```shell
-$ python3 ./odgen.py ./tests/packages/prototype_pollution/confucious@0.0.12 -maq -t proto_pollution
-```
-
-We also create a sample module with a prototype pollution vulnerability. You can test it by running:
-
-```shell
-$ python3 ./odgen.py ./tests/packages/prototype_pollution/pp.js -m -a -q -t proto_pollution
-```
-
-In this example, the output of the command-line based interface will be like:
+## Quick check (~1 minute)
 
 ```bash
-Prototype pollution detected at node 49 (Line 4)
-|Checker| Dataflow of Object Property:
-Attack Path:
-==========================
-$FilePath$ODGen/tests/packages/pp.js
-Line 11	function pp(key1, key2, value) {
-$FilePath$ODGen/tests/packages/pp.js
-Line 7	  var mid = val + " ";
-$FilePath$ODGen/tests/packages/pp.js
-Line 4	  proto[key2] = value;
-
-
-|Checker| Dataflow of Assigned Value:
-Attack Path:
-==========================
-$FilePath$ODGen/tests/packages/pp.js
-Line 11	function pp(key1, key2, value) {
-$FilePath$ODGen/tests/packages/pp.js
-Line 4	  proto[key2] = value;
-
-
-|Checker| Polluted Built-in Prototype:
-Attack Path:
-==========================
-$FilePath$None
-Object.prototype
-$FilePath$ODGen/tests/packages/pp.js
-Line 4	  proto[key2] = value;
+tests/smoke_test.sh
 ```
 
-Note that **ODGen** only outputs data-flows, which means that a statement is included in the path only when a new **object** is created and the created object will influence the result. For example, line 7 is included in the result because at line 7, *val + " "* creates a new object. While at line 12, even *tmp* is a new variable, it points to the created object at line 7, and no new object is created at line 12, **ODGen** will not include this statement in the result. 
+Expected output (exit status 0):
+
+```
+PASS [baseline] P1 -> NOT_DETECTED
+PASS [full] P1 -> DETECTED
+PASS [nonpromise_only] P1 -> DETECTED
+PASS [settled_only] P1 -> NOT_DETECTED
+PASS [baseline] C1 -> DETECTED
+PASS [full] C1 -> DETECTED
+PASS [baseline] r5_new_promise -> NOT_DETECTED
+PASS [full] r5_new_promise -> DETECTED
+PASS [full] N2s_then_chain_safe -> NOT_DETECTED
+```
+
+`scripts/demo.sh` walks through P1 step by step: Node ground truth, baseline, fix, and the ablation.
+
+## Reproducing the results
+
+Configurations: `CONFIG=baseline` runs `ODGen-baseline/`; `full | settled_only | nonpromise_only | off` run `ODGen/`
+with `ODGEN_AWAIT_MODE` set (B1+B2 | B1 only | B2 only | change disabled).
+
+| Experiment | Command | Time (4 vCPU) | Output |
+|---|---|---|---|
+| One case | `CONFIG=full scripts/run_case.sh cases/P1_await_async_helper.js os_command` | ~1 s | `raw/full/P1_await_async_helper/<ts>/` |
+| Ground truth (Node, no ODGen) | `scripts/run_ground_truth.sh` | < 1 min | `raw/ground_truth/` |
+| Pilot + ablation, 3 runs | `scripts/run_all.sh 3` | ~3 min | `derived/pilot_table.md`, `ablation_table.md`, `summary.md` |
+| Scaling chains, 3 runs | `scripts/run_scaling.sh 3 1 5 10 20 30 40 50 75 100` | ~3 min | `derived/scaling_table.md` |
+| P1 graph comparison | `scripts/graph_diff.sh cases/P1_await_async_helper.js` | < 1 min | `derived/graph_diff_P1.md` |
+| SecBench.js packages | `CLASSES="command-injection code-injection" scripts/fetch_secbench.sh` | ~3 min | `~/secbench_pkgs/` (npm downloads) |
+| | `scripts/make_workers.sh` | < 1 min | 4+4 ODGen copies in `~/work/` |
+| | `SEED=0 scripts/run_secbench_chunk.sh` (repeat until `pending=0`) | ~15 min | `raw/secbench/seed0/` |
+| | `python3 scripts/make_secbench_table.py` | seconds | `derived/secbench_summary.md`, `secbench_runs.csv` |
+
+SecBench.js runs use package mode (`--nodejs -a -q`), `--timeout 60` with a 75 s hard wall cap, and
+`PYTHONHASHSEED=0` for both versions (ODGen's package mode explores in hash order; see the report, Section 6.2).
+`run_secbench_chunk.sh` is resumable because the VM used imposed a per-command time limit. One package
+(@thi.ng/egf) was rerun alone after an out-of-memory kill in the parallel batch (`raw/secbench_isolated/`).
+
+To keep the repository small, ODGen log files over 1 MB in `raw/secbench*` were replaced by `<name>.TRIMMED.txt`
+(original size and sha256, every AWAIT-SYNC line, first and last 100 lines), listed in `raw/secbench/TRIMMED.tsv`
+(`scripts/trim_copy_raw.py`). `meta.txt`, stdout and stderr of every run are complete.
+
+## Data provenance
+
+* **Pilot cases** were written for this project (A2/A3). Expected labels come from executing each case in Node with
+  an injection payload (`scripts/validate.js`), never from ODGen. They were written alongside the rule and are a
+  development set.
+* **SecBench.js** ([cristianstaicu/SecBench.js](https://github.com/cristianstaicu/SecBench.js), commit `5d36235`):
+  136 command- and code-injection package versions downloaded from npm. Labels are SecBench.js's; its exploits were
+  not re-executed. Not used during development.
+* **Scaling chains** are generated by `scripts/gen_chain.py`.
+
+## Attribution and license
+
+* `ODGen/` is ODGen by Song Li, Mingqing Kang, Jianwei Hou and Yinzhi Cao (GPL-3.0), forked from
+  [Song-Li/ODGen](https://github.com/Song-Li/ODGen) at c5157ee. This project's modifications are confined to the two
+  files named above (`git diff c5157ee -- src` before the move into `ODGen/`; `patches/a3-await-sync.patch`). The
+  modified code is distributed under the same license.
+* SecBench.js supplies the package list and labels; package sources come from the npm registry and are not
+  redistributed here.
+* AI assistance (Claude, Anthropic) is documented in `notes/ai-use.md`, including what was checked and how.

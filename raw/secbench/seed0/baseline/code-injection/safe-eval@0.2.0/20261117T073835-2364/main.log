@@ -1,0 +1,338 @@
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 1, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 1, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 1, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 1, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 1, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 1, parent: 24, funcid: 14)
+Current node: 26 ExpressionStatement (line: 3, parent: 17, funcid: 14)
+Current node: 26 AssignmentExpression (line: 3, parent: 17, funcid: 14)
+Current node: 27 MemberExpression (line: 3, parent: 26, funcid: 14)
+Current node: 28 Identifier (line: 3, parent: 27, funcid: 14)
+Current node: 30 Identifier (line: 3, parent: 27, funcid: 14)
+Current node: 31 FunctionExpression (line: 3, parent: 26, funcid: 14)
+Make 32 CFG_FUNC_ENTRY Artificial node
+Make 33 CFG_FUNC_EXIT Artificial node
+Current node: 34 Identifier (line: 3, parent: 31, funcid: 31)
+Current node: 39 Identifier (line: 3, parent: 37, funcid: 31)
+Current node: 43 Identifier (line: 3, parent: 41, funcid: 31)
+Current node: 45 BlockStatement (line: 3, parent: 31, funcid: 31)
+Current node: 46 VariableDeclaration (line: 4, parent: 45, funcid: 31)
+Current node: 46 VariableDeclarator (line: 4, parent: 45, funcid: 31)
+Current node: 47 Identifier (line: 4, parent: 46, funcid: 31)
+Current node: 49 ObjectExpression (line: 4, parent: 46, funcid: 31)
+Current node: 50 VariableDeclaration (line: 5, parent: 45, funcid: 31)
+Current node: 50 VariableDeclarator (line: 5, parent: 45, funcid: 31)
+Current node: 51 Identifier (line: 5, parent: 50, funcid: 31)
+Current node: 53 BinaryExpression (line: 5, parent: 50, funcid: 31)
+Current node: 54 Literal (line: 5, parent: 53, funcid: 31)
+Current node: 55 CallExpression (line: 5, parent: 53, funcid: 31)
+Current node: 56 Identifier (line: 5, parent: 55, funcid: 31)
+Current node: 58 Identifier (line: 5, parent: 55, funcid: 31)
+Current node: 60 BinaryExpression (line: 5, parent: 59, funcid: 31)
+Current node: 61 CallExpression (line: 5, parent: 60, funcid: 31)
+Current node: 62 Identifier (line: 5, parent: 61, funcid: 31)
+Current node: 64 Identifier (line: 5, parent: 61, funcid: 31)
+Current node: 66 Literal (line: 5, parent: 60, funcid: 31)
+Current node: 67 ExpressionStatement (line: 6, parent: 45, funcid: 31)
+Current node: 67 AssignmentExpression (line: 6, parent: 45, funcid: 31)
+Current node: 68 MemberExpression (line: 6, parent: 67, funcid: 31)
+Current node: 69 Identifier (line: 6, parent: 68, funcid: 31)
+Current node: 71 Identifier (line: 6, parent: 68, funcid: 31)
+Current node: 73 ObjectExpression (line: 6, parent: 67, funcid: 31)
+Current node: 74 ExpressionStatement (line: 7, parent: 45, funcid: 31)
+Current node: 74 AssignmentExpression (line: 7, parent: 45, funcid: 31)
+Current node: 75 Identifier (line: 7, parent: 74, funcid: 31)
+Current node: 77 BinaryExpression (line: 7, parent: 74, funcid: 31)
+Current node: 78 BinaryExpression (line: 7, parent: 77, funcid: 31)
+Current node: 79 Identifier (line: 7, parent: 78, funcid: 31)
+Current node: 81 Literal (line: 7, parent: 78, funcid: 31)
+Current node: 82 Identifier (line: 7, parent: 77, funcid: 31)
+Current node: 84 IfStatement (line: 8, parent: 45, funcid: 31)
+Current node: 86 Identifier (line: 8, parent: 85, funcid: 31)
+Current node: 88 BlockStatement (line: 8, parent: 85, funcid: 31)
+Current node: 89 ExpressionStatement (line: 9, parent: 88, funcid: 31)
+Current node: 89 CallExpression (line: 9, parent: 88, funcid: 31)
+Current node: 90 CallExpression (line: 9, parent: 89, funcid: 31)
+Current node: 91 Identifier (line: 9, parent: 90, funcid: 31)
+Current node: 93 Identifier (line: 9, parent: 90, funcid: 31)
+Current node: 95 Identifier (line: 9, parent: 94, funcid: 31)
+Current node: 97 Identifier (line: 9, parent: 89, funcid: 31)
+Current node: 99 FunctionExpression (line: 9, parent: 98, funcid: 31)
+Make 100 CFG_FUNC_ENTRY Artificial node
+Make 101 CFG_FUNC_EXIT Artificial node
+Current node: 107 Identifier (line: 9, parent: 105, funcid: 99)
+Current node: 110 BlockStatement (line: 9, parent: 99, funcid: 99)
+Current node: 111 ExpressionStatement (line: 10, parent: 110, funcid: 99)
+Current node: 111 AssignmentExpression (line: 10, parent: 110, funcid: 99)
+Current node: 112 MemberExpression (line: 10, parent: 111, funcid: 99)
+Current node: 113 Identifier (line: 10, parent: 112, funcid: 99)
+Current node: 115 Identifier (line: 10, parent: 112, funcid: 99)
+Current node: 117 MemberExpression (line: 10, parent: 111, funcid: 99)
+Current node: 118 Identifier (line: 10, parent: 117, funcid: 99)
+Current node: 120 Identifier (line: 10, parent: 117, funcid: 99)
+Current node: 124 ExpressionStatement (line: 13, parent: 45, funcid: 31)
+Current node: 124 CallExpression (line: 13, parent: 45, funcid: 31)
+Current node: 125 Identifier (line: 13, parent: 124, funcid: 31)
+Current node: 127 Identifier (line: 13, parent: 124, funcid: 31)
+Current node: 129 Identifier (line: 13, parent: 128, funcid: 31)
+Current node: 131 Identifier (line: 13, parent: 128, funcid: 31)
+Current node: 133 ReturnStatement (line: 14, parent: 45, funcid: 31)
+Current node: 134 MemberExpression (line: 14, parent: 133, funcid: 31)
+Current node: 135 Identifier (line: 14, parent: 134, funcid: 31)
+Current node: 137 Identifier (line: 14, parent: 134, funcid: 31)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 31 to 17
+FILE stdin BEGINS
+Declare function stdin as 1301
+FUNCTION 1 stdin STARTS, SCOPE 1318, DECL OBJ 1301, this OBJs ['143'], branches []
+BLOCK 4 STARTS, SCOPE 1329
+Running Line 1 to 1
+Var require handle result -> ['1020']
+	1020: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfc6a06277880>}
+9 handle result: obj_nodes=['1020'], name=require, name_nodes=['1027']
+Running Python function 1020 <function handle_require at 0xfc6a06277880>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js as 1331
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js STARTS, SCOPE 1348, DECL OBJ 1331, this OBJs ['143'], branches []
+BLOCK 17 STARTS, SCOPE 1359
+Running Line 1 to 1
+Var require handle result -> ['1020']
+	1020: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfc6a06277880>}
+22 handle result: obj_nodes=['1020'], name=require, name_nodes=['1027']
+Running Python function 1020 <function handle_require at 0xfc6a06277880>...
+[NodeHandleResult(value_sources=[[]], values=['vm'])]
+Trying to require package vm.
+
+CALLS 18 -> 1015 (Line 1 -> Line ?) require
+21 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var vm handle result -> ['1291']
+	1291: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+19 handle result: obj_nodes=['1291'], name=vm, name_nodes=['1360']
+Right side handling error at statement 18
+Running Line 3 to 15
+Declare function safeEval as 1361
+Var module handle result -> ['1350']
+	1350: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+28 handle result: obj_nodes=['1350'], name=module, name_nodes=['1349']
+27 handle result: obj_nodes=['1354'], name=module.exports, name_nodes=['1353']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'name', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/safe-eval@0.2.0/package/index.js.
+Run exported function 1361 module.exports
+1383 marked as tainted [3]
+add arg code <- new obj 1383, scope 1377, ast node 37
+1386 marked as tainted [3]
+add arg context <- new obj 1386, scope 1377, ast node 41
+1388 marked as tainted [4]
+add arguments[2] <- new obj 1388, scope 1377, ast node None
+FUNCTION 31 safeEval STARTS, SCOPE 1377, DECL OBJ 1361, this OBJs ['1392'], branches []
+BLOCK 45 STARTS, SCOPE 1394
+Running Line 4 to 4
+Var sandbox handle result -> ['1291']
+	1291: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+47 handle result: obj_nodes=['1291'], name=sandbox, name_nodes=['1395']
+Running Line 5 to 5
+Var Math handle result -> ['1163']
+	1163: {'export': False, 'labels:label': 'Object', 'type': 'object'}
+56 handle result: obj_nodes=['1163'], name=Math, name_nodes=['1162']
+Cannot find "direct" property, going into __proto__ ['160']...
+  Math.__proto__.floor
+Cannot find "direct" property, going into __proto__ ['145']...
+  Math.__proto__.__proto__.floor
+Add prop name node Math.floor (1163->1402)
+55 handle result: obj_nodes=['1291'], name=Math.floor, name_nodes=['1402']
+add arg arguments[0] <- ['147', '150'], scope 1415
+add arguments[1] <- new obj 1421, scope 1415, ast node 55
+add arguments[2] <- new obj 1423, scope 1415, ast node 55
+FUNCTION 1403 {anonymous} STARTS, SCOPE 1415, DECL OBJ 1408, this OBJs ['1163'], branches []
+CALLS 50 -> 1403 (Line 5 -> Line ?) Math.floor
+55 handle result: obj_nodes=['1427'], name=None, name_nodes=[], used_objs=['150', '147', '1163']
+Var resultKey handle result -> ['1291']
+	1291: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+51 handle result: obj_nodes=['1291'], name=resultKey, name_nodes=['1396']
+Running Line 6 to 6
+Var sandbox handle result -> ['1397']
+	1397: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+69 handle result: obj_nodes=['1397'], name=sandbox, name_nodes=['1395']
+Var resultKey handle result -> ['1430']
+	1430: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+71 handle result: obj_nodes=['1430'], name=resultKey, name_nodes=['1396']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1399', '1400', '1398'}
+Add prop name node sandbox.* (1397->1440)
+68 handle result: obj_nodes=['158', '160', '1401'], name=sandbox.*, name_nodes=['1399', '1400', '1440', '1398']
+Running Line 7 to 7
+Var resultKey handle result -> ['1430']
+	1430: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+79 handle result: obj_nodes=['1430'], name=resultKey, name_nodes=['1396']
+OBJ REACHES 50 -> 74 (Line 5 -> Line 7), by OBJ 1430
+Var code handle result -> ['1383']
+	1383: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+82 handle result: obj_nodes=['1383'], name=code, name_nodes=['1382']
+OBJ REACHES 26 -> 74 (Line 3 -> Line 7), by OBJ 1379
+OBJ REACHES 26 -> 74 (Line 3 -> Line 7), by OBJ 1383
+Var code handle result -> ['1383']
+	1383: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+75 handle result: obj_nodes=['1383'], name=code, name_nodes=['1382']
+Running Line 8 to 12
+Var context handle result -> ['1386']
+	1386: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+86 handle result: obj_nodes=['1386'], name=context, name_nodes=['1385']
+OBJ REACHES 26 -> 86 (Line 3 -> Line 8), by OBJ 1386
+OBJ REACHES 26 -> 86 (Line 3 -> Line 8), by OBJ 1379
+Check condition  result: 0.5 False
+BLOCK 88 STARTS, SCOPE 1446
+Running Line 9 to 11
+Var Object handle result -> ['158']
+	158: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function object_constructor at 0xfc6a060e1260>}
+91 handle result: obj_nodes=['158'], name=Object, name_nodes=['161']
+90 handle result: obj_nodes=['182'], name=Object.keys, name_nodes=['189']
+Var context handle result -> ['1386']
+	1386: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+95 handle result: obj_nodes=['1386'], name=context, name_nodes=['1385']
+Running Python function 182 <function object_keys at 0xfc6a060e0040>...
+[NodeHandleResult(ast_node='95', name='context', name_nodes=['1385'], obj_nodes=['1386'])]
+Object 1386 tainted(*) CONTRIBUTES TO 1450(*) (Operation: None, Index: 0), tainted: False
+CALLS 89 -> 177 (Line 9 -> Line ?) Object.keys
+90 handle result: obj_nodes=['1447'], name=None, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['590']...
+  Object.keys(context).__proto__.forEach
+forEach found in prototype chain
+forEach found in prototype chain
+89 handle result: obj_nodes=['680'], name=Object.keys(context).forEach, name_nodes=['687']
+Declare function {anon} as 1456
+Running Python function 680 <function array_p_for_each_value at 0xfc6a062ab1a0>...
+[NodeHandleResult(obj_nodes=['1456'])]
+Array forEach callback arguments: index=0, obj_nodes=1450: *, array=1447
+add arg key <- ['1450'], scope 1465
+add arg arguments[1] <- ['1472'], scope 1465
+add arg arguments[2] <- ['1447'], scope 1465
+FUNCTION 99 {anon} STARTS, SCOPE 1465, DECL OBJ 1456, this OBJs ['1392'], branches [BranchTag("If84-0e3df4#0")]
+BLOCK 110 STARTS, SCOPE 1477
+Running Line 10 to 10
+Var context handle result -> ['1386']
+	1386: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+118 handle result: obj_nodes=['1386'], name=context, name_nodes=['1385']
+Var key handle result -> ['1450']
+	1450: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+120 handle result: obj_nodes=['1450'], name=key, name_nodes=['1471']
+prop name is wildcard, fetch all the name nodes
+fetch res set()
+1386 is a wildcard object, creating a wildcard object 1479 for its properties
+1479 marked as tainted 1
+117 handle result: obj_nodes=['1479'], name=context.*, name_nodes=['1478'], name_tainted=True
+Var sandbox handle result -> ['1397']
+	1397: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+113 handle result: obj_nodes=['1397'], name=sandbox, name_nodes=['1395']
+Var key handle result -> ['1450']
+	1450: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+115 handle result: obj_nodes=['1450'], name=key, name_nodes=['1471']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1399', '1400', '1440', '1398'}
+112 handle result: obj_nodes=['1435'], name=sandbox.*, name_nodes=['1399', '1400', '1440', '1398'], name_tainted=True
+CALLS 89 -> 99 (Line 9 -> Line 9) {anon}
+CALLS 89 -> 675 (Line 9 -> Line ?) Object.keys(context).forEach
+89 handle result: obj_nodes=['1291'], name=None, name_nodes=[]
+Merging branches in If84-0e3df4
+Running Line 13 to 13
+Var vm handle result -> ['1291']
+	1291: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+125 handle result: obj_nodes=['1291'], name=vm, name_nodes=['1360']
+PARENT OBJ vm NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['160']...
+  vm.__proto__.runInNewContext
+Cannot find "direct" property, going into __proto__ ['145']...
+  vm.__proto__.__proto__.runInNewContext
+1480 is a wildcard object, creating a wildcard object 1484 for its properties
+124 handle result: obj_nodes=['1484'], name=vm.runInNewContext, name_nodes=['1483']
+Var code handle result -> ['1441']
+	1441: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+129 handle result: obj_nodes=['1441'], name=code, name_nodes=['1382']
+Var sandbox handle result -> ['1397']
+	1397: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+131 handle result: obj_nodes=['1397'], name=sandbox, name_nodes=['1395']
+add arg arguments[0] <- ['1441'], scope 1495
+add arg arguments[1] <- ['1397'], scope 1495
+add arguments[2] <- new obj 1502, scope 1495, ast node 124
+FUNCTION 1485 ? STARTS, SCOPE 1495, DECL OBJ ?, this OBJs ['1291'], branches []
+CALLS 124 -> 1485 (Line 13 -> Line ?) vm.runInNewContext
+124 handle result: obj_nodes=['1506'], name=None, name_nodes=[], used_objs=['1291', '1397', '1441']
+OBJ REACHES 46 -> 124 (Line 4 -> Line 13), by OBJ 1397
+OBJ REACHES 74 -> 124 (Line 7 -> Line 13), by OBJ 1441
+Running Line 14 to 14
+Var sandbox handle result -> ['1397']
+	1397: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+135 handle result: obj_nodes=['1397'], name=sandbox, name_nodes=['1395']
+Var resultKey handle result -> ['1430']
+	1430: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+137 handle result: obj_nodes=['1430'], name=resultKey, name_nodes=['1396']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1399', '1400', '1440', '1398'}
+134 handle result: obj_nodes=['1435', '1479'], name=sandbox.*, name_nodes=['1399', '1400', '1440', '1398']
+CALLS 5 -> 1015 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1361'], name=None, name_nodes=[]
+Var main_func handle result -> ['1291']
+	1291: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+6 handle result: obj_nodes=['1291'], name=main_func, name_nodes=['1330']
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}

@@ -1,0 +1,16 @@
+[project]
+name = "odgen-a2-env"
+version = "0.1.0"
+description = "Pinned Python environment for running ODGen (Song-Li/ODGen @ c5157ee) CLI for CSEC 759 A2"
+requires-python = "==3.11.*"
+dependencies = [
+    # Only the deps the odgen.py CLI imports. The artifact's requirements.txt also lists
+    # pysimplegui, flask and tinydb, which are used only by src/ui/ (web UI), not by the analyzer.
+    "func-timeout",
+    "networkx",
+    "sty==1.0.0rc0",
+    "tqdm",
+]
+
+[tool.uv]
+package = false

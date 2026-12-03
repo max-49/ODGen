@@ -1,0 +1,165 @@
+[92m|Checker| success: [['143', '169', '200', '347'], ['143', '347']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 17	function execADBCommand(command, option) {
+    let execCmd = command;
+    if (!systemAdbExist) {
+        let cmd = command.split(' ');
+        const binFile = exports.ADB_BINARY_FILE[process.platform];
+        cmd[0] = `"${binFile}"`;
+        execCmd = cmd.join(' ');
+    }
+    return new Promise((resolve, reject) => {
+        child_process_1.exec(execCmd, option || { stdio: 'inherit' }, (err, stdout, stderr) => {
+            if (err) {
+                reject(err);
+            }
+            resolve(stdout);
+        });
+    }).catch(err => {
+        return err;
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 20	        let cmd = command.split(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 23	        execCmd = cmd.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 17	function execADBCommand(command, option) {
+    let execCmd = command;
+    if (!systemAdbExist) {
+        let cmd = command.split(' ');
+        const binFile = exports.ADB_BINARY_FILE[process.platform];
+        cmd[0] = `"${binFile}"`;
+        execCmd = cmd.join(' ');
+    }
+    return new Promise((resolve, reject) => {
+        child_process_1.exec(execCmd, option || { stdio: 'inherit' }, (err, stdout, stderr) => {
+            if (err) {
+                reject(err);
+            }
+            resolve(stdout);
+        });
+    }).catch(err => {
+        return err;
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['143', '169', '200', '347'], ['143', '347']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 17	function execADBCommand(command, option) {
+    let execCmd = command;
+    if (!systemAdbExist) {
+        let cmd = command.split(' ');
+        const binFile = exports.ADB_BINARY_FILE[process.platform];
+        cmd[0] = `"${binFile}"`;
+        execCmd = cmd.join(' ');
+    }
+    return new Promise((resolve, reject) => {
+        child_process_1.exec(execCmd, option || { stdio: 'inherit' }, (err, stdout, stderr) => {
+            if (err) {
+                reject(err);
+            }
+            resolve(stdout);
+        });
+    }).catch(err => {
+        return err;
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 20	        let cmd = command.split(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 23	        execCmd = cmd.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 17	function execADBCommand(command, option) {
+    let execCmd = command;
+    if (!systemAdbExist) {
+        let cmd = command.split(' ');
+        const binFile = exports.ADB_BINARY_FILE[process.platform];
+        cmd[0] = `"${binFile}"`;
+        execCmd = cmd.join(' ');
+    }
+    return new Promise((resolve, reject) => {
+        child_process_1.exec(execCmd, option || { stdio: 'inherit' }, (err, stdout, stderr) => {
+            if (err) {
+                reject(err);
+            }
+            resolve(stdout);
+        });
+    }).catch(err => {
+        return err;
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['143', '169', '200', '347'], ['143', '347']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 17	function execADBCommand(command, option) {
+    let execCmd = command;
+    if (!systemAdbExist) {
+        let cmd = command.split(' ');
+        const binFile = exports.ADB_BINARY_FILE[process.platform];
+        cmd[0] = `"${binFile}"`;
+        execCmd = cmd.join(' ');
+    }
+    return new Promise((resolve, reject) => {
+        child_process_1.exec(execCmd, option || { stdio: 'inherit' }, (err, stdout, stderr) => {
+            if (err) {
+                reject(err);
+            }
+            resolve(stdout);
+        });
+    }).catch(err => {
+        return err;
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 20	        let cmd = command.split(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 23	        execCmd = cmd.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/adb-driver@0.1.8/package/build/AdbDriver.js
+Line 17	function execADBCommand(command, option) {
+    let execCmd = command;
+    if (!systemAdbExist) {
+        let cmd = command.split(' ');
+        const binFile = exports.ADB_BINARY_FILE[process.platform];
+        cmd[0] = `"${binFile}"`;
+        execCmd = cmd.join(' ');
+    }
+    return new Promise((resolve, reject) => {
+        child_process_1.exec(execCmd, option || { stdio: 'inherit' }, (err, stdout, stderr) => {
+            if (err) {
+                reject(err);
+            }
+            resolve(stdout);
+        });
+    }).catch(err => {
+        return err;
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

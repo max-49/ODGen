@@ -1,0 +1,72 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ts-process-promises@1.0.2/package/lib/process-promises.js
+Line 60	function execFile(file, argsOrOptions, options) {
+    var args = getArgs(argsOrOptions);
+    options = getOptions(argsOrOptions, options);
+    return new PromiseWithEvents_1.PromiseWithEvents(function (resolve, reject, eventEmitter) {
+        var childProcess = cp.execFile(file, args, options, function (err, stdout, stderr) {
+            if (err) {
+                reject(err);
+            }
+            else {
+                resolve({
+                    stdout: stdout.toString(),
+                    stderr: stderr.toString()
+                });
+            }
+        });
+        process.nextTick(function () { return eventEmitter.emit('process', childProcess); });
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ts-process-promises@1.0.2/package/lib/process-promises.js
+Line 60	function execFile(file, argsOrOptions, options) {
+    var args = getArgs(argsOrOptions);
+    options = getOptions(argsOrOptions, options);
+    return new PromiseWithEvents_1.PromiseWithEvents(function (resolve, reject, eventEmitter) {
+        var childProcess = cp.execFile(file, args, options, function (err, stdout, stderr) {
+            if (err) {
+                reject(err);
+            }
+            else {
+                resolve({
+                    stdout: stdout.toString(),
+                    stderr: stderr.toString()
+                });
+            }
+        });
+        process.nextTick(function () { return eventEmitter.emit('process', childProcess); });
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/ts-process-promises@1.0.2/package/lib/process-promises.js
+Line 60	function execFile(file, argsOrOptions, options) {
+    var args = getArgs(argsOrOptions);
+    options = getOptions(argsOrOptions, options);
+    return new PromiseWithEvents_1.PromiseWithEvents(function (resolve, reject, eventEmitter) {
+        var childProcess = cp.execFile(file, args, options, function (err, stdout, stderr) {
+            if (err) {
+                reject(err);
+            }
+            else {
+                resolve({
+                    stdout: stdout.toString(),
+                    stderr: stderr.toString()
+                });
+            }
+        });
+        process.nextTick(function () { return eventEmitter.emit('process', childProcess); });
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+

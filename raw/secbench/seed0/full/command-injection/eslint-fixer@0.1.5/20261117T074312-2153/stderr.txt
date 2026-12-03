@@ -1,0 +1,63 @@
+[92m|Checker| success: [['287', '348', '379', '462']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 73	function fix(filePath, options = {}) {
+  const { checkAvailable = false, useEslint = true } = options;
+
+  return shouldExecute({ checkAvailable, useEslint })
+    .then(doExecute => {
+      const files = Array.isArray(filePath) ? filePath.map(path.normalize).join(" ") : path.normalize(filePath);
+      return doExecute ? exec(`npx eslint --fix ${files}`) : false;
+    })
+    .then(result => result !== false);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 78	      const files = Array.isArray(filePath) ? filePath.map(path.normalize).join(" ") : path.normalize(filePath);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 79	      return doExecute ? exec(`npx eslint --fix ${files}`) : false;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['287', '348', '379', '462']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 73	function fix(filePath, options = {}) {
+  const { checkAvailable = false, useEslint = true } = options;
+
+  return shouldExecute({ checkAvailable, useEslint })
+    .then(doExecute => {
+      const files = Array.isArray(filePath) ? filePath.map(path.normalize).join(" ") : path.normalize(filePath);
+      return doExecute ? exec(`npx eslint --fix ${files}`) : false;
+    })
+    .then(result => result !== false);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 78	      const files = Array.isArray(filePath) ? filePath.map(path.normalize).join(" ") : path.normalize(filePath);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 79	      return doExecute ? exec(`npx eslint --fix ${files}`) : false;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['287', '348', '379', '462']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 73	function fix(filePath, options = {}) {
+  const { checkAvailable = false, useEslint = true } = options;
+
+  return shouldExecute({ checkAvailable, useEslint })
+    .then(doExecute => {
+      const files = Array.isArray(filePath) ? filePath.map(path.normalize).join(" ") : path.normalize(filePath);
+      return doExecute ? exec(`npx eslint --fix ${files}`) : false;
+    })
+    .then(result => result !== false);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 78	      const files = Array.isArray(filePath) ? filePath.map(path.normalize).join(" ") : path.normalize(filePath);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/eslint-fixer@0.1.5/package/index.js
+Line 79	      return doExecute ? exec(`npx eslint --fix ${files}`) : false;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

@@ -1,0 +1,1406 @@
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 1, parent: 17, funcid: 14)
+Current node: 18 Literal (line: 1, parent: 17, funcid: 14)
+Current node: 19 VariableDeclaration (line: 2, parent: 17, funcid: 14)
+Current node: 19 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 20 Identifier (line: 2, parent: 19, funcid: 14)
+Current node: 22 CallExpression (line: 2, parent: 19, funcid: 14)
+Current node: 24 Identifier (line: 2, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 2, parent: 25, funcid: 14)
+Searching shelljs in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package shelljs not found.
+Current node: 27 VariableDeclaration (line: 4, parent: 17, funcid: 14)
+Current node: 27 VariableDeclarator (line: 4, parent: 17, funcid: 14)
+Current node: 28 Identifier (line: 4, parent: 27, funcid: 14)
+Current node: 30 Literal (line: 4, parent: 27, funcid: 14)
+Current node: 31 FunctionDeclaration (line: 6, parent: 17, funcid: 14)
+Make 32 CFG_FUNC_ENTRY Artificial node
+Make 33 CFG_FUNC_EXIT Artificial node
+Current node: 34 Identifier (line: 6, parent: 31, funcid: 31)
+Current node: 39 Identifier (line: 6, parent: 37, funcid: 31)
+Current node: 41 BlockStatement (line: 6, parent: 31, funcid: 31)
+Current node: 42 IfStatement (line: 7, parent: 41, funcid: 31)
+Current node: 44 LogicalExpression (line: 7, parent: 43, funcid: 31)
+Current node: 45 LogicalExpression (line: 7, parent: 44, funcid: 31)
+Current node: 46 BinaryExpression (line: 7, parent: 45, funcid: 31)
+Current node: 47 UnaryExpression (line: 7, parent: 46, funcid: 31)
+Current node: 51 Identifier (line: 7, parent: 50, funcid: 31)
+Current node: 53 Literal (line: 7, parent: 46, funcid: 31)
+Current node: 54 UnaryExpression (line: 7, parent: 45, funcid: 31)
+Current node: 55 CallExpression (line: 7, parent: 54, funcid: 31)
+Current node: 56 Identifier (line: 7, parent: 55, funcid: 31)
+Current node: 58 Identifier (line: 7, parent: 55, funcid: 31)
+Current node: 60 BinaryExpression (line: 7, parent: 44, funcid: 31)
+Current node: 61 Identifier (line: 7, parent: 60, funcid: 31)
+Current node: 63 Identifier (line: 7, parent: 60, funcid: 31)
+Current node: 65 BlockStatement (line: 7, parent: 43, funcid: 31)
+Current node: 66 ReturnStatement (line: 8, parent: 65, funcid: 31)
+Current node: 67 Identifier (line: 8, parent: 66, funcid: 31)
+Current node: 69 ReturnStatement (line: 11, parent: 41, funcid: 31)
+Current node: 70 Identifier (line: 11, parent: 69, funcid: 31)
+Current node: 74 ExpressionStatement (line: 14, parent: 17, funcid: 14)
+Current node: 74 AssignmentExpression (line: 14, parent: 17, funcid: 14)
+Current node: 75 MemberExpression (line: 14, parent: 74, funcid: 14)
+Current node: 76 Identifier (line: 14, parent: 75, funcid: 14)
+Current node: 78 Identifier (line: 14, parent: 75, funcid: 14)
+Current node: 79 FunctionExpression (line: 14, parent: 74, funcid: 14)
+Make 80 CFG_FUNC_ENTRY Artificial node
+Make 81 CFG_FUNC_EXIT Artificial node
+Current node: 87 Identifier (line: 14, parent: 85, funcid: 79)
+Current node: 91 Identifier (line: 14, parent: 89, funcid: 79)
+Current node: 94 BlockStatement (line: 14, parent: 79, funcid: 79)
+Current node: 95 VariableDeclaration (line: 15, parent: 94, funcid: 79)
+Current node: 95 VariableDeclarator (line: 15, parent: 94, funcid: 79)
+Current node: 96 Identifier (line: 15, parent: 95, funcid: 79)
+Current node: 98 Literal (line: 15, parent: 95, funcid: 79)
+Current node: 99 ExpressionStatement (line: 17, parent: 94, funcid: 79)
+Current node: 99 AssignmentExpression (line: 17, parent: 94, funcid: 79)
+Current node: 100 Identifier (line: 17, parent: 99, funcid: 79)
+Current node: 102 CallExpression (line: 17, parent: 99, funcid: 79)
+Current node: 104 Identifier (line: 17, parent: 102, funcid: 79)
+Current node: 106 Identifier (line: 17, parent: 105, funcid: 79)
+Current node: 108 IfStatement (line: 19, parent: 94, funcid: 79)
+Current node: 110 BinaryExpression (line: 19, parent: 109, funcid: 79)
+Current node: 111 Identifier (line: 19, parent: 110, funcid: 79)
+Current node: 113 Identifier (line: 19, parent: 110, funcid: 79)
+Current node: 115 BlockStatement (line: 19, parent: 109, funcid: 79)
+Current node: 116 ExpressionStatement (line: 20, parent: 115, funcid: 79)
+Current node: 116 AssignmentExpression (line: 20, parent: 115, funcid: 79)
+Current node: 117 Identifier (line: 20, parent: 116, funcid: 79)
+Current node: 119 Literal (line: 20, parent: 116, funcid: 79)
+Current node: 122 IfStatement (line: 23, parent: 94, funcid: 79)
+Current node: 124 CallExpression (line: 23, parent: 123, funcid: 79)
+Current node: 125 Identifier (line: 23, parent: 124, funcid: 79)
+Current node: 127 Identifier (line: 23, parent: 124, funcid: 79)
+Current node: 129 Identifier (line: 23, parent: 128, funcid: 79)
+Current node: 131 BlockStatement (line: 23, parent: 123, funcid: 79)
+Current node: 132 IfStatement (line: 24, parent: 131, funcid: 79)
+Current node: 134 MemberExpression (line: 24, parent: 133, funcid: 79)
+Current node: 135 Identifier (line: 24, parent: 134, funcid: 79)
+Current node: 137 Identifier (line: 24, parent: 134, funcid: 79)
+Current node: 138 BlockStatement (line: 24, parent: 133, funcid: 79)
+Current node: 139 ExpressionStatement (line: 25, parent: 138, funcid: 79)
+Current node: 139 CallExpression (line: 25, parent: 138, funcid: 79)
+Current node: 140 Identifier (line: 25, parent: 139, funcid: 79)
+Current node: 142 Identifier (line: 25, parent: 139, funcid: 79)
+Current node: 144 FunctionExpression (line: 25, parent: 143, funcid: 79)
+Make 145 CFG_FUNC_ENTRY Artificial node
+Make 146 CFG_FUNC_EXIT Artificial node
+Current node: 152 Identifier (line: 25, parent: 150, funcid: 144)
+Current node: 155 BlockStatement (line: 25, parent: 144, funcid: 144)
+Current node: 156 ExpressionStatement (line: 26, parent: 155, funcid: 144)
+Current node: 156 AssignmentExpression (line: 26, parent: 155, funcid: 144)
+Current node: 157 Identifier (line: 26, parent: 156, funcid: 144)
+Current node: 159 CallExpression (line: 26, parent: 156, funcid: 144)
+Current node: 161 Identifier (line: 26, parent: 159, funcid: 144)
+Current node: 163 Identifier (line: 26, parent: 162, funcid: 144)
+Current node: 165 ExpressionStatement (line: 28, parent: 155, funcid: 144)
+Current node: 165 AssignmentExpression (line: 28, parent: 155, funcid: 144)
+Current node: 166 Identifier (line: 28, parent: 165, funcid: 144)
+Current node: 168 BinaryExpression (line: 28, parent: 165, funcid: 144)
+Current node: 169 BinaryExpression (line: 28, parent: 168, funcid: 144)
+Current node: 170 Literal (line: 28, parent: 169, funcid: 144)
+Current node: 171 Identifier (line: 28, parent: 169, funcid: 144)
+Current node: 173 Literal (line: 28, parent: 168, funcid: 144)
+Current node: 178 BlockStatement (line: 30, parent: 176, funcid: 79)
+Current node: 179 ExpressionStatement (line: 31, parent: 178, funcid: 79)
+Current node: 179 AssignmentExpression (line: 31, parent: 178, funcid: 79)
+Current node: 180 Identifier (line: 31, parent: 179, funcid: 79)
+Current node: 182 BinaryExpression (line: 31, parent: 179, funcid: 79)
+Current node: 183 BinaryExpression (line: 31, parent: 182, funcid: 79)
+Current node: 184 Literal (line: 31, parent: 183, funcid: 79)
+Current node: 185 Identifier (line: 31, parent: 183, funcid: 79)
+Current node: 187 Literal (line: 31, parent: 182, funcid: 79)
+Current node: 190 BlockStatement (line: 33, parent: 188, funcid: 79)
+Current node: 191 ExpressionStatement (line: 34, parent: 190, funcid: 79)
+Current node: 191 AssignmentExpression (line: 34, parent: 190, funcid: 79)
+Current node: 192 Identifier (line: 34, parent: 191, funcid: 79)
+Current node: 194 BinaryExpression (line: 34, parent: 191, funcid: 79)
+Current node: 195 BinaryExpression (line: 34, parent: 194, funcid: 79)
+Current node: 196 Literal (line: 34, parent: 195, funcid: 79)
+Current node: 197 Identifier (line: 34, parent: 195, funcid: 79)
+Current node: 199 Literal (line: 34, parent: 194, funcid: 79)
+Current node: 200 ExpressionStatement (line: 37, parent: 94, funcid: 79)
+Current node: 200 CallExpression (line: 37, parent: 94, funcid: 79)
+Current node: 201 Identifier (line: 37, parent: 200, funcid: 79)
+Current node: 203 Identifier (line: 37, parent: 200, funcid: 79)
+Current node: 205 BinaryExpression (line: 37, parent: 204, funcid: 79)
+Current node: 206 BinaryExpression (line: 37, parent: 205, funcid: 79)
+Current node: 207 Literal (line: 37, parent: 206, funcid: 79)
+Current node: 208 Identifier (line: 37, parent: 206, funcid: 79)
+Current node: 210 Literal (line: 37, parent: 205, funcid: 79)
+Current node: 211 ObjectExpression (line: 37, parent: 204, funcid: 79)
+Current node: 212 Property (line: 38, parent: 211, funcid: 79)
+Current node: 213 Identifier (line: 38, parent: 212, funcid: 79)
+Current node: 215 Identifier (line: 38, parent: 212, funcid: 79)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 31 to 14
+FILE stdin BEGINS
+Declare function stdin as 1378
+FUNCTION 1 stdin STARTS, SCOPE 1395, DECL OBJ 1378, this OBJs ['220'], branches []
+BLOCK 4 STARTS, SCOPE 1406
+Running Line 1 to 1
+Var require handle result -> ['1097']
+	1097: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf0a88ffc3880>}
+9 handle result: obj_nodes=['1097'], name=require, name_nodes=['1104']
+Running Python function 1097 <function handle_require at 0xf0a88ffc3880>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js as 1408
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js STARTS, SCOPE 1425, DECL OBJ 1408, this OBJs ['220'], branches []
+BLOCK 17 STARTS, SCOPE 1436
+Declare function makeDefault as 1439
+Running Line 1 to 1
+Running Line 2 to 2
+Var require handle result -> ['1097']
+	1097: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf0a88ffc3880>}
+23 handle result: obj_nodes=['1097'], name=require, name_nodes=['1104']
+Running Python function 1097 <function handle_require at 0xf0a88ffc3880>...
+[NodeHandleResult(value_sources=[[]], values=['shelljs'])]
+Trying to require package shelljs.
+Searching shelljs in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package shelljs not found.
+
+CALLS 19 -> 1092 (Line 2 -> Line ?) require
+22 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var shell handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+20 handle result: obj_nodes=['1368'], name=shell, name_nodes=['1437']
+Right side handling error at statement 19
+Running Line 4 to 4
+Var defaultMsg handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+28 handle result: obj_nodes=['1368'], name=defaultMsg, name_nodes=['1438']
+Running Line 6 to 12
+Running Line 14 to 40
+Declare function {anon} as 1460
+Var module handle result -> ['1427']
+	1427: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+76 handle result: obj_nodes=['1427'], name=module, name_nodes=['1426']
+75 handle result: obj_nodes=['1431'], name=module.exports, name_nodes=['1430']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js.
+Run exported function 1460 module.exports
+1475 marked as tainted [3]
+add arg msg <- new obj 1475, scope 1469, ast node 85
+1478 marked as tainted [3]
+add arg silent <- new obj 1478, scope 1469, ast node 89
+1480 marked as tainted [4]
+add arguments[2] <- new obj 1480, scope 1469, ast node None
+FUNCTION 79 {anon} STARTS, SCOPE 1469, DECL OBJ 1460, this OBJs ['1484'], branches []
+BLOCK 94 STARTS, SCOPE 1486
+Running Line 15 to 15
+Var arg handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+96 handle result: obj_nodes=['1368'], name=arg, name_nodes=['1487']
+Running Line 17 to 17
+Var makeDefault handle result -> ['1439']
+	1439: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'makeDefault', 'parent_scope': '1436'}
+103 handle result: obj_nodes=['1439'], name=makeDefault, name_nodes=['1446']
+Var msg handle result -> ['1475']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+106 handle result: obj_nodes=['1475'], name=msg, name_nodes=['1474']
+add arg str <- ['1475'], scope 1493
+add arguments[1] <- new obj 1500, scope 1493, ast node 102
+add arguments[2] <- new obj 1502, scope 1493, ast node 102
+FUNCTION 31 makeDefault STARTS, SCOPE 1493, DECL OBJ 1439, this OBJs ['220'], branches []
+BLOCK 41 STARTS, SCOPE 1506
+Running Line 7 to 9
+Name node gettype not found, create name node
+Var gettype handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+48 handle result: obj_nodes=['1368'], name=gettype, name_nodes=['1507']
+Var str handle result -> ['1475']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+51 handle result: obj_nodes=['1475'], name=str, name_nodes=['1499']
+47 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Var str handle result -> ['1475']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+56 handle result: obj_nodes=['1475'], name=str, name_nodes=['1499']
+1475 is a wildcard object, creating a wildcard object 1509 for its properties
+1509 marked as tainted 1
+55 handle result: obj_nodes=['1509'], name=str.trim, name_nodes=['1508']
+add arguments[0] <- new obj 1525, scope 1520, ast node 55
+add arguments[1] <- new obj 1527, scope 1520, ast node 55
+add arguments[2] <- new obj 1529, scope 1520, ast node 55
+FUNCTION 1510 ? STARTS, SCOPE 1520, DECL OBJ ?, this OBJs ['1475'], branches []
+CALLS 42 -> 1510 (Line 7 -> Line ?) str.trim
+55 handle result: obj_nodes=['1533'], name=None, name_nodes=[], used_objs=['1475']
+OBJ REACHES 31 -> 42 (Line 6 -> Line 7), by OBJ 1495
+OBJ REACHES 74 -> 42 (Line 14 -> Line 7), by OBJ 1475
+OBJ REACHES 74 -> 42 (Line 14 -> Line 7), by OBJ 1471
+OBJ REACHES 42 -> 55 (Line 7 -> Line 7), by OBJ 1533
+Var str handle result -> ['1475']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+61 handle result: obj_nodes=['1475'], name=str, name_nodes=['1499']
+Var undefined handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+63 handle result: obj_nodes=['1368'], name=undefined, name_nodes=['1369']
+OBJ REACHES 31 -> 60 (Line 6 -> Line 7), by OBJ 1495
+OBJ REACHES 74 -> 60 (Line 14 -> Line 7), by OBJ 1475
+OBJ REACHES 74 -> 60 (Line 14 -> Line 7), by OBJ 1471
+Check condition (typeof str === 'string' && !str.trim()) || str === undefined result: 0.5625 False
+BLOCK 65 STARTS, SCOPE 1536
+Running Line 8 to 8
+Var defaultMsg handle result -> ['1455']
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+67 handle result: obj_nodes=['1455'], name=defaultMsg, name_nodes=['1438']
+Merging branches in If42-d844cf
+Running Line 11 to 11
+Var str handle result -> ['1475']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+70 handle result: obj_nodes=['1475'], name=str, name_nodes=['1499']
+CALLS 99 -> 31 (Line 17 -> Line 6) makeDefault
+102 handle result: obj_nodes=['1475', '1455'], name=None, name_nodes=[]
+Var msg handle result -> ['1475']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+100 handle result: obj_nodes=['1475'], name=msg, name_nodes=['1474']
+Running Line 19 to 21
+Var silent handle result -> ['1478']
+	1478: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+111 handle result: obj_nodes=['1478'], name=silent, name_nodes=['1477']
+Var undefined handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+113 handle result: obj_nodes=['1368'], name=undefined, name_nodes=['1369']
+OBJ REACHES 74 -> 110 (Line 14 -> Line 19), by OBJ 1478
+OBJ REACHES 74 -> 110 (Line 14 -> Line 19), by OBJ 1471
+Check condition silent === undefined result: 0.5 False
+BLOCK 115 STARTS, SCOPE 1537
+Running Line 20 to 20
+Var true handle result -> ['224']
+	224: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+119 handle result: obj_nodes=['224'], name=true, name_nodes=['225']
+Var silent handle result -> ['1478']
+	1478: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+117 handle result: obj_nodes=['1478'], name=silent, name_nodes=['1477']
+Merging branches in If108-197cfc
+Running Line 23 to 35
+Var Array handle result -> ['665']
+	665: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function array_constructor at 0xf0a88fff7ec0>}
+125 handle result: obj_nodes=['665'], name=Array, name_nodes=['672']
+124 handle result: obj_nodes=['679'], name=Array.isArray, name_nodes=['686']
+Var msg handle result -> ['1475', '1455']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+129 handle result: obj_nodes=['1475', '1455'], name=msg, name_nodes=['1474']
+Running Python function 679 <function array_is_array at 0xf0a88fe2c540>...
+[NodeHandleResult(ast_node='129', name='msg', name_nodes=['1474'], obj_nodes=['1475', '1455'])]
+CALLS 122 -> 674 (Line 23 -> Line ?) Array.isArray
+124 handle result: obj_nodes=['227'], name=None, name_nodes=[]
+Check condition Array.isArray(msg) result: 0.1 True
+BLOCK 131 STARTS, SCOPE 1538
+Running Line 24 to 32
+Var msg handle result -> ['1475', '1455']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+135 handle result: obj_nodes=['1475', '1455'], name=msg, name_nodes=['1474']
+Add prop name node msg.length (1475->1539)
+134 handle result: obj_nodes=['1459', '1509'], name=msg.length, name_nodes=['1539', '1508', '1458']
+OBJ REACHES 74 -> 134 (Line 14 -> Line 24), by OBJ 1475
+OBJ REACHES 74 -> 134 (Line 14 -> Line 24), by OBJ 1471
+OBJ REACHES 42 -> 134 (Line 7 -> Line 24), by OBJ 1509
+Check condition msg.length result: 0.75 False
+BLOCK 138 STARTS, SCOPE 1540
+Running Line 25 to 29
+Var msg handle result -> ['1475', '1455']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+140 handle result: obj_nodes=['1475', '1455'], name=msg, name_nodes=['1474']
+Add prop name node msg.forEach (1475->1541)
+Cannot find "direct" property, going into __proto__ ['444']...
+  msg.__proto__.forEach
+Cannot find "direct" property, going into __proto__ ['237']...
+  msg.__proto__.__proto__.forEach
+Cannot find "direct" property, going into __proto__ ['222']...
+  msg.__proto__.__proto__.__proto__.forEach
+Add prop name node msg.forEach (1455->1542)
+139 handle result: obj_nodes=['1509'], name=msg.forEach, name_nodes=['1508', '1541', '1542']
+Declare function {anon} as 1543
+add arg arguments[0] <- ['1543'], scope 1552
+add arguments[1] <- new obj 1558, scope 1552, ast node 139
+add arguments[2] <- new obj 1560, scope 1552, ast node 139
+FUNCTION 1510 ? STARTS, SCOPE 1552, DECL OBJ ?, this OBJs ['1475', '1455'], branches [BranchTag("If122-8a2aaf#0"), BranchTag("If132-ead57a#0")]
+callback functions = ['1543']
+1573 marked as tainted [3]
+add arg m <- new obj 1573, scope 1567, ast node 150
+1575 marked as tainted [4]
+add arguments[1] <- new obj 1575, scope 1567, ast node 139
+1577 marked as tainted [4]
+add arguments[2] <- new obj 1577, scope 1567, ast node 139
+FUNCTION 144 {anon} STARTS, SCOPE 1567, DECL OBJ 1543, this OBJs ['1484'], branches [BranchTag("If122-8a2aaf#0"), BranchTag("If132-ead57a#0")]
+BLOCK 155 STARTS, SCOPE 1581
+Running Line 26 to 26
+Var makeDefault handle result -> ['1439']
+	1439: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'makeDefault', 'parent_scope': '1436'}
+160 handle result: obj_nodes=['1439'], name=makeDefault, name_nodes=['1446']
+Var m handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+163 handle result: obj_nodes=['1573'], name=m, name_nodes=['1572']
+add arg str <- ['1573'], scope 1582
+add arguments[1] <- new obj 1589, scope 1582, ast node 159
+add arguments[2] <- new obj 1591, scope 1582, ast node 159
+FUNCTION 31 makeDefault STARTS, SCOPE 1582, DECL OBJ 1439, this OBJs ['220'], branches [BranchTag("If122-8a2aaf#0"), BranchTag("If132-ead57a#0")]
+BLOCK 41 STARTS, SCOPE 1595
+Running Line 7 to 9
+Var gettype handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+48 handle result: obj_nodes=['1368'], name=gettype, name_nodes=['1507']
+Var str handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+51 handle result: obj_nodes=['1573'], name=str, name_nodes=['1588']
+47 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Var str handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+56 handle result: obj_nodes=['1573'], name=str, name_nodes=['1588']
+1573 is a wildcard object, creating a wildcard object 1597 for its properties
+1597 marked as tainted 1
+55 handle result: obj_nodes=['1597'], name=str.trim, name_nodes=['1596']
+add arguments[0] <- new obj 1613, scope 1608, ast node 55
+add arguments[1] <- new obj 1615, scope 1608, ast node 55
+add arguments[2] <- new obj 1617, scope 1608, ast node 55
+FUNCTION 1598 ? STARTS, SCOPE 1608, DECL OBJ ?, this OBJs ['1573'], branches [BranchTag("If122-8a2aaf#0"), BranchTag("If132-ead57a#0")]
+CALLS 42 -> 1598 (Line 7 -> Line ?) str.trim
+55 handle result: obj_nodes=['1621'], name=None, name_nodes=[], used_objs=['1573']
+OBJ REACHES 139 -> 42 (Line 25 -> Line 7), by OBJ 1569
+OBJ REACHES 31 -> 42 (Line 6 -> Line 7), by OBJ 1584
+OBJ REACHES 139 -> 42 (Line 25 -> Line 7), by OBJ 1573
+OBJ REACHES 42 -> 55 (Line 7 -> Line 7), by OBJ 1621
+Var str handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+61 handle result: obj_nodes=['1573'], name=str, name_nodes=['1588']
+Var undefined handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+63 handle result: obj_nodes=['1368'], name=undefined, name_nodes=['1369']
+OBJ REACHES 139 -> 60 (Line 25 -> Line 7), by OBJ 1569
+OBJ REACHES 31 -> 60 (Line 6 -> Line 7), by OBJ 1584
+OBJ REACHES 139 -> 60 (Line 25 -> Line 7), by OBJ 1573
+Check condition (typeof str === 'string' && !str.trim()) || str === undefined result: 0.5625 False
+BLOCK 65 STARTS, SCOPE 1624
+Running Line 8 to 8
+Var defaultMsg handle result -> ['1455']
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+67 handle result: obj_nodes=['1455'], name=defaultMsg, name_nodes=['1438']
+Merging branches in If42-c0af5f
+Running Line 11 to 11
+Var str handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+70 handle result: obj_nodes=['1573'], name=str, name_nodes=['1588']
+CALLS 156 -> 31 (Line 26 -> Line 6) makeDefault
+159 handle result: obj_nodes=['1455', '1573'], name=None, name_nodes=[]
+Var m handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+157 handle result: obj_nodes=['1573'], name=m, name_nodes=['1572']
+Running Line 28 to 28
+Var arg handle result -> ['1488']
+	1488: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+166 handle result: obj_nodes=['1488'], name=arg, name_nodes=['1487']
+Var m handle result -> ['1455', '1573']
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+171 handle result: obj_nodes=['1455', '1573'], name=m, name_nodes=['1572']
+OBJ REACHES 139 -> 165 (Line 25 -> Line 28), by OBJ 1569
+OBJ REACHES 27 -> 165 (Line 4 -> Line 28), by OBJ 1455
+OBJ REACHES 139 -> 165 (Line 25 -> Line 28), by OBJ 1573
+165 handle result: obj_nodes=['1635', '1640'], name=None, name_nodes=[], used_objs=['1625', '1488', '1630']
+OBJ REACHES 95 -> 165 (Line 15 -> Line 28), by OBJ 1488
+CALLS 139 -> 144 (Line 25 -> Line 25) {anon}
+CALLS 139 -> 1510 (Line 25 -> Line ?) msg.forEach
+139 handle result: obj_nodes=['1564'], name=None, name_nodes=[], used_objs=['1475', '1455', '1543']
+OBJ REACHES 74 -> 139 (Line 14 -> Line 25), by OBJ 1475
+OBJ REACHES 27 -> 139 (Line 4 -> Line 25), by OBJ 1455
+OBJ REACHES 74 -> 139 (Line 14 -> Line 25), by OBJ 1471
+BLOCK 178 STARTS, SCOPE 1641
+Running Line 31 to 31
+Var defaultMsg handle result -> ['1455']
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+185 handle result: obj_nodes=['1455'], name=defaultMsg, name_nodes=['1438']
+OBJ REACHES 27 -> 179 (Line 4 -> Line 31), by OBJ 1455
+Var arg handle result -> ['1488']
+	1488: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+180 handle result: obj_nodes=['1488'], name=arg, name_nodes=['1487']
+Merging branches in If132-ead57a
+BLOCK 190 STARTS, SCOPE 1647
+Running Line 34 to 34
+Var msg handle result -> ['1475', '1455']
+	1475: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1455: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+197 handle result: obj_nodes=['1475', '1455'], name=msg, name_nodes=['1474']
+OBJ REACHES 74 -> 191 (Line 14 -> Line 34), by OBJ 1475
+OBJ REACHES 27 -> 191 (Line 4 -> Line 34), by OBJ 1455
+OBJ REACHES 74 -> 191 (Line 14 -> Line 34), by OBJ 1471
+Var arg handle result -> ['1488']
+	1488: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+192 handle result: obj_nodes=['1488'], name=arg, name_nodes=['1487']
+Merging branches in If122-8a2aaf
+Running Line 37 to 39
+Var shell handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+201 handle result: obj_nodes=['1368'], name=shell, name_nodes=['1437']
+PARENT OBJ shell NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['237']...
+  shell.__proto__.exec
+Cannot find "direct" property, going into __proto__ ['222']...
+  shell.__proto__.__proto__.exec
+1658 is a wildcard object, creating a wildcard object 1662 for its properties
+200 handle result: obj_nodes=['1662'], name=shell.exec, name_nodes=['1661']
+Var arg handle result -> ['1653', '1635', '1640', '1642', '1648']
+	1653: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit"'}
+	1635: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit" '}
+	1640: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	1642: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit"'}
+	1648: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+208 handle result: obj_nodes=['1653', '1635', '1640', '1642', '1648'], name=arg, name_nodes=['1487']
+OBJ REACHES 191 -> 200 (Line 34 -> Line 37), by OBJ 1653
+OBJ REACHES 165 -> 200 (Line 28 -> Line 37), by OBJ 1635
+OBJ REACHES 165 -> 200 (Line 28 -> Line 37), by OBJ 1640
+OBJ REACHES 179 -> 200 (Line 31 -> Line 37), by OBJ 1642
+OBJ REACHES 191 -> 200 (Line 34 -> Line 37), by OBJ 1648
+Var silent handle result -> ['1478', '224']
+	1478: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	224: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+213 handle result: obj_nodes=['1478', '224'], name=silent, name_nodes=['1477']
+add arg arguments[0] <- ['1684', '1689', '1694'], scope 1679
+add arg arguments[1] <- ['1663'], scope 1679
+add arguments[2] <- new obj 1701, scope 1679, ast node 200
+FUNCTION 1669 ? STARTS, SCOPE 1679, DECL OBJ ?, this OBJs ['1368'], branches []
+CALLS 200 -> 1669 (Line 37 -> Line ?) shell.exec
+200 handle result: obj_nodes=['1705'], name=None, name_nodes=[], used_objs=['1663', '1368']
+CALLS 5 -> 1092 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1460'], name=None, name_nodes=[]
+Var main_func handle result -> ['1368']
+	1368: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+6 handle result: obj_nodes=['1368'], name=main_func, name_nodes=['1407']
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js
+Current node: 14 Program (line: 2, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 2, parent: 17, funcid: 14)
+Current node: 18 Literal (line: 2, parent: 17, funcid: 14)
+Current node: 19 VariableDeclaration (line: 3, parent: 17, funcid: 14)
+Current node: 19 VariableDeclarator (line: 3, parent: 17, funcid: 14)
+Current node: 20 Identifier (line: 3, parent: 19, funcid: 14)
+Current node: 22 CallExpression (line: 3, parent: 19, funcid: 14)
+Current node: 24 Identifier (line: 3, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 3, parent: 25, funcid: 14)
+Searching meow in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package meow not found.
+Current node: 27 VariableDeclaration (line: 4, parent: 17, funcid: 14)
+Current node: 27 VariableDeclarator (line: 4, parent: 17, funcid: 14)
+Current node: 28 Identifier (line: 4, parent: 27, funcid: 14)
+Current node: 30 CallExpression (line: 4, parent: 27, funcid: 14)
+Current node: 32 Identifier (line: 4, parent: 30, funcid: 14)
+Current node: 34 Literal (line: 4, parent: 33, funcid: 14)
+Searching ./ in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./ found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js.
+Current node: 35 VariableDeclaration (line: 6, parent: 17, funcid: 14)
+Current node: 35 VariableDeclarator (line: 6, parent: 17, funcid: 14)
+Current node: 36 Identifier (line: 6, parent: 35, funcid: 14)
+Current node: 38 CallExpression (line: 6, parent: 35, funcid: 14)
+Current node: 40 Identifier (line: 6, parent: 38, funcid: 14)
+Current node: 42 ArrayExpression (line: 6, parent: 41, funcid: 14)
+Current node: 44 Literal (line: 7, parent: 42, funcid: 14)
+Current node: 47 Literal (line: 8, parent: 42, funcid: 14)
+Current node: 50 Literal (line: 9, parent: 42, funcid: 14)
+Current node: 53 Literal (line: 10, parent: 42, funcid: 14)
+Current node: 56 Literal (line: 11, parent: 42, funcid: 14)
+Current node: 58 ExpressionStatement (line: 14, parent: 17, funcid: 14)
+Current node: 58 CallExpression (line: 14, parent: 17, funcid: 14)
+Current node: 60 Identifier (line: 14, parent: 58, funcid: 14)
+Current node: 62 MemberExpression (line: 14, parent: 61, funcid: 14)
+Current node: 63 Identifier (line: 14, parent: 62, funcid: 14)
+Current node: 65 Identifier (line: 14, parent: 62, funcid: 14)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js
+Current node: 67 Program (line: 1, parent: 66, funcid: null)
+Make 68 CFG_FUNC_ENTRY Artificial node
+Make 69 CFG_FUNC_EXIT Artificial node
+Current node: 71 ExpressionStatement (line: 1, parent: 70, funcid: 67)
+Current node: 71 Literal (line: 1, parent: 70, funcid: 67)
+Current node: 72 VariableDeclaration (line: 2, parent: 70, funcid: 67)
+Current node: 72 VariableDeclarator (line: 2, parent: 70, funcid: 67)
+Current node: 73 Identifier (line: 2, parent: 72, funcid: 67)
+Current node: 75 CallExpression (line: 2, parent: 72, funcid: 67)
+Current node: 77 Identifier (line: 2, parent: 75, funcid: 67)
+Current node: 79 Literal (line: 2, parent: 78, funcid: 67)
+Searching shelljs in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package shelljs not found.
+Current node: 80 VariableDeclaration (line: 4, parent: 70, funcid: 67)
+Current node: 80 VariableDeclarator (line: 4, parent: 70, funcid: 67)
+Current node: 81 Identifier (line: 4, parent: 80, funcid: 67)
+Current node: 83 Literal (line: 4, parent: 80, funcid: 67)
+Current node: 84 FunctionDeclaration (line: 6, parent: 70, funcid: 67)
+Make 85 CFG_FUNC_ENTRY Artificial node
+Make 86 CFG_FUNC_EXIT Artificial node
+Current node: 87 Identifier (line: 6, parent: 84, funcid: 84)
+Current node: 92 Identifier (line: 6, parent: 90, funcid: 84)
+Current node: 94 BlockStatement (line: 6, parent: 84, funcid: 84)
+Current node: 95 IfStatement (line: 7, parent: 94, funcid: 84)
+Current node: 97 LogicalExpression (line: 7, parent: 96, funcid: 84)
+Current node: 98 LogicalExpression (line: 7, parent: 97, funcid: 84)
+Current node: 99 BinaryExpression (line: 7, parent: 98, funcid: 84)
+Current node: 100 UnaryExpression (line: 7, parent: 99, funcid: 84)
+Current node: 104 Identifier (line: 7, parent: 103, funcid: 84)
+Current node: 106 Literal (line: 7, parent: 99, funcid: 84)
+Current node: 107 UnaryExpression (line: 7, parent: 98, funcid: 84)
+Current node: 108 CallExpression (line: 7, parent: 107, funcid: 84)
+Current node: 109 Identifier (line: 7, parent: 108, funcid: 84)
+Current node: 111 Identifier (line: 7, parent: 108, funcid: 84)
+Current node: 113 BinaryExpression (line: 7, parent: 97, funcid: 84)
+Current node: 114 Identifier (line: 7, parent: 113, funcid: 84)
+Current node: 116 Identifier (line: 7, parent: 113, funcid: 84)
+Current node: 118 BlockStatement (line: 7, parent: 96, funcid: 84)
+Current node: 119 ReturnStatement (line: 8, parent: 118, funcid: 84)
+Current node: 120 Identifier (line: 8, parent: 119, funcid: 84)
+Current node: 122 ReturnStatement (line: 11, parent: 94, funcid: 84)
+Current node: 123 Identifier (line: 11, parent: 122, funcid: 84)
+Current node: 127 ExpressionStatement (line: 14, parent: 70, funcid: 67)
+Current node: 127 AssignmentExpression (line: 14, parent: 70, funcid: 67)
+Current node: 128 MemberExpression (line: 14, parent: 127, funcid: 67)
+Current node: 129 Identifier (line: 14, parent: 128, funcid: 67)
+Current node: 131 Identifier (line: 14, parent: 128, funcid: 67)
+Current node: 132 FunctionExpression (line: 14, parent: 127, funcid: 67)
+Make 133 CFG_FUNC_ENTRY Artificial node
+Make 134 CFG_FUNC_EXIT Artificial node
+Current node: 140 Identifier (line: 14, parent: 138, funcid: 132)
+Current node: 144 Identifier (line: 14, parent: 142, funcid: 132)
+Current node: 147 BlockStatement (line: 14, parent: 132, funcid: 132)
+Current node: 148 VariableDeclaration (line: 15, parent: 147, funcid: 132)
+Current node: 148 VariableDeclarator (line: 15, parent: 147, funcid: 132)
+Current node: 149 Identifier (line: 15, parent: 148, funcid: 132)
+Current node: 151 Literal (line: 15, parent: 148, funcid: 132)
+Current node: 152 ExpressionStatement (line: 17, parent: 147, funcid: 132)
+Current node: 152 AssignmentExpression (line: 17, parent: 147, funcid: 132)
+Current node: 153 Identifier (line: 17, parent: 152, funcid: 132)
+Current node: 155 CallExpression (line: 17, parent: 152, funcid: 132)
+Current node: 157 Identifier (line: 17, parent: 155, funcid: 132)
+Current node: 159 Identifier (line: 17, parent: 158, funcid: 132)
+Current node: 161 IfStatement (line: 19, parent: 147, funcid: 132)
+Current node: 163 BinaryExpression (line: 19, parent: 162, funcid: 132)
+Current node: 164 Identifier (line: 19, parent: 163, funcid: 132)
+Current node: 166 Identifier (line: 19, parent: 163, funcid: 132)
+Current node: 168 BlockStatement (line: 19, parent: 162, funcid: 132)
+Current node: 169 ExpressionStatement (line: 20, parent: 168, funcid: 132)
+Current node: 169 AssignmentExpression (line: 20, parent: 168, funcid: 132)
+Current node: 170 Identifier (line: 20, parent: 169, funcid: 132)
+Current node: 172 Literal (line: 20, parent: 169, funcid: 132)
+Current node: 175 IfStatement (line: 23, parent: 147, funcid: 132)
+Current node: 177 CallExpression (line: 23, parent: 176, funcid: 132)
+Current node: 178 Identifier (line: 23, parent: 177, funcid: 132)
+Current node: 180 Identifier (line: 23, parent: 177, funcid: 132)
+Current node: 182 Identifier (line: 23, parent: 181, funcid: 132)
+Current node: 184 BlockStatement (line: 23, parent: 176, funcid: 132)
+Current node: 185 IfStatement (line: 24, parent: 184, funcid: 132)
+Current node: 187 MemberExpression (line: 24, parent: 186, funcid: 132)
+Current node: 188 Identifier (line: 24, parent: 187, funcid: 132)
+Current node: 190 Identifier (line: 24, parent: 187, funcid: 132)
+Current node: 191 BlockStatement (line: 24, parent: 186, funcid: 132)
+Current node: 192 ExpressionStatement (line: 25, parent: 191, funcid: 132)
+Current node: 192 CallExpression (line: 25, parent: 191, funcid: 132)
+Current node: 193 Identifier (line: 25, parent: 192, funcid: 132)
+Current node: 195 Identifier (line: 25, parent: 192, funcid: 132)
+Current node: 197 FunctionExpression (line: 25, parent: 196, funcid: 132)
+Make 198 CFG_FUNC_ENTRY Artificial node
+Make 199 CFG_FUNC_EXIT Artificial node
+Current node: 205 Identifier (line: 25, parent: 203, funcid: 197)
+Current node: 208 BlockStatement (line: 25, parent: 197, funcid: 197)
+Current node: 209 ExpressionStatement (line: 26, parent: 208, funcid: 197)
+Current node: 209 AssignmentExpression (line: 26, parent: 208, funcid: 197)
+Current node: 210 Identifier (line: 26, parent: 209, funcid: 197)
+Current node: 212 CallExpression (line: 26, parent: 209, funcid: 197)
+Current node: 214 Identifier (line: 26, parent: 212, funcid: 197)
+Current node: 216 Identifier (line: 26, parent: 215, funcid: 197)
+Current node: 218 ExpressionStatement (line: 28, parent: 208, funcid: 197)
+Current node: 218 AssignmentExpression (line: 28, parent: 208, funcid: 197)
+Current node: 219 Identifier (line: 28, parent: 218, funcid: 197)
+Current node: 221 BinaryExpression (line: 28, parent: 218, funcid: 197)
+Current node: 222 BinaryExpression (line: 28, parent: 221, funcid: 197)
+Current node: 223 Literal (line: 28, parent: 222, funcid: 197)
+Current node: 224 Identifier (line: 28, parent: 222, funcid: 197)
+Current node: 226 Literal (line: 28, parent: 221, funcid: 197)
+Current node: 231 BlockStatement (line: 30, parent: 229, funcid: 132)
+Current node: 232 ExpressionStatement (line: 31, parent: 231, funcid: 132)
+Current node: 232 AssignmentExpression (line: 31, parent: 231, funcid: 132)
+Current node: 233 Identifier (line: 31, parent: 232, funcid: 132)
+Current node: 235 BinaryExpression (line: 31, parent: 232, funcid: 132)
+Current node: 236 BinaryExpression (line: 31, parent: 235, funcid: 132)
+Current node: 237 Literal (line: 31, parent: 236, funcid: 132)
+Current node: 238 Identifier (line: 31, parent: 236, funcid: 132)
+Current node: 240 Literal (line: 31, parent: 235, funcid: 132)
+Current node: 243 BlockStatement (line: 33, parent: 241, funcid: 132)
+Current node: 244 ExpressionStatement (line: 34, parent: 243, funcid: 132)
+Current node: 244 AssignmentExpression (line: 34, parent: 243, funcid: 132)
+Current node: 245 Identifier (line: 34, parent: 244, funcid: 132)
+Current node: 247 BinaryExpression (line: 34, parent: 244, funcid: 132)
+Current node: 248 BinaryExpression (line: 34, parent: 247, funcid: 132)
+Current node: 249 Literal (line: 34, parent: 248, funcid: 132)
+Current node: 250 Identifier (line: 34, parent: 248, funcid: 132)
+Current node: 252 Literal (line: 34, parent: 247, funcid: 132)
+Current node: 253 ExpressionStatement (line: 37, parent: 147, funcid: 132)
+Current node: 253 CallExpression (line: 37, parent: 147, funcid: 132)
+Current node: 254 Identifier (line: 37, parent: 253, funcid: 132)
+Current node: 256 Identifier (line: 37, parent: 253, funcid: 132)
+Current node: 258 BinaryExpression (line: 37, parent: 257, funcid: 132)
+Current node: 259 BinaryExpression (line: 37, parent: 258, funcid: 132)
+Current node: 260 Literal (line: 37, parent: 259, funcid: 132)
+Current node: 261 Identifier (line: 37, parent: 259, funcid: 132)
+Current node: 263 Literal (line: 37, parent: 258, funcid: 132)
+Current node: 264 ObjectExpression (line: 37, parent: 257, funcid: 132)
+Current node: 265 Property (line: 38, parent: 264, funcid: 132)
+Current node: 266 Identifier (line: 38, parent: 265, funcid: 132)
+Current node: 268 Identifier (line: 38, parent: 265, funcid: 132)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 84 to 67
+FILE stdin BEGINS
+Declare function stdin as 1431
+FUNCTION 1 stdin STARTS, SCOPE 1448, DECL OBJ 1431, this OBJs ['273'], branches []
+BLOCK 4 STARTS, SCOPE 1459
+Running Line 1 to 1
+Var require handle result -> ['1150']
+	1150: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf0a88ffc3880>}
+9 handle result: obj_nodes=['1150'], name=require, name_nodes=['1157']
+Running Python function 1150 <function handle_require at 0xf0a88ffc3880>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js as 1461
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js STARTS, SCOPE 1478, DECL OBJ 1461, this OBJs ['273'], branches []
+BLOCK 17 STARTS, SCOPE 1489
+Running Line 2 to 2
+Running Line 3 to 3
+Var require handle result -> ['1150']
+	1150: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf0a88ffc3880>}
+23 handle result: obj_nodes=['1150'], name=require, name_nodes=['1157']
+Running Python function 1150 <function handle_require at 0xf0a88ffc3880>...
+[NodeHandleResult(value_sources=[[]], values=['meow'])]
+Trying to require package meow.
+Searching meow in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package meow not found.
+
+CALLS 19 -> 1145 (Line 3 -> Line ?) require
+22 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var meow handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+20 handle result: obj_nodes=['1421'], name=meow, name_nodes=['1490']
+Right side handling error at statement 19
+Running Line 4 to 4
+Var require handle result -> ['1150']
+	1150: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf0a88ffc3880>}
+31 handle result: obj_nodes=['1150'], name=require, name_nodes=['1157']
+Running Python function 1150 <function handle_require at 0xf0a88ffc3880>...
+[NodeHandleResult(value_sources=[[]], values=['./'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js as 1493
+FUNCTION 67 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js STARTS, SCOPE 1510, DECL OBJ 1493, this OBJs ['273'], branches []
+BLOCK 70 STARTS, SCOPE 1521
+Declare function makeDefault as 1524
+Running Line 1 to 1
+Running Line 2 to 2
+Var require handle result -> ['1150']
+	1150: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf0a88ffc3880>}
+76 handle result: obj_nodes=['1150'], name=require, name_nodes=['1157']
+Running Python function 1150 <function handle_require at 0xf0a88ffc3880>...
+[NodeHandleResult(value_sources=[[]], values=['shelljs'])]
+Trying to require package shelljs.
+Searching shelljs in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package shelljs not found.
+
+CALLS 72 -> 1145 (Line 2 -> Line ?) require
+75 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var shell handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+73 handle result: obj_nodes=['1421'], name=shell, name_nodes=['1522']
+Right side handling error at statement 72
+Running Line 4 to 4
+Var defaultMsg handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+81 handle result: obj_nodes=['1421'], name=defaultMsg, name_nodes=['1523']
+Running Line 6 to 12
+Running Line 14 to 40
+Declare function {anon} as 1545
+Var module handle result -> ['1512']
+	1512: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+129 handle result: obj_nodes=['1512'], name=module, name_nodes=['1511']
+128 handle result: obj_nodes=['1516'], name=module.exports, name_nodes=['1515']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+Trying to require package ./.
+Run exported function 1545 module.exports
+1560 marked as tainted [3]
+add arg msg <- new obj 1560, scope 1554, ast node 138
+1563 marked as tainted [3]
+add arg silent <- new obj 1563, scope 1554, ast node 142
+1565 marked as tainted [4]
+add arguments[2] <- new obj 1565, scope 1554, ast node None
+FUNCTION 132 {anon} STARTS, SCOPE 1554, DECL OBJ 1545, this OBJs ['1569'], branches []
+BLOCK 147 STARTS, SCOPE 1571
+Running Line 15 to 15
+Var arg handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+149 handle result: obj_nodes=['1421'], name=arg, name_nodes=['1572']
+Running Line 17 to 17
+Var makeDefault handle result -> ['1524']
+	1524: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'makeDefault', 'parent_scope': '1521'}
+156 handle result: obj_nodes=['1524'], name=makeDefault, name_nodes=['1531']
+Var msg handle result -> ['1560']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+159 handle result: obj_nodes=['1560'], name=msg, name_nodes=['1559']
+add arg str <- ['1560'], scope 1578
+add arguments[1] <- new obj 1585, scope 1578, ast node 155
+add arguments[2] <- new obj 1587, scope 1578, ast node 155
+FUNCTION 84 makeDefault STARTS, SCOPE 1578, DECL OBJ 1524, this OBJs ['273'], branches []
+BLOCK 94 STARTS, SCOPE 1591
+Running Line 7 to 9
+Name node gettype not found, create name node
+Var gettype handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+101 handle result: obj_nodes=['1421'], name=gettype, name_nodes=['1592']
+Var str handle result -> ['1560']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+104 handle result: obj_nodes=['1560'], name=str, name_nodes=['1584']
+100 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Var str handle result -> ['1560']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+109 handle result: obj_nodes=['1560'], name=str, name_nodes=['1584']
+1560 is a wildcard object, creating a wildcard object 1594 for its properties
+1594 marked as tainted 1
+108 handle result: obj_nodes=['1594'], name=str.trim, name_nodes=['1593']
+add arguments[0] <- new obj 1610, scope 1605, ast node 108
+add arguments[1] <- new obj 1612, scope 1605, ast node 108
+add arguments[2] <- new obj 1614, scope 1605, ast node 108
+FUNCTION 1595 ? STARTS, SCOPE 1605, DECL OBJ ?, this OBJs ['1560'], branches []
+CALLS 95 -> 1595 (Line 7 -> Line ?) str.trim
+108 handle result: obj_nodes=['1618'], name=None, name_nodes=[], used_objs=['1560']
+OBJ REACHES 127 -> 95 (Line 14 -> Line 7), by OBJ 1556
+OBJ REACHES 127 -> 95 (Line 14 -> Line 7), by OBJ 1560
+OBJ REACHES 84 -> 95 (Line 6 -> Line 7), by OBJ 1580
+OBJ REACHES 95 -> 108 (Line 7 -> Line 7), by OBJ 1618
+Var str handle result -> ['1560']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+114 handle result: obj_nodes=['1560'], name=str, name_nodes=['1584']
+Var undefined handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+116 handle result: obj_nodes=['1421'], name=undefined, name_nodes=['1422']
+OBJ REACHES 127 -> 113 (Line 14 -> Line 7), by OBJ 1556
+OBJ REACHES 127 -> 113 (Line 14 -> Line 7), by OBJ 1560
+OBJ REACHES 84 -> 113 (Line 6 -> Line 7), by OBJ 1580
+Check condition (typeof str === 'string' && !str.trim()) || str === undefined result: 0.5625 False
+BLOCK 118 STARTS, SCOPE 1621
+Running Line 8 to 8
+Var defaultMsg handle result -> ['1540']
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+120 handle result: obj_nodes=['1540'], name=defaultMsg, name_nodes=['1523']
+Merging branches in If95-dbf28c
+Running Line 11 to 11
+Var str handle result -> ['1560']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+123 handle result: obj_nodes=['1560'], name=str, name_nodes=['1584']
+CALLS 152 -> 84 (Line 17 -> Line 6) makeDefault
+155 handle result: obj_nodes=['1560', '1540'], name=None, name_nodes=[]
+Var msg handle result -> ['1560']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+153 handle result: obj_nodes=['1560'], name=msg, name_nodes=['1559']
+Running Line 19 to 21
+Var silent handle result -> ['1563']
+	1563: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+164 handle result: obj_nodes=['1563'], name=silent, name_nodes=['1562']
+Var undefined handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+166 handle result: obj_nodes=['1421'], name=undefined, name_nodes=['1422']
+OBJ REACHES 127 -> 163 (Line 14 -> Line 19), by OBJ 1556
+OBJ REACHES 127 -> 163 (Line 14 -> Line 19), by OBJ 1563
+Check condition silent === undefined result: 0.5 False
+BLOCK 168 STARTS, SCOPE 1622
+Running Line 20 to 20
+Var true handle result -> ['277']
+	277: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+172 handle result: obj_nodes=['277'], name=true, name_nodes=['278']
+Var silent handle result -> ['1563']
+	1563: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+170 handle result: obj_nodes=['1563'], name=silent, name_nodes=['1562']
+Merging branches in If161-c26c68
+Running Line 23 to 35
+Var Array handle result -> ['718']
+	718: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function array_constructor at 0xf0a88fff7ec0>}
+178 handle result: obj_nodes=['718'], name=Array, name_nodes=['725']
+177 handle result: obj_nodes=['732'], name=Array.isArray, name_nodes=['739']
+Var msg handle result -> ['1560', '1540']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+182 handle result: obj_nodes=['1560', '1540'], name=msg, name_nodes=['1559']
+Running Python function 732 <function array_is_array at 0xf0a88fe2c540>...
+[NodeHandleResult(ast_node='182', name='msg', name_nodes=['1559'], obj_nodes=['1560', '1540'])]
+CALLS 175 -> 727 (Line 23 -> Line ?) Array.isArray
+177 handle result: obj_nodes=['280'], name=None, name_nodes=[]
+Check condition Array.isArray(msg) result: 0.1 True
+BLOCK 184 STARTS, SCOPE 1623
+Running Line 24 to 32
+Var msg handle result -> ['1560', '1540']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+188 handle result: obj_nodes=['1560', '1540'], name=msg, name_nodes=['1559']
+Add prop name node msg.length (1560->1624)
+187 handle result: obj_nodes=['1594', '1544'], name=msg.length, name_nodes=['1593', '1624', '1543']
+OBJ REACHES 95 -> 187 (Line 7 -> Line 24), by OBJ 1594
+OBJ REACHES 127 -> 187 (Line 14 -> Line 24), by OBJ 1556
+OBJ REACHES 127 -> 187 (Line 14 -> Line 24), by OBJ 1560
+Check condition msg.length result: 0.75 False
+BLOCK 191 STARTS, SCOPE 1625
+Running Line 25 to 29
+Var msg handle result -> ['1560', '1540']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+193 handle result: obj_nodes=['1560', '1540'], name=msg, name_nodes=['1559']
+Add prop name node msg.forEach (1560->1626)
+Cannot find "direct" property, going into __proto__ ['497']...
+  msg.__proto__.forEach
+Cannot find "direct" property, going into __proto__ ['290']...
+  msg.__proto__.__proto__.forEach
+Cannot find "direct" property, going into __proto__ ['275']...
+  msg.__proto__.__proto__.__proto__.forEach
+Add prop name node msg.forEach (1540->1627)
+192 handle result: obj_nodes=['1594'], name=msg.forEach, name_nodes=['1593', '1627', '1626']
+Declare function {anon} as 1628
+add arg arguments[0] <- ['1628'], scope 1637
+add arguments[1] <- new obj 1643, scope 1637, ast node 192
+add arguments[2] <- new obj 1645, scope 1637, ast node 192
+FUNCTION 1595 ? STARTS, SCOPE 1637, DECL OBJ ?, this OBJs ['1560', '1540'], branches [BranchTag("If175-9c178a#0"), BranchTag("If185-80a21a#0")]
+callback functions = ['1628']
+1658 marked as tainted [3]
+add arg m <- new obj 1658, scope 1652, ast node 203
+1660 marked as tainted [4]
+add arguments[1] <- new obj 1660, scope 1652, ast node 192
+1662 marked as tainted [4]
+add arguments[2] <- new obj 1662, scope 1652, ast node 192
+FUNCTION 197 {anon} STARTS, SCOPE 1652, DECL OBJ 1628, this OBJs ['1569'], branches [BranchTag("If175-9c178a#0"), BranchTag("If185-80a21a#0")]
+BLOCK 208 STARTS, SCOPE 1666
+Running Line 26 to 26
+Var makeDefault handle result -> ['1524']
+	1524: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'makeDefault', 'parent_scope': '1521'}
+213 handle result: obj_nodes=['1524'], name=makeDefault, name_nodes=['1531']
+Var m handle result -> ['1658']
+	1658: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+216 handle result: obj_nodes=['1658'], name=m, name_nodes=['1657']
+add arg str <- ['1658'], scope 1667
+add arguments[1] <- new obj 1674, scope 1667, ast node 212
+add arguments[2] <- new obj 1676, scope 1667, ast node 212
+FUNCTION 84 makeDefault STARTS, SCOPE 1667, DECL OBJ 1524, this OBJs ['273'], branches [BranchTag("If175-9c178a#0"), BranchTag("If185-80a21a#0")]
+BLOCK 94 STARTS, SCOPE 1680
+Running Line 7 to 9
+Var gettype handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+101 handle result: obj_nodes=['1421'], name=gettype, name_nodes=['1592']
+Var str handle result -> ['1658']
+	1658: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+104 handle result: obj_nodes=['1658'], name=str, name_nodes=['1673']
+100 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Var str handle result -> ['1658']
+	1658: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+109 handle result: obj_nodes=['1658'], name=str, name_nodes=['1673']
+1658 is a wildcard object, creating a wildcard object 1682 for its properties
+1682 marked as tainted 1
+108 handle result: obj_nodes=['1682'], name=str.trim, name_nodes=['1681']
+add arguments[0] <- new obj 1698, scope 1693, ast node 108
+add arguments[1] <- new obj 1700, scope 1693, ast node 108
+add arguments[2] <- new obj 1702, scope 1693, ast node 108
+FUNCTION 1683 ? STARTS, SCOPE 1693, DECL OBJ ?, this OBJs ['1658'], branches [BranchTag("If175-9c178a#0"), BranchTag("If185-80a21a#0")]
+CALLS 95 -> 1683 (Line 7 -> Line ?) str.trim
+108 handle result: obj_nodes=['1706'], name=None, name_nodes=[], used_objs=['1658']
+OBJ REACHES 192 -> 95 (Line 25 -> Line 7), by OBJ 1654
+OBJ REACHES 192 -> 95 (Line 25 -> Line 7), by OBJ 1658
+OBJ REACHES 84 -> 95 (Line 6 -> Line 7), by OBJ 1669
+OBJ REACHES 95 -> 108 (Line 7 -> Line 7), by OBJ 1706
+Var str handle result -> ['1658']
+	1658: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+114 handle result: obj_nodes=['1658'], name=str, name_nodes=['1673']
+Var undefined handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+116 handle result: obj_nodes=['1421'], name=undefined, name_nodes=['1422']
+OBJ REACHES 192 -> 113 (Line 25 -> Line 7), by OBJ 1654
+OBJ REACHES 192 -> 113 (Line 25 -> Line 7), by OBJ 1658
+OBJ REACHES 84 -> 113 (Line 6 -> Line 7), by OBJ 1669
+Check condition (typeof str === 'string' && !str.trim()) || str === undefined result: 0.5625 False
+BLOCK 118 STARTS, SCOPE 1709
+Running Line 8 to 8
+Var defaultMsg handle result -> ['1540']
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+120 handle result: obj_nodes=['1540'], name=defaultMsg, name_nodes=['1523']
+Merging branches in If95-881436
+Running Line 11 to 11
+Var str handle result -> ['1658']
+	1658: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+123 handle result: obj_nodes=['1658'], name=str, name_nodes=['1673']
+CALLS 209 -> 84 (Line 26 -> Line 6) makeDefault
+212 handle result: obj_nodes=['1658', '1540'], name=None, name_nodes=[]
+Var m handle result -> ['1658']
+	1658: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+210 handle result: obj_nodes=['1658'], name=m, name_nodes=['1657']
+Running Line 28 to 28
+Var arg handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+219 handle result: obj_nodes=['1573'], name=arg, name_nodes=['1572']
+Var m handle result -> ['1658', '1540']
+	1658: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+224 handle result: obj_nodes=['1658', '1540'], name=m, name_nodes=['1657']
+OBJ REACHES 192 -> 218 (Line 25 -> Line 28), by OBJ 1654
+OBJ REACHES 192 -> 218 (Line 25 -> Line 28), by OBJ 1658
+OBJ REACHES 80 -> 218 (Line 4 -> Line 28), by OBJ 1540
+218 handle result: obj_nodes=['1720', '1721'], name=None, name_nodes=[], used_objs=['1715', '1573', '1710']
+OBJ REACHES 148 -> 218 (Line 15 -> Line 28), by OBJ 1573
+CALLS 192 -> 197 (Line 25 -> Line 25) {anon}
+CALLS 192 -> 1595 (Line 25 -> Line ?) msg.forEach
+192 handle result: obj_nodes=['1649'], name=None, name_nodes=[], used_objs=['1628', '1560', '1540']
+OBJ REACHES 127 -> 192 (Line 14 -> Line 25), by OBJ 1556
+OBJ REACHES 127 -> 192 (Line 14 -> Line 25), by OBJ 1560
+OBJ REACHES 80 -> 192 (Line 4 -> Line 25), by OBJ 1540
+BLOCK 231 STARTS, SCOPE 1726
+Running Line 31 to 31
+Var defaultMsg handle result -> ['1540']
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+238 handle result: obj_nodes=['1540'], name=defaultMsg, name_nodes=['1523']
+OBJ REACHES 80 -> 232 (Line 4 -> Line 31), by OBJ 1540
+Var arg handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+233 handle result: obj_nodes=['1573'], name=arg, name_nodes=['1572']
+Merging branches in If185-80a21a
+BLOCK 243 STARTS, SCOPE 1732
+Running Line 34 to 34
+Var msg handle result -> ['1560', '1540']
+	1560: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+250 handle result: obj_nodes=['1560', '1540'], name=msg, name_nodes=['1559']
+OBJ REACHES 127 -> 244 (Line 14 -> Line 34), by OBJ 1556
+OBJ REACHES 127 -> 244 (Line 14 -> Line 34), by OBJ 1560
+OBJ REACHES 80 -> 244 (Line 4 -> Line 34), by OBJ 1540
+Var arg handle result -> ['1573']
+	1573: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+245 handle result: obj_nodes=['1573'], name=arg, name_nodes=['1572']
+Merging branches in If175-9c178a
+Running Line 37 to 39
+Var shell handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+254 handle result: obj_nodes=['1421'], name=shell, name_nodes=['1522']
+PARENT OBJ shell NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['290']...
+  shell.__proto__.exec
+Cannot find "direct" property, going into __proto__ ['275']...
+  shell.__proto__.__proto__.exec
+1743 is a wildcard object, creating a wildcard object 1747 for its properties
+253 handle result: obj_nodes=['1747'], name=shell.exec, name_nodes=['1746']
+Var arg handle result -> ['1727', '1720', '1738', '1721', '1733']
+	1727: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit"'}
+	1720: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	1738: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit"'}
+	1721: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit" '}
+	1733: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+261 handle result: obj_nodes=['1727', '1720', '1738', '1721', '1733'], name=arg, name_nodes=['1572']
+OBJ REACHES 232 -> 253 (Line 31 -> Line 37), by OBJ 1727
+OBJ REACHES 218 -> 253 (Line 28 -> Line 37), by OBJ 1720
+OBJ REACHES 244 -> 253 (Line 34 -> Line 37), by OBJ 1738
+OBJ REACHES 218 -> 253 (Line 28 -> Line 37), by OBJ 1721
+OBJ REACHES 244 -> 253 (Line 34 -> Line 37), by OBJ 1733
+Var silent handle result -> ['277', '1563']
+	277: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+	1563: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+266 handle result: obj_nodes=['277', '1563'], name=silent, name_nodes=['1562']
+add arg arguments[0] <- ['1769', '1774', '1779'], scope 1764
+add arg arguments[1] <- ['1748'], scope 1764
+add arguments[2] <- new obj 1786, scope 1764, ast node 253
+FUNCTION 1754 ? STARTS, SCOPE 1764, DECL OBJ ?, this OBJs ['1421'], branches []
+CALLS 253 -> 1754 (Line 37 -> Line ?) shell.exec
+253 handle result: obj_nodes=['1790'], name=None, name_nodes=[], used_objs=['1748', '1421']
+CALLS 27 -> 1145 (Line 4 -> Line ?) require
+30 handle result: obj_nodes=['1545'], name=None, name_nodes=[]
+Var gitDummyCommit handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+28 handle result: obj_nodes=['1421'], name=gitDummyCommit, name_nodes=['1491']
+Running Line 6 to 12
+Var meow handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+39 handle result: obj_nodes=['1421'], name=meow, name_nodes=['1490']
+add arg arguments[0] <- ['1793'], scope 1840
+add arguments[1] <- new obj 1846, scope 1840, ast node 38
+add arguments[2] <- new obj 1848, scope 1840, ast node 38
+FUNCTION 1828 {anonymous} STARTS, SCOPE 1840, DECL OBJ 1833, this OBJs ['273'], branches []
+CALLS 35 -> 1828 (Line 6 -> Line ?) meow
+38 handle result: obj_nodes=['1852'], name=None, name_nodes=[], used_objs=['1793']
+Var cli handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+36 handle result: obj_nodes=['1421'], name=cli, name_nodes=['1492']
+Running Line 14 to 14
+Var gitDummyCommit handle result -> ['1545']
+	1545: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '1521', 'parent_scope_this': ['273'], 'init_run': 'True'}
+59 handle result: obj_nodes=['1545'], name=gitDummyCommit, name_nodes=['1491']
+Var cli handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+63 handle result: obj_nodes=['1852'], name=cli, name_nodes=['1492']
+Cannot find "direct" property, going into __proto__ ['290']...
+  cli.__proto__.input
+Cannot find "direct" property, going into __proto__ ['275']...
+  cli.__proto__.__proto__.input
+1852 is a wildcard object, creating a wildcard object 1856 for its properties
+62 handle result: obj_nodes=['1856'], name=cli.input, name_nodes=['1855']
+add arg msg <- ['1856'], scope 1857
+add arguments[1] <- new obj 1864, scope 1857, ast node 58
+add arguments[2] <- new obj 1866, scope 1857, ast node 58
+FUNCTION 132 {anon} STARTS, SCOPE 1857, DECL OBJ 1545, this OBJs ['273'], branches []
+BLOCK 147 STARTS, SCOPE 1870
+Running Line 15 to 15
+Var arg handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+149 handle result: obj_nodes=['1421'], name=arg, name_nodes=['1871']
+Running Line 17 to 17
+Var makeDefault handle result -> ['1524']
+	1524: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'makeDefault', 'parent_scope': '1521'}
+156 handle result: obj_nodes=['1524'], name=makeDefault, name_nodes=['1531']
+Var msg handle result -> ['1856']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+159 handle result: obj_nodes=['1856'], name=msg, name_nodes=['1863']
+add arg str <- ['1856'], scope 1877
+add arguments[1] <- new obj 1884, scope 1877, ast node 155
+add arguments[2] <- new obj 1886, scope 1877, ast node 155
+FUNCTION 84 makeDefault STARTS, SCOPE 1877, DECL OBJ 1524, this OBJs ['273'], branches []
+BLOCK 94 STARTS, SCOPE 1890
+Running Line 7 to 9
+Var gettype handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+101 handle result: obj_nodes=['1421'], name=gettype, name_nodes=['1592']
+Var str handle result -> ['1856']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+104 handle result: obj_nodes=['1856'], name=str, name_nodes=['1883']
+100 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Var str handle result -> ['1856']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+109 handle result: obj_nodes=['1856'], name=str, name_nodes=['1883']
+1856 is a wildcard object, creating a wildcard object 1892 for its properties
+108 handle result: obj_nodes=['1892'], name=str.trim, name_nodes=['1891']
+add arguments[0] <- new obj 1908, scope 1903, ast node 108
+add arguments[1] <- new obj 1910, scope 1903, ast node 108
+add arguments[2] <- new obj 1912, scope 1903, ast node 108
+FUNCTION 1893 ? STARTS, SCOPE 1903, DECL OBJ ?, this OBJs ['1856'], branches []
+CALLS 95 -> 1893 (Line 7 -> Line ?) str.trim
+108 handle result: obj_nodes=['1916'], name=None, name_nodes=[], used_objs=['1856']
+OBJ REACHES 35 -> 95 (Line 6 -> Line 7), by OBJ 1852
+OBJ REACHES 127 -> 95 (Line 14 -> Line 7), by OBJ 1859
+OBJ REACHES 84 -> 95 (Line 6 -> Line 7), by OBJ 1879
+OBJ REACHES 58 -> 95 (Line 14 -> Line 7), by OBJ 1856
+OBJ REACHES 95 -> 108 (Line 7 -> Line 7), by OBJ 1916
+Var str handle result -> ['1856']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+114 handle result: obj_nodes=['1856'], name=str, name_nodes=['1883']
+Var undefined handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+116 handle result: obj_nodes=['1421'], name=undefined, name_nodes=['1422']
+OBJ REACHES 35 -> 113 (Line 6 -> Line 7), by OBJ 1852
+OBJ REACHES 127 -> 113 (Line 14 -> Line 7), by OBJ 1859
+OBJ REACHES 84 -> 113 (Line 6 -> Line 7), by OBJ 1879
+OBJ REACHES 58 -> 113 (Line 14 -> Line 7), by OBJ 1856
+Check condition (typeof str === 'string' && !str.trim()) || str === undefined result: 0.5625 False
+BLOCK 118 STARTS, SCOPE 1919
+Running Line 8 to 8
+Var defaultMsg handle result -> ['1540']
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+120 handle result: obj_nodes=['1540'], name=defaultMsg, name_nodes=['1523']
+Merging branches in If95-643e80
+Running Line 11 to 11
+Var str handle result -> ['1856']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+123 handle result: obj_nodes=['1856'], name=str, name_nodes=['1883']
+CALLS 152 -> 84 (Line 17 -> Line 6) makeDefault
+155 handle result: obj_nodes=['1856', '1540'], name=None, name_nodes=[]
+Var msg handle result -> ['1856']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+153 handle result: obj_nodes=['1856'], name=msg, name_nodes=['1863']
+Running Line 19 to 21
+Name node silent not found, create name node
+Var silent handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+164 handle result: obj_nodes=['1421'], name=silent, name_nodes=['1920']
+Var undefined handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+166 handle result: obj_nodes=['1421'], name=undefined, name_nodes=['1422']
+Check condition silent === undefined result: 1.0 True
+BLOCK 168 STARTS, SCOPE 1921
+Running Line 20 to 20
+Var true handle result -> ['277']
+	277: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+172 handle result: obj_nodes=['277'], name=true, name_nodes=['278']
+Var silent handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+170 handle result: obj_nodes=['1421'], name=silent, name_nodes=['1920']
+Merging branches in If161-7d3a43
+Running Line 23 to 35
+Var Array handle result -> ['718']
+	718: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function array_constructor at 0xf0a88fff7ec0>}
+178 handle result: obj_nodes=['718'], name=Array, name_nodes=['725']
+177 handle result: obj_nodes=['732'], name=Array.isArray, name_nodes=['739']
+Var msg handle result -> ['1856', '1540']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+182 handle result: obj_nodes=['1856', '1540'], name=msg, name_nodes=['1863']
+Running Python function 732 <function array_is_array at 0xf0a88fe2c540>...
+[NodeHandleResult(ast_node='182', name='msg', name_nodes=['1863'], obj_nodes=['1856', '1540'])]
+CALLS 175 -> 727 (Line 23 -> Line ?) Array.isArray
+177 handle result: obj_nodes=['280'], name=None, name_nodes=[]
+Check condition Array.isArray(msg) result: 0.1 True
+BLOCK 184 STARTS, SCOPE 1922
+Running Line 24 to 32
+Var msg handle result -> ['1856', '1540']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+188 handle result: obj_nodes=['1856', '1540'], name=msg, name_nodes=['1863']
+Add prop name node msg.length (1856->1923)
+187 handle result: obj_nodes=['1544', '1892'], name=msg.length, name_nodes=['1891', '1923', '1543']
+OBJ REACHES 35 -> 187 (Line 6 -> Line 24), by OBJ 1852
+OBJ REACHES 95 -> 187 (Line 7 -> Line 24), by OBJ 1892
+OBJ REACHES 127 -> 187 (Line 14 -> Line 24), by OBJ 1859
+OBJ REACHES 58 -> 187 (Line 14 -> Line 24), by OBJ 1856
+Check condition msg.length result: 0.75 False
+BLOCK 191 STARTS, SCOPE 1924
+Running Line 25 to 29
+Var msg handle result -> ['1856', '1540']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+193 handle result: obj_nodes=['1856', '1540'], name=msg, name_nodes=['1863']
+Add prop name node msg.forEach (1856->1925)
+192 handle result: obj_nodes=['1892'], name=msg.forEach, name_nodes=['1925', '1891', '1627']
+Declare function {anon} as 1926
+add arg arguments[0] <- ['1926'], scope 1935
+add arguments[1] <- new obj 1941, scope 1935, ast node 192
+add arguments[2] <- new obj 1943, scope 1935, ast node 192
+FUNCTION 1893 ? STARTS, SCOPE 1935, DECL OBJ ?, this OBJs ['1856', '1540'], branches [BranchTag("If175-1913aa#0"), BranchTag("If185-6d996a#0")]
+callback functions = ['1926']
+add arguments[0] <- new obj 1955, scope 1950, ast node 192
+add arguments[1] <- new obj 1957, scope 1950, ast node 192
+add arguments[2] <- new obj 1959, scope 1950, ast node 192
+FUNCTION 197 {anon} STARTS, SCOPE 1950, DECL OBJ 1628, this OBJs ['273'], branches [BranchTag("If175-1913aa#0"), BranchTag("If185-6d996a#0")]
+BLOCK 208 STARTS, SCOPE 1963
+Running Line 26 to 26
+Var makeDefault handle result -> ['1524']
+	1524: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'makeDefault', 'parent_scope': '1521'}
+213 handle result: obj_nodes=['1524'], name=makeDefault, name_nodes=['1531']
+Name node m not found, create name node
+Var m handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+216 handle result: obj_nodes=['1421'], name=m, name_nodes=['1964']
+add arg str <- ['1421'], scope 1965
+add arguments[1] <- new obj 1972, scope 1965, ast node 212
+add arguments[2] <- new obj 1974, scope 1965, ast node 212
+FUNCTION 84 makeDefault STARTS, SCOPE 1965, DECL OBJ 1524, this OBJs ['273'], branches [BranchTag("If175-1913aa#0"), BranchTag("If185-6d996a#0")]
+BLOCK 94 STARTS, SCOPE 1978
+Running Line 7 to 9
+Var gettype handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+101 handle result: obj_nodes=['1421'], name=gettype, name_nodes=['1592']
+Var str handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+104 handle result: obj_nodes=['1421'], name=str, name_nodes=['1971']
+100 handle result: obj_nodes=[], name=None, name_nodes=[], values=['undefined']
+Var str handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+109 handle result: obj_nodes=['1421'], name=str, name_nodes=['1971']
+PARENT OBJ str NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['290']...
+  str.__proto__.trim
+Cannot find "direct" property, going into __proto__ ['275']...
+  str.__proto__.__proto__.trim
+1979 is a wildcard object, creating a wildcard object 1983 for its properties
+108 handle result: obj_nodes=['1983'], name=str.trim, name_nodes=['1982']
+add arguments[0] <- new obj 1999, scope 1994, ast node 108
+add arguments[1] <- new obj 2001, scope 1994, ast node 108
+add arguments[2] <- new obj 2003, scope 1994, ast node 108
+FUNCTION 1984 ? STARTS, SCOPE 1994, DECL OBJ ?, this OBJs ['1421'], branches [BranchTag("If175-1913aa#0"), BranchTag("If185-6d996a#0")]
+CALLS 95 -> 1984 (Line 7 -> Line ?) str.trim
+108 handle result: obj_nodes=['2007'], name=None, name_nodes=[], used_objs=['1421']
+OBJ REACHES 95 -> 108 (Line 7 -> Line 7), by OBJ 2007
+Var str handle result -> ['1979', '1421']
+	1979: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+114 handle result: obj_nodes=['1979', '1421'], name=str, name_nodes=['1971']
+Var undefined handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+116 handle result: obj_nodes=['1421'], name=undefined, name_nodes=['1422']
+OBJ REACHES 95 -> 113 (Line 7 -> Line 7), by OBJ 1979
+Check condition (typeof str === 'string' && !str.trim()) || str === undefined result: 0.75 False
+BLOCK 118 STARTS, SCOPE 2010
+Running Line 8 to 8
+Var defaultMsg handle result -> ['1540']
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+120 handle result: obj_nodes=['1540'], name=defaultMsg, name_nodes=['1523']
+Merging branches in If95-d575a1
+Running Line 11 to 11
+Var str handle result -> ['1979', '1421']
+	1979: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+123 handle result: obj_nodes=['1979', '1421'], name=str, name_nodes=['1971']
+CALLS 209 -> 84 (Line 26 -> Line 6) makeDefault
+212 handle result: obj_nodes=['1979', '1421', '1540'], name=None, name_nodes=[]
+Var m handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+210 handle result: obj_nodes=['1421'], name=m, name_nodes=['1964']
+Running Line 28 to 28
+Var arg handle result -> ['1872']
+	1872: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+219 handle result: obj_nodes=['1872'], name=arg, name_nodes=['1871']
+Var m handle result -> ['1979', '1421', '1540']
+	1979: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+224 handle result: obj_nodes=['1979', '1421', '1540'], name=m, name_nodes=['1964']
+OBJ REACHES 95 -> 218 (Line 7 -> Line 28), by OBJ 1979
+OBJ REACHES 80 -> 218 (Line 4 -> Line 28), by OBJ 1540
+218 handle result: obj_nodes=['2026', '2027', '2032'], name=None, name_nodes=[], used_objs=['2021', '1872', '2011', '2016']
+OBJ REACHES 148 -> 218 (Line 15 -> Line 28), by OBJ 1872
+CALLS 192 -> 197 (Line 25 -> Line 25) {anon}
+CALLS 192 -> 1893 (Line 25 -> Line ?) msg.forEach
+192 handle result: obj_nodes=['1947'], name=None, name_nodes=[], used_objs=['1540', '1856', '1926']
+OBJ REACHES 35 -> 192 (Line 6 -> Line 25), by OBJ 1852
+OBJ REACHES 80 -> 192 (Line 4 -> Line 25), by OBJ 1540
+OBJ REACHES 127 -> 192 (Line 14 -> Line 25), by OBJ 1859
+OBJ REACHES 58 -> 192 (Line 14 -> Line 25), by OBJ 1856
+BLOCK 231 STARTS, SCOPE 2037
+Running Line 31 to 31
+Var defaultMsg handle result -> ['1540']
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+238 handle result: obj_nodes=['1540'], name=defaultMsg, name_nodes=['1523']
+OBJ REACHES 80 -> 232 (Line 4 -> Line 31), by OBJ 1540
+Var arg handle result -> ['1872']
+	1872: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+233 handle result: obj_nodes=['1872'], name=arg, name_nodes=['1871']
+Merging branches in If185-6d996a
+BLOCK 243 STARTS, SCOPE 2043
+Running Line 34 to 34
+Var msg handle result -> ['1856', '1540']
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1540: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'Test commit'}
+250 handle result: obj_nodes=['1856', '1540'], name=msg, name_nodes=['1863']
+OBJ REACHES 35 -> 244 (Line 6 -> Line 34), by OBJ 1852
+OBJ REACHES 127 -> 244 (Line 14 -> Line 34), by OBJ 1859
+OBJ REACHES 58 -> 244 (Line 14 -> Line 34), by OBJ 1856
+OBJ REACHES 80 -> 244 (Line 4 -> Line 34), by OBJ 1540
+Var arg handle result -> ['1872']
+	1872: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+245 handle result: obj_nodes=['1872'], name=arg, name_nodes=['1871']
+Merging branches in If175-1913aa
+Running Line 37 to 39
+Var shell handle result -> ['1421', '1743']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	1743: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+254 handle result: obj_nodes=['1421', '1743'], name=shell, name_nodes=['1522']
+Cannot find "direct" property, going into __proto__ ['290']...
+  shell.__proto__.exec
+Cannot find "direct" property, going into __proto__ ['275']...
+  shell.__proto__.__proto__.exec
+Add prop name node shell.exec (1743->2054)
+253 handle result: obj_nodes=['1747'], name=shell.exec, name_nodes=['2054', '1746']
+Var arg handle result -> ['2032', '2044', '2038', '2026', '2027', '2049']
+	2032: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit" '}
+	2044: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+	2038: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit"'}
+	2026: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	2027: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"undefined" '}
+	2049: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-m"Test commit"'}
+261 handle result: obj_nodes=['2032', '2044', '2038', '2026', '2027', '2049'], name=arg, name_nodes=['1871']
+OBJ REACHES 218 -> 253 (Line 28 -> Line 37), by OBJ 2032
+OBJ REACHES 244 -> 253 (Line 34 -> Line 37), by OBJ 2044
+OBJ REACHES 232 -> 253 (Line 31 -> Line 37), by OBJ 2038
+OBJ REACHES 218 -> 253 (Line 28 -> Line 37), by OBJ 2026
+OBJ REACHES 218 -> 253 (Line 28 -> Line 37), by OBJ 2027
+OBJ REACHES 244 -> 253 (Line 34 -> Line 37), by OBJ 2049
+Var silent handle result -> ['277']
+	277: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+266 handle result: obj_nodes=['277'], name=silent, name_nodes=['1920']
+add arg arguments[0] <- ['2066', '2071', '2076', '2081'], scope 2061
+add arg arguments[1] <- ['2055'], scope 2061
+add arguments[2] <- new obj 2088, scope 2061, ast node 253
+FUNCTION 1754 ? STARTS, SCOPE 2061, DECL OBJ ?, this OBJs ['1421', '1743'], branches []
+CALLS 253 -> 1754 (Line 37 -> Line ?) shell.exec
+253 handle result: obj_nodes=['2092'], name=None, name_nodes=[], used_objs=['2055', '1421', '1743']
+CALLS 58 -> 132 (Line 14 -> Line 14) gitDummyCommit
+58 handle result: obj_nodes=[], name=None, name_nodes=[]
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-dummy-commit@1.3.0/package/cli.js.
+CALLS 5 -> 1145 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1484'], name=None, name_nodes=[]
+Var main_func handle result -> ['1421']
+	1421: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+6 handle result: obj_nodes=['1421'], name=main_func, name_nodes=['1460']
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}

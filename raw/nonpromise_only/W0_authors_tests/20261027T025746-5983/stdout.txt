@@ -1,0 +1,66 @@
+Successfully compiled 1 file with Babel (322ms).
+Successfully compiled 7 files with Babel (329ms).
+Successfully compiled 1 file with Babel (327ms).
+Successfully compiled 7 files with Babel (331ms).
+new instance
+Testing ipt ./tests/packages/ipt.js
+new instance
+new instance
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/ipt.js']
+Testing os_command ./tests/packages/command_injection/os_command.js
+new instance
+new instance
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/command_injection/os_command.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/command_injection/os_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js']
+Sink functions: ['eval', 'sink_hqbpillvul_execFile', 'sink_hqbpillvul_exec', 'sink_hqbpillvul_execSync', 'sink_hqbpillvul_spawn', 'sink_hqbpillvul_spawnSync', 'sink_hqbpillvul_db']
+vul_checking os_command
+Testing proto_pollution ./tests/packages/prototype_pollution/pp.js
+new instance
+Pre-running file
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/prototype_pollution/pp.js']
+Pre run finished
+Entrance function list: ['merge_recursive', 'extend_recursive', 'getAndCreate', 'getAndSet', 'mergeObjects', 'mergeConfig', 'mergeDeep', 'deepCopy', 'setValue', 'deepSet', 'setPath', 'extend', 'merge', 'put', 'set', 'create']
+Running create by name node
+{'proto_pollution': set()}
+new instance
+new instance
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/prototype_pollution/pp.js']
+[92m[7mPrototype pollution detected at node 49 (Line 4)[0m
+[['92']] 1416 49
+Val success [['96', '70', '49']]
+Proto map [['151', '49']]
+Testing os_command ./tests/packages/command_injection/net_command.js
+new instance
+new instance
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/command_injection/net_command.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/command_injection/net_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/net.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tests/packages/command_injection/net_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/better-sqlite3.js']
+Sink functions: ['eval', 'sink_hqbpillvul_execFile', 'sink_hqbpillvul_exec', 'sink_hqbpillvul_execSync', 'sink_hqbpillvul_spawn', 'sink_hqbpillvul_spawnSync', 'sink_hqbpillvul_db']
+vul_checking os_command
+New entray point ./tmp_env/babel_env/db_command.js
+Testing os_command ./tmp_env/babel_env/db_command.js
+new instance
+new instance
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/express.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/better-sqlite3.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/fs.js']
+Sink functions: ['eval', 'sink_hqbpillvul_execFile', 'sink_hqbpillvul_exec', 'sink_hqbpillvul_execSync', 'sink_hqbpillvul_spawn', 'sink_hqbpillvul_spawnSync', 'sink_hqbpillvul_db']
+vul_checking os_command
+New entray point ./tmp_env/babel_env/db_command.js
+Testing path_traversal ./tmp_env/babel_env/db_command.js
+new instance
+new instance
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/express.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/better-sqlite3.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/tmp_env/babel_env/db_command.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/fs.js']
+Sink functions: ['pipe', 'sink_hqbpillvul_http_write', 'sink_hqbpillvul_http_sendFile']
+vul_checking path_traversal

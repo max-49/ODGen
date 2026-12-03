@@ -1,0 +1,129 @@
+[92m|Checker| success: [['53', '98', '259']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-latex-pdf@0.0.2/package/node-latex-pdf.js
+Line 6	var selflatex = function(src_file,dest_file,callback){
+    // split with src file name 
+    var texname = src_file.split('/').splice(-1)[0].split('.')[0];
+    // compile and 
+    exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+        if (err) {
+            callback(1,`pdflatex[1] error: ${err}`);
+        }else{
+            // compile second time to fit the usage
+            exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+                if (err) {
+                    callback(1,`pdflatex[2] error: ${err}`);
+                }
+                else{
+                    callback(0,`[node-latex-complete] Complete source: ${src_file}, check out result in ${dest_file}!`);
+                }
+            });
+        }
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-latex-pdf@0.0.2/package/node-latex-pdf.js
+Line 10	    exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+        if (err) {
+            callback(1,`pdflatex[1] error: ${err}`);
+        }else{
+            // compile second time to fit the usage
+            exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+                if (err) {
+                    callback(1,`pdflatex[2] error: ${err}`);
+                }
+                else{
+                    callback(0,`[node-latex-complete] Complete source: ${src_file}, check out result in ${dest_file}!`);
+                }
+            });
+        }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['53', '98', '259']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-latex-pdf@0.0.2/package/node-latex-pdf.js
+Line 6	var selflatex = function(src_file,dest_file,callback){
+    // split with src file name 
+    var texname = src_file.split('/').splice(-1)[0].split('.')[0];
+    // compile and 
+    exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+        if (err) {
+            callback(1,`pdflatex[1] error: ${err}`);
+        }else{
+            // compile second time to fit the usage
+            exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+                if (err) {
+                    callback(1,`pdflatex[2] error: ${err}`);
+                }
+                else{
+                    callback(0,`[node-latex-complete] Complete source: ${src_file}, check out result in ${dest_file}!`);
+                }
+            });
+        }
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-latex-pdf@0.0.2/package/node-latex-pdf.js
+Line 10	    exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+        if (err) {
+            callback(1,`pdflatex[1] error: ${err}`);
+        }else{
+            // compile second time to fit the usage
+            exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+                if (err) {
+                    callback(1,`pdflatex[2] error: ${err}`);
+                }
+                else{
+                    callback(0,`[node-latex-complete] Complete source: ${src_file}, check out result in ${dest_file}!`);
+                }
+            });
+        }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['53', '98', '259']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-latex-pdf@0.0.2/package/node-latex-pdf.js
+Line 6	var selflatex = function(src_file,dest_file,callback){
+    // split with src file name 
+    var texname = src_file.split('/').splice(-1)[0].split('.')[0];
+    // compile and 
+    exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+        if (err) {
+            callback(1,`pdflatex[1] error: ${err}`);
+        }else{
+            // compile second time to fit the usage
+            exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+                if (err) {
+                    callback(1,`pdflatex[2] error: ${err}`);
+                }
+                else{
+                    callback(0,`[node-latex-complete] Complete source: ${src_file}, check out result in ${dest_file}!`);
+                }
+            });
+        }
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-latex-pdf@0.0.2/package/node-latex-pdf.js
+Line 10	    exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+        if (err) {
+            callback(1,`pdflatex[1] error: ${err}`);
+        }else{
+            // compile second time to fit the usage
+            exec("pdflatex -output-directory " + dest_file + " " + src_file, (err,stdout,stderr) => {
+                if (err) {
+                    callback(1,`pdflatex[2] error: ${err}`);
+                }
+                else{
+                    callback(0,`[node-latex-complete] Complete source: ${src_file}, check out result in ${dest_file}!`);
+                }
+            });
+        }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

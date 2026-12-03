@@ -1,0 +1,189 @@
+[92m|Checker| success: [['36', '57', '67', '77', '200'], ['36', '67', '77', '200']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 13	  var dirname = path.dirname(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['36', '57', '67', '77', '200'], ['36', '67', '77', '200']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 13	  var dirname = path.dirname(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['36', '57', '67', '77', '200'], ['36', '67', '77', '200']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 13	  var dirname = path.dirname(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 12	module.exports = function(file, cb) {
+  var dirname = path.dirname(file);
+  var filename = path.basename(file); 
+  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 14	  var filename = path.basename(file); 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/gitblame@0.1.1/package/lib/gitblame.js
+Line 15	  exec('git blame ' + filename, {cwd: dirname}, function (error, stdout, stderr) {
+      if (error !== null) {
+        console.log('exec error: ' + error);
+        return cb(new Error(error));
+      }
+      var lines = stdout.split("\n");
+      lines.unshift(""); // make the line numbers match
+      cb(null, lines);
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

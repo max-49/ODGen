@@ -1,0 +1,156 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 64	        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 65	        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 67	        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 64	        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 65	        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 67	        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 64	        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 65	        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 67	        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+

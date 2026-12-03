@@ -1,0 +1,144 @@
+[92m|Checker| success: [['664', '701', '969']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 6	function diskusage(path, cb) {
+    if (path.indexOf('"') !== -1) {
+        return cb(new Error('Paths with double quotes are not supported yet'));
+    }
+
+    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 11	    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['664', '701', '969']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 6	function diskusage(path, cb) {
+    if (path.indexOf('"') !== -1) {
+        return cb(new Error('Paths with double quotes are not supported yet'));
+    }
+
+    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 11	    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['664', '701', '969']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 6	function diskusage(path, cb) {
+    if (path.indexOf('"') !== -1) {
+        return cb(new Error('Paths with double quotes are not supported yet'));
+    }
+
+    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 11	    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['664', '701', '969']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 6	function diskusage(path, cb) {
+    if (path.indexOf('"') !== -1) {
+        return cb(new Error('Paths with double quotes are not supported yet'));
+    }
+
+    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskusage-ng@0.2.6/package/lib/posix.js
+Line 11	    exec('df -k "' + path + '"', function(err, stdout) {
+        if (err) {
+            return cb(err);
+        }
+
+        try {
+            cb(null, parse(stdout));
+        } catch (e) {
+            cb(e);
+        }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

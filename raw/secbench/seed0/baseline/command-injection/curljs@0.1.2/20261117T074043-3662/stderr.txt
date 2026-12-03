@@ -1,0 +1,462 @@
+[92m|Checker| success: [['100', '621', '314', '128', '971'], ['100', '680', '314', '128', '971'], ['218', '314', '128', '971'], ['222', '314', '128', '971'], ['210', '314', '128', '971'], ['26', '119', '128', '971'], ['26', '128', '971'], ['93', '128', '971'], ['914', '128', '971']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 116	        _maxRedirsOpt = "--max-redirs " + maxRedirs + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 127	        _timeoutOpt = "--connect-timeout " + timeout + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 48	    var _redirectOpt = "-L";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 49	    var _silentOpt   = "-S";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 46	    var _string      = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 32	    var curlString = "curl '" + url + "' ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 28	        var opts = new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 170	    return new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['100', '621', '314', '128', '971'], ['100', '680', '314', '128', '971'], ['218', '314', '128', '971'], ['222', '314', '128', '971'], ['210', '314', '128', '971'], ['26', '119', '128', '971'], ['26', '128', '971'], ['93', '128', '971'], ['914', '128', '971']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 116	        _maxRedirsOpt = "--max-redirs " + maxRedirs + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 127	        _timeoutOpt = "--connect-timeout " + timeout + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 48	    var _redirectOpt = "-L";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 49	    var _silentOpt   = "-S";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 46	    var _string      = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 32	    var curlString = "curl '" + url + "' ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 28	        var opts = new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 170	    return new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['100', '621', '314', '128', '971'], ['100', '680', '314', '128', '971'], ['218', '314', '128', '971'], ['222', '314', '128', '971'], ['210', '314', '128', '971'], ['26', '119', '128', '971'], ['26', '128', '971'], ['93', '128', '971'], ['914', '128', '971']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 116	        _maxRedirsOpt = "--max-redirs " + maxRedirs + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 127	        _timeoutOpt = "--connect-timeout " + timeout + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 48	    var _redirectOpt = "-L";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 49	    var _silentOpt   = "-S";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 46	    var _string      = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 32	    var curlString = "curl '" + url + "' ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 28	        var opts = new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 170	    return new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

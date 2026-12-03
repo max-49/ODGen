@@ -1,0 +1,108 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 57	module.exports.kill = function (pid, next) {
+  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+  ChildProcess.exec(killCommand, function (err, stdout, stderr) {
+    if (err || stderr)
+      return next( err || stderr.toString() );
+
+    stdout = stdout.toString();
+
+    // wait a while (200ms) for windows before calling callback
+    if (process.platform !== 'darwin') {
+      setTimeout(function () {
+        next(null, stdout);
+      }, 200 );
+			return;
+    }
+
+    next(null, stdout);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 58	  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 57	module.exports.kill = function (pid, next) {
+  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+  ChildProcess.exec(killCommand, function (err, stdout, stderr) {
+    if (err || stderr)
+      return next( err || stderr.toString() );
+
+    stdout = stdout.toString();
+
+    // wait a while (200ms) for windows before calling callback
+    if (process.platform !== 'darwin') {
+      setTimeout(function () {
+        next(null, stdout);
+      }, 200 );
+			return;
+    }
+
+    next(null, stdout);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 58	  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 57	module.exports.kill = function (pid, next) {
+  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+  ChildProcess.exec(killCommand, function (err, stdout, stderr) {
+    if (err || stderr)
+      return next( err || stderr.toString() );
+
+    stdout = stdout.toString();
+
+    // wait a while (200ms) for windows before calling callback
+    if (process.platform !== 'darwin') {
+      setTimeout(function () {
+        next(null, stdout);
+      }, 200 );
+			return;
+    }
+
+    next(null, stdout);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 58	  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 57	module.exports.kill = function (pid, next) {
+  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+  ChildProcess.exec(killCommand, function (err, stdout, stderr) {
+    if (err || stderr)
+      return next( err || stderr.toString() );
+
+    stdout = stdout.toString();
+
+    // wait a while (200ms) for windows before calling callback
+    if (process.platform !== 'darwin') {
+      setTimeout(function () {
+        next(null, stdout);
+      }, 200 );
+			return;
+    }
+
+    next(null, stdout);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/psnode@0.0.1/package/lib/index.js
+Line 58	  var killCommand = process.platform !== 'darwin' ? 'taskkill /F /PID ' + pid : 'kill ' + pid;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+

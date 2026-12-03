@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=13304304
+original_sha256=b0361b5edddf4ad9f478321069f350a03383b1a3a4a76353a86e7340076afb07
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mixin-pro@0.6.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mixin-pro@0.6.0/package/./mixin.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mixin-pro@0.6.0/package/./mixin.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mixin-pro@0.6.0/package/mixin.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mixin-pro@0.6.0/package/mixin.js
+Current node: 14 Program (line: 10, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 10, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 10, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 10, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 10, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 10, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 10, parent: 24, funcid: 14)
+Current node: 26 FunctionDeclaration (line: 26, parent: 17, funcid: 14)
+Make 27 CFG_FUNC_ENTRY Artificial node
+Make 28 CFG_FUNC_EXIT Artificial node
+Current node: 29 Identifier (line: 26, parent: 26, funcid: 26)
+Current node: 32 BlockStatement (line: 26, parent: 26, funcid: 26)
+Current node: 33 VariableDeclaration (line: 27, parent: 32, funcid: 26)
+Current node: 33 VariableDeclarator (line: 27, parent: 32, funcid: 26)
+Current node: 34 Identifier (line: 27, parent: 33, funcid: 26)
+Current node: 36 VariableDeclarator (line: 27, parent: 32, funcid: 26)
+Current node: 37 Identifier (line: 27, parent: 36, funcid: 26)
+Current node: 39 SwitchStatement (line: 28, parent: 32, funcid: 26)
+Current node: 40 MemberExpression (line: 28, parent: 39, funcid: 26)
+Current node: 41 Identifier (line: 28, parent: 40, funcid: 26)
+Current node: 43 Identifier (line: 28, parent: 40, funcid: 26)
+Current node: 45 SwitchCase (line: 29, parent: 44, funcid: 26)
+Current node: 46 Literal (line: 29, parent: 45, funcid: 26)
+Current node: 48 ThrowStatement (line: 30, parent: 47, funcid: 26)
+Current node: 49 Literal (line: 30, parent: 48, funcid: 26)
+Current node: 50 BreakStatement (line: 31, parent: 47, funcid: 26)
+Current node: 52 SwitchCase (line: 32, parent: 44, funcid: 26)
+Current node: 53 Literal (line: 32, parent: 52, funcid: 26)
+Current node: 55 ExpressionStatement (line: 33, parent: 54, funcid: 26)
+Current node: 55 AssignmentExpression (line: 33, parent: 54, funcid: 26)
+Current node: 56 Identifier (line: 33, parent: 55, funcid: 26)
+Current node: 58 MemberExpression (line: 33, parent: 55, funcid: 26)
+Current node: 59 Identifier (line: 33, parent: 58, funcid: 26)
+Current node: 61 Literal (line: 33, parent: 58, funcid: 26)
+Current node: 62 ExpressionStatement (line: 34, parent: 54, funcid: 26)
+Current node: 62 AssignmentExpression (line: 34, parent: 54, funcid: 26)
+Current node: 63 Identifier (line: 34, parent: 62, funcid: 26)
+Current node: 65 ArrayExpression (line: 34, parent: 62, funcid: 26)
+Current node: 66 BreakStatement (line: 35, parent: 54, funcid: 26)
+Current node: 68 SwitchCase (line: 36, parent: 44, funcid: 26)
+Current node: 71 ExpressionStatement (line: 37, parent: 70, funcid: 26)
+Current node: 71 AssignmentExpression (line: 37, parent: 70, funcid: 26)
+Current node: 72 Identifier (line: 37, parent: 71, funcid: 26)
+Current node: 74 MemberExpression (line: 37, parent: 71, funcid: 26)
+Current node: 75 Identifier (line: 37, parent: 74, funcid: 26)
+Current node: 77 Literal (line: 37, parent: 74, funcid: 26)
+Current node: 78 ExpressionStatement (line: 38, parent: 70, funcid: 26)
+Current node: 78 AssignmentExpression (line: 38, parent: 70, funcid: 26)
+
+## last 100 lines
+	19785: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	10212: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	22637: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	9538: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	17601: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	25997: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	4354: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	24990: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	26837: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	24653: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+638 handle result: obj_nodes=['27174', '24488', '10715', '2150', '21460', '14075', '5859', '8870', '20962', '15750', '15413', '6362', '12229', '12903', '4025', '15248', '21625', '3697', '24151', '11726', '23139', '27477', '6025', '26162', '19950', '9201', '15083', '2731', '5526', '13738', '23814', '19453', '10550', '13240', '14412', '8204', '14749', '4857', '13573', '25328', '19115', '12064', '7867', '21295', '16087', '8536', '18441', '6699', '18276', '7364', '5194', '17939', '4520', '23476', '3378', '7530', '22974', '26499', '20287', '9036', '11389', '18778', '2898', '11052', '20624', '22300', '16762', '9875', '16927', '12566', '21962', '17264', '25665', '16425', '7031', '3060', '19785', '10212', '22637', '9538', '17601', '25997', '4354', '24990', '26837', '24653'], name=prev, name_nodes=['27639']
+Var p handle result -> ['27174', '24488', '10715', '2150', '21460', '14075', '5859', '8870', '20962', '15750', '15413', '6362', '12229', '12903', '4025', '15248', '21625', '3697', '24151', '11726', '23139', '27477', '6025', '26162', '19950', '9201', '15083', '2731', '5526', '13738', '23814', '19453', '10550', '13240', '14412', '8204', '14749', '4857', '13573', '25328', '19115', '12064', '7867', '21295', '16087', '8536', '18441', '6699', '18276', '7364', '5194', '17939', '4520', '23476', '3378', '7530', '22974', '26499', '20287', '9036', '11389', '18778', '2898', '11052', '20624', '22300', '16762', '9875', '16927', '12566', '21962', '17264', '25665', '16425', '7031', '3060', '19785', '10212', '22637', '9538', '17601', '25997', '4354', '24990', '26837', '24653']
+	27174: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	24488: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	10715: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2150: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	21460: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	14075: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	5859: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	8870: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	20962: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	15750: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	15413: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	6362: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	12229: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	12903: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	4025: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	15248: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	21625: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	3697: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	24151: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	11726: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	23139: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	27477: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	6025: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	26162: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	19950: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	9201: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	15083: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2731: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	5526: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	13738: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	23814: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	19453: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	10550: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	13240: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	14412: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	8204: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	14749: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	4857: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	13573: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	25328: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	19115: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	12064: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	7867: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	21295: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	16087: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	8536: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	18441: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	6699: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	18276: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	7364: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	5194: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	17939: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	4520: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	23476: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	3378: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	7530: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	22974: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	26499: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	20287: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	9036: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	11389: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	18778: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2898: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	11052: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	20624: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	22300: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	16762: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	9875: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	16927: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	12566: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	21962: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	17264: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	25665: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	16425: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	7031: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	3060: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	19785: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	10212: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	22637: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	9538: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	17601: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	25997: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	4354: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	24990: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	26837: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	24653: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+646 handle result: obj_nodes=['27174', '24488', '10715', '2150', '21460', '14075', '5859', '8870', '20962', '15750', '15413', '6362', '12229', '12903', '4025', '15248', '21625', '3697', '24151', '11726', '23139', '27477', '6025', '26162', '19950', '9201', '15083', '2731', '5526', '13738', '23814', '19453', '10550', '13240', '14412', '8204', '14749', '4857', '13573', '25328', '19115', '12064', '7867', '21295', '16087', '8536', '18441', '6699', '18276', '7364', '5194', '17939', '4520', '23476', '3378', '7530', '22974', '26499', '20287', '9036', '11389', '18778', '2898', '11052', '20624', '22300', '16762', '9875', '16927', '12566', '21962', '17264', '25665', '16425', '7031', '3060', '19785', '10212', '22637', '9538', '17601', '25997', '4354', '24990', '26837', '24653'], name=p, name_nodes=['27638']
+645 handle result: obj_nodes=['7867', '21295', '27174', '24488', '10715', '16087', '2150', '21460', '14075', '8536', '18441', '5859', '6699', '18276', '7364', '8870', '5194', '20962', '15750', '15413', '6362', '17939', '4520', '12229', '23476', '3378', '7530', '22974', '26499', '20287', '12903', '9036', '11389', '18778', '4025', '2898', '15248', '21625', '11052', '3697', '20624', '22300', '24151', '11726', '23139', '27477', '6025', '26162', '19950', '16762', '9875', '9201', '16927', '15083', '2731', '12566', '5526', '13738', '21962', '23814', '19453', '10550', '17264', '25665', '13240', '16425', '14412', '7031', '3060', '19785', '8204', '10212', '22637', '14749', '9538', '4857', '13573', '17601', '25328', '25997', '4354', '19115', '12064', '24990', '26837', '24653'], name=p.__proto__, name_nodes=['15414', '17602', '6026', '2732', '14413', '21461', '16763', '20625', '18779', '21296', '12230', '20963', '27478', '22638', '26163', '13241', '26838', '23815', '21626', '11053', '16426', '25998', '27175', '4858', '7868', '5527', '3379', '4026', '15751', '12065', '24654', '4521', '22301', '19951', '23140', '21963', '19786', '24991', '14750', '4355', '5195', '14076', '18442', '8537', '22975', '23477', '3698', '6700', '6363', '3061', '15249', '10551', '17940', '12567', '10213', '13739', '8205', '15084', '10716', '9876', '18277', '26500', '19116', '17265', '16928', '24489', '25329', '7365', '16088', '11727', '9539', '25666', '7032', '24152', '13574', '20288', '8871', '7531', '9202', '11390', '2899', '12904', '5860', '19454', '9037']

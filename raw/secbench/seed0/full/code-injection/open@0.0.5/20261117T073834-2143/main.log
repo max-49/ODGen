@@ -1,0 +1,2412 @@
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 1, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 1, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 1, parent: 18, funcid: 14)
+Current node: 21 MemberExpression (line: 1, parent: 18, funcid: 14)
+Current node: 22 CallExpression (line: 1, parent: 21, funcid: 14)
+Current node: 24 Identifier (line: 1, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 1, parent: 25, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js.
+Current node: 27 Identifier (line: 1, parent: 21, funcid: 14)
+Current node: 28 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 29 Identifier (line: 2, parent: 28, funcid: 14)
+Current node: 31 CallExpression (line: 2, parent: 28, funcid: 14)
+Current node: 33 Identifier (line: 2, parent: 31, funcid: 14)
+Current node: 35 Literal (line: 2, parent: 34, funcid: 14)
+Current node: 36 ExpressionStatement (line: 18, parent: 17, funcid: 14)
+Current node: 36 AssignmentExpression (line: 18, parent: 17, funcid: 14)
+Current node: 37 MemberExpression (line: 18, parent: 36, funcid: 14)
+Current node: 38 Identifier (line: 18, parent: 37, funcid: 14)
+Current node: 40 Identifier (line: 18, parent: 37, funcid: 14)
+Current node: 41 Identifier (line: 18, parent: 36, funcid: 14)
+Current node: 43 FunctionDeclaration (line: 20, parent: 17, funcid: 14)
+Make 44 CFG_FUNC_ENTRY Artificial node
+Make 45 CFG_FUNC_EXIT Artificial node
+Current node: 46 Identifier (line: 20, parent: 43, funcid: 43)
+Current node: 51 Identifier (line: 20, parent: 49, funcid: 43)
+Current node: 55 Identifier (line: 20, parent: 53, funcid: 43)
+Current node: 59 Identifier (line: 20, parent: 57, funcid: 43)
+Current node: 61 BlockStatement (line: 20, parent: 43, funcid: 43)
+Current node: 62 VariableDeclaration (line: 21, parent: 61, funcid: 43)
+Current node: 62 VariableDeclarator (line: 21, parent: 61, funcid: 43)
+Current node: 63 Identifier (line: 21, parent: 62, funcid: 43)
+Current node: 65 IfStatement (line: 23, parent: 61, funcid: 43)
+Current node: 67 BinaryExpression (line: 23, parent: 66, funcid: 43)
+Current node: 68 UnaryExpression (line: 23, parent: 67, funcid: 43)
+Current node: 72 Identifier (line: 23, parent: 71, funcid: 43)
+Current node: 74 Literal (line: 23, parent: 67, funcid: 43)
+Current node: 75 BlockStatement (line: 23, parent: 66, funcid: 43)
+Current node: 76 ExpressionStatement (line: 24, parent: 75, funcid: 43)
+Current node: 76 AssignmentExpression (line: 24, parent: 75, funcid: 43)
+Current node: 77 Identifier (line: 24, parent: 76, funcid: 43)
+Current node: 79 Identifier (line: 24, parent: 76, funcid: 43)
+Current node: 81 ExpressionStatement (line: 25, parent: 75, funcid: 43)
+Current node: 81 AssignmentExpression (line: 25, parent: 75, funcid: 43)
+Current node: 82 Identifier (line: 25, parent: 81, funcid: 43)
+Current node: 84 Literal (line: 25, parent: 81, funcid: 43)
+Current node: 87 SwitchStatement (line: 28, parent: 61, funcid: 43)
+Current node: 88 MemberExpression (line: 28, parent: 87, funcid: 43)
+Current node: 89 Identifier (line: 28, parent: 88, funcid: 43)
+Current node: 91 Identifier (line: 28, parent: 88, funcid: 43)
+Current node: 93 SwitchCase (line: 29, parent: 92, funcid: 43)
+Current node: 94 Literal (line: 29, parent: 93, funcid: 43)
+Current node: 96 IfStatement (line: 30, parent: 95, funcid: 43)
+Current node: 98 Identifier (line: 30, parent: 97, funcid: 43)
+Current node: 100 BlockStatement (line: 30, parent: 97, funcid: 43)
+Current node: 101 ExpressionStatement (line: 31, parent: 100, funcid: 43)
+Current node: 101 AssignmentExpression (line: 31, parent: 100, funcid: 43)
+Current node: 102 Identifier (line: 31, parent: 101, funcid: 43)
+Current node: 104 BinaryExpression (line: 31, parent: 101, funcid: 43)
+Current node: 105 BinaryExpression (line: 31, parent: 104, funcid: 43)
+Current node: 106 Literal (line: 31, parent: 105, funcid: 43)
+Current node: 107 CallExpression (line: 31, parent: 105, funcid: 43)
+Current node: 109 Identifier (line: 31, parent: 107, funcid: 43)
+Current node: 111 Identifier (line: 31, parent: 110, funcid: 43)
+Current node: 113 Literal (line: 31, parent: 104, funcid: 43)
+Current node: 116 BlockStatement (line: 32, parent: 114, funcid: 43)
+Current node: 117 ExpressionStatement (line: 33, parent: 116, funcid: 43)
+Current node: 117 AssignmentExpression (line: 33, parent: 116, funcid: 43)
+Current node: 118 Identifier (line: 33, parent: 117, funcid: 43)
+Current node: 120 Literal (line: 33, parent: 117, funcid: 43)
+Current node: 121 BreakStatement (line: 35, parent: 95, funcid: 43)
+Current node: 123 SwitchCase (line: 36, parent: 92, funcid: 43)
+Current node: 124 Literal (line: 36, parent: 123, funcid: 43)
+Current node: 126 IfStatement (line: 39, parent: 125, funcid: 43)
+Current node: 128 Identifier (line: 39, parent: 127, funcid: 43)
+Current node: 130 BlockStatement (line: 39, parent: 127, funcid: 43)
+Current node: 131 ExpressionStatement (line: 40, parent: 130, funcid: 43)
+Current node: 131 AssignmentExpression (line: 40, parent: 130, funcid: 43)
+Current node: 132 Identifier (line: 40, parent: 131, funcid: 43)
+Current node: 134 BinaryExpression (line: 40, parent: 131, funcid: 43)
+Current node: 135 BinaryExpression (line: 40, parent: 134, funcid: 43)
+Current node: 136 Literal (line: 40, parent: 135, funcid: 43)
+Current node: 137 CallExpression (line: 40, parent: 135, funcid: 43)
+Current node: 139 Identifier (line: 40, parent: 137, funcid: 43)
+Current node: 141 Identifier (line: 40, parent: 140, funcid: 43)
+Current node: 143 Literal (line: 40, parent: 134, funcid: 43)
+Current node: 146 BlockStatement (line: 41, parent: 144, funcid: 43)
+Current node: 147 ExpressionStatement (line: 42, parent: 146, funcid: 43)
+Current node: 147 AssignmentExpression (line: 42, parent: 146, funcid: 43)
+Current node: 148 Identifier (line: 42, parent: 147, funcid: 43)
+Current node: 150 Literal (line: 42, parent: 147, funcid: 43)
+Current node: 151 BreakStatement (line: 44, parent: 125, funcid: 43)
+Current node: 153 SwitchCase (line: 45, parent: 92, funcid: 43)
+Current node: 156 IfStatement (line: 46, parent: 155, funcid: 43)
+Current node: 158 Identifier (line: 46, parent: 157, funcid: 43)
+Current node: 160 BlockStatement (line: 46, parent: 157, funcid: 43)
+Current node: 161 ExpressionStatement (line: 47, parent: 160, funcid: 43)
+Current node: 161 AssignmentExpression (line: 47, parent: 160, funcid: 43)
+Current node: 162 Identifier (line: 47, parent: 161, funcid: 43)
+Current node: 164 CallExpression (line: 47, parent: 161, funcid: 43)
+Current node: 166 Identifier (line: 47, parent: 164, funcid: 43)
+Current node: 168 Identifier (line: 47, parent: 167, funcid: 43)
+Current node: 172 BlockStatement (line: 48, parent: 170, funcid: 43)
+Current node: 173 ExpressionStatement (line: 50, parent: 172, funcid: 43)
+Current node: 173 AssignmentExpression (line: 50, parent: 172, funcid: 43)
+Current node: 174 Identifier (line: 50, parent: 173, funcid: 43)
+Current node: 176 CallExpression (line: 50, parent: 173, funcid: 43)
+Current node: 177 Identifier (line: 50, parent: 176, funcid: 43)
+Current node: 179 Identifier (line: 50, parent: 176, funcid: 43)
+Current node: 181 Identifier (line: 50, parent: 180, funcid: 43)
+Current node: 183 Literal (line: 50, parent: 180, funcid: 43)
+Current node: 184 BreakStatement (line: 52, parent: 155, funcid: 43)
+Current node: 186 IfStatement (line: 55, parent: 61, funcid: 43)
+Current node: 188 MemberExpression (line: 55, parent: 187, funcid: 43)
+Current node: 189 MemberExpression (line: 55, parent: 188, funcid: 43)
+Current node: 190 Identifier (line: 55, parent: 189, funcid: 43)
+Current node: 192 Identifier (line: 55, parent: 189, funcid: 43)
+Current node: 193 Identifier (line: 55, parent: 188, funcid: 43)
+Current node: 194 BlockStatement (line: 55, parent: 187, funcid: 43)
+Current node: 195 ExpressionStatement (line: 56, parent: 194, funcid: 43)
+Current node: 195 AssignmentExpression (line: 56, parent: 194, funcid: 43)
+Current node: 196 Identifier (line: 56, parent: 195, funcid: 43)
+Current node: 198 BinaryExpression (line: 56, parent: 195, funcid: 43)
+Current node: 199 BinaryExpression (line: 56, parent: 198, funcid: 43)
+Current node: 200 BinaryExpression (line: 56, parent: 199, funcid: 43)
+Current node: 201 Literal (line: 56, parent: 200, funcid: 43)
+Current node: 202 MemberExpression (line: 56, parent: 200, funcid: 43)
+Current node: 203 MemberExpression (line: 56, parent: 202, funcid: 43)
+Current node: 204 Identifier (line: 56, parent: 203, funcid: 43)
+Current node: 206 Identifier (line: 56, parent: 203, funcid: 43)
+Current node: 207 Identifier (line: 56, parent: 202, funcid: 43)
+Current node: 208 Literal (line: 56, parent: 199, funcid: 43)
+Current node: 209 Identifier (line: 56, parent: 198, funcid: 43)
+Current node: 211 ReturnStatement (line: 58, parent: 61, funcid: 43)
+Current node: 212 CallExpression (line: 58, parent: 211, funcid: 43)
+Current node: 214 Identifier (line: 58, parent: 212, funcid: 43)
+Current node: 216 BinaryExpression (line: 58, parent: 215, funcid: 43)
+Current node: 217 BinaryExpression (line: 58, parent: 216, funcid: 43)
+Current node: 218 BinaryExpression (line: 58, parent: 217, funcid: 43)
+Current node: 219 Identifier (line: 58, parent: 218, funcid: 43)
+Current node: 221 Literal (line: 58, parent: 218, funcid: 43)
+Current node: 222 CallExpression (line: 58, parent: 217, funcid: 43)
+Current node: 224 Identifier (line: 58, parent: 222, funcid: 43)
+Current node: 226 Identifier (line: 58, parent: 225, funcid: 43)
+Current node: 228 Literal (line: 58, parent: 216, funcid: 43)
+Current node: 229 Identifier (line: 58, parent: 215, funcid: 43)
+Current node: 233 FunctionDeclaration (line: 61, parent: 17, funcid: 14)
+Make 234 CFG_FUNC_ENTRY Artificial node
+Make 235 CFG_FUNC_EXIT Artificial node
+Current node: 236 Identifier (line: 61, parent: 233, funcid: 233)
+Current node: 241 Identifier (line: 61, parent: 239, funcid: 233)
+Current node: 243 BlockStatement (line: 61, parent: 233, funcid: 233)
+Current node: 244 ReturnStatement (line: 62, parent: 243, funcid: 233)
+Current node: 245 CallExpression (line: 62, parent: 244, funcid: 233)
+Current node: 246 Identifier (line: 62, parent: 245, funcid: 233)
+Current node: 248 Identifier (line: 62, parent: 245, funcid: 233)
+Current node: 250 Literal (line: 62, parent: 249, funcid: 233)
+Current node: 251 Literal (line: 62, parent: 249, funcid: 233)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Current node: 255 Program (line: 1, parent: 254, funcid: null)
+Make 256 CFG_FUNC_ENTRY Artificial node
+Make 257 CFG_FUNC_EXIT Artificial node
+Current node: 259 FunctionDeclaration (line: 1, parent: 258, funcid: 255)
+Make 260 CFG_FUNC_ENTRY Artificial node
+Make 261 CFG_FUNC_EXIT Artificial node
+Current node: 262 Identifier (line: 1, parent: 259, funcid: 259)
+Current node: 267 Identifier (line: 1, parent: 265, funcid: 259)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 269 BlockStatement (line: 1, parent: 259, funcid: 259)
+Current node: 270 VariableDeclaration (line: 2, parent: 269, funcid: 259)
+Current node: 270 VariableDeclarator (line: 2, parent: 269, funcid: 259)
+Current node: 271 Identifier (line: 2, parent: 270, funcid: 259)
+Current node: 273 Literal (line: 2, parent: 270, funcid: 259)
+Current node: 274 VariableDeclaration (line: 3, parent: 269, funcid: 259)
+Current node: 274 VariableDeclarator (line: 3, parent: 269, funcid: 259)
+Current node: 275 Identifier (line: 3, parent: 274, funcid: 259)
+Current node: 277 Literal (line: 3, parent: 274, funcid: 259)
+Current node: 278 VariableDeclaration (line: 4, parent: 269, funcid: 259)
+Current node: 278 VariableDeclarator (line: 4, parent: 269, funcid: 259)
+Current node: 279 Identifier (line: 4, parent: 278, funcid: 259)
+Current node: 281 Literal (line: 4, parent: 278, funcid: 259)
+Current node: 282 VariableDeclaration (line: 5, parent: 269, funcid: 259)
+Current node: 282 VariableDeclarator (line: 5, parent: 269, funcid: 259)
+Current node: 283 Identifier (line: 5, parent: 282, funcid: 259)
+Current node: 285 Identifier (line: 5, parent: 282, funcid: 259)
+Current node: 287 ExpressionStatement (line: 6, parent: 269, funcid: 259)
+Current node: 287 CallExpression (line: 6, parent: 269, funcid: 259)
+Current node: 289 Identifier (line: 6, parent: 287, funcid: 259)
+Current node: 291 Identifier (line: 6, parent: 290, funcid: 259)
+Current node: 293 ExpressionStatement (line: 7, parent: 269, funcid: 259)
+Current node: 293 CallExpression (line: 7, parent: 269, funcid: 259)
+Current node: 295 Identifier (line: 7, parent: 293, funcid: 259)
+Current node: 297 Identifier (line: 7, parent: 296, funcid: 259)
+Current node: 299 Identifier (line: 7, parent: 296, funcid: 259)
+Current node: 301 Identifier (line: 7, parent: 296, funcid: 259)
+Current node: 303 ExpressionStatement (line: 8, parent: 269, funcid: 259)
+Current node: 303 CallExpression (line: 8, parent: 269, funcid: 259)
+Current node: 305 Identifier (line: 8, parent: 303, funcid: 259)
+Current node: 307 Identifier (line: 8, parent: 306, funcid: 259)
+Current node: 309 Identifier (line: 8, parent: 306, funcid: 259)
+Current node: 311 Identifier (line: 8, parent: 306, funcid: 259)
+Current node: 315 FunctionDeclaration (line: 11, parent: 258, funcid: 255)
+Make 316 CFG_FUNC_ENTRY Artificial node
+Make 317 CFG_FUNC_EXIT Artificial node
+Current node: 318 Identifier (line: 11, parent: 315, funcid: 315)
+Current node: 323 Identifier (line: 11, parent: 321, funcid: 315)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 325 BlockStatement (line: 11, parent: 315, funcid: 315)
+Current node: 326 VariableDeclaration (line: 12, parent: 325, funcid: 315)
+Current node: 326 VariableDeclarator (line: 12, parent: 325, funcid: 315)
+Current node: 327 Identifier (line: 12, parent: 326, funcid: 315)
+Current node: 329 Literal (line: 12, parent: 326, funcid: 315)
+Current node: 330 VariableDeclaration (line: 13, parent: 325, funcid: 315)
+Current node: 330 VariableDeclarator (line: 13, parent: 325, funcid: 315)
+Current node: 331 Identifier (line: 13, parent: 330, funcid: 315)
+Current node: 333 Literal (line: 13, parent: 330, funcid: 315)
+Current node: 334 VariableDeclaration (line: 14, parent: 325, funcid: 315)
+Current node: 334 VariableDeclarator (line: 14, parent: 325, funcid: 315)
+Current node: 335 Identifier (line: 14, parent: 334, funcid: 315)
+Current node: 337 Literal (line: 14, parent: 334, funcid: 315)
+Current node: 338 VariableDeclaration (line: 15, parent: 325, funcid: 315)
+Current node: 338 VariableDeclarator (line: 15, parent: 325, funcid: 315)
+Current node: 339 Identifier (line: 15, parent: 338, funcid: 315)
+Current node: 341 Identifier (line: 15, parent: 338, funcid: 315)
+Current node: 343 ExpressionStatement (line: 16, parent: 325, funcid: 315)
+Current node: 343 CallExpression (line: 16, parent: 325, funcid: 315)
+Current node: 345 Identifier (line: 16, parent: 343, funcid: 315)
+Current node: 347 Identifier (line: 16, parent: 346, funcid: 315)
+Current node: 349 ExpressionStatement (line: 17, parent: 325, funcid: 315)
+Current node: 349 CallExpression (line: 17, parent: 325, funcid: 315)
+Current node: 351 Identifier (line: 17, parent: 349, funcid: 315)
+Current node: 353 Identifier (line: 17, parent: 352, funcid: 315)
+Current node: 355 Identifier (line: 17, parent: 352, funcid: 315)
+Current node: 357 Identifier (line: 17, parent: 352, funcid: 315)
+Current node: 361 FunctionDeclaration (line: 20, parent: 258, funcid: 255)
+Make 362 CFG_FUNC_ENTRY Artificial node
+Make 363 CFG_FUNC_EXIT Artificial node
+Current node: 364 Identifier (line: 20, parent: 361, funcid: 361)
+Current node: 369 Identifier (line: 20, parent: 367, funcid: 361)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 371 BlockStatement (line: 20, parent: 361, funcid: 361)
+Current node: 372 VariableDeclaration (line: 21, parent: 371, funcid: 361)
+Current node: 372 VariableDeclarator (line: 21, parent: 371, funcid: 361)
+Current node: 373 Identifier (line: 21, parent: 372, funcid: 361)
+Current node: 375 Literal (line: 21, parent: 372, funcid: 361)
+Current node: 376 VariableDeclaration (line: 22, parent: 371, funcid: 361)
+Current node: 376 VariableDeclarator (line: 22, parent: 371, funcid: 361)
+Current node: 377 Identifier (line: 22, parent: 376, funcid: 361)
+Current node: 379 Literal (line: 22, parent: 376, funcid: 361)
+Current node: 380 VariableDeclaration (line: 23, parent: 371, funcid: 361)
+Current node: 380 VariableDeclarator (line: 23, parent: 371, funcid: 361)
+Current node: 381 Identifier (line: 23, parent: 380, funcid: 361)
+Current node: 383 Literal (line: 23, parent: 380, funcid: 361)
+Current node: 384 VariableDeclaration (line: 24, parent: 371, funcid: 361)
+Current node: 384 VariableDeclarator (line: 24, parent: 371, funcid: 361)
+Current node: 385 Identifier (line: 24, parent: 384, funcid: 361)
+Current node: 387 Identifier (line: 24, parent: 384, funcid: 361)
+Current node: 389 ExpressionStatement (line: 25, parent: 371, funcid: 361)
+Current node: 389 CallExpression (line: 25, parent: 371, funcid: 361)
+Current node: 391 Identifier (line: 25, parent: 389, funcid: 361)
+Current node: 393 Identifier (line: 25, parent: 392, funcid: 361)
+Current node: 395 ExpressionStatement (line: 26, parent: 371, funcid: 361)
+Current node: 395 CallExpression (line: 26, parent: 371, funcid: 361)
+Current node: 397 Identifier (line: 26, parent: 395, funcid: 361)
+Current node: 399 Identifier (line: 26, parent: 398, funcid: 361)
+Current node: 401 Identifier (line: 26, parent: 398, funcid: 361)
+Current node: 403 Identifier (line: 26, parent: 398, funcid: 361)
+Current node: 407 FunctionDeclaration (line: 29, parent: 258, funcid: 255)
+Make 408 CFG_FUNC_ENTRY Artificial node
+Make 409 CFG_FUNC_EXIT Artificial node
+Current node: 410 Identifier (line: 29, parent: 407, funcid: 407)
+Current node: 415 Identifier (line: 29, parent: 413, funcid: 407)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 417 BlockStatement (line: 29, parent: 407, funcid: 407)
+Current node: 418 ExpressionStatement (line: 30, parent: 417, funcid: 407)
+Current node: 418 CallExpression (line: 30, parent: 417, funcid: 407)
+Current node: 420 Identifier (line: 30, parent: 418, funcid: 407)
+Current node: 422 Identifier (line: 30, parent: 421, funcid: 407)
+Current node: 426 FunctionDeclaration (line: 33, parent: 258, funcid: 255)
+Make 427 CFG_FUNC_ENTRY Artificial node
+Make 428 CFG_FUNC_EXIT Artificial node
+Current node: 429 Identifier (line: 33, parent: 426, funcid: 426)
+Current node: 434 Identifier (line: 33, parent: 432, funcid: 426)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 436 BlockStatement (line: 33, parent: 426, funcid: 426)
+Current node: 437 ExpressionStatement (line: 34, parent: 436, funcid: 426)
+Current node: 437 CallExpression (line: 34, parent: 436, funcid: 426)
+Current node: 439 Identifier (line: 34, parent: 437, funcid: 426)
+Current node: 441 Identifier (line: 34, parent: 440, funcid: 426)
+Current node: 445 ExpressionStatement (line: 38, parent: 258, funcid: 255)
+Current node: 445 AssignmentExpression (line: 38, parent: 258, funcid: 255)
+Current node: 446 MemberExpression (line: 38, parent: 445, funcid: 255)
+Current node: 447 Identifier (line: 38, parent: 446, funcid: 255)
+Current node: 449 Identifier (line: 38, parent: 446, funcid: 255)
+Current node: 450 ObjectExpression (line: 38, parent: 445, funcid: 255)
+Current node: 451 Property (line: 39, parent: 450, funcid: 255)
+Current node: 452 Identifier (line: 39, parent: 451, funcid: 255)
+Current node: 454 Identifier (line: 39, parent: 451, funcid: 255)
+Current node: 455 Property (line: 40, parent: 450, funcid: 255)
+Current node: 456 Identifier (line: 40, parent: 455, funcid: 255)
+Current node: 458 Identifier (line: 40, parent: 455, funcid: 255)
+Current node: 459 Property (line: 41, parent: 450, funcid: 255)
+Current node: 460 Identifier (line: 41, parent: 459, funcid: 255)
+Current node: 462 Identifier (line: 41, parent: 459, funcid: 255)
+Current node: 463 Property (line: 42, parent: 450, funcid: 255)
+Current node: 464 Identifier (line: 42, parent: 463, funcid: 255)
+Current node: 466 Identifier (line: 42, parent: 463, funcid: 255)
+Current node: 467 Property (line: 43, parent: 450, funcid: 255)
+Current node: 468 Identifier (line: 43, parent: 467, funcid: 255)
+Current node: 470 Identifier (line: 43, parent: 467, funcid: 255)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 43 to 14
+REGISTER 233 to 14
+REGISTER 259 to 255
+REGISTER 315 to 255
+REGISTER 361 to 255
+REGISTER 407 to 255
+REGISTER 426 to 255
+FILE stdin BEGINS
+Declare function stdin as 1631
+FUNCTION 1 stdin STARTS, SCOPE 1648, DECL OBJ 1631, this OBJs ['473'], branches []
+BLOCK 4 STARTS, SCOPE 1659
+Running Line 1 to 1
+Var require handle result -> ['1350']
+	1350: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf016cd932700>}
+9 handle result: obj_nodes=['1350'], name=require, name_nodes=['1357']
+Running Python function 1350 <function handle_require at 0xf016cd932700>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js as 1661
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js STARTS, SCOPE 1678, DECL OBJ 1661, this OBJs ['473'], branches []
+BLOCK 17 STARTS, SCOPE 1689
+Declare function open as 1692
+Declare function escape as 1708
+Running Line 1 to 1
+Var require handle result -> ['1350']
+	1350: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf016cd932700>}
+23 handle result: obj_nodes=['1350'], name=require, name_nodes=['1357']
+Running Python function 1350 <function handle_require at 0xf016cd932700>...
+[NodeHandleResult(value_sources=[[]], values=['child_process'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js as 1724
+FUNCTION 255 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js STARTS, SCOPE 1741, DECL OBJ 1724, this OBJs ['473'], branches []
+BLOCK 258 STARTS, SCOPE 1752
+Declare function exec as 1753
+Declare function execSync as 1769
+Declare function execFile as 1785
+Declare function spawn as 1801
+Declare function spawnSync as 1817
+Running Line 1 to 9
+Running Line 11 to 18
+Running Line 20 to 27
+Running Line 29 to 31
+Running Line 33 to 35
+Running Line 38 to 44
+Var exec handle result -> ['1753']
+	1753: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '1752'}
+452 handle result: obj_nodes=['1753'], name=exec, name_nodes=['1760']
+Var execFile handle result -> ['1785']
+	1785: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execFile', 'parent_scope': '1752'}
+456 handle result: obj_nodes=['1785'], name=execFile, name_nodes=['1792']
+Var execSync handle result -> ['1769']
+	1769: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execSync', 'parent_scope': '1752'}
+460 handle result: obj_nodes=['1769'], name=execSync, name_nodes=['1776']
+Var spawn handle result -> ['1801']
+	1801: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawn', 'parent_scope': '1752'}
+464 handle result: obj_nodes=['1801'], name=spawn, name_nodes=['1808']
+Var spawnSync handle result -> ['1817']
+	1817: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawnSync', 'parent_scope': '1752'}
+468 handle result: obj_nodes=['1817'], name=spawnSync, name_nodes=['1824']
+Var module handle result -> ['1743']
+	1743: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+447 handle result: obj_nodes=['1743'], name=module, name_nodes=['1742']
+446 handle result: obj_nodes=['1747'], name=module.exports, name_nodes=['1746']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'exec', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawnSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawn', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execFile', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+Trying to require package child_process.
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+CALLS 18 -> 1345 (Line 1 -> Line ?) require
+22 handle result: obj_nodes=['1833'], name=None, name_nodes=[]
+21 handle result: obj_nodes=['1753'], name=require('child_process').exec, name_nodes=['1836']
+Var exec handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+19 handle result: obj_nodes=['1621'], name=exec, name_nodes=['1690']
+Running Line 2 to 2
+Var require handle result -> ['1350']
+	1350: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf016cd932700>}
+32 handle result: obj_nodes=['1350'], name=require, name_nodes=['1357']
+Running Python function 1350 <function handle_require at 0xf016cd932700>...
+[NodeHandleResult(value_sources=[[]], values=['path'])]
+Trying to require package path.
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+CALLS 28 -> 1345 (Line 2 -> Line ?) require
+31 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var path handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+29 handle result: obj_nodes=['1621'], name=path, name_nodes=['1691']
+Right side handling error at statement 28
+Running Line 18 to 18
+Var open handle result -> ['1692']
+	1692: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'open', 'parent_scope': '1689'}
+41 handle result: obj_nodes=['1692'], name=open, name_nodes=['1699']
+Var module handle result -> ['1680']
+	1680: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+38 handle result: obj_nodes=['1680'], name=module, name_nodes=['1679']
+37 handle result: obj_nodes=['1684'], name=module.exports, name_nodes=['1683']
+Running Line 20 to 59
+Running Line 61 to 63
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'name', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js.
+Run exported function 1692 module.exports
+1849 marked as tainted [3]
+add arg target <- new obj 1849, scope 1843, ast node 49
+1852 marked as tainted [3]
+add arg appName <- new obj 1852, scope 1843, ast node 53
+1855 marked as tainted [3]
+add arg callback <- new obj 1855, scope 1843, ast node 57
+FUNCTION 43 open STARTS, SCOPE 1843, DECL OBJ 1692, this OBJs ['1859'], branches []
+BLOCK 61 STARTS, SCOPE 1861
+Running Line 21 to 21
+Var opener handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+63 handle result: obj_nodes=['1621'], name=opener, name_nodes=['1862']
+Running Line 23 to 26
+Name node gettype not found, create name node
+Var gettype handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+69 handle result: obj_nodes=['1621'], name=gettype, name_nodes=['1863']
+Var appName handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+72 handle result: obj_nodes=['1852'], name=appName, name_nodes=['1851']
+68 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Check condition typeof(appName) === 'function' result: 0.0 True
+Merging branches in If65-b6fb29
+Running Line 28 to 53
+Var process handle result -> ['1391']
+	1391: {'export': False, 'labels:label': 'Object', 'type': 'object', 'code': *}
+89 handle result: obj_nodes=['1391'], name=process, name_nodes=['1390']
+1391 is a wildcard object, creating a wildcard object 1865 for its properties
+88 handle result: obj_nodes=['1865', '1410'], name=process.platform, name_nodes=['1409', '1864']
+Switch variable values: [*]
+Case values: ['darwin']
+BLOCK 95 STARTS, SCOPE 1861
+Running Line 30 to 34
+Var appName handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+98 handle result: obj_nodes=['1852'], name=appName, name_nodes=['1851']
+OBJ REACHES 43 -> 98 (Line 20 -> Line 30), by OBJ 1852
+OBJ REACHES 43 -> 98 (Line 20 -> Line 30), by OBJ 1845
+Check condition  result: 0.5 False
+BLOCK 100 STARTS, SCOPE 1866
+Running Line 31 to 31
+Var escape handle result -> ['1708']
+	1708: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'escape', 'parent_scope': '1689'}
+108 handle result: obj_nodes=['1708'], name=escape, name_nodes=['1715']
+Var appName handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+111 handle result: obj_nodes=['1852'], name=appName, name_nodes=['1851']
+add arg s <- ['1852'], scope 1867
+add arguments[1] <- new obj 1874, scope 1867, ast node 107
+add arguments[2] <- new obj 1876, scope 1867, ast node 107
+FUNCTION 233 escape STARTS, SCOPE 1867, DECL OBJ 1708, this OBJs ['473'], branches [BranchTag("Switch92#0"), BranchTag("If96-e81ef0#0")]
+BLOCK 243 STARTS, SCOPE 1880
+Running Line 62 to 62
+Var s handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+246 handle result: obj_nodes=['1852'], name=s, name_nodes=['1873']
+1852 is a wildcard object, creating a wildcard object 1882 for its properties
+1882 marked as tainted 1
+245 handle result: obj_nodes=['1882'], name=s.replace, name_nodes=['1881']
+add arg arguments[0] <- ['1883'], scope 1895
+add arg arguments[1] <- ['1901'], scope 1895
+add arguments[2] <- new obj 1907, scope 1895, ast node 245
+FUNCTION 1885 ? STARTS, SCOPE 1895, DECL OBJ ?, this OBJs ['1852'], branches [BranchTag("Switch92#0"), BranchTag("If96-e81ef0#0")]
+CALLS 244 -> 1885 (Line 62 -> Line ?) s.replace
+245 handle result: obj_nodes=['1911'], name=None, name_nodes=[], used_objs=['1852', '1883']
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1852
+OBJ REACHES 233 -> 244 (Line 61 -> Line 62), by OBJ 1869
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1845
+CALLS 101 -> 233 (Line 31 -> Line 61) escape
+107 handle result: obj_nodes=['1911'], name=None, name_nodes=[]
+OBJ REACHES 244 -> 101 (Line 62 -> Line 31), by OBJ 1911
+Var opener handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+102 handle result: obj_nodes=['1621'], name=opener, name_nodes=['1862']
+BLOCK 116 STARTS, SCOPE 1919
+Running Line 33 to 33
+Var opener handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+118 handle result: obj_nodes=['1621'], name=opener, name_nodes=['1862']
+Merging branches in If96-e81ef0
+Running Line 35 to 35
+Switch variable values: [*]
+Case values: ['win32']
+BLOCK 125 STARTS, SCOPE 1861
+Running Line 39 to 43
+Var appName handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+128 handle result: obj_nodes=['1852'], name=appName, name_nodes=['1851']
+OBJ REACHES 43 -> 128 (Line 20 -> Line 39), by OBJ 1852
+OBJ REACHES 43 -> 128 (Line 20 -> Line 39), by OBJ 1845
+Check condition  result: 0.5 False
+BLOCK 130 STARTS, SCOPE 1925
+Running Line 40 to 40
+Var escape handle result -> ['1708']
+	1708: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'escape', 'parent_scope': '1689'}
+138 handle result: obj_nodes=['1708'], name=escape, name_nodes=['1715']
+Var appName handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+141 handle result: obj_nodes=['1852'], name=appName, name_nodes=['1851']
+add arg s <- ['1852'], scope 1926
+add arguments[1] <- new obj 1933, scope 1926, ast node 137
+add arguments[2] <- new obj 1935, scope 1926, ast node 137
+FUNCTION 233 escape STARTS, SCOPE 1926, DECL OBJ 1708, this OBJs ['473'], branches [BranchTag("Switch92#1"), BranchTag("If126-5e42c0#0")]
+BLOCK 243 STARTS, SCOPE 1939
+Running Line 62 to 62
+Var s handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+246 handle result: obj_nodes=['1852'], name=s, name_nodes=['1932']
+Add prop name node s.replace (1852->1940)
+245 handle result: obj_nodes=['1882'], name=s.replace, name_nodes=['1881', '1940']
+add arg arguments[0] <- ['1941'], scope 1943
+add arg arguments[1] <- ['1949'], scope 1943
+add arguments[2] <- new obj 1955, scope 1943, ast node 245
+FUNCTION 1885 ? STARTS, SCOPE 1943, DECL OBJ ?, this OBJs ['1852'], branches [BranchTag("Switch92#1"), BranchTag("If126-5e42c0#0")]
+CALLS 244 -> 1885 (Line 62 -> Line ?) s.replace
+245 handle result: obj_nodes=['1959'], name=None, name_nodes=[], used_objs=['1852', '1941']
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1852
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1845
+OBJ REACHES 233 -> 244 (Line 61 -> Line 62), by OBJ 1928
+CALLS 131 -> 233 (Line 40 -> Line 61) escape
+137 handle result: obj_nodes=['1959'], name=None, name_nodes=[]
+OBJ REACHES 244 -> 131 (Line 62 -> Line 40), by OBJ 1959
+Var opener handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+132 handle result: obj_nodes=['1621'], name=opener, name_nodes=['1862']
+BLOCK 146 STARTS, SCOPE 1967
+Running Line 42 to 42
+Var opener handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+148 handle result: obj_nodes=['1621'], name=opener, name_nodes=['1862']
+Merging branches in If126-5e42c0
+Running Line 44 to 44
+BLOCK 155 STARTS, SCOPE 1973
+Running Line 46 to 51
+Var appName handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+158 handle result: obj_nodes=['1852'], name=appName, name_nodes=['1851']
+OBJ REACHES 43 -> 158 (Line 20 -> Line 46), by OBJ 1852
+OBJ REACHES 43 -> 158 (Line 20 -> Line 46), by OBJ 1845
+Check condition  result: 0.5 False
+BLOCK 160 STARTS, SCOPE 1974
+Running Line 47 to 47
+Var escape handle result -> ['1708']
+	1708: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'escape', 'parent_scope': '1689'}
+165 handle result: obj_nodes=['1708'], name=escape, name_nodes=['1715']
+Var appName handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+168 handle result: obj_nodes=['1852'], name=appName, name_nodes=['1851']
+add arg s <- ['1852'], scope 1975
+add arguments[1] <- new obj 1982, scope 1975, ast node 164
+add arguments[2] <- new obj 1984, scope 1975, ast node 164
+FUNCTION 233 escape STARTS, SCOPE 1975, DECL OBJ 1708, this OBJs ['473'], branches [BranchTag("Switch92#2"), BranchTag("If156-194c86#0")]
+BLOCK 243 STARTS, SCOPE 1988
+Running Line 62 to 62
+Var s handle result -> ['1852']
+	1852: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+246 handle result: obj_nodes=['1852'], name=s, name_nodes=['1981']
+245 handle result: obj_nodes=['1882'], name=s.replace, name_nodes=['1881', '1940']
+add arg arguments[0] <- ['1989'], scope 1991
+add arg arguments[1] <- ['1997'], scope 1991
+add arguments[2] <- new obj 2003, scope 1991, ast node 245
+FUNCTION 1885 ? STARTS, SCOPE 1991, DECL OBJ ?, this OBJs ['1852'], branches [BranchTag("Switch92#2"), BranchTag("If156-194c86#0")]
+CALLS 244 -> 1885 (Line 62 -> Line ?) s.replace
+245 handle result: obj_nodes=['2007'], name=None, name_nodes=[], used_objs=['1852', '1989']
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1852
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1845
+OBJ REACHES 233 -> 244 (Line 61 -> Line 62), by OBJ 1977
+CALLS 161 -> 233 (Line 47 -> Line 61) escape
+164 handle result: obj_nodes=['2007'], name=None, name_nodes=[]
+Var opener handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+162 handle result: obj_nodes=['1621'], name=opener, name_nodes=['1862']
+BLOCK 172 STARTS, SCOPE 2010
+Running Line 50 to 50
+Var path handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+177 handle result: obj_nodes=['1621'], name=path, name_nodes=['1691']
+PARENT OBJ path NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['490']...
+  path.__proto__.join
+Cannot find "direct" property, going into __proto__ ['475']...
+  path.__proto__.__proto__.join
+2011 is a wildcard object, creating a wildcard object 2015 for its properties
+176 handle result: obj_nodes=['2015'], name=path.join, name_nodes=['2014']
+181 handle result: obj_nodes=[], name=__dirname, name_nodes=[], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js/..']
+add arg arguments[0] <- ['2031'], scope 2026
+add arg arguments[1] <- ['2037'], scope 2026
+add arguments[2] <- new obj 2043, scope 2026, ast node 176
+FUNCTION 2016 ? STARTS, SCOPE 2026, DECL OBJ ?, this OBJs ['1621'], branches [BranchTag("Switch92#2"), BranchTag("If156-194c86#1")]
+CALLS 173 -> 2016 (Line 50 -> Line ?) path.join
+176 handle result: obj_nodes=['2047'], name=None, name_nodes=[], used_objs=['1621']
+Var opener handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+174 handle result: obj_nodes=['1621'], name=opener, name_nodes=['1862']
+Merging branches in If156-194c86
+Running Line 52 to 52
+Switch variable values: [*]
+Case values: []
+Merging branches in Switch92
+Running Line 55 to 57
+Var process handle result -> ['1391']
+	1391: {'export': False, 'labels:label': 'Object', 'type': 'object', 'code': *}
+190 handle result: obj_nodes=['1391'], name=process, name_nodes=['1390']
+Cannot find "direct" property, going into __proto__ ['490']...
+  process.__proto__.env
+Cannot find "direct" property, going into __proto__ ['475']...
+  process.__proto__.__proto__.env
+Add prop name node process.env (1391->2050)
+189 handle result: obj_nodes=['1865'], name=process.env, name_nodes=['2050', '1864']
+1865 is a wildcard object, creating a wildcard object 2052 for its properties
+188 handle result: obj_nodes=['2052'], name=process.env.SUDO_USER, name_nodes=['2051']
+OBJ REACHES 87 -> 188 (Line 28 -> Line 55), by OBJ 1865
+OBJ REACHES 186 -> 188 (Line 55 -> Line 55), by OBJ 2052
+Check condition process.env.SUDO_USER result: 0.5 False
+BLOCK 194 STARTS, SCOPE 2053
+Running Line 56 to 56
+Var process handle result -> ['1391']
+	1391: {'export': False, 'labels:label': 'Object', 'type': 'object', 'code': *}
+204 handle result: obj_nodes=['1391'], name=process, name_nodes=['1390']
+203 handle result: obj_nodes=['1865'], name=process.env, name_nodes=['2050', '1864']
+Add prop name node process.env.SUDO_USER (1865->2054)
+202 handle result: obj_nodes=['2052'], name=process.env.SUDO_USER, name_nodes=['2051', '2054']
+OBJ REACHES 87 -> 195 (Line 28 -> Line 56), by OBJ 1865
+OBJ REACHES 186 -> 195 (Line 55 -> Line 56), by OBJ 2052
+Var opener handle result -> ['1968', '1962', '1914', '2007', '2047', '1920']
+	1968: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'start ""'}
+	1962: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	1914: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2007: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	2047: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1920: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'open'}
+209 handle result: obj_nodes=['1968', '1962', '1914', '2007', '2047', '1920'], name=opener, name_nodes=['1862']
+OBJ REACHES 147 -> 195 (Line 42 -> Line 56), by OBJ 1968
+OBJ REACHES 131 -> 195 (Line 40 -> Line 56), by OBJ 1962
+OBJ REACHES 101 -> 195 (Line 31 -> Line 56), by OBJ 1914
+OBJ REACHES 244 -> 195 (Line 62 -> Line 56), by OBJ 2007
+OBJ REACHES 173 -> 195 (Line 50 -> Line 56), by OBJ 2047
+OBJ REACHES 117 -> 195 (Line 33 -> Line 56), by OBJ 1920
+Var opener handle result -> ['1968', '1962', '1914', '2007', '2047', '1920']
+	1968: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'start ""'}
+	1962: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	1914: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2007: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	2047: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1920: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'open'}
+196 handle result: obj_nodes=['1968', '1962', '1914', '2007', '2047', '1920'], name=opener, name_nodes=['1862']
+Merging branches in If186-1146f1
+Running Line 58 to 58
+Var exec handle result -> ['1753']
+	1753: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '1752'}
+213 handle result: obj_nodes=['1753'], name=exec, name_nodes=['1690']
+Var opener handle result -> ['2060', '2055', '1968', '1962', '1914', '2007', '2065', '2047', '1920']
+	2060: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2055: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+	1968: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'start ""'}
+	1962: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	1914: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	2007: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	2065: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+	2047: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	1920: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'open'}
+219 handle result: obj_nodes=['2060', '2055', '1968', '1962', '1914', '2007', '2065', '2047', '1920'], name=opener, name_nodes=['1862']
+OBJ REACHES 195 -> 211 (Line 56 -> Line 58), by OBJ 2060
+OBJ REACHES 195 -> 211 (Line 56 -> Line 58), by OBJ 2055
+OBJ REACHES 147 -> 211 (Line 42 -> Line 58), by OBJ 1968
+OBJ REACHES 131 -> 211 (Line 40 -> Line 58), by OBJ 1962
+OBJ REACHES 101 -> 211 (Line 31 -> Line 58), by OBJ 1914
+OBJ REACHES 244 -> 211 (Line 62 -> Line 58), by OBJ 2007
+OBJ REACHES 195 -> 211 (Line 56 -> Line 58), by OBJ 2065
+OBJ REACHES 173 -> 211 (Line 50 -> Line 58), by OBJ 2047
+OBJ REACHES 117 -> 211 (Line 33 -> Line 58), by OBJ 1920
+Var escape handle result -> ['1708']
+	1708: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'escape', 'parent_scope': '1689'}
+223 handle result: obj_nodes=['1708'], name=escape, name_nodes=['1715']
+Var target handle result -> ['1849']
+	1849: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+226 handle result: obj_nodes=['1849'], name=target, name_nodes=['1848']
+add arg s <- ['1849'], scope 2070
+add arguments[1] <- new obj 2077, scope 2070, ast node 222
+add arguments[2] <- new obj 2079, scope 2070, ast node 222
+FUNCTION 233 escape STARTS, SCOPE 2070, DECL OBJ 1708, this OBJs ['473'], branches []
+BLOCK 243 STARTS, SCOPE 2083
+Running Line 62 to 62
+Var s handle result -> ['1849']
+	1849: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+246 handle result: obj_nodes=['1849'], name=s, name_nodes=['2076']
+1849 is a wildcard object, creating a wildcard object 2085 for its properties
+2085 marked as tainted 1
+245 handle result: obj_nodes=['2085'], name=s.replace, name_nodes=['2084']
+add arg arguments[0] <- ['2086'], scope 2098
+add arg arguments[1] <- ['2104'], scope 2098
+add arguments[2] <- new obj 2110, scope 2098, ast node 245
+FUNCTION 2088 ? STARTS, SCOPE 2098, DECL OBJ ?, this OBJs ['1849'], branches []
+CALLS 244 -> 2088 (Line 62 -> Line ?) s.replace
+245 handle result: obj_nodes=['2114'], name=None, name_nodes=[], used_objs=['2086', '1849']
+OBJ REACHES 233 -> 244 (Line 61 -> Line 62), by OBJ 2072
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1845
+OBJ REACHES 43 -> 244 (Line 20 -> Line 62), by OBJ 1849
+CALLS 211 -> 233 (Line 58 -> Line 61) escape
+222 handle result: obj_nodes=['2114'], name=None, name_nodes=[]
+OBJ REACHES 244 -> 211 (Line 62 -> Line 58), by OBJ 2114
+Var callback handle result -> ['1855']
+	1855: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+229 handle result: obj_nodes=['1855'], name=callback, name_nodes=['1854']
+add arg command <- ['2122'], scope 2117
+add arg arguments[1] <- ['1855'], scope 2117
+add arguments[2] <- new obj 2130, scope 2117, ast node 212
+FUNCTION 259 exec STARTS, SCOPE 2117, DECL OBJ 1753, this OBJs ['473'], branches []
+BLOCK 269 STARTS, SCOPE 2134
+Running Line 2 to 2
+Var err handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+271 handle result: obj_nodes=['1621'], name=err, name_nodes=['2135']
+Running Line 3 to 3
+Var stdout handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+275 handle result: obj_nodes=['1621'], name=stdout, name_nodes=['2136']
+Running Line 4 to 4
+Var stderr handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+279 handle result: obj_nodes=['1621'], name=stderr, name_nodes=['2137']
+Running Line 5 to 5
+Var command handle result -> ['2122']
+	2122: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+285 handle result: obj_nodes=['2122'], name=command, name_nodes=['2128']
+Var sink handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+283 handle result: obj_nodes=['1621'], name=sink, name_nodes=['2138']
+Running Line 6 to 6
+Name node sink_hqbpillvul_exec not found, create name node
+Var sink_hqbpillvul_exec handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+288 handle result: obj_nodes=['1621'], name=sink_hqbpillvul_exec, name_nodes=['2154']
+Var sink handle result -> ['2122']
+	2122: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+291 handle result: obj_nodes=['2122'], name=sink, name_nodes=['2138']
+add arg arguments[0] <- ['2122'], scope 2167
+add arguments[1] <- new obj 2173, scope 2167, ast node 287
+add arguments[2] <- new obj 2175, scope 2167, ast node 287
+FUNCTION 2155 {anonymous} STARTS, SCOPE 2167, DECL OBJ 2160, this OBJs ['473'], branches []
+CALLS 287 -> 2155 (Line 6 -> Line ?) sink_hqbpillvul_exec
+287 handle result: obj_nodes=['2179'], name=None, name_nodes=[], used_objs=['2122']
+OBJ REACHES 211 -> 287 (Line 58 -> Line 6), by OBJ 2122
+Running Line 7 to 7
+Name node callback1 not found, create name node
+Var callback1 handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+294 handle result: obj_nodes=['1621'], name=callback1, name_nodes=['2182']
+Var err handle result -> ['2139']
+	2139: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+297 handle result: obj_nodes=['2139'], name=err, name_nodes=['2135']
+Var stdout handle result -> ['2144']
+	2144: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+299 handle result: obj_nodes=['2144'], name=stdout, name_nodes=['2136']
+Var stderr handle result -> ['2149']
+	2149: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+301 handle result: obj_nodes=['2149'], name=stderr, name_nodes=['2137']
+add arg arguments[0] <- ['2139'], scope 2195
+add arg arguments[1] <- ['2144'], scope 2195
+add arg arguments[2] <- ['2149'], scope 2195
+FUNCTION 2183 {anonymous} STARTS, SCOPE 2195, DECL OBJ 2188, this OBJs ['473'], branches []
+CALLS 293 -> 2183 (Line 7 -> Line ?) callback1
+293 handle result: obj_nodes=['2205'], name=None, name_nodes=[], used_objs=['2144', '2139', '2149']
+OBJ REACHES 274 -> 293 (Line 3 -> Line 7), by OBJ 2144
+OBJ REACHES 270 -> 293 (Line 2 -> Line 7), by OBJ 2139
+OBJ REACHES 278 -> 293 (Line 4 -> Line 7), by OBJ 2149
+Running Line 8 to 8
+Name node callback2 not found, create name node
+Var callback2 handle result -> ['1621']
+	1621: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+304 handle result: obj_nodes=['1621'], name=callback2, name_nodes=['2208']
+Var err handle result -> ['2139']
+	2139: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+307 handle result: obj_nodes=['2139'], name=err, name_nodes=['2135']
+Var stdout handle result -> ['2144']
+	2144: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+309 handle result: obj_nodes=['2144'], name=stdout, name_nodes=['2136']
+Var stderr handle result -> ['2149']
+	2149: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+311 handle result: obj_nodes=['2149'], name=stderr, name_nodes=['2137']
+add arg arguments[0] <- ['2139'], scope 2221
+add arg arguments[1] <- ['2144'], scope 2221
+add arg arguments[2] <- ['2149'], scope 2221
+FUNCTION 2209 {anonymous} STARTS, SCOPE 2221, DECL OBJ 2214, this OBJs ['473'], branches []
+CALLS 303 -> 2209 (Line 8 -> Line ?) callback2
+303 handle result: obj_nodes=['2231'], name=None, name_nodes=[], used_objs=['2144', '2139', '2149']
+OBJ REACHES 274 -> 303 (Line 3 -> Line 8), by OBJ 2144
+OBJ REACHES 270 -> 303 (Line 2 -> Line 8), by OBJ 2139
+OBJ REACHES 278 -> 303 (Line 4 -> Line 8), by OBJ 2149
+CALLS 211 -> 259 (Line 58 -> Line 1) exec
+212 handle result: obj_nodes=[], name=None, name_nodes=[]
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 28	  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 42	      opener = 'start ""';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 33	      opener = 'open';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 55	  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 50	      opener = path.join(__dirname, '../vendor/xdg-open');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 42	      opener = 'start ""';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 33	      opener = 'open';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 50	      opener = path.join(__dirname, '../vendor/xdg-open');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+code_exec successfully found in stdin at module.exports(target,appName,callback)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 28	  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 42	      opener = 'start ""';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 33	      opener = 'open';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 55	  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 50	      opener = path.join(__dirname, '../vendor/xdg-open');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 42	      opener = 'start ""';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 33	      opener = 'open';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 50	      opener = path.join(__dirname, '../vendor/xdg-open');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+CALLS 5 -> 1345 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1692'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 31	      opener = 'open -a "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 40	      opener = 'start "" "' + escape(appName) + '"';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 61	function escape(s) {
+  return s.replace(/"/g, '\\\"');
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 20	function open(target, appName, callback) {
+  var opener;
+
+  if (typeof(appName) === 'function') {
+    callback = appName;
+    appName = null;
+  }
+
+  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+
+  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+  return exec(opener + ' "' + escape(target) + '"', callback);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 62	  return s.replace(/"/g, '\\\"');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 28	  switch (process.platform) {
+  case 'darwin':
+    if (appName) {
+      opener = 'open -a "' + escape(appName) + '"';
+    } else {
+      opener = 'open';
+    }
+    break;
+  case 'win32':
+    // if the first parameter to start is quoted, it uses that as the title
+    // so we pass a blank title so we can quote the file we are opening
+    if (appName) {
+      opener = 'start "" "' + escape(appName) + '"';
+    } else {
+      opener = 'start ""';
+    }
+    break;
+  default:
+    if (appName) {
+      opener = escape(appName);
+    } else {
+      // use Portlands xdg-open everywhere else
+      opener = path.join(__dirname, '../vendor/xdg-open');
+    }
+    break;
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 42	      opener = 'start ""';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 33	      opener = 'open';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 55	  if (process.env.SUDO_USER) {
+    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 50	      opener = path.join(__dirname, '../vendor/xdg-open');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 56	    opener = 'sudo -u ' + process.env.SUDO_USER + ' ' + opener;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 42	      opener = 'start ""';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 33	      opener = 'open';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 50	      opener = path.join(__dirname, '../vendor/xdg-open');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/open@0.0.5/package/lib/open.js
+Line 58	  return exec(opener + ' "' + escape(target) + '"', callback);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+

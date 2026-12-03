@@ -1,0 +1,63 @@
+[92m|Checker| success: [['29', '54', '183']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-by-port@0.0.1/package/index.js
+Line 5	exports.killByPort = function (port) {
+  var processId = null
+  try {
+    processId = exec(`lsof -t -i:${port}`)
+  } catch (e) {
+
+  }
+
+  if (processId !== null) { // if exists kill
+    exec(`kill ${processId}`)
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-by-port@0.0.1/package/index.js
+Line 8	    processId = exec(`lsof -t -i:${port}`)
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+ [0m
+[92m|Checker| success: [['29', '54', '183']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-by-port@0.0.1/package/index.js
+Line 5	exports.killByPort = function (port) {
+  var processId = null
+  try {
+    processId = exec(`lsof -t -i:${port}`)
+  } catch (e) {
+
+  }
+
+  if (processId !== null) { // if exists kill
+    exec(`kill ${processId}`)
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-by-port@0.0.1/package/index.js
+Line 8	    processId = exec(`lsof -t -i:${port}`)
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+ [0m
+[92m|Checker| success: [['29', '54', '183']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-by-port@0.0.1/package/index.js
+Line 5	exports.killByPort = function (port) {
+  var processId = null
+  try {
+    processId = exec(`lsof -t -i:${port}`)
+  } catch (e) {
+
+  }
+
+  if (processId !== null) { // if exists kill
+    exec(`kill ${processId}`)
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-by-port@0.0.1/package/index.js
+Line 8	    processId = exec(`lsof -t -i:${port}`)
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+ [0m

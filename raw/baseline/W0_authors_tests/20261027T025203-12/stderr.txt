@@ -1,0 +1,118 @@
+.[92m|Checker| success: [['26', '45', '108', '174']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/command_injection/os_command.js
+Line 3	function expolit(string, input, val){
+  var inner = string + "123";
+  var base = {"basekey": inner};
+  var mid = "123";
+  var end = mid + "";
+
+  for (var key in base) {
+    var nothing = key + base[key];
+  }
+
+  if (inner == "bad") {
+    var nothing = base['basekey'] + "abc";
+  } else {
+    var link = inner + "123";
+  }
+  cp.exec(link);
+  cp.exec(end);
+}
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/command_injection/os_command.js
+Line 4	  var inner = string + "123";
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/command_injection/os_command.js
+Line 16	    var link = inner + "123";
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+.[91m|Checker| success: [['96', '70', '49']] color: red[0m
+[91mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/prototype_pollution/pp.js
+Line 11	function pp(key1, key2, value) {
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/prototype_pollution/pp.js
+Line 7	  var mid = val + " ";
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/prototype_pollution/pp.js
+Line 4	  mid[key2] = value;
+ [0m
+[92m|Checker| success: [['92', '49']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/prototype_pollution/pp.js
+Line 11	function pp(key1, key2, value) {
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/prototype_pollution/pp.js
+Line 4	  mid[key2] = value;
+ [0m
+[94m|Checker| success: [['151', '49']] color: blue[0m
+[94mAttack Path: 
+==========================
+$FilePath$None
+Object.prototype
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/prototype_pollution/pp.js
+Line 4	  mid[key2] = value;
+ [0m
+.[92m|Checker| success: [['162', '88', '721'], ['162', '97', '990']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/net.js
+Line 2	  var OPGen_TAINTED_VAR_url = "" ;
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/command_injection/net_command.js
+Line 9	    insert.run(msg + ':123');
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/better-sqlite3.js
+Line 6	      sink_hqbpillvul_db(this.sinks, arguments[i]);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/net.js
+Line 2	  var OPGen_TAINTED_VAR_url = "" ;
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tests/packages/command_injection/net_command.js
+Line 10	    db.table('fake', msg + ':234');
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/better-sqlite3.js
+Line 42	      sink_hqbpillvul_db(arguments[i]);
+ [0m
+.[92m|Checker| success: [['475', '1451', '1040'], ['475', '1040'], ['365', '1040']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/express.js
+Line 2	  var OPGen_TAINTED_VAR_url = "" ;
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/fs.js
+Line 15	  var ret = sink_hqbpillvul_fs_read(pathname);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/better-sqlite3.js
+Line 6	      sink_hqbpillvul_db(this.sinks, arguments[i]);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/express.js
+Line 2	  var OPGen_TAINTED_VAR_url = "" ;
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/better-sqlite3.js
+Line 6	      sink_hqbpillvul_db(this.sinks, arguments[i]);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tmp_env/babel_env/db_command.js
+Line 51	  for (var u in req.url) {
+    var info = new Info(u);
+    info.runCommand();
+  }
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/better-sqlite3.js
+Line 6	      sink_hqbpillvul_db(this.sinks, arguments[i]);
+ [0m
+.[92m|Checker| success: [['475', '1451', '446', '705']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/express.js
+Line 2	  var OPGen_TAINTED_VAR_url = "" ;
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/fs.js
+Line 15	  var ret = sink_hqbpillvul_fs_read(pathname);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/tmp_env/babel_env/db_command.js
+Line 60	    resp.end(content + "500");
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen-baseline/builtin_packages/express.js
+Line 39	    sink_hqbpillvul_http_write(value);
+ [0m
+.
+----------------------------------------------------------------------
+Ran 6 tests in 3.948s
+
+OK

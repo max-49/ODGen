@@ -1,0 +1,65 @@
+warning: Ignoring existing virtual environment linked to non-existent Python interpreter: `.venv/bin/python` -> `/Users/massimo/.local/share/uv/python/cpython-3.11-macos-aarch64-none/bin/python3.11`
+Using CPython 3.11.17
+Removed virtual environment at: .venv
+Creating virtual environment at: .venv
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 4 packages in 771ms
+[92m|Checker| success: [['42', '68', '112']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 4	module.exports = async function listDir(dir) {
+  var target = await normalize(dir);
+  cp.exec('ls ' + target);
+};
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 6	  cp.exec('ls ' + target);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['42', '68', '112']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 4	module.exports = async function listDir(dir) {
+  var target = await normalize(dir);
+  cp.exec('ls ' + target);
+};
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 6	  cp.exec('ls ' + target);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['42', '68', '112']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 4	module.exports = async function listDir(dir) {
+  var target = await normalize(dir);
+  cp.exec('ls ' + target);
+};
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+Line 6	  cp.exec('ls ' + target);
+$FilePath$/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+new instance
+Testing os_command /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+new instance
+new instance
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen/builtin_packages/child_process.js']
+Sink functions: ['eval', 'sink_hqbpillvul_execFile', 'sink_hqbpillvul_exec', 'sink_hqbpillvul_execSync', 'sink_hqbpillvul_spawn', 'sink_hqbpillvul_spawnSync', 'sink_hqbpillvul_db']
+vul_checking os_command
+Sink functions: ['eval', 'sink_hqbpillvul_execFile', 'sink_hqbpillvul_exec', 'sink_hqbpillvul_execSync', 'sink_hqbpillvul_spawn', 'sink_hqbpillvul_spawnSync', 'sink_hqbpillvul_db']
+vul_checking os_command
+Sink functions: ['eval', 'sink_hqbpillvul_execFile', 'sink_hqbpillvul_exec', 'sink_hqbpillvul_execSync', 'sink_hqbpillvul_spawn', 'sink_hqbpillvul_spawnSync', 'sink_hqbpillvul_db']
+vul_checking os_command
+Sink functions: ['eval', 'sink_hqbpillvul_execFile', 'sink_hqbpillvul_exec', 'sink_hqbpillvul_execSync', 'sink_hqbpillvul_spawn', 'sink_hqbpillvul_spawnSync', 'sink_hqbpillvul_db']
+vul_checking os_command
+[92m[7mos_command detected at /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js[0m
+Graph size: 2637, GC removed 0 nodes
+Cleaning up tmp dirs

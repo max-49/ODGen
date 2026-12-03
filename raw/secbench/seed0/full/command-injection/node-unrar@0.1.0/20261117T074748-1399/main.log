@@ -1,0 +1,1133 @@
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 1, parent: 17, funcid: 14)
+Current node: 18 Literal (line: 1, parent: 17, funcid: 14)
+Current node: 19 VariableDeclaration (line: 2, parent: 17, funcid: 14)
+Current node: 19 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 20 Identifier (line: 2, parent: 19, funcid: 14)
+Current node: 22 CallExpression (line: 2, parent: 19, funcid: 14)
+Current node: 24 Identifier (line: 2, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 2, parent: 25, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js.
+Current node: 27 VariableDeclaration (line: 3, parent: 17, funcid: 14)
+Current node: 27 VariableDeclarator (line: 3, parent: 17, funcid: 14)
+Current node: 28 Identifier (line: 3, parent: 27, funcid: 14)
+Current node: 30 MemberExpression (line: 3, parent: 27, funcid: 14)
+Current node: 31 Identifier (line: 3, parent: 30, funcid: 14)
+Current node: 33 Identifier (line: 3, parent: 30, funcid: 14)
+Current node: 34 VariableDeclaration (line: 5, parent: 17, funcid: 14)
+Current node: 34 VariableDeclarator (line: 5, parent: 17, funcid: 14)
+Current node: 35 Identifier (line: 5, parent: 34, funcid: 14)
+Current node: 37 FunctionExpression (line: 5, parent: 34, funcid: 14)
+Make 38 CFG_FUNC_ENTRY Artificial node
+Make 39 CFG_FUNC_EXIT Artificial node
+Current node: 45 Identifier (line: 5, parent: 43, funcid: 37)
+Current node: 48 BlockStatement (line: 5, parent: 37, funcid: 37)
+Current node: 49 ExpressionStatement (line: 6, parent: 48, funcid: 37)
+Current node: 49 AssignmentExpression (line: 6, parent: 48, funcid: 37)
+Current node: 50 MemberExpression (line: 6, parent: 49, funcid: 37)
+Current node: 51 ThisExpression (line: 6, parent: 50, funcid: 37)
+Current node: 53 Identifier (line: 6, parent: 50, funcid: 37)
+Current node: 54 LogicalExpression (line: 6, parent: 49, funcid: 37)
+Current node: 55 MemberExpression (line: 6, parent: 54, funcid: 37)
+Current node: 56 Identifier (line: 6, parent: 55, funcid: 37)
+Current node: 58 Identifier (line: 6, parent: 55, funcid: 37)
+Current node: 59 Identifier (line: 6, parent: 54, funcid: 37)
+Current node: 63 ExpressionStatement (line: 9, parent: 17, funcid: 14)
+Current node: 63 AssignmentExpression (line: 9, parent: 17, funcid: 14)
+Current node: 64 MemberExpression (line: 9, parent: 63, funcid: 14)
+Current node: 65 MemberExpression (line: 9, parent: 64, funcid: 14)
+Current node: 66 Identifier (line: 9, parent: 65, funcid: 14)
+Current node: 68 Identifier (line: 9, parent: 65, funcid: 14)
+Current node: 69 Identifier (line: 9, parent: 64, funcid: 14)
+Current node: 70 FunctionExpression (line: 9, parent: 63, funcid: 14)
+Make 71 CFG_FUNC_ENTRY Artificial node
+Make 72 CFG_FUNC_EXIT Artificial node
+Current node: 78 Identifier (line: 9, parent: 76, funcid: 70)
+Current node: 82 Identifier (line: 9, parent: 80, funcid: 70)
+Current node: 86 Identifier (line: 9, parent: 84, funcid: 70)
+Current node: 89 BlockStatement (line: 9, parent: 70, funcid: 70)
+Current node: 90 ExpressionStatement (line: 10, parent: 89, funcid: 70)
+Current node: 90 CallExpression (line: 10, parent: 89, funcid: 70)
+Current node: 91 ThisExpression (line: 10, parent: 90, funcid: 70)
+Current node: 93 Identifier (line: 10, parent: 90, funcid: 70)
+Current node: 95 ArrayExpression (line: 10, parent: 94, funcid: 70)
+Current node: 97 Literal (line: 10, parent: 95, funcid: 70)
+Current node: 99 Identifier (line: 10, parent: 94, funcid: 70)
+Current node: 101 FunctionExpression (line: 10, parent: 94, funcid: 70)
+Make 102 CFG_FUNC_ENTRY Artificial node
+Make 103 CFG_FUNC_EXIT Artificial node
+Current node: 109 Identifier (line: 10, parent: 107, funcid: 101)
+Current node: 113 Identifier (line: 10, parent: 111, funcid: 101)
+Current node: 116 BlockStatement (line: 10, parent: 101, funcid: 101)
+Current node: 117 IfStatement (line: 11, parent: 116, funcid: 101)
+Current node: 119 Identifier (line: 11, parent: 118, funcid: 101)
+Current node: 122 ReturnStatement (line: 11, parent: 121, funcid: 101)
+Current node: 124 ExpressionStatement (line: 13, parent: 116, funcid: 101)
+Current node: 124 CallExpression (line: 13, parent: 116, funcid: 101)
+Current node: 126 Identifier (line: 13, parent: 124, funcid: 101)
+Current node: 132 ExpressionStatement (line: 17, parent: 17, funcid: 14)
+Current node: 132 AssignmentExpression (line: 17, parent: 17, funcid: 14)
+Current node: 133 MemberExpression (line: 17, parent: 132, funcid: 14)
+Current node: 134 MemberExpression (line: 17, parent: 133, funcid: 14)
+Current node: 135 Identifier (line: 17, parent: 134, funcid: 14)
+Current node: 137 Identifier (line: 17, parent: 134, funcid: 14)
+Current node: 138 Identifier (line: 17, parent: 133, funcid: 14)
+Current node: 139 FunctionExpression (line: 17, parent: 132, funcid: 14)
+Make 140 CFG_FUNC_ENTRY Artificial node
+Make 141 CFG_FUNC_EXIT Artificial node
+Current node: 147 Identifier (line: 17, parent: 145, funcid: 139)
+Current node: 151 Identifier (line: 17, parent: 149, funcid: 139)
+Current node: 155 Identifier (line: 17, parent: 153, funcid: 139)
+Current node: 158 BlockStatement (line: 17, parent: 139, funcid: 139)
+Current node: 159 VariableDeclaration (line: 18, parent: 158, funcid: 139)
+Current node: 159 VariableDeclarator (line: 18, parent: 158, funcid: 139)
+Current node: 160 Identifier (line: 18, parent: 159, funcid: 139)
+Current node: 162 Identifier (line: 18, parent: 159, funcid: 139)
+Current node: 164 VariableDeclaration (line: 19, parent: 158, funcid: 139)
+Current node: 164 VariableDeclarator (line: 19, parent: 158, funcid: 139)
+Current node: 165 Identifier (line: 19, parent: 164, funcid: 139)
+Current node: 167 BinaryExpression (line: 19, parent: 164, funcid: 139)
+Current node: 168 BinaryExpression (line: 19, parent: 167, funcid: 139)
+Current node: 169 Literal (line: 19, parent: 168, funcid: 139)
+Current node: 170 CallExpression (line: 19, parent: 168, funcid: 139)
+Current node: 171 Identifier (line: 19, parent: 170, funcid: 139)
+Current node: 173 Identifier (line: 19, parent: 170, funcid: 139)
+Current node: 175 MemberExpression (line: 19, parent: 167, funcid: 139)
+Current node: 176 ThisExpression (line: 19, parent: 175, funcid: 139)
+Current node: 178 Identifier (line: 19, parent: 175, funcid: 139)
+Current node: 179 IfStatement (line: 21, parent: 158, funcid: 139)
+Current node: 181 Identifier (line: 21, parent: 180, funcid: 139)
+Current node: 184 ExpressionStatement (line: 21, parent: 183, funcid: 139)
+Current node: 184 AssignmentExpression (line: 21, parent: 183, funcid: 139)
+Current node: 185 Identifier (line: 21, parent: 184, funcid: 139)
+Current node: 187 BinaryExpression (line: 21, parent: 184, funcid: 139)
+Current node: 188 Literal (line: 21, parent: 187, funcid: 139)
+Current node: 189 Identifier (line: 21, parent: 187, funcid: 139)
+Current node: 191 ExpressionStatement (line: 23, parent: 158, funcid: 139)
+Current node: 191 CallExpression (line: 23, parent: 158, funcid: 139)
+Current node: 193 Identifier (line: 23, parent: 191, funcid: 139)
+Current node: 195 Identifier (line: 23, parent: 194, funcid: 139)
+Current node: 197 FunctionExpression (line: 23, parent: 194, funcid: 139)
+Make 198 CFG_FUNC_ENTRY Artificial node
+Make 199 CFG_FUNC_EXIT Artificial node
+Current node: 205 Identifier (line: 23, parent: 203, funcid: 197)
+Current node: 209 Identifier (line: 23, parent: 207, funcid: 197)
+Current node: 213 Identifier (line: 23, parent: 211, funcid: 197)
+Current node: 216 BlockStatement (line: 23, parent: 197, funcid: 197)
+Current node: 217 IfStatement (line: 24, parent: 216, funcid: 197)
+Current node: 219 Identifier (line: 24, parent: 218, funcid: 197)
+Current node: 222 ExpressionStatement (line: 24, parent: 221, funcid: 197)
+Current node: 222 CallExpression (line: 24, parent: 221, funcid: 197)
+Current node: 224 Identifier (line: 24, parent: 222, funcid: 197)
+Current node: 226 NewExpression (line: 24, parent: 225, funcid: 197)
+Current node: 228 Identifier (line: 24, parent: 226, funcid: 197)
+Current node: 230 Identifier (line: 24, parent: 229, funcid: 197)
+Current node: 232 IfStatement (line: 25, parent: 216, funcid: 197)
+Current node: 234 LogicalExpression (line: 25, parent: 233, funcid: 197)
+Current node: 235 BinaryExpression (line: 25, parent: 234, funcid: 197)
+Current node: 236 MemberExpression (line: 25, parent: 235, funcid: 197)
+Current node: 237 Identifier (line: 25, parent: 236, funcid: 197)
+Current node: 239 Identifier (line: 25, parent: 236, funcid: 197)
+Current node: 240 Literal (line: 25, parent: 235, funcid: 197)
+Current node: 241 CallExpression (line: 25, parent: 234, funcid: 197)
+Current node: 242 Identifier (line: 25, parent: 241, funcid: 197)
+Current node: 244 Identifier (line: 25, parent: 241, funcid: 197)
+Current node: 246 Literal (line: 25, parent: 245, funcid: 197)
+Current node: 247 BlockStatement (line: 25, parent: 233, funcid: 197)
+Current node: 248 ReturnStatement (line: 25, parent: 247, funcid: 197)
+Current node: 249 CallExpression (line: 25, parent: 248, funcid: 197)
+Current node: 251 Identifier (line: 25, parent: 249, funcid: 197)
+Current node: 253 NewExpression (line: 25, parent: 252, funcid: 197)
+Current node: 255 Identifier (line: 25, parent: 253, funcid: 197)
+Current node: 257 Literal (line: 25, parent: 256, funcid: 197)
+Current node: 258 ExpressionStatement (line: 27, parent: 216, funcid: 197)
+Current node: 258 CallExpression (line: 27, parent: 216, funcid: 197)
+Current node: 260 Identifier (line: 27, parent: 258, funcid: 197)
+Current node: 262 Literal (line: 27, parent: 261, funcid: 197)
+Current node: 265 Identifier (line: 27, parent: 261, funcid: 197)
+Current node: 271 ExpressionStatement (line: 32, parent: 17, funcid: 14)
+Current node: 271 AssignmentExpression (line: 32, parent: 17, funcid: 14)
+Current node: 272 MemberExpression (line: 32, parent: 271, funcid: 14)
+Current node: 273 Identifier (line: 32, parent: 272, funcid: 14)
+Current node: 275 Identifier (line: 32, parent: 272, funcid: 14)
+Current node: 276 Identifier (line: 32, parent: 271, funcid: 14)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Current node: 279 Program (line: 1, parent: 278, funcid: null)
+Make 280 CFG_FUNC_ENTRY Artificial node
+Make 281 CFG_FUNC_EXIT Artificial node
+Current node: 283 FunctionDeclaration (line: 1, parent: 282, funcid: 279)
+Make 284 CFG_FUNC_ENTRY Artificial node
+Make 285 CFG_FUNC_EXIT Artificial node
+Current node: 286 Identifier (line: 1, parent: 283, funcid: 283)
+Current node: 291 Identifier (line: 1, parent: 289, funcid: 283)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 293 BlockStatement (line: 1, parent: 283, funcid: 283)
+Current node: 294 VariableDeclaration (line: 2, parent: 293, funcid: 283)
+Current node: 294 VariableDeclarator (line: 2, parent: 293, funcid: 283)
+Current node: 295 Identifier (line: 2, parent: 294, funcid: 283)
+Current node: 297 Literal (line: 2, parent: 294, funcid: 283)
+Current node: 298 VariableDeclaration (line: 3, parent: 293, funcid: 283)
+Current node: 298 VariableDeclarator (line: 3, parent: 293, funcid: 283)
+Current node: 299 Identifier (line: 3, parent: 298, funcid: 283)
+Current node: 301 Literal (line: 3, parent: 298, funcid: 283)
+Current node: 302 VariableDeclaration (line: 4, parent: 293, funcid: 283)
+Current node: 302 VariableDeclarator (line: 4, parent: 293, funcid: 283)
+Current node: 303 Identifier (line: 4, parent: 302, funcid: 283)
+Current node: 305 Literal (line: 4, parent: 302, funcid: 283)
+Current node: 306 VariableDeclaration (line: 5, parent: 293, funcid: 283)
+Current node: 306 VariableDeclarator (line: 5, parent: 293, funcid: 283)
+Current node: 307 Identifier (line: 5, parent: 306, funcid: 283)
+Current node: 309 Identifier (line: 5, parent: 306, funcid: 283)
+Current node: 311 ExpressionStatement (line: 6, parent: 293, funcid: 283)
+Current node: 311 CallExpression (line: 6, parent: 293, funcid: 283)
+Current node: 313 Identifier (line: 6, parent: 311, funcid: 283)
+Current node: 315 Identifier (line: 6, parent: 314, funcid: 283)
+Current node: 317 ExpressionStatement (line: 7, parent: 293, funcid: 283)
+Current node: 317 CallExpression (line: 7, parent: 293, funcid: 283)
+Current node: 319 Identifier (line: 7, parent: 317, funcid: 283)
+Current node: 321 Identifier (line: 7, parent: 320, funcid: 283)
+Current node: 323 Identifier (line: 7, parent: 320, funcid: 283)
+Current node: 325 Identifier (line: 7, parent: 320, funcid: 283)
+Current node: 327 ExpressionStatement (line: 8, parent: 293, funcid: 283)
+Current node: 327 CallExpression (line: 8, parent: 293, funcid: 283)
+Current node: 329 Identifier (line: 8, parent: 327, funcid: 283)
+Current node: 331 Identifier (line: 8, parent: 330, funcid: 283)
+Current node: 333 Identifier (line: 8, parent: 330, funcid: 283)
+Current node: 335 Identifier (line: 8, parent: 330, funcid: 283)
+Current node: 339 FunctionDeclaration (line: 11, parent: 282, funcid: 279)
+Make 340 CFG_FUNC_ENTRY Artificial node
+Make 341 CFG_FUNC_EXIT Artificial node
+Current node: 342 Identifier (line: 11, parent: 339, funcid: 339)
+Current node: 347 Identifier (line: 11, parent: 345, funcid: 339)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 349 BlockStatement (line: 11, parent: 339, funcid: 339)
+Current node: 350 VariableDeclaration (line: 12, parent: 349, funcid: 339)
+Current node: 350 VariableDeclarator (line: 12, parent: 349, funcid: 339)
+Current node: 351 Identifier (line: 12, parent: 350, funcid: 339)
+Current node: 353 Literal (line: 12, parent: 350, funcid: 339)
+Current node: 354 VariableDeclaration (line: 13, parent: 349, funcid: 339)
+Current node: 354 VariableDeclarator (line: 13, parent: 349, funcid: 339)
+Current node: 355 Identifier (line: 13, parent: 354, funcid: 339)
+Current node: 357 Literal (line: 13, parent: 354, funcid: 339)
+Current node: 358 VariableDeclaration (line: 14, parent: 349, funcid: 339)
+Current node: 358 VariableDeclarator (line: 14, parent: 349, funcid: 339)
+Current node: 359 Identifier (line: 14, parent: 358, funcid: 339)
+Current node: 361 Literal (line: 14, parent: 358, funcid: 339)
+Current node: 362 VariableDeclaration (line: 15, parent: 349, funcid: 339)
+Current node: 362 VariableDeclarator (line: 15, parent: 349, funcid: 339)
+Current node: 363 Identifier (line: 15, parent: 362, funcid: 339)
+Current node: 365 Identifier (line: 15, parent: 362, funcid: 339)
+Current node: 367 ExpressionStatement (line: 16, parent: 349, funcid: 339)
+Current node: 367 CallExpression (line: 16, parent: 349, funcid: 339)
+Current node: 369 Identifier (line: 16, parent: 367, funcid: 339)
+Current node: 371 Identifier (line: 16, parent: 370, funcid: 339)
+Current node: 373 ExpressionStatement (line: 17, parent: 349, funcid: 339)
+Current node: 373 CallExpression (line: 17, parent: 349, funcid: 339)
+Current node: 375 Identifier (line: 17, parent: 373, funcid: 339)
+Current node: 377 Identifier (line: 17, parent: 376, funcid: 339)
+Current node: 379 Identifier (line: 17, parent: 376, funcid: 339)
+Current node: 381 Identifier (line: 17, parent: 376, funcid: 339)
+Current node: 385 FunctionDeclaration (line: 20, parent: 282, funcid: 279)
+Make 386 CFG_FUNC_ENTRY Artificial node
+Make 387 CFG_FUNC_EXIT Artificial node
+Current node: 388 Identifier (line: 20, parent: 385, funcid: 385)
+Current node: 393 Identifier (line: 20, parent: 391, funcid: 385)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 395 BlockStatement (line: 20, parent: 385, funcid: 385)
+Current node: 396 VariableDeclaration (line: 21, parent: 395, funcid: 385)
+Current node: 396 VariableDeclarator (line: 21, parent: 395, funcid: 385)
+Current node: 397 Identifier (line: 21, parent: 396, funcid: 385)
+Current node: 399 Literal (line: 21, parent: 396, funcid: 385)
+Current node: 400 VariableDeclaration (line: 22, parent: 395, funcid: 385)
+Current node: 400 VariableDeclarator (line: 22, parent: 395, funcid: 385)
+Current node: 401 Identifier (line: 22, parent: 400, funcid: 385)
+Current node: 403 Literal (line: 22, parent: 400, funcid: 385)
+Current node: 404 VariableDeclaration (line: 23, parent: 395, funcid: 385)
+Current node: 404 VariableDeclarator (line: 23, parent: 395, funcid: 385)
+Current node: 405 Identifier (line: 23, parent: 404, funcid: 385)
+Current node: 407 Literal (line: 23, parent: 404, funcid: 385)
+Current node: 408 VariableDeclaration (line: 24, parent: 395, funcid: 385)
+Current node: 408 VariableDeclarator (line: 24, parent: 395, funcid: 385)
+Current node: 409 Identifier (line: 24, parent: 408, funcid: 385)
+Current node: 411 Identifier (line: 24, parent: 408, funcid: 385)
+Current node: 413 ExpressionStatement (line: 25, parent: 395, funcid: 385)
+Current node: 413 CallExpression (line: 25, parent: 395, funcid: 385)
+Current node: 415 Identifier (line: 25, parent: 413, funcid: 385)
+Current node: 417 Identifier (line: 25, parent: 416, funcid: 385)
+Current node: 419 ExpressionStatement (line: 26, parent: 395, funcid: 385)
+Current node: 419 CallExpression (line: 26, parent: 395, funcid: 385)
+Current node: 421 Identifier (line: 26, parent: 419, funcid: 385)
+Current node: 423 Identifier (line: 26, parent: 422, funcid: 385)
+Current node: 425 Identifier (line: 26, parent: 422, funcid: 385)
+Current node: 427 Identifier (line: 26, parent: 422, funcid: 385)
+Current node: 431 FunctionDeclaration (line: 29, parent: 282, funcid: 279)
+Make 432 CFG_FUNC_ENTRY Artificial node
+Make 433 CFG_FUNC_EXIT Artificial node
+Current node: 434 Identifier (line: 29, parent: 431, funcid: 431)
+Current node: 439 Identifier (line: 29, parent: 437, funcid: 431)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 441 BlockStatement (line: 29, parent: 431, funcid: 431)
+Current node: 442 ExpressionStatement (line: 30, parent: 441, funcid: 431)
+Current node: 442 CallExpression (line: 30, parent: 441, funcid: 431)
+Current node: 444 Identifier (line: 30, parent: 442, funcid: 431)
+Current node: 446 Identifier (line: 30, parent: 445, funcid: 431)
+Current node: 450 FunctionDeclaration (line: 33, parent: 282, funcid: 279)
+Make 451 CFG_FUNC_ENTRY Artificial node
+Make 452 CFG_FUNC_EXIT Artificial node
+Current node: 453 Identifier (line: 33, parent: 450, funcid: 450)
+Current node: 458 Identifier (line: 33, parent: 456, funcid: 450)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 460 BlockStatement (line: 33, parent: 450, funcid: 450)
+Current node: 461 ExpressionStatement (line: 34, parent: 460, funcid: 450)
+Current node: 461 CallExpression (line: 34, parent: 460, funcid: 450)
+Current node: 463 Identifier (line: 34, parent: 461, funcid: 450)
+Current node: 465 Identifier (line: 34, parent: 464, funcid: 450)
+Current node: 469 ExpressionStatement (line: 38, parent: 282, funcid: 279)
+Current node: 469 AssignmentExpression (line: 38, parent: 282, funcid: 279)
+Current node: 470 MemberExpression (line: 38, parent: 469, funcid: 279)
+Current node: 471 Identifier (line: 38, parent: 470, funcid: 279)
+Current node: 473 Identifier (line: 38, parent: 470, funcid: 279)
+Current node: 474 ObjectExpression (line: 38, parent: 469, funcid: 279)
+Current node: 475 Property (line: 39, parent: 474, funcid: 279)
+Current node: 476 Identifier (line: 39, parent: 475, funcid: 279)
+Current node: 478 Identifier (line: 39, parent: 475, funcid: 279)
+Current node: 479 Property (line: 40, parent: 474, funcid: 279)
+Current node: 480 Identifier (line: 40, parent: 479, funcid: 279)
+Current node: 482 Identifier (line: 40, parent: 479, funcid: 279)
+Current node: 483 Property (line: 41, parent: 474, funcid: 279)
+Current node: 484 Identifier (line: 41, parent: 483, funcid: 279)
+Current node: 486 Identifier (line: 41, parent: 483, funcid: 279)
+Current node: 487 Property (line: 42, parent: 474, funcid: 279)
+Current node: 488 Identifier (line: 42, parent: 487, funcid: 279)
+Current node: 490 Identifier (line: 42, parent: 487, funcid: 279)
+Current node: 491 Property (line: 43, parent: 474, funcid: 279)
+Current node: 492 Identifier (line: 43, parent: 491, funcid: 279)
+Current node: 494 Identifier (line: 43, parent: 491, funcid: 279)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 283 to 279
+REGISTER 339 to 279
+REGISTER 385 to 279
+REGISTER 431 to 279
+REGISTER 450 to 279
+FILE stdin BEGINS
+Declare function stdin as 1655
+FUNCTION 1 stdin STARTS, SCOPE 1672, DECL OBJ 1655, this OBJs ['497'], branches []
+BLOCK 4 STARTS, SCOPE 1683
+Running Line 1 to 1
+Var require handle result -> ['1374']
+	1374: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xe1eda502a700>}
+9 handle result: obj_nodes=['1374'], name=require, name_nodes=['1381']
+Running Python function 1374 <function handle_require at 0xe1eda502a700>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js as 1685
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js STARTS, SCOPE 1702, DECL OBJ 1685, this OBJs ['497'], branches []
+BLOCK 17 STARTS, SCOPE 1713
+Running Line 1 to 1
+Running Line 2 to 2
+Var require handle result -> ['1374']
+	1374: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xe1eda502a700>}
+23 handle result: obj_nodes=['1374'], name=require, name_nodes=['1381']
+Running Python function 1374 <function handle_require at 0xe1eda502a700>...
+[NodeHandleResult(value_sources=[[]], values=['child_process'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js as 1717
+FUNCTION 279 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js STARTS, SCOPE 1734, DECL OBJ 1717, this OBJs ['497'], branches []
+BLOCK 282 STARTS, SCOPE 1745
+Declare function exec as 1746
+Declare function execSync as 1762
+Declare function execFile as 1778
+Declare function spawn as 1794
+Declare function spawnSync as 1810
+Running Line 1 to 9
+Running Line 11 to 18
+Running Line 20 to 27
+Running Line 29 to 31
+Running Line 33 to 35
+Running Line 38 to 44
+Var exec handle result -> ['1746']
+	1746: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '1745'}
+476 handle result: obj_nodes=['1746'], name=exec, name_nodes=['1753']
+Var execFile handle result -> ['1778']
+	1778: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execFile', 'parent_scope': '1745'}
+480 handle result: obj_nodes=['1778'], name=execFile, name_nodes=['1785']
+Var execSync handle result -> ['1762']
+	1762: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execSync', 'parent_scope': '1745'}
+484 handle result: obj_nodes=['1762'], name=execSync, name_nodes=['1769']
+Var spawn handle result -> ['1794']
+	1794: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawn', 'parent_scope': '1745'}
+488 handle result: obj_nodes=['1794'], name=spawn, name_nodes=['1801']
+Var spawnSync handle result -> ['1810']
+	1810: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawnSync', 'parent_scope': '1745'}
+492 handle result: obj_nodes=['1810'], name=spawnSync, name_nodes=['1817']
+Var module handle result -> ['1736']
+	1736: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+471 handle result: obj_nodes=['1736'], name=module, name_nodes=['1735']
+470 handle result: obj_nodes=['1740'], name=module.exports, name_nodes=['1739']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'exec', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawnSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execFile', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawn', 'type': 'NAMENODE'}
+Trying to require package child_process.
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 19 -> 1369 (Line 2 -> Line ?) require
+22 handle result: obj_nodes=['1826'], name=None, name_nodes=[]
+Var child_process handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+20 handle result: obj_nodes=['1645'], name=child_process, name_nodes=['1714']
+Running Line 3 to 3
+Var child_process handle result -> ['1826']
+	1826: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+31 handle result: obj_nodes=['1826'], name=child_process, name_nodes=['1714']
+30 handle result: obj_nodes=['1746'], name=child_process.exec, name_nodes=['1829']
+Var exec handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+28 handle result: obj_nodes=['1645'], name=exec, name_nodes=['1715']
+Running Line 5 to 7
+Declare function {anon} as 1836
+Var UnrarModule handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+35 handle result: obj_nodes=['1645'], name=UnrarModule, name_nodes=['1716']
+Running Line 9 to 15
+Declare function {anon} as 1845
+Var UnrarModule handle result -> ['1836']
+	1836: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '1713', 'parent_scope_this': ['497']}
+66 handle result: obj_nodes=['1836'], name=UnrarModule, name_nodes=['1716']
+65 handle result: obj_nodes=['1838'], name=UnrarModule.prototype, name_nodes=['1837']
+Cannot find "direct" property, going into __proto__ ['514']...
+  UnrarModule.prototype.__proto__.extract
+Cannot find "direct" property, going into __proto__ ['499']...
+  UnrarModule.prototype.__proto__.__proto__.extract
+Add prop name node UnrarModule.prototype.extract (1838->1854)
+64 handle result: obj_nodes=['1645'], name=UnrarModule.prototype.extract, name_nodes=['1854']
+Running Line 17 to 30
+Declare function {anon} as 1855
+Var UnrarModule handle result -> ['1836']
+	1836: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '1713', 'parent_scope_this': ['497']}
+135 handle result: obj_nodes=['1836'], name=UnrarModule, name_nodes=['1716']
+134 handle result: obj_nodes=['1838'], name=UnrarModule.prototype, name_nodes=['1837']
+Cannot find "direct" property, going into __proto__ ['514']...
+  UnrarModule.prototype.__proto__._execute
+Cannot find "direct" property, going into __proto__ ['499']...
+  UnrarModule.prototype.__proto__.__proto__._execute
+Add prop name node UnrarModule.prototype._execute (1838->1864)
+133 handle result: obj_nodes=['1645'], name=UnrarModule.prototype._execute, name_nodes=['1864']
+Running Line 32 to 32
+Var UnrarModule handle result -> ['1836']
+	1836: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '1713', 'parent_scope_this': ['497']}
+276 handle result: obj_nodes=['1836'], name=UnrarModule, name_nodes=['1716']
+Var module handle result -> ['1704']
+	1704: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+273 handle result: obj_nodes=['1704'], name=module, name_nodes=['1703']
+272 handle result: obj_nodes=['1708'], name=module.exports, name_nodes=['1707']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js.
+Run exported function 1836 module.exports
+1871 marked as tainted [3]
+add arg options <- new obj 1871, scope 1865, ast node 43
+1873 marked as tainted [4]
+add arguments[1] <- new obj 1873, scope 1865, ast node None
+1875 marked as tainted [4]
+add arguments[2] <- new obj 1875, scope 1865, ast node None
+FUNCTION 37 {anon} STARTS, SCOPE 1865, DECL OBJ 1836, this OBJs ['1879'], branches []
+BLOCK 48 STARTS, SCOPE 1881
+Running Line 6 to 6
+Var options handle result -> ['1871']
+	1871: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+56 handle result: obj_nodes=['1871'], name=options, name_nodes=['1870']
+1871 is a wildcard object, creating a wildcard object 1883 for its properties
+1883 marked as tainted 1
+55 handle result: obj_nodes=['1883'], name=options.path, name_nodes=['1882']
+Var options handle result -> ['1871']
+	1871: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+59 handle result: obj_nodes=['1871'], name=options, name_nodes=['1870']
+Var this handle result -> ['1879']
+	1879: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+51 handle result: obj_nodes=['1879'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['1838']...
+  this.__proto__._filePath
+Cannot find "direct" property, going into __proto__ ['514']...
+  this.__proto__.__proto__._filePath
+Cannot find "direct" property, going into __proto__ ['499']...
+  this.__proto__.__proto__.__proto__._filePath
+Add prop name node this._filePath (1879->1884)
+50 handle result: obj_nodes=['1645'], name=this._filePath, name_nodes=['1884']
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+Run exported function 1855 (new module.exports()).__proto__._execute
+1891 marked as tainted [3]
+add arg args <- new obj 1891, scope 1885, ast node 145
+1894 marked as tainted [3]
+add arg dstPath <- new obj 1894, scope 1885, ast node 149
+1897 marked as tainted [3]
+add arg cb <- new obj 1897, scope 1885, ast node 153
+FUNCTION 139 {anon} STARTS, SCOPE 1885, DECL OBJ 1855, this OBJs ['1879'], branches []
+BLOCK 158 STARTS, SCOPE 1901
+Running Line 18 to 18
+Var args handle result -> ['1891']
+	1891: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+162 handle result: obj_nodes=['1891'], name=args, name_nodes=['1890']
+Var args handle result -> ['1891']
+	1891: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+160 handle result: obj_nodes=['1891'], name=args, name_nodes=['1890']
+Running Line 19 to 19
+Var args handle result -> ['1891']
+	1891: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+171 handle result: obj_nodes=['1891'], name=args, name_nodes=['1890']
+1891 is a wildcard object, creating a wildcard object 1904 for its properties
+1904 marked as tainted 1
+170 handle result: obj_nodes=['1904'], name=args.join, name_nodes=['1903']
+add arguments[0] <- new obj 1920, scope 1915, ast node 170
+add arguments[1] <- new obj 1922, scope 1915, ast node 170
+add arguments[2] <- new obj 1924, scope 1915, ast node 170
+FUNCTION 1905 ? STARTS, SCOPE 1915, DECL OBJ ?, this OBJs ['1891'], branches []
+CALLS 164 -> 1905 (Line 19 -> Line ?) args.join
+170 handle result: obj_nodes=['1928'], name=None, name_nodes=[], used_objs=['1891']
+OBJ REACHES 132 -> 164 (Line 17 -> Line 19), by OBJ 1887
+OBJ REACHES 132 -> 164 (Line 17 -> Line 19), by OBJ 1891
+Var this handle result -> ['1879']
+	1879: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+176 handle result: obj_nodes=['1879'], name=this, name_nodes=[]
+175 handle result: obj_nodes=['1871', '1883'], name=this._filePath, name_nodes=['1884']
+OBJ REACHES 34 -> 164 (Line 5 -> Line 19), by OBJ 1871
+OBJ REACHES 49 -> 164 (Line 6 -> Line 19), by OBJ 1883
+Var execCommand handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+165 handle result: obj_nodes=['1645'], name=execCommand, name_nodes=['1902']
+Running Line 21 to 21
+Var dstPath handle result -> ['1894']
+	1894: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+181 handle result: obj_nodes=['1894'], name=dstPath, name_nodes=['1893']
+OBJ REACHES 132 -> 181 (Line 17 -> Line 21), by OBJ 1894
+OBJ REACHES 132 -> 181 (Line 17 -> Line 21), by OBJ 1887
+Check condition  result: 0.5 False
+BLOCK 183 STARTS, SCOPE 1936
+Running Line 21 to 21
+Var execCommand handle result -> ['1931']
+	1931: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+185 handle result: obj_nodes=['1931'], name=execCommand, name_nodes=['1902']
+Var dstPath handle result -> ['1894']
+	1894: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+189 handle result: obj_nodes=['1894'], name=dstPath, name_nodes=['1893']
+OBJ REACHES 132 -> 184 (Line 17 -> Line 21), by OBJ 1894
+OBJ REACHES 132 -> 184 (Line 17 -> Line 21), by OBJ 1887
+184 handle result: obj_nodes=['1942'], name=None, name_nodes=[], used_objs=['1937', '1931']
+OBJ REACHES 164 -> 184 (Line 19 -> Line 21), by OBJ 1931
+Merging branches in If179-fff710
+Running Line 23 to 29
+Var exec handle result -> ['1746']
+	1746: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '1745'}
+192 handle result: obj_nodes=['1746'], name=exec, name_nodes=['1715']
+Var execCommand handle result -> ['1942', '1931']
+	1942: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	1931: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+195 handle result: obj_nodes=['1942', '1931'], name=execCommand, name_nodes=['1902']
+Declare function {anon} as 1943
+add arg command <- ['1942', '1931'], scope 1952
+add arg arguments[1] <- ['1943'], scope 1952
+add arguments[2] <- new obj 1960, scope 1952, ast node 191
+FUNCTION 283 exec STARTS, SCOPE 1952, DECL OBJ 1746, this OBJs ['497'], branches []
+BLOCK 293 STARTS, SCOPE 1964
+Running Line 2 to 2
+Var err handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+295 handle result: obj_nodes=['1645'], name=err, name_nodes=['1965']
+Running Line 3 to 3
+Var stdout handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+299 handle result: obj_nodes=['1645'], name=stdout, name_nodes=['1966']
+Running Line 4 to 4
+Var stderr handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+303 handle result: obj_nodes=['1645'], name=stderr, name_nodes=['1967']
+Running Line 5 to 5
+Var command handle result -> ['1942', '1931']
+	1942: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	1931: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+309 handle result: obj_nodes=['1942', '1931'], name=command, name_nodes=['1958']
+Var sink handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+307 handle result: obj_nodes=['1645'], name=sink, name_nodes=['1968']
+Running Line 6 to 6
+Name node sink_hqbpillvul_exec not found, create name node
+Var sink_hqbpillvul_exec handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+312 handle result: obj_nodes=['1645'], name=sink_hqbpillvul_exec, name_nodes=['1984']
+Var sink handle result -> ['1942', '1931']
+	1942: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	1931: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+315 handle result: obj_nodes=['1942', '1931'], name=sink, name_nodes=['1968']
+add arg arguments[0] <- ['1942', '1931'], scope 1997
+add arguments[1] <- new obj 2003, scope 1997, ast node 311
+add arguments[2] <- new obj 2005, scope 1997, ast node 311
+FUNCTION 1985 {anonymous} STARTS, SCOPE 1997, DECL OBJ 1990, this OBJs ['497'], branches []
+CALLS 311 -> 1985 (Line 6 -> Line ?) sink_hqbpillvul_exec
+311 handle result: obj_nodes=['2009'], name=None, name_nodes=[], used_objs=['1942', '1931']
+OBJ REACHES 184 -> 311 (Line 21 -> Line 6), by OBJ 1942
+OBJ REACHES 283 -> 311 (Line 1 -> Line 6), by OBJ 1954
+OBJ REACHES 164 -> 311 (Line 19 -> Line 6), by OBJ 1931
+Running Line 7 to 7
+Name node callback1 not found, create name node
+Var callback1 handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+318 handle result: obj_nodes=['1645'], name=callback1, name_nodes=['2012']
+Var err handle result -> ['1969']
+	1969: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+321 handle result: obj_nodes=['1969'], name=err, name_nodes=['1965']
+Var stdout handle result -> ['1974']
+	1974: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+323 handle result: obj_nodes=['1974'], name=stdout, name_nodes=['1966']
+Var stderr handle result -> ['1979']
+	1979: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+325 handle result: obj_nodes=['1979'], name=stderr, name_nodes=['1967']
+add arg arguments[0] <- ['1969'], scope 2025
+add arg arguments[1] <- ['1974'], scope 2025
+add arg arguments[2] <- ['1979'], scope 2025
+FUNCTION 2013 {anonymous} STARTS, SCOPE 2025, DECL OBJ 2018, this OBJs ['497'], branches []
+CALLS 317 -> 2013 (Line 7 -> Line ?) callback1
+317 handle result: obj_nodes=['2035'], name=None, name_nodes=[], used_objs=['1979', '1974', '1969']
+OBJ REACHES 302 -> 317 (Line 4 -> Line 7), by OBJ 1979
+OBJ REACHES 294 -> 317 (Line 2 -> Line 7), by OBJ 1969
+OBJ REACHES 298 -> 317 (Line 3 -> Line 7), by OBJ 1974
+Running Line 8 to 8
+Name node callback2 not found, create name node
+Var callback2 handle result -> ['1645']
+	1645: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+328 handle result: obj_nodes=['1645'], name=callback2, name_nodes=['2038']
+Var err handle result -> ['1969']
+	1969: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+331 handle result: obj_nodes=['1969'], name=err, name_nodes=['1965']
+Var stdout handle result -> ['1974']
+	1974: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+333 handle result: obj_nodes=['1974'], name=stdout, name_nodes=['1966']
+Var stderr handle result -> ['1979']
+	1979: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+335 handle result: obj_nodes=['1979'], name=stderr, name_nodes=['1967']
+add arg arguments[0] <- ['1969'], scope 2051
+add arg arguments[1] <- ['1974'], scope 2051
+add arg arguments[2] <- ['1979'], scope 2051
+FUNCTION 2039 {anonymous} STARTS, SCOPE 2051, DECL OBJ 2044, this OBJs ['497'], branches []
+CALLS 327 -> 2039 (Line 8 -> Line ?) callback2
+327 handle result: obj_nodes=['2061'], name=None, name_nodes=[], used_objs=['1979', '1974', '1969']
+OBJ REACHES 302 -> 327 (Line 4 -> Line 8), by OBJ 1979
+OBJ REACHES 294 -> 327 (Line 2 -> Line 8), by OBJ 1969
+OBJ REACHES 298 -> 327 (Line 3 -> Line 8), by OBJ 1974
+CALLS 191 -> 283 (Line 23 -> Line 1) exec
+191 handle result: obj_nodes=[], name=None, name_nodes=[]
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 6	  this._filePath = options.path || options;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 5	var UnrarModule = function(options){
+  this._filePath = options.path || options;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 6	  this._filePath = options.path || options;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 5	var UnrarModule = function(options){
+  this._filePath = options.path || options;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 1	function exec(command, callback1='nobk',callback2='nobk') {
+  var err = 'err';
+  var stdout = 'stdout';
+  var stderr = 'stderr';
+  var sink = command;
+  sink_hqbpillvul_exec(sink);
+  callback1(err, stdout, stderr);
+  callback2(err, stdout, stderr);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+os_command successfully found in stdin at (new module.exports()).__proto__._execute(args,dstPath,cb)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 6	  this._filePath = options.path || options;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 5	var UnrarModule = function(options){
+  this._filePath = options.path || options;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 6	  this._filePath = options.path || options;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 5	var UnrarModule = function(options){
+  this._filePath = options.path || options;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 1	function exec(command, callback1='nobk',callback2='nobk') {
+  var err = 'err';
+  var stdout = 'stdout';
+  var stderr = 'stderr';
+  var sink = command;
+  sink_hqbpillvul_exec(sink);
+  callback1(err, stdout, stderr);
+  callback2(err, stdout, stderr);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 5 -> 1369 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1836'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 6	  this._filePath = options.path || options;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 5	var UnrarModule = function(options){
+  this._filePath = options.path || options;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 6	  this._filePath = options.path || options;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 5	var UnrarModule = function(options){
+  this._filePath = options.path || options;
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 19	  var execCommand = "unrar " + args.join() + this._filePath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 17	UnrarModule.prototype._execute = function (args, dstPath, cb) {
+  var args = args;
+  var execCommand = "unrar " + args.join() + this._filePath;
+
+  if(dstPath) execCommand += ' ' + dstPath;
+
+  exec(execCommand, function (err, stdout, stderr) {
+    if(err) cb(new Error(err));
+    if (stdout.length > 0 && stdout.match(/.*not RAR archive.*/g)) { return done(new Error('Unsupported RAR.')); }
+
+    cb(null, stdout);
+
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-unrar@0.1.0/package/lib/index.js
+Line 21	  if(dstPath) execCommand += ' ' + dstPath;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 1	function exec(command, callback1='nobk',callback2='nobk') {
+  var err = 'err';
+  var stdout = 'stdout';
+  var stderr = 'stderr';
+  var sink = command;
+  sink_hqbpillvul_exec(sink);
+  callback1(err, stdout, stderr);
+  callback2(err, stdout, stderr);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full3/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

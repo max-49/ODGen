@@ -1,0 +1,2693 @@
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Current node: 14 Program (line: 2, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 2, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 2, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 2, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 2, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 2, parent: 24, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js.
+Current node: 26 VariableDeclaration (line: 15, parent: 17, funcid: 14)
+Current node: 26 VariableDeclarator (line: 15, parent: 17, funcid: 14)
+Current node: 27 Identifier (line: 15, parent: 26, funcid: 14)
+Current node: 29 FunctionExpression (line: 15, parent: 26, funcid: 14)
+Make 30 CFG_FUNC_ENTRY Artificial node
+Make 31 CFG_FUNC_EXIT Artificial node
+Current node: 37 Identifier (line: 15, parent: 35, funcid: 29)
+Current node: 41 Identifier (line: 15, parent: 39, funcid: 29)
+Current node: 45 Identifier (line: 15, parent: 43, funcid: 29)
+Current node: 48 BlockStatement (line: 15, parent: 29, funcid: 29)
+Current node: 49 ExpressionStatement (line: 18, parent: 48, funcid: 29)
+Current node: 49 AssignmentExpression (line: 18, parent: 48, funcid: 29)
+Current node: 50 Identifier (line: 18, parent: 49, funcid: 29)
+Current node: 52 LogicalExpression (line: 18, parent: 49, funcid: 29)
+Current node: 53 Identifier (line: 18, parent: 52, funcid: 29)
+Current node: 55 FunctionExpression (line: 18, parent: 52, funcid: 29)
+Make 56 CFG_FUNC_ENTRY Artificial node
+Make 57 CFG_FUNC_EXIT Artificial node
+Current node: 62 BlockStatement (line: 18, parent: 55, funcid: 55)
+Current node: 65 IfStatement (line: 21, parent: 48, funcid: 29)
+Current node: 67 BinaryExpression (line: 21, parent: 66, funcid: 29)
+Current node: 68 UnaryExpression (line: 21, parent: 67, funcid: 29)
+Current node: 72 Identifier (line: 21, parent: 71, funcid: 29)
+Current node: 74 Literal (line: 21, parent: 67, funcid: 29)
+Current node: 75 BlockStatement (line: 21, parent: 66, funcid: 29)
+Current node: 76 ExpressionStatement (line: 22, parent: 75, funcid: 29)
+Current node: 76 AssignmentExpression (line: 22, parent: 75, funcid: 29)
+Current node: 77 Identifier (line: 22, parent: 76, funcid: 29)
+Current node: 79 Identifier (line: 22, parent: 76, funcid: 29)
+Current node: 81 ExpressionStatement (line: 23, parent: 75, funcid: 29)
+Current node: 81 AssignmentExpression (line: 23, parent: 75, funcid: 29)
+Current node: 82 Identifier (line: 23, parent: 81, funcid: 29)
+Current node: 84 Literal (line: 23, parent: 81, funcid: 29)
+Current node: 87 IfStatement (line: 26, parent: 48, funcid: 29)
+Current node: 89 UnaryExpression (line: 26, parent: 88, funcid: 29)
+Current node: 90 Identifier (line: 26, parent: 89, funcid: 29)
+Current node: 92 BlockStatement (line: 26, parent: 88, funcid: 29)
+Current node: 93 VariableDeclaration (line: 28, parent: 92, funcid: 29)
+Current node: 93 VariableDeclarator (line: 28, parent: 92, funcid: 29)
+Current node: 94 Identifier (line: 28, parent: 93, funcid: 29)
+Current node: 96 NewExpression (line: 28, parent: 93, funcid: 29)
+Current node: 98 Identifier (line: 28, parent: 96, funcid: 29)
+Current node: 100 ExpressionStatement (line: 29, parent: 92, funcid: 29)
+Current node: 100 AssignmentExpression (line: 29, parent: 92, funcid: 29)
+Current node: 101 Identifier (line: 29, parent: 100, funcid: 29)
+Current node: 103 CallExpression (line: 29, parent: 100, funcid: 29)
+Current node: 104 CallExpression (line: 29, parent: 103, funcid: 29)
+Current node: 105 CallExpression (line: 29, parent: 104, funcid: 29)
+Current node: 106 CallExpression (line: 29, parent: 105, funcid: 29)
+Current node: 107 Identifier (line: 29, parent: 106, funcid: 29)
+Current node: 109 Identifier (line: 29, parent: 106, funcid: 29)
+Current node: 111 Identifier (line: 29, parent: 105, funcid: 29)
+Current node: 113 Identifier (line: 29, parent: 104, funcid: 29)
+Current node: 115 Literal (line: 29, parent: 114, funcid: 29)
+Current node: 116 Identifier (line: 29, parent: 103, funcid: 29)
+Current node: 118 Literal (line: 29, parent: 117, funcid: 29)
+Current node: 119 VariableDeclaration (line: 32, parent: 48, funcid: 29)
+Current node: 119 VariableDeclarator (line: 32, parent: 48, funcid: 29)
+Current node: 120 Identifier (line: 32, parent: 119, funcid: 29)
+Current node: 122 BinaryExpression (line: 32, parent: 119, funcid: 29)
+Current node: 123 BinaryExpression (line: 32, parent: 122, funcid: 29)
+Current node: 124 Literal (line: 32, parent: 123, funcid: 29)
+Current node: 125 Identifier (line: 32, parent: 123, funcid: 29)
+Current node: 127 Literal (line: 32, parent: 122, funcid: 29)
+Current node: 128 ExpressionStatement (line: 34, parent: 48, funcid: 29)
+Current node: 128 AssignmentExpression (line: 34, parent: 48, funcid: 29)
+Current node: 129 Identifier (line: 34, parent: 128, funcid: 29)
+Current node: 131 CallExpression (line: 34, parent: 128, funcid: 29)
+Current node: 132 Identifier (line: 34, parent: 131, funcid: 29)
+Current node: 134 Identifier (line: 34, parent: 131, funcid: 29)
+Current node: 136 TryStatement (line: 36, parent: 48, funcid: 29)
+Current node: 137 BlockStatement (line: 36, parent: 136, funcid: 29)
+Current node: 138 ExpressionStatement (line: 37, parent: 137, funcid: 29)
+Current node: 138 CallExpression (line: 37, parent: 137, funcid: 29)
+Current node: 139 Identifier (line: 37, parent: 138, funcid: 29)
+Current node: 141 Identifier (line: 37, parent: 138, funcid: 29)
+Current node: 143 Identifier (line: 37, parent: 142, funcid: 29)
+Current node: 145 FunctionExpression (line: 37, parent: 142, funcid: 29)
+Make 146 CFG_FUNC_ENTRY Artificial node
+Make 147 CFG_FUNC_EXIT Artificial node
+Current node: 153 Identifier (line: 37, parent: 151, funcid: 145)
+Current node: 157 Identifier (line: 37, parent: 155, funcid: 145)
+Current node: 161 Identifier (line: 37, parent: 159, funcid: 145)
+Current node: 164 BlockStatement (line: 37, parent: 145, funcid: 145)
+Current node: 165 ExpressionStatement (line: 38, parent: 164, funcid: 145)
+Current node: 165 CallExpression (line: 38, parent: 164, funcid: 145)
+Current node: 167 Identifier (line: 38, parent: 165, funcid: 145)
+Current node: 169 Identifier (line: 38, parent: 168, funcid: 145)
+Current node: 171 Identifier (line: 38, parent: 168, funcid: 145)
+Current node: 173 Identifier (line: 38, parent: 168, funcid: 145)
+Current node: 178 CatchClause (line: 40, parent: 177, funcid: 29)
+Current node: 182 Identifier (line: 40, parent: 178, funcid: 29)
+Current node: 184 BlockStatement (line: 40, parent: 178, funcid: 29)
+Current node: 185 ExpressionStatement (line: 41, parent: 184, funcid: 29)
+Current node: 185 CallExpression (line: 41, parent: 184, funcid: 29)
+Current node: 187 Identifier (line: 41, parent: 185, funcid: 29)
+Current node: 189 Identifier (line: 41, parent: 188, funcid: 29)
+Current node: 191 Literal (line: 41, parent: 188, funcid: 29)
+Current node: 194 Literal (line: 41, parent: 188, funcid: 29)
+Current node: 199 VariableDeclaration (line: 45, parent: 17, funcid: 14)
+Current node: 199 VariableDeclarator (line: 45, parent: 17, funcid: 14)
+Current node: 200 Identifier (line: 45, parent: 199, funcid: 14)
+Current node: 202 FunctionExpression (line: 45, parent: 199, funcid: 14)
+Make 203 CFG_FUNC_ENTRY Artificial node
+Make 204 CFG_FUNC_EXIT Artificial node
+Current node: 209 BlockStatement (line: 45, parent: 202, funcid: 202)
+Current node: 210 VariableDeclaration (line: 46, parent: 209, funcid: 202)
+Current node: 210 VariableDeclarator (line: 46, parent: 209, funcid: 202)
+Current node: 211 Identifier (line: 46, parent: 210, funcid: 202)
+Current node: 213 Literal (line: 46, parent: 210, funcid: 202)
+Current node: 214 VariableDeclaration (line: 47, parent: 209, funcid: 202)
+Current node: 214 VariableDeclarator (line: 47, parent: 209, funcid: 202)
+Current node: 215 Identifier (line: 47, parent: 214, funcid: 202)
+Current node: 217 Literal (line: 47, parent: 214, funcid: 202)
+Current node: 218 VariableDeclaration (line: 48, parent: 209, funcid: 202)
+Current node: 218 VariableDeclarator (line: 48, parent: 209, funcid: 202)
+Current node: 219 Identifier (line: 48, parent: 218, funcid: 202)
+Current node: 221 Literal (line: 48, parent: 218, funcid: 202)
+Current node: 222 VariableDeclaration (line: 49, parent: 209, funcid: 202)
+Current node: 222 VariableDeclarator (line: 49, parent: 209, funcid: 202)
+Current node: 223 Identifier (line: 49, parent: 222, funcid: 202)
+Current node: 225 Literal (line: 49, parent: 222, funcid: 202)
+Current node: 226 VariableDeclaration (line: 50, parent: 209, funcid: 202)
+Current node: 226 VariableDeclarator (line: 50, parent: 209, funcid: 202)
+Current node: 227 Identifier (line: 50, parent: 226, funcid: 202)
+Current node: 229 Literal (line: 50, parent: 226, funcid: 202)
+Current node: 230 VariableDeclaration (line: 51, parent: 209, funcid: 202)
+Current node: 230 VariableDeclarator (line: 51, parent: 209, funcid: 202)
+Current node: 231 Identifier (line: 51, parent: 230, funcid: 202)
+Current node: 233 Literal (line: 51, parent: 230, funcid: 202)
+Current node: 234 VariableDeclaration (line: 52, parent: 209, funcid: 202)
+Current node: 234 VariableDeclarator (line: 52, parent: 209, funcid: 202)
+Current node: 235 Identifier (line: 52, parent: 234, funcid: 202)
+Current node: 237 Literal (line: 52, parent: 234, funcid: 202)
+Current node: 238 VariableDeclaration (line: 53, parent: 209, funcid: 202)
+Current node: 238 VariableDeclarator (line: 53, parent: 209, funcid: 202)
+Current node: 239 Identifier (line: 53, parent: 238, funcid: 202)
+Current node: 241 Literal (line: 53, parent: 238, funcid: 202)
+Current node: 242 VariableDeclaration (line: 54, parent: 209, funcid: 202)
+Current node: 242 VariableDeclarator (line: 54, parent: 209, funcid: 202)
+Current node: 243 Identifier (line: 54, parent: 242, funcid: 202)
+Current node: 245 Literal (line: 54, parent: 242, funcid: 202)
+Current node: 246 VariableDeclaration (line: 55, parent: 209, funcid: 202)
+Current node: 246 VariableDeclarator (line: 55, parent: 209, funcid: 202)
+Current node: 247 Identifier (line: 55, parent: 246, funcid: 202)
+Current node: 249 Literal (line: 55, parent: 246, funcid: 202)
+Current node: 250 VariableDeclaration (line: 56, parent: 209, funcid: 202)
+Current node: 250 VariableDeclarator (line: 56, parent: 209, funcid: 202)
+Current node: 251 Identifier (line: 56, parent: 250, funcid: 202)
+Current node: 253 Literal (line: 56, parent: 250, funcid: 202)
+Current node: 254 VariableDeclaration (line: 58, parent: 209, funcid: 202)
+Current node: 254 VariableDeclarator (line: 58, parent: 209, funcid: 202)
+Current node: 255 Identifier (line: 58, parent: 254, funcid: 202)
+Current node: 257 FunctionExpression (line: 58, parent: 254, funcid: 202)
+Make 258 CFG_FUNC_ENTRY Artificial node
+Make 259 CFG_FUNC_EXIT Artificial node
+Current node: 265 Identifier (line: 58, parent: 263, funcid: 257)
+Current node: 269 Identifier (line: 58, parent: 267, funcid: 257)
+Current node: 272 BlockStatement (line: 58, parent: 257, funcid: 257)
+Current node: 273 IfStatement (line: 59, parent: 272, funcid: 257)
+Current node: 275 BinaryExpression (line: 59, parent: 274, funcid: 257)
+Current node: 276 Identifier (line: 59, parent: 275, funcid: 257)
+Current node: 278 Literal (line: 59, parent: 275, funcid: 257)
+Current node: 281 BlockStatement (line: 59, parent: 274, funcid: 257)
+Current node: 282 ExpressionStatement (line: 60, parent: 281, funcid: 257)
+Current node: 282 CallExpression (line: 60, parent: 281, funcid: 257)
+Current node: 284 Identifier (line: 60, parent: 282, funcid: 257)
+Current node: 286 Identifier (line: 60, parent: 285, funcid: 257)
+Current node: 290 BlockStatement (line: 61, parent: 288, funcid: 257)
+Current node: 291 ExpressionStatement (line: 62, parent: 290, funcid: 257)
+Current node: 291 CallExpression (line: 62, parent: 290, funcid: 257)
+Current node: 293 Identifier (line: 62, parent: 291, funcid: 257)
+Current node: 295 Identifier (line: 62, parent: 294, funcid: 257)
+Current node: 299 VariableDeclaration (line: 66, parent: 209, funcid: 202)
+Current node: 299 VariableDeclarator (line: 66, parent: 209, funcid: 202)
+Current node: 300 Identifier (line: 66, parent: 299, funcid: 202)
+Current node: 302 FunctionExpression (line: 66, parent: 299, funcid: 202)
+Make 303 CFG_FUNC_ENTRY Artificial node
+Make 304 CFG_FUNC_EXIT Artificial node
+Current node: 310 Identifier (line: 66, parent: 308, funcid: 302)
+Current node: 313 BlockStatement (line: 66, parent: 302, funcid: 302)
+Current node: 314 ExpressionStatement (line: 67, parent: 313, funcid: 302)
+Current node: 314 AssignmentExpression (line: 67, parent: 313, funcid: 302)
+Current node: 315 Identifier (line: 67, parent: 314, funcid: 302)
+Current node: 317 BinaryExpression (line: 67, parent: 314, funcid: 302)
+Current node: 318 Identifier (line: 67, parent: 317, funcid: 302)
+Current node: 320 Literal (line: 67, parent: 317, funcid: 302)
+Current node: 323 VariableDeclaration (line: 70, parent: 209, funcid: 202)
+Current node: 323 VariableDeclarator (line: 70, parent: 209, funcid: 202)
+Current node: 324 Identifier (line: 70, parent: 323, funcid: 202)
+Current node: 326 FunctionExpression (line: 70, parent: 323, funcid: 202)
+Make 327 CFG_FUNC_ENTRY Artificial node
+Make 328 CFG_FUNC_EXIT Artificial node
+Current node: 334 Identifier (line: 70, parent: 332, funcid: 326)
+Current node: 337 BlockStatement (line: 70, parent: 326, funcid: 326)
+Current node: 338 ExpressionStatement (line: 71, parent: 337, funcid: 326)
+Current node: 338 AssignmentExpression (line: 71, parent: 337, funcid: 326)
+Current node: 339 Identifier (line: 71, parent: 338, funcid: 326)
+Current node: 341 CallExpression (line: 71, parent: 338, funcid: 326)
+Current node: 342 Identifier (line: 71, parent: 341, funcid: 326)
+Current node: 344 Identifier (line: 71, parent: 341, funcid: 326)
+Current node: 346 NewExpression (line: 71, parent: 345, funcid: 326)
+Current node: 348 Identifier (line: 71, parent: 346, funcid: 326)
+Current node: 350 Identifier (line: 71, parent: 349, funcid: 326)
+Current node: 352 Literal (line: 71, parent: 349, funcid: 326)
+Current node: 353 Literal (line: 71, parent: 345, funcid: 326)
+Current node: 356 VariableDeclaration (line: 74, parent: 209, funcid: 202)
+Current node: 356 VariableDeclarator (line: 74, parent: 209, funcid: 202)
+Current node: 357 Identifier (line: 74, parent: 356, funcid: 202)
+Current node: 359 FunctionExpression (line: 74, parent: 356, funcid: 202)
+Make 360 CFG_FUNC_ENTRY Artificial node
+Make 361 CFG_FUNC_EXIT Artificial node
+Current node: 367 Identifier (line: 74, parent: 365, funcid: 359)
+Current node: 371 Identifier (line: 74, parent: 369, funcid: 359)
+Current node: 374 BlockStatement (line: 74, parent: 359, funcid: 359)
+Current node: 375 VariableDeclaration (line: 75, parent: 374, funcid: 359)
+Current node: 375 VariableDeclarator (line: 75, parent: 374, funcid: 359)
+Current node: 376 Identifier (line: 75, parent: 375, funcid: 359)
+Current node: 378 BinaryExpression (line: 75, parent: 375, funcid: 359)
+Current node: 379 Identifier (line: 75, parent: 378, funcid: 359)
+Current node: 381 Literal (line: 75, parent: 378, funcid: 359)
+Current node: 382 ForInStatement (line: 77, parent: 374, funcid: 359)
+Current node: 383 Identifier (line: 77, parent: 382, funcid: 359)
+Current node: 388 BlockStatement (line: 77, parent: 382, funcid: 359)
+Current node: 389 ExpressionStatement (line: 78, parent: 388, funcid: 359)
+Current node: 389 AssignmentExpression (line: 78, parent: 388, funcid: 359)
+Current node: 390 Identifier (line: 78, parent: 389, funcid: 359)
+Current node: 392 BinaryExpression (line: 78, parent: 389, funcid: 359)
+Current node: 393 BinaryExpression (line: 78, parent: 392, funcid: 359)
+Current node: 394 BinaryExpression (line: 78, parent: 393, funcid: 359)
+Current node: 395 Identifier (line: 78, parent: 394, funcid: 359)
+Current node: 397 Literal (line: 78, parent: 394, funcid: 359)
+Current node: 398 MemberExpression (line: 78, parent: 393, funcid: 359)
+Current node: 399 Identifier (line: 78, parent: 398, funcid: 359)
+Current node: 401 Identifier (line: 78, parent: 398, funcid: 359)
+Current node: 403 Literal (line: 78, parent: 392, funcid: 359)
+Current node: 404 IfStatement (line: 81, parent: 374, funcid: 359)
+Current node: 406 BinaryExpression (line: 81, parent: 405, funcid: 359)
+Current node: 407 CallExpression (line: 81, parent: 406, funcid: 359)
+Current node: 408 Identifier (line: 81, parent: 407, funcid: 359)
+Current node: 410 Identifier (line: 81, parent: 407, funcid: 359)
+Current node: 412 Identifier (line: 81, parent: 411, funcid: 359)
+Current node: 414 BinaryExpression (line: 81, parent: 411, funcid: 359)
+Current node: 415 MemberExpression (line: 81, parent: 414, funcid: 359)
+Current node: 416 Identifier (line: 81, parent: 415, funcid: 359)
+Current node: 418 Identifier (line: 81, parent: 415, funcid: 359)
+Current node: 419 Literal (line: 81, parent: 414, funcid: 359)
+Current node: 420 Literal (line: 81, parent: 406, funcid: 359)
+Current node: 421 BlockStatement (line: 81, parent: 405, funcid: 359)
+Current node: 422 ExpressionStatement (line: 82, parent: 421, funcid: 359)
+Current node: 422 AssignmentExpression (line: 82, parent: 421, funcid: 359)
+Current node: 423 Identifier (line: 82, parent: 422, funcid: 359)
+Current node: 425 CallExpression (line: 82, parent: 422, funcid: 359)
+Current node: 426 Identifier (line: 82, parent: 425, funcid: 359)
+Current node: 428 Identifier (line: 82, parent: 425, funcid: 359)
+Current node: 430 Literal (line: 82, parent: 429, funcid: 359)
+Current node: 431 BinaryExpression (line: 82, parent: 429, funcid: 359)
+Current node: 432 MemberExpression (line: 82, parent: 431, funcid: 359)
+Current node: 433 Identifier (line: 82, parent: 432, funcid: 359)
+Current node: 435 Identifier (line: 82, parent: 432, funcid: 359)
+Current node: 436 Literal (line: 82, parent: 431, funcid: 359)
+Current node: 437 ExpressionStatement (line: 85, parent: 374, funcid: 359)
+Current node: 437 AssignmentExpression (line: 85, parent: 374, funcid: 359)
+Current node: 438 Identifier (line: 85, parent: 437, funcid: 359)
+Current node: 440 Literal (line: 85, parent: 437, funcid: 359)
+Current node: 441 ReturnStatement (line: 87, parent: 374, funcid: 359)
+Current node: 442 Identifier (line: 87, parent: 441, funcid: 359)
+Current node: 446 ExpressionStatement (line: 90, parent: 209, funcid: 202)
+Current node: 446 AssignmentExpression (line: 90, parent: 209, funcid: 202)
+Current node: 447 MemberExpression (line: 90, parent: 446, funcid: 202)
+Current node: 448 ThisExpression (line: 90, parent: 447, funcid: 202)
+Current node: 450 Identifier (line: 90, parent: 447, funcid: 202)
+Current node: 451 FunctionExpression (line: 90, parent: 446, funcid: 202)
+Make 452 CFG_FUNC_ENTRY Artificial node
+Make 453 CFG_FUNC_EXIT Artificial node
+Current node: 458 BlockStatement (line: 90, parent: 451, funcid: 451)
+Current node: 459 ReturnStatement (line: 91, parent: 458, funcid: 451)
+Current node: 460 Identifier (line: 91, parent: 459, funcid: 451)
+Current node: 464 ExpressionStatement (line: 93, parent: 209, funcid: 202)
+Current node: 464 AssignmentExpression (line: 93, parent: 209, funcid: 202)
+Current node: 465 MemberExpression (line: 93, parent: 464, funcid: 202)
+Current node: 466 ThisExpression (line: 93, parent: 465, funcid: 202)
+Current node: 468 Identifier (line: 93, parent: 465, funcid: 202)
+Current node: 469 FunctionExpression (line: 93, parent: 464, funcid: 202)
+Make 470 CFG_FUNC_ENTRY Artificial node
+Make 471 CFG_FUNC_EXIT Artificial node
+Current node: 477 Identifier (line: 93, parent: 475, funcid: 469)
+Current node: 480 BlockStatement (line: 93, parent: 469, funcid: 469)
+Current node: 481 ExpressionStatement (line: 94, parent: 480, funcid: 469)
+Current node: 481 CallExpression (line: 94, parent: 480, funcid: 469)
+Current node: 483 Identifier (line: 94, parent: 481, funcid: 469)
+Current node: 485 Identifier (line: 94, parent: 484, funcid: 469)
+Current node: 487 Identifier (line: 94, parent: 484, funcid: 469)
+Current node: 489 ReturnStatement (line: 95, parent: 480, funcid: 469)
+Current node: 490 ThisExpression (line: 95, parent: 489, funcid: 469)
+Current node: 494 ExpressionStatement (line: 97, parent: 209, funcid: 202)
+Current node: 494 AssignmentExpression (line: 97, parent: 209, funcid: 202)
+Current node: 495 MemberExpression (line: 97, parent: 494, funcid: 202)
+Current node: 496 ThisExpression (line: 97, parent: 495, funcid: 202)
+Current node: 498 Identifier (line: 97, parent: 495, funcid: 202)
+Current node: 499 FunctionExpression (line: 97, parent: 494, funcid: 202)
+Make 500 CFG_FUNC_ENTRY Artificial node
+Make 501 CFG_FUNC_EXIT Artificial node
+Current node: 507 Identifier (line: 97, parent: 505, funcid: 499)
+Current node: 510 BlockStatement (line: 97, parent: 499, funcid: 499)
+Current node: 511 ExpressionStatement (line: 98, parent: 510, funcid: 499)
+Current node: 511 CallExpression (line: 98, parent: 510, funcid: 499)
+Current node: 513 Identifier (line: 98, parent: 511, funcid: 499)
+Current node: 515 Identifier (line: 98, parent: 514, funcid: 499)
+Current node: 517 Identifier (line: 98, parent: 514, funcid: 499)
+Current node: 519 ReturnStatement (line: 99, parent: 510, funcid: 499)
+Current node: 520 ThisExpression (line: 99, parent: 519, funcid: 499)
+Current node: 524 ExpressionStatement (line: 101, parent: 209, funcid: 202)
+Current node: 524 AssignmentExpression (line: 101, parent: 209, funcid: 202)
+Current node: 525 MemberExpression (line: 101, parent: 524, funcid: 202)
+Current node: 526 ThisExpression (line: 101, parent: 525, funcid: 202)
+Current node: 528 Identifier (line: 101, parent: 525, funcid: 202)
+Current node: 529 FunctionExpression (line: 101, parent: 524, funcid: 202)
+Make 530 CFG_FUNC_ENTRY Artificial node
+Make 531 CFG_FUNC_EXIT Artificial node
+Current node: 537 Identifier (line: 101, parent: 535, funcid: 529)
+Current node: 540 BlockStatement (line: 101, parent: 529, funcid: 529)
+Current node: 541 ExpressionStatement (line: 102, parent: 540, funcid: 529)
+Current node: 541 CallExpression (line: 102, parent: 540, funcid: 529)
+Current node: 543 Identifier (line: 102, parent: 541, funcid: 529)
+Current node: 545 Identifier (line: 102, parent: 544, funcid: 529)
+Current node: 547 Identifier (line: 102, parent: 544, funcid: 529)
+Current node: 549 ReturnStatement (line: 103, parent: 540, funcid: 529)
+Current node: 550 ThisExpression (line: 103, parent: 549, funcid: 529)
+Current node: 554 ExpressionStatement (line: 105, parent: 209, funcid: 202)
+Current node: 554 AssignmentExpression (line: 105, parent: 209, funcid: 202)
+Current node: 555 MemberExpression (line: 105, parent: 554, funcid: 202)
+Current node: 556 ThisExpression (line: 105, parent: 555, funcid: 202)
+Current node: 558 Identifier (line: 105, parent: 555, funcid: 202)
+Current node: 559 FunctionExpression (line: 105, parent: 554, funcid: 202)
+Make 560 CFG_FUNC_ENTRY Artificial node
+Make 561 CFG_FUNC_EXIT Artificial node
+Current node: 567 Identifier (line: 105, parent: 565, funcid: 559)
+Current node: 570 BlockStatement (line: 105, parent: 559, funcid: 559)
+Current node: 571 ExpressionStatement (line: 106, parent: 570, funcid: 559)
+Current node: 571 CallExpression (line: 106, parent: 570, funcid: 559)
+Current node: 573 Identifier (line: 106, parent: 571, funcid: 559)
+Current node: 575 Identifier (line: 106, parent: 574, funcid: 559)
+Current node: 577 Identifier (line: 106, parent: 574, funcid: 559)
+Current node: 579 ReturnStatement (line: 107, parent: 570, funcid: 559)
+Current node: 580 ThisExpression (line: 107, parent: 579, funcid: 559)
+Current node: 584 ExpressionStatement (line: 109, parent: 209, funcid: 202)
+Current node: 584 AssignmentExpression (line: 109, parent: 209, funcid: 202)
+Current node: 585 MemberExpression (line: 109, parent: 584, funcid: 202)
+Current node: 586 ThisExpression (line: 109, parent: 585, funcid: 202)
+Current node: 588 Identifier (line: 109, parent: 585, funcid: 202)
+Current node: 589 FunctionExpression (line: 109, parent: 584, funcid: 202)
+Make 590 CFG_FUNC_ENTRY Artificial node
+Make 591 CFG_FUNC_EXIT Artificial node
+Current node: 597 Identifier (line: 109, parent: 595, funcid: 589)
+Current node: 601 Identifier (line: 109, parent: 599, funcid: 589)
+Current node: 604 BlockStatement (line: 109, parent: 589, funcid: 589)
+Current node: 605 IfStatement (line: 110, parent: 604, funcid: 589)
+Current node: 607 UnaryExpression (line: 110, parent: 606, funcid: 589)
+Current node: 608 Identifier (line: 110, parent: 607, funcid: 589)
+Current node: 610 BlockStatement (line: 110, parent: 606, funcid: 589)
+Current node: 611 ExpressionStatement (line: 111, parent: 610, funcid: 589)
+Current node: 611 AssignmentExpression (line: 111, parent: 610, funcid: 589)
+Current node: 612 Identifier (line: 111, parent: 611, funcid: 589)
+Current node: 614 Literal (line: 111, parent: 611, funcid: 589)
+Current node: 615 ExpressionStatement (line: 114, parent: 604, funcid: 589)
+Current node: 615 CallExpression (line: 114, parent: 604, funcid: 589)
+Current node: 617 Identifier (line: 114, parent: 615, funcid: 589)
+Current node: 619 Identifier (line: 114, parent: 618, funcid: 589)
+Current node: 621 ExpressionStatement (line: 116, parent: 604, funcid: 589)
+Current node: 621 AssignmentExpression (line: 116, parent: 604, funcid: 589)
+Current node: 622 Identifier (line: 116, parent: 621, funcid: 589)
+Current node: 624 BinaryExpression (line: 116, parent: 621, funcid: 589)
+Current node: 625 BinaryExpression (line: 116, parent: 624, funcid: 589)
+Current node: 626 Literal (line: 116, parent: 625, funcid: 589)
+Current node: 627 Identifier (line: 116, parent: 625, funcid: 589)
+Current node: 629 Literal (line: 116, parent: 624, funcid: 589)
+Current node: 630 ExpressionStatement (line: 117, parent: 604, funcid: 589)
+Current node: 630 CallExpression (line: 117, parent: 604, funcid: 589)
+Current node: 632 Identifier (line: 117, parent: 630, funcid: 589)
+Current node: 634 Identifier (line: 117, parent: 633, funcid: 589)
+Current node: 636 Identifier (line: 117, parent: 633, funcid: 589)
+Current node: 638 ReturnStatement (line: 118, parent: 604, funcid: 589)
+Current node: 639 ThisExpression (line: 118, parent: 638, funcid: 589)
+Current node: 643 ExpressionStatement (line: 120, parent: 209, funcid: 202)
+Current node: 643 AssignmentExpression (line: 120, parent: 209, funcid: 202)
+Current node: 644 MemberExpression (line: 120, parent: 643, funcid: 202)
+Current node: 645 ThisExpression (line: 120, parent: 644, funcid: 202)
+Current node: 647 Identifier (line: 120, parent: 644, funcid: 202)
+Current node: 648 FunctionExpression (line: 120, parent: 643, funcid: 202)
+Make 649 CFG_FUNC_ENTRY Artificial node
+Make 650 CFG_FUNC_EXIT Artificial node
+Current node: 656 Identifier (line: 120, parent: 654, funcid: 648)
+Current node: 660 Identifier (line: 120, parent: 658, funcid: 648)
+Current node: 663 BlockStatement (line: 120, parent: 648, funcid: 648)
+Current node: 664 IfStatement (line: 121, parent: 663, funcid: 648)
+Current node: 666 UnaryExpression (line: 121, parent: 665, funcid: 648)
+Current node: 667 Identifier (line: 121, parent: 666, funcid: 648)
+Current node: 669 BlockStatement (line: 121, parent: 665, funcid: 648)
+Current node: 670 ExpressionStatement (line: 122, parent: 669, funcid: 648)
+Current node: 670 AssignmentExpression (line: 122, parent: 669, funcid: 648)
+Current node: 671 Identifier (line: 122, parent: 670, funcid: 648)
+Current node: 673 Literal (line: 122, parent: 670, funcid: 648)
+Current node: 674 ExpressionStatement (line: 125, parent: 663, funcid: 648)
+Current node: 674 CallExpression (line: 125, parent: 663, funcid: 648)
+Current node: 676 Identifier (line: 125, parent: 674, funcid: 648)
+Current node: 678 Identifier (line: 125, parent: 677, funcid: 648)
+Current node: 680 ExpressionStatement (line: 127, parent: 663, funcid: 648)
+Current node: 680 AssignmentExpression (line: 127, parent: 663, funcid: 648)
+Current node: 681 Identifier (line: 127, parent: 680, funcid: 648)
+Current node: 683 BinaryExpression (line: 127, parent: 680, funcid: 648)
+Current node: 684 BinaryExpression (line: 127, parent: 683, funcid: 648)
+Current node: 685 Literal (line: 127, parent: 684, funcid: 648)
+Current node: 686 Identifier (line: 127, parent: 684, funcid: 648)
+Current node: 688 Literal (line: 127, parent: 683, funcid: 648)
+Current node: 689 ExpressionStatement (line: 128, parent: 663, funcid: 648)
+Current node: 689 CallExpression (line: 128, parent: 663, funcid: 648)
+Current node: 691 Identifier (line: 128, parent: 689, funcid: 648)
+Current node: 693 Identifier (line: 128, parent: 692, funcid: 648)
+Current node: 695 Identifier (line: 128, parent: 692, funcid: 648)
+Current node: 697 ReturnStatement (line: 129, parent: 663, funcid: 648)
+Current node: 698 ThisExpression (line: 129, parent: 697, funcid: 648)
+Current node: 702 ExpressionStatement (line: 131, parent: 209, funcid: 202)
+Current node: 702 AssignmentExpression (line: 131, parent: 209, funcid: 202)
+Current node: 703 MemberExpression (line: 131, parent: 702, funcid: 202)
+Current node: 704 ThisExpression (line: 131, parent: 703, funcid: 202)
+Current node: 706 Identifier (line: 131, parent: 703, funcid: 202)
+Current node: 707 FunctionExpression (line: 131, parent: 702, funcid: 202)
+Make 708 CFG_FUNC_ENTRY Artificial node
+Make 709 CFG_FUNC_EXIT Artificial node
+Current node: 715 Identifier (line: 131, parent: 713, funcid: 707)
+Current node: 718 BlockStatement (line: 131, parent: 707, funcid: 707)
+Current node: 719 ExpressionStatement (line: 132, parent: 718, funcid: 707)
+Current node: 719 CallExpression (line: 132, parent: 718, funcid: 707)
+Current node: 721 Identifier (line: 132, parent: 719, funcid: 707)
+Current node: 723 Identifier (line: 132, parent: 722, funcid: 707)
+Current node: 725 Identifier (line: 132, parent: 722, funcid: 707)
+Current node: 727 ReturnStatement (line: 133, parent: 718, funcid: 707)
+Current node: 728 ThisExpression (line: 133, parent: 727, funcid: 707)
+Current node: 732 ExpressionStatement (line: 135, parent: 209, funcid: 202)
+Current node: 732 AssignmentExpression (line: 135, parent: 209, funcid: 202)
+Current node: 733 MemberExpression (line: 135, parent: 732, funcid: 202)
+Current node: 734 ThisExpression (line: 135, parent: 733, funcid: 202)
+Current node: 736 Identifier (line: 135, parent: 733, funcid: 202)
+Current node: 737 FunctionExpression (line: 135, parent: 732, funcid: 202)
+Make 738 CFG_FUNC_ENTRY Artificial node
+Make 739 CFG_FUNC_EXIT Artificial node
+Current node: 745 Identifier (line: 135, parent: 743, funcid: 737)
+Current node: 748 BlockStatement (line: 135, parent: 737, funcid: 737)
+Current node: 749 ExpressionStatement (line: 136, parent: 748, funcid: 737)
+Current node: 749 CallExpression (line: 136, parent: 748, funcid: 737)
+Current node: 751 Identifier (line: 136, parent: 749, funcid: 737)
+Current node: 753 Identifier (line: 136, parent: 752, funcid: 737)
+Current node: 755 Identifier (line: 136, parent: 752, funcid: 737)
+Current node: 757 ReturnStatement (line: 137, parent: 748, funcid: 737)
+Current node: 758 ThisExpression (line: 137, parent: 757, funcid: 737)
+Current node: 762 ExpressionStatement (line: 139, parent: 209, funcid: 202)
+Current node: 762 AssignmentExpression (line: 139, parent: 209, funcid: 202)
+Current node: 763 MemberExpression (line: 139, parent: 762, funcid: 202)
+Current node: 764 ThisExpression (line: 139, parent: 763, funcid: 202)
+Current node: 766 Identifier (line: 139, parent: 763, funcid: 202)
+Current node: 767 FunctionExpression (line: 139, parent: 762, funcid: 202)
+Make 768 CFG_FUNC_ENTRY Artificial node
+Make 769 CFG_FUNC_EXIT Artificial node
+Current node: 775 Identifier (line: 139, parent: 773, funcid: 767)
+Current node: 778 BlockStatement (line: 139, parent: 767, funcid: 767)
+Current node: 779 ExpressionStatement (line: 140, parent: 778, funcid: 767)
+Current node: 779 CallExpression (line: 140, parent: 778, funcid: 767)
+Current node: 781 Identifier (line: 140, parent: 779, funcid: 767)
+Current node: 783 Identifier (line: 140, parent: 782, funcid: 767)
+Current node: 785 IfStatement (line: 142, parent: 778, funcid: 767)
+Current node: 787 BinaryExpression (line: 142, parent: 786, funcid: 767)
+Current node: 788 UnaryExpression (line: 142, parent: 787, funcid: 767)
+Current node: 792 Identifier (line: 142, parent: 791, funcid: 767)
+Current node: 794 Literal (line: 142, parent: 787, funcid: 767)
+Current node: 795 BlockStatement (line: 142, parent: 786, funcid: 767)
+Current node: 796 ExpressionStatement (line: 143, parent: 795, funcid: 767)
+Current node: 796 AssignmentExpression (line: 143, parent: 795, funcid: 767)
+Current node: 797 Identifier (line: 143, parent: 796, funcid: 767)
+Current node: 799 CallExpression (line: 143, parent: 796, funcid: 767)
+Current node: 801 Identifier (line: 143, parent: 799, funcid: 767)
+Current node: 803 Identifier (line: 143, parent: 802, funcid: 767)
+Current node: 805 Identifier (line: 143, parent: 802, funcid: 767)
+Current node: 807 ExpressionStatement (line: 145, parent: 795, funcid: 767)
+Current node: 807 CallExpression (line: 145, parent: 795, funcid: 767)
+Current node: 809 Identifier (line: 145, parent: 807, funcid: 767)
+Current node: 811 Identifier (line: 145, parent: 810, funcid: 767)
+Current node: 813 Identifier (line: 145, parent: 810, funcid: 767)
+Current node: 815 ReturnStatement (line: 148, parent: 778, funcid: 767)
+Current node: 816 ThisExpression (line: 148, parent: 815, funcid: 767)
+Current node: 820 ExpressionStatement (line: 151, parent: 209, funcid: 202)
+Current node: 820 AssignmentExpression (line: 151, parent: 209, funcid: 202)
+Current node: 821 MemberExpression (line: 151, parent: 820, funcid: 202)
+Current node: 822 ThisExpression (line: 151, parent: 821, funcid: 202)
+Current node: 824 Identifier (line: 151, parent: 821, funcid: 202)
+Current node: 825 FunctionExpression (line: 151, parent: 820, funcid: 202)
+Make 826 CFG_FUNC_ENTRY Artificial node
+Make 827 CFG_FUNC_EXIT Artificial node
+Current node: 833 Identifier (line: 151, parent: 831, funcid: 825)
+Current node: 836 BlockStatement (line: 151, parent: 825, funcid: 825)
+Current node: 837 ExpressionStatement (line: 152, parent: 836, funcid: 825)
+Current node: 837 CallExpression (line: 152, parent: 836, funcid: 825)
+Current node: 839 Identifier (line: 152, parent: 837, funcid: 825)
+Current node: 841 Identifier (line: 152, parent: 840, funcid: 825)
+Current node: 843 IfStatement (line: 154, parent: 836, funcid: 825)
+Current node: 845 BinaryExpression (line: 154, parent: 844, funcid: 825)
+Current node: 846 UnaryExpression (line: 154, parent: 845, funcid: 825)
+Current node: 850 Identifier (line: 154, parent: 849, funcid: 825)
+Current node: 852 Literal (line: 154, parent: 845, funcid: 825)
+Current node: 853 BlockStatement (line: 154, parent: 844, funcid: 825)
+Current node: 854 ExpressionStatement (line: 155, parent: 853, funcid: 825)
+Current node: 854 AssignmentExpression (line: 155, parent: 853, funcid: 825)
+Current node: 855 Identifier (line: 155, parent: 854, funcid: 825)
+Current node: 857 CallExpression (line: 155, parent: 854, funcid: 825)
+Current node: 859 Identifier (line: 155, parent: 857, funcid: 825)
+Current node: 861 Identifier (line: 155, parent: 860, funcid: 825)
+Current node: 863 Identifier (line: 155, parent: 860, funcid: 825)
+Current node: 865 ExpressionStatement (line: 157, parent: 853, funcid: 825)
+Current node: 865 CallExpression (line: 157, parent: 853, funcid: 825)
+Current node: 867 Identifier (line: 157, parent: 865, funcid: 825)
+Current node: 869 Identifier (line: 157, parent: 868, funcid: 825)
+Current node: 871 Identifier (line: 157, parent: 868, funcid: 825)
+Current node: 873 ReturnStatement (line: 160, parent: 836, funcid: 825)
+Current node: 874 ThisExpression (line: 160, parent: 873, funcid: 825)
+Current node: 878 ExpressionStatement (line: 162, parent: 209, funcid: 202)
+Current node: 878 AssignmentExpression (line: 162, parent: 209, funcid: 202)
+Current node: 879 MemberExpression (line: 162, parent: 878, funcid: 202)
+Current node: 880 ThisExpression (line: 162, parent: 879, funcid: 202)
+Current node: 882 Identifier (line: 162, parent: 879, funcid: 202)
+Current node: 883 FunctionExpression (line: 162, parent: 878, funcid: 202)
+Make 884 CFG_FUNC_ENTRY Artificial node
+Make 885 CFG_FUNC_EXIT Artificial node
+Current node: 890 BlockStatement (line: 162, parent: 883, funcid: 883)
+Current node: 891 ExpressionStatement (line: 163, parent: 890, funcid: 883)
+Current node: 891 AssignmentExpression (line: 163, parent: 890, funcid: 883)
+Current node: 892 Identifier (line: 163, parent: 891, funcid: 883)
+Current node: 894 Literal (line: 163, parent: 891, funcid: 883)
+Current node: 897 ReturnStatement (line: 166, parent: 209, funcid: 202)
+Current node: 898 ThisExpression (line: 166, parent: 897, funcid: 202)
+Current node: 902 VariableDeclaration (line: 169, parent: 17, funcid: 14)
+Current node: 902 VariableDeclarator (line: 169, parent: 17, funcid: 14)
+Current node: 903 Identifier (line: 169, parent: 902, funcid: 14)
+Current node: 905 CallExpression (line: 169, parent: 902, funcid: 14)
+Current node: 906 FunctionExpression (line: 169, parent: 905, funcid: 14)
+Make 907 CFG_FUNC_ENTRY Artificial node
+Make 908 CFG_FUNC_EXIT Artificial node
+Current node: 913 BlockStatement (line: 169, parent: 906, funcid: 906)
+Current node: 914 ReturnStatement (line: 170, parent: 913, funcid: 906)
+Current node: 915 NewExpression (line: 170, parent: 914, funcid: 906)
+Current node: 917 Identifier (line: 170, parent: 915, funcid: 906)
+Current node: 922 ExpressionStatement (line: 173, parent: 17, funcid: 14)
+Current node: 922 AssignmentExpression (line: 173, parent: 17, funcid: 14)
+Current node: 923 MemberExpression (line: 173, parent: 922, funcid: 14)
+Current node: 924 Identifier (line: 173, parent: 923, funcid: 14)
+Current node: 926 Identifier (line: 173, parent: 923, funcid: 14)
+Current node: 927 Identifier (line: 173, parent: 922, funcid: 14)
+Current node: 929 ExpressionStatement (line: 174, parent: 17, funcid: 14)
+Current node: 929 AssignmentExpression (line: 174, parent: 17, funcid: 14)
+Current node: 930 MemberExpression (line: 174, parent: 929, funcid: 14)
+Current node: 931 MemberExpression (line: 174, parent: 930, funcid: 14)
+Current node: 932 Identifier (line: 174, parent: 931, funcid: 14)
+Current node: 934 Identifier (line: 174, parent: 931, funcid: 14)
+Current node: 935 Identifier (line: 174, parent: 930, funcid: 14)
+Current node: 936 Identifier (line: 174, parent: 929, funcid: 14)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Current node: 939 Program (line: 1, parent: 938, funcid: null)
+Make 940 CFG_FUNC_ENTRY Artificial node
+Make 941 CFG_FUNC_EXIT Artificial node
+Current node: 943 FunctionDeclaration (line: 1, parent: 942, funcid: 939)
+Make 944 CFG_FUNC_ENTRY Artificial node
+Make 945 CFG_FUNC_EXIT Artificial node
+Current node: 946 Identifier (line: 1, parent: 943, funcid: 943)
+Current node: 951 Identifier (line: 1, parent: 949, funcid: 943)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 953 BlockStatement (line: 1, parent: 943, funcid: 943)
+Current node: 954 VariableDeclaration (line: 2, parent: 953, funcid: 943)
+Current node: 954 VariableDeclarator (line: 2, parent: 953, funcid: 943)
+Current node: 955 Identifier (line: 2, parent: 954, funcid: 943)
+Current node: 957 Literal (line: 2, parent: 954, funcid: 943)
+Current node: 958 VariableDeclaration (line: 3, parent: 953, funcid: 943)
+Current node: 958 VariableDeclarator (line: 3, parent: 953, funcid: 943)
+Current node: 959 Identifier (line: 3, parent: 958, funcid: 943)
+Current node: 961 Literal (line: 3, parent: 958, funcid: 943)
+Current node: 962 VariableDeclaration (line: 4, parent: 953, funcid: 943)
+Current node: 962 VariableDeclarator (line: 4, parent: 953, funcid: 943)
+Current node: 963 Identifier (line: 4, parent: 962, funcid: 943)
+Current node: 965 Literal (line: 4, parent: 962, funcid: 943)
+Current node: 966 VariableDeclaration (line: 5, parent: 953, funcid: 943)
+Current node: 966 VariableDeclarator (line: 5, parent: 953, funcid: 943)
+Current node: 967 Identifier (line: 5, parent: 966, funcid: 943)
+Current node: 969 Identifier (line: 5, parent: 966, funcid: 943)
+Current node: 971 ExpressionStatement (line: 6, parent: 953, funcid: 943)
+Current node: 971 CallExpression (line: 6, parent: 953, funcid: 943)
+Current node: 973 Identifier (line: 6, parent: 971, funcid: 943)
+Current node: 975 Identifier (line: 6, parent: 974, funcid: 943)
+Current node: 977 ExpressionStatement (line: 7, parent: 953, funcid: 943)
+Current node: 977 CallExpression (line: 7, parent: 953, funcid: 943)
+Current node: 979 Identifier (line: 7, parent: 977, funcid: 943)
+Current node: 981 Identifier (line: 7, parent: 980, funcid: 943)
+Current node: 983 Identifier (line: 7, parent: 980, funcid: 943)
+Current node: 985 Identifier (line: 7, parent: 980, funcid: 943)
+Current node: 987 ExpressionStatement (line: 8, parent: 953, funcid: 943)
+Current node: 987 CallExpression (line: 8, parent: 953, funcid: 943)
+Current node: 989 Identifier (line: 8, parent: 987, funcid: 943)
+Current node: 991 Identifier (line: 8, parent: 990, funcid: 943)
+Current node: 993 Identifier (line: 8, parent: 990, funcid: 943)
+Current node: 995 Identifier (line: 8, parent: 990, funcid: 943)
+Current node: 999 FunctionDeclaration (line: 11, parent: 942, funcid: 939)
+Make 1000 CFG_FUNC_ENTRY Artificial node
+Make 1001 CFG_FUNC_EXIT Artificial node
+Current node: 1002 Identifier (line: 11, parent: 999, funcid: 999)
+Current node: 1007 Identifier (line: 11, parent: 1005, funcid: 999)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 1009 BlockStatement (line: 11, parent: 999, funcid: 999)
+Current node: 1010 VariableDeclaration (line: 12, parent: 1009, funcid: 999)
+Current node: 1010 VariableDeclarator (line: 12, parent: 1009, funcid: 999)
+Current node: 1011 Identifier (line: 12, parent: 1010, funcid: 999)
+Current node: 1013 Literal (line: 12, parent: 1010, funcid: 999)
+Current node: 1014 VariableDeclaration (line: 13, parent: 1009, funcid: 999)
+Current node: 1014 VariableDeclarator (line: 13, parent: 1009, funcid: 999)
+Current node: 1015 Identifier (line: 13, parent: 1014, funcid: 999)
+Current node: 1017 Literal (line: 13, parent: 1014, funcid: 999)
+Current node: 1018 VariableDeclaration (line: 14, parent: 1009, funcid: 999)
+Current node: 1018 VariableDeclarator (line: 14, parent: 1009, funcid: 999)
+Current node: 1019 Identifier (line: 14, parent: 1018, funcid: 999)
+Current node: 1021 Literal (line: 14, parent: 1018, funcid: 999)
+Current node: 1022 VariableDeclaration (line: 15, parent: 1009, funcid: 999)
+Current node: 1022 VariableDeclarator (line: 15, parent: 1009, funcid: 999)
+Current node: 1023 Identifier (line: 15, parent: 1022, funcid: 999)
+Current node: 1025 Identifier (line: 15, parent: 1022, funcid: 999)
+Current node: 1027 ExpressionStatement (line: 16, parent: 1009, funcid: 999)
+Current node: 1027 CallExpression (line: 16, parent: 1009, funcid: 999)
+Current node: 1029 Identifier (line: 16, parent: 1027, funcid: 999)
+Current node: 1031 Identifier (line: 16, parent: 1030, funcid: 999)
+Current node: 1033 ExpressionStatement (line: 17, parent: 1009, funcid: 999)
+Current node: 1033 CallExpression (line: 17, parent: 1009, funcid: 999)
+Current node: 1035 Identifier (line: 17, parent: 1033, funcid: 999)
+Current node: 1037 Identifier (line: 17, parent: 1036, funcid: 999)
+Current node: 1039 Identifier (line: 17, parent: 1036, funcid: 999)
+Current node: 1041 Identifier (line: 17, parent: 1036, funcid: 999)
+Current node: 1045 FunctionDeclaration (line: 20, parent: 942, funcid: 939)
+Make 1046 CFG_FUNC_ENTRY Artificial node
+Make 1047 CFG_FUNC_EXIT Artificial node
+Current node: 1048 Identifier (line: 20, parent: 1045, funcid: 1045)
+Current node: 1053 Identifier (line: 20, parent: 1051, funcid: 1045)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 1055 BlockStatement (line: 20, parent: 1045, funcid: 1045)
+Current node: 1056 VariableDeclaration (line: 21, parent: 1055, funcid: 1045)
+Current node: 1056 VariableDeclarator (line: 21, parent: 1055, funcid: 1045)
+Current node: 1057 Identifier (line: 21, parent: 1056, funcid: 1045)
+Current node: 1059 Literal (line: 21, parent: 1056, funcid: 1045)
+Current node: 1060 VariableDeclaration (line: 22, parent: 1055, funcid: 1045)
+Current node: 1060 VariableDeclarator (line: 22, parent: 1055, funcid: 1045)
+Current node: 1061 Identifier (line: 22, parent: 1060, funcid: 1045)
+Current node: 1063 Literal (line: 22, parent: 1060, funcid: 1045)
+Current node: 1064 VariableDeclaration (line: 23, parent: 1055, funcid: 1045)
+Current node: 1064 VariableDeclarator (line: 23, parent: 1055, funcid: 1045)
+Current node: 1065 Identifier (line: 23, parent: 1064, funcid: 1045)
+Current node: 1067 Literal (line: 23, parent: 1064, funcid: 1045)
+Current node: 1068 VariableDeclaration (line: 24, parent: 1055, funcid: 1045)
+Current node: 1068 VariableDeclarator (line: 24, parent: 1055, funcid: 1045)
+Current node: 1069 Identifier (line: 24, parent: 1068, funcid: 1045)
+Current node: 1071 Identifier (line: 24, parent: 1068, funcid: 1045)
+Current node: 1073 ExpressionStatement (line: 25, parent: 1055, funcid: 1045)
+Current node: 1073 CallExpression (line: 25, parent: 1055, funcid: 1045)
+Current node: 1075 Identifier (line: 25, parent: 1073, funcid: 1045)
+Current node: 1077 Identifier (line: 25, parent: 1076, funcid: 1045)
+Current node: 1079 ExpressionStatement (line: 26, parent: 1055, funcid: 1045)
+Current node: 1079 CallExpression (line: 26, parent: 1055, funcid: 1045)
+Current node: 1081 Identifier (line: 26, parent: 1079, funcid: 1045)
+Current node: 1083 Identifier (line: 26, parent: 1082, funcid: 1045)
+Current node: 1085 Identifier (line: 26, parent: 1082, funcid: 1045)
+Current node: 1087 Identifier (line: 26, parent: 1082, funcid: 1045)
+Current node: 1091 FunctionDeclaration (line: 29, parent: 942, funcid: 939)
+Make 1092 CFG_FUNC_ENTRY Artificial node
+Make 1093 CFG_FUNC_EXIT Artificial node
+Current node: 1094 Identifier (line: 29, parent: 1091, funcid: 1091)
+Current node: 1099 Identifier (line: 29, parent: 1097, funcid: 1091)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 1101 BlockStatement (line: 29, parent: 1091, funcid: 1091)
+Current node: 1102 ExpressionStatement (line: 30, parent: 1101, funcid: 1091)
+Current node: 1102 CallExpression (line: 30, parent: 1101, funcid: 1091)
+Current node: 1104 Identifier (line: 30, parent: 1102, funcid: 1091)
+Current node: 1106 Identifier (line: 30, parent: 1105, funcid: 1091)
+Current node: 1110 FunctionDeclaration (line: 33, parent: 942, funcid: 939)
+Make 1111 CFG_FUNC_ENTRY Artificial node
+Make 1112 CFG_FUNC_EXIT Artificial node
+Current node: 1113 Identifier (line: 33, parent: 1110, funcid: 1110)
+Current node: 1118 Identifier (line: 33, parent: 1116, funcid: 1110)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 1120 BlockStatement (line: 33, parent: 1110, funcid: 1110)
+Current node: 1121 ExpressionStatement (line: 34, parent: 1120, funcid: 1110)
+Current node: 1121 CallExpression (line: 34, parent: 1120, funcid: 1110)
+Current node: 1123 Identifier (line: 34, parent: 1121, funcid: 1110)
+Current node: 1125 Identifier (line: 34, parent: 1124, funcid: 1110)
+Current node: 1129 ExpressionStatement (line: 38, parent: 942, funcid: 939)
+Current node: 1129 AssignmentExpression (line: 38, parent: 942, funcid: 939)
+Current node: 1130 MemberExpression (line: 38, parent: 1129, funcid: 939)
+Current node: 1131 Identifier (line: 38, parent: 1130, funcid: 939)
+Current node: 1133 Identifier (line: 38, parent: 1130, funcid: 939)
+Current node: 1134 ObjectExpression (line: 38, parent: 1129, funcid: 939)
+Current node: 1135 Property (line: 39, parent: 1134, funcid: 939)
+Current node: 1136 Identifier (line: 39, parent: 1135, funcid: 939)
+Current node: 1138 Identifier (line: 39, parent: 1135, funcid: 939)
+Current node: 1139 Property (line: 40, parent: 1134, funcid: 939)
+Current node: 1140 Identifier (line: 40, parent: 1139, funcid: 939)
+Current node: 1142 Identifier (line: 40, parent: 1139, funcid: 939)
+Current node: 1143 Property (line: 41, parent: 1134, funcid: 939)
+Current node: 1144 Identifier (line: 41, parent: 1143, funcid: 939)
+Current node: 1146 Identifier (line: 41, parent: 1143, funcid: 939)
+Current node: 1147 Property (line: 42, parent: 1134, funcid: 939)
+Current node: 1148 Identifier (line: 42, parent: 1147, funcid: 939)
+Current node: 1150 Identifier (line: 42, parent: 1147, funcid: 939)
+Current node: 1151 Property (line: 43, parent: 1134, funcid: 939)
+Current node: 1152 Identifier (line: 43, parent: 1151, funcid: 939)
+Current node: 1154 Identifier (line: 43, parent: 1151, funcid: 939)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 943 to 939
+REGISTER 999 to 939
+REGISTER 1045 to 939
+REGISTER 1091 to 939
+REGISTER 1110 to 939
+FILE stdin BEGINS
+Declare function stdin as 2315
+FUNCTION 1 stdin STARTS, SCOPE 2332, DECL OBJ 2315, this OBJs ['1157'], branches []
+BLOCK 4 STARTS, SCOPE 2343
+Running Line 1 to 1
+Var require handle result -> ['2034']
+	2034: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xe7d98bca6700>}
+9 handle result: obj_nodes=['2034'], name=require, name_nodes=['2041']
+Running Python function 2034 <function handle_require at 0xe7d98bca6700>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js as 2345
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js STARTS, SCOPE 2362, DECL OBJ 2345, this OBJs ['1157'], branches []
+BLOCK 17 STARTS, SCOPE 2373
+Running Line 2 to 2
+Var require handle result -> ['2034']
+	2034: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xe7d98bca6700>}
+22 handle result: obj_nodes=['2034'], name=require, name_nodes=['2041']
+Running Python function 2034 <function handle_require at 0xe7d98bca6700>...
+[NodeHandleResult(value_sources=[[]], values=['child_process'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js as 2378
+FUNCTION 939 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js STARTS, SCOPE 2395, DECL OBJ 2378, this OBJs ['1157'], branches []
+BLOCK 942 STARTS, SCOPE 2406
+Declare function exec as 2407
+Declare function execSync as 2423
+Declare function execFile as 2439
+Declare function spawn as 2455
+Declare function spawnSync as 2471
+Running Line 1 to 9
+Running Line 11 to 18
+Running Line 20 to 27
+Running Line 29 to 31
+Running Line 33 to 35
+Running Line 38 to 44
+Var exec handle result -> ['2407']
+	2407: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '2406'}
+1136 handle result: obj_nodes=['2407'], name=exec, name_nodes=['2414']
+Var execFile handle result -> ['2439']
+	2439: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execFile', 'parent_scope': '2406'}
+1140 handle result: obj_nodes=['2439'], name=execFile, name_nodes=['2446']
+Var execSync handle result -> ['2423']
+	2423: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execSync', 'parent_scope': '2406'}
+1144 handle result: obj_nodes=['2423'], name=execSync, name_nodes=['2430']
+Var spawn handle result -> ['2455']
+	2455: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawn', 'parent_scope': '2406'}
+1148 handle result: obj_nodes=['2455'], name=spawn, name_nodes=['2462']
+Var spawnSync handle result -> ['2471']
+	2471: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawnSync', 'parent_scope': '2406'}
+1152 handle result: obj_nodes=['2471'], name=spawnSync, name_nodes=['2478']
+Var module handle result -> ['2397']
+	2397: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+1131 handle result: obj_nodes=['2397'], name=module, name_nodes=['2396']
+1130 handle result: obj_nodes=['2401'], name=module.exports, name_nodes=['2400']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawnSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execFile', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawn', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'exec', 'type': 'NAMENODE'}
+Trying to require package child_process.
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 18 -> 2029 (Line 2 -> Line ?) require
+21 handle result: obj_nodes=['2487'], name=None, name_nodes=[]
+Var cp handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+19 handle result: obj_nodes=['2305'], name=cp, name_nodes=['2374']
+Running Line 15 to 43
+Declare function {anon} as 2497
+Var curl handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+27 handle result: obj_nodes=['2305'], name=curl, name_nodes=['2375']
+Running Line 45 to 167
+Declare function {anon} as 2506
+Var optionsBuilder handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+200 handle result: obj_nodes=['2305'], name=optionsBuilder, name_nodes=['2376']
+Running Line 169 to 171
+Declare function {anon} as 2515
+add arguments[0] <- new obj 2529, scope 2524, ast node 905
+add arguments[1] <- new obj 2531, scope 2524, ast node 905
+add arguments[2] <- new obj 2533, scope 2524, ast node 905
+FUNCTION 906 {anon} STARTS, SCOPE 2524, DECL OBJ 2515, this OBJs ['1157'], branches []
+BLOCK 913 STARTS, SCOPE 2537
+Running Line 170 to 170
+Var optionsBuilder handle result -> ['2506']
+	2506: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2373', 'parent_scope_this': ['1157']}
+916 handle result: obj_nodes=['2506'], name=optionsBuilder, name_nodes=['2376']
+add arguments[0] <- new obj 2543, scope 2538, ast node 915
+add arguments[1] <- new obj 2545, scope 2538, ast node 915
+add arguments[2] <- new obj 2547, scope 2538, ast node 915
+FUNCTION 202 {anon} STARTS, SCOPE 2538, DECL OBJ 2506, this OBJs ['2551'], branches []
+BLOCK 209 STARTS, SCOPE 2553
+Running Line 46 to 46
+Var _string handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+211 handle result: obj_nodes=['2305'], name=_string, name_nodes=['2554']
+Running Line 47 to 47
+Var _verboseOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+215 handle result: obj_nodes=['2305'], name=_verboseOpt, name_nodes=['2555']
+Running Line 48 to 48
+Var _redirectOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+219 handle result: obj_nodes=['2305'], name=_redirectOpt, name_nodes=['2556']
+Running Line 49 to 49
+Var _silentOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+223 handle result: obj_nodes=['2305'], name=_silentOpt, name_nodes=['2557']
+Running Line 50 to 50
+Var _insecureOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+227 handle result: obj_nodes=['2305'], name=_insecureOpt, name_nodes=['2558']
+Running Line 51 to 51
+Var _postOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+231 handle result: obj_nodes=['2305'], name=_postOpt, name_nodes=['2559']
+Running Line 52 to 52
+Var _postUrlEncodeOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+235 handle result: obj_nodes=['2305'], name=_postUrlEncodeOpt, name_nodes=['2560']
+Running Line 53 to 53
+Var _maxRedirsOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+239 handle result: obj_nodes=['2305'], name=_maxRedirsOpt, name_nodes=['2561']
+Running Line 54 to 54
+Var _timeoutOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+243 handle result: obj_nodes=['2305'], name=_timeoutOpt, name_nodes=['2562']
+Running Line 55 to 55
+Var _ntlmOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+247 handle result: obj_nodes=['2305'], name=_ntlmOpt, name_nodes=['2563']
+Running Line 56 to 56
+Var _ntlmProxyOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+251 handle result: obj_nodes=['2305'], name=_ntlmProxyOpt, name_nodes=['2564']
+Running Line 58 to 64
+Declare function {anon} as 2624
+Var modifyOptionString handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+255 handle result: obj_nodes=['2305'], name=modifyOptionString, name_nodes=['2565']
+Running Line 66 to 68
+Declare function {anon} as 2633
+Var addOption handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+300 handle result: obj_nodes=['2305'], name=addOption, name_nodes=['2566']
+Running Line 70 to 72
+Declare function {anon} as 2642
+Var removeOption handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+324 handle result: obj_nodes=['2305'], name=removeOption, name_nodes=['2567']
+Running Line 74 to 88
+Declare function {anon} as 2651
+Var buildPostString handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+357 handle result: obj_nodes=['2305'], name=buildPostString, name_nodes=['2568']
+Running Line 90 to 92
+Declare function {anon} as 2660
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+448 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.stringify
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.stringify
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.stringify
+Add prop name node this.stringify (2551->2669)
+447 handle result: obj_nodes=['2305'], name=this.stringify, name_nodes=['2669']
+Running Line 93 to 96
+Declare function {anon} as 2670
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+466 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.verbose
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.verbose
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.verbose
+Add prop name node this.verbose (2551->2679)
+465 handle result: obj_nodes=['2305'], name=this.verbose, name_nodes=['2679']
+Running Line 97 to 100
+Declare function {anon} as 2680
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+496 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.follow_redirects
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.follow_redirects
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.follow_redirects
+Add prop name node this.follow_redirects (2551->2689)
+495 handle result: obj_nodes=['2305'], name=this.follow_redirects, name_nodes=['2689']
+Running Line 101 to 104
+Declare function {anon} as 2690
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+526 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.silent
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.silent
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.silent
+Add prop name node this.silent (2551->2699)
+525 handle result: obj_nodes=['2305'], name=this.silent, name_nodes=['2699']
+Running Line 105 to 108
+Declare function {anon} as 2700
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+556 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.ignore_cert
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.ignore_cert
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.ignore_cert
+Add prop name node this.ignore_cert (2551->2709)
+555 handle result: obj_nodes=['2305'], name=this.ignore_cert, name_nodes=['2709']
+Running Line 109 to 119
+Declare function {anon} as 2710
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+586 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.max_redirs
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.max_redirs
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.max_redirs
+Add prop name node this.max_redirs (2551->2719)
+585 handle result: obj_nodes=['2305'], name=this.max_redirs, name_nodes=['2719']
+Running Line 120 to 130
+Declare function {anon} as 2720
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+645 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.connect_timeout
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.connect_timeout
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.connect_timeout
+Add prop name node this.connect_timeout (2551->2729)
+644 handle result: obj_nodes=['2305'], name=this.connect_timeout, name_nodes=['2729']
+Running Line 131 to 134
+Declare function {anon} as 2730
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+704 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.ntlm
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.ntlm
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.ntlm
+Add prop name node this.ntlm (2551->2739)
+703 handle result: obj_nodes=['2305'], name=this.ntlm, name_nodes=['2739']
+Running Line 135 to 138
+Declare function {anon} as 2740
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+734 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.ntlm_proxy
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.ntlm_proxy
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.ntlm_proxy
+Add prop name node this.ntlm_proxy (2551->2749)
+733 handle result: obj_nodes=['2305'], name=this.ntlm_proxy, name_nodes=['2749']
+Running Line 139 to 150
+Declare function {anon} as 2750
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+764 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.post_data
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.post_data
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.post_data
+Add prop name node this.post_data (2551->2759)
+763 handle result: obj_nodes=['2305'], name=this.post_data, name_nodes=['2759']
+Running Line 151 to 161
+Declare function {anon} as 2760
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+822 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.post_data_urlencode
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.post_data_urlencode
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.post_data_urlencode
+Add prop name node this.post_data_urlencode (2551->2769)
+821 handle result: obj_nodes=['2305'], name=this.post_data_urlencode, name_nodes=['2769']
+Running Line 162 to 164
+Declare function {anon} as 2770
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+880 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.clear
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.clear
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.clear
+Add prop name node this.clear (2551->2779)
+879 handle result: obj_nodes=['2305'], name=this.clear, name_nodes=['2779']
+Running Line 166 to 166
+Var this handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+898 handle result: obj_nodes=['2551'], name=this, name_nodes=[]
+CALLS 914 -> 202 (Line 170 -> Line 45) optionsBuilder
+915 handle result: obj_nodes=['2551'], name=None, name_nodes=[]
+CALLS 902 -> 906 (Line 169 -> Line 169) {anon}
+905 handle result: obj_nodes=['2551'], name=None, name_nodes=[]
+Var opts handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+903 handle result: obj_nodes=['2305'], name=opts, name_nodes=['2377']
+Running Line 173 to 173
+Var curl handle result -> ['2497']
+	2497: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2373', 'parent_scope_this': ['1157']}
+927 handle result: obj_nodes=['2497'], name=curl, name_nodes=['2375']
+Var module handle result -> ['2364']
+	2364: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+924 handle result: obj_nodes=['2364'], name=module, name_nodes=['2363']
+923 handle result: obj_nodes=['2368'], name=module.exports, name_nodes=['2367']
+Running Line 174 to 174
+Var opts handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+936 handle result: obj_nodes=['2551'], name=opts, name_nodes=['2377']
+Var module handle result -> ['2364']
+	2364: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+932 handle result: obj_nodes=['2364'], name=module, name_nodes=['2363']
+931 handle result: obj_nodes=['2497'], name=module.exports, name_nodes=['2367']
+Cannot find "direct" property, going into __proto__ ['1185']...
+  module.exports.__proto__.opts
+Cannot find "direct" property, going into __proto__ ['1174']...
+  module.exports.__proto__.__proto__.opts
+Cannot find "direct" property, going into __proto__ ['1159']...
+  module.exports.__proto__.__proto__.__proto__.opts
+Add prop name node module.exports.opts (2497->2780)
+930 handle result: obj_nodes=['2305'], name=module.exports.opts, name_nodes=['2780']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'opts', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js.
+Run exported function 2497 module.exports
+2787 marked as tainted [3]
+add arg url <- new obj 2787, scope 2781, ast node 35
+2790 marked as tainted [3]
+add arg options <- new obj 2790, scope 2781, ast node 39
+2793 marked as tainted [3]
+add arg callback <- new obj 2793, scope 2781, ast node 43
+FUNCTION 29 {anon} STARTS, SCOPE 2781, DECL OBJ 2497, this OBJs ['2797'], branches []
+BLOCK 48 STARTS, SCOPE 2799
+Running Line 18 to 18
+Var callback handle result -> ['2793']
+	2793: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+53 handle result: obj_nodes=['2793'], name=callback, name_nodes=['2792']
+Declare function {anon} as 2801
+Var callback handle result -> ['2793']
+	2793: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+50 handle result: obj_nodes=['2793'], name=callback, name_nodes=['2792']
+Running Line 21 to 24
+Name node gettype not found, create name node
+Var gettype handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+69 handle result: obj_nodes=['2305'], name=gettype, name_nodes=['2810']
+Var options handle result -> ['2790']
+	2790: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+72 handle result: obj_nodes=['2790'], name=options, name_nodes=['2789']
+68 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Check condition typeof options == "function" result: 0.0 True
+Merging branches in If65-d9d2d7
+Running Line 26 to 30
+Var options handle result -> ['2790']
+	2790: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+90 handle result: obj_nodes=['2790'], name=options, name_nodes=['2789']
+OBJ REACHES 26 -> 90 (Line 15 -> Line 26), by OBJ 2790
+OBJ REACHES 26 -> 90 (Line 15 -> Line 26), by OBJ 2783
+Check condition !options result: 0.5 False
+BLOCK 92 STARTS, SCOPE 2811
+Running Line 28 to 28
+Var optionsBuilder handle result -> ['2506']
+	2506: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2373', 'parent_scope_this': ['1157']}
+97 handle result: obj_nodes=['2506'], name=optionsBuilder, name_nodes=['2376']
+add arguments[0] <- new obj 2817, scope 2812, ast node 96
+add arguments[1] <- new obj 2819, scope 2812, ast node 96
+add arguments[2] <- new obj 2821, scope 2812, ast node 96
+FUNCTION 202 {anon} STARTS, SCOPE 2812, DECL OBJ 2506, this OBJs ['2825'], branches [BranchTag("If87-fc287c#0")]
+BLOCK 209 STARTS, SCOPE 2827
+Running Line 46 to 46
+Var _string handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+211 handle result: obj_nodes=['2305'], name=_string, name_nodes=['2828']
+Running Line 47 to 47
+Var _verboseOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+215 handle result: obj_nodes=['2305'], name=_verboseOpt, name_nodes=['2829']
+Running Line 48 to 48
+Var _redirectOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+219 handle result: obj_nodes=['2305'], name=_redirectOpt, name_nodes=['2830']
+Running Line 49 to 49
+Var _silentOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+223 handle result: obj_nodes=['2305'], name=_silentOpt, name_nodes=['2831']
+Running Line 50 to 50
+Var _insecureOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+227 handle result: obj_nodes=['2305'], name=_insecureOpt, name_nodes=['2832']
+Running Line 51 to 51
+Var _postOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+231 handle result: obj_nodes=['2305'], name=_postOpt, name_nodes=['2833']
+Running Line 52 to 52
+Var _postUrlEncodeOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+235 handle result: obj_nodes=['2305'], name=_postUrlEncodeOpt, name_nodes=['2834']
+Running Line 53 to 53
+Var _maxRedirsOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+239 handle result: obj_nodes=['2305'], name=_maxRedirsOpt, name_nodes=['2835']
+Running Line 54 to 54
+Var _timeoutOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+243 handle result: obj_nodes=['2305'], name=_timeoutOpt, name_nodes=['2836']
+Running Line 55 to 55
+Var _ntlmOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+247 handle result: obj_nodes=['2305'], name=_ntlmOpt, name_nodes=['2837']
+Running Line 56 to 56
+Var _ntlmProxyOpt handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+251 handle result: obj_nodes=['2305'], name=_ntlmProxyOpt, name_nodes=['2838']
+Running Line 58 to 64
+Var modifyOptionString handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+255 handle result: obj_nodes=['2305'], name=modifyOptionString, name_nodes=['2839']
+Running Line 66 to 68
+Var addOption handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+300 handle result: obj_nodes=['2305'], name=addOption, name_nodes=['2840']
+Running Line 70 to 72
+Var removeOption handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+324 handle result: obj_nodes=['2305'], name=removeOption, name_nodes=['2841']
+Running Line 74 to 88
+Var buildPostString handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+357 handle result: obj_nodes=['2305'], name=buildPostString, name_nodes=['2842']
+Running Line 90 to 92
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+448 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.stringify
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.stringify
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.stringify
+Add prop name node this.stringify (2825->2898)
+447 handle result: obj_nodes=['2305'], name=this.stringify, name_nodes=['2898']
+Running Line 93 to 96
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+466 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.verbose
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.verbose
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.verbose
+Add prop name node this.verbose (2825->2899)
+465 handle result: obj_nodes=['2305'], name=this.verbose, name_nodes=['2899']
+Running Line 97 to 100
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+496 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.follow_redirects
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.follow_redirects
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.follow_redirects
+Add prop name node this.follow_redirects (2825->2900)
+495 handle result: obj_nodes=['2305'], name=this.follow_redirects, name_nodes=['2900']
+Running Line 101 to 104
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+526 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.silent
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.silent
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.silent
+Add prop name node this.silent (2825->2901)
+525 handle result: obj_nodes=['2305'], name=this.silent, name_nodes=['2901']
+Running Line 105 to 108
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+556 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.ignore_cert
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.ignore_cert
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.ignore_cert
+Add prop name node this.ignore_cert (2825->2902)
+555 handle result: obj_nodes=['2305'], name=this.ignore_cert, name_nodes=['2902']
+Running Line 109 to 119
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+586 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.max_redirs
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.max_redirs
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.max_redirs
+Add prop name node this.max_redirs (2825->2903)
+585 handle result: obj_nodes=['2305'], name=this.max_redirs, name_nodes=['2903']
+Running Line 120 to 130
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+645 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.connect_timeout
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.connect_timeout
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.connect_timeout
+Add prop name node this.connect_timeout (2825->2904)
+644 handle result: obj_nodes=['2305'], name=this.connect_timeout, name_nodes=['2904']
+Running Line 131 to 134
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+704 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.ntlm
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.ntlm
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.ntlm
+Add prop name node this.ntlm (2825->2905)
+703 handle result: obj_nodes=['2305'], name=this.ntlm, name_nodes=['2905']
+Running Line 135 to 138
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+734 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.ntlm_proxy
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.ntlm_proxy
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.ntlm_proxy
+Add prop name node this.ntlm_proxy (2825->2906)
+733 handle result: obj_nodes=['2305'], name=this.ntlm_proxy, name_nodes=['2906']
+Running Line 139 to 150
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+764 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.post_data
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.post_data
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.post_data
+Add prop name node this.post_data (2825->2907)
+763 handle result: obj_nodes=['2305'], name=this.post_data, name_nodes=['2907']
+Running Line 151 to 161
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+822 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.post_data_urlencode
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.post_data_urlencode
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.post_data_urlencode
+Add prop name node this.post_data_urlencode (2825->2908)
+821 handle result: obj_nodes=['2305'], name=this.post_data_urlencode, name_nodes=['2908']
+Running Line 162 to 164
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+880 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+Cannot find "direct" property, going into __proto__ ['2508']...
+  this.__proto__.clear
+Cannot find "direct" property, going into __proto__ ['1174']...
+  this.__proto__.__proto__.clear
+Cannot find "direct" property, going into __proto__ ['1159']...
+  this.__proto__.__proto__.__proto__.clear
+Add prop name node this.clear (2825->2909)
+879 handle result: obj_nodes=['2305'], name=this.clear, name_nodes=['2909']
+Running Line 166 to 166
+Var this handle result -> ['2825']
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+898 handle result: obj_nodes=['2825'], name=this, name_nodes=[]
+CALLS 93 -> 202 (Line 28 -> Line 45) optionsBuilder
+96 handle result: obj_nodes=['2825'], name=None, name_nodes=[]
+Var opts handle result -> ['2551']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+94 handle result: obj_nodes=['2551'], name=opts, name_nodes=['2377']
+Running Line 29 to 29
+Var opts handle result -> ['2551', '2825']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+107 handle result: obj_nodes=['2551', '2825'], name=opts, name_nodes=['2377']
+106 handle result: obj_nodes=['2680'], name=opts.follow_redirects, name_nodes=['2900', '2689']
+add arguments[0] <- new obj 2915, scope 2910, ast node 106
+add arguments[1] <- new obj 2917, scope 2910, ast node 106
+add arguments[2] <- new obj 2919, scope 2910, ast node 106
+FUNCTION 499 {anon} STARTS, SCOPE 2910, DECL OBJ 2680, this OBJs ['2551', '2825'], branches []
+BLOCK 510 STARTS, SCOPE 2923
+Running Line 98 to 98
+Var modifyOptionString handle result -> ['2624']
+	2624: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+512 handle result: obj_nodes=['2624'], name=modifyOptionString, name_nodes=['2565']
+Var _redirectOpt handle result -> ['2579']
+	2579: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L'}
+515 handle result: obj_nodes=['2579'], name=_redirectOpt, name_nodes=['2556']
+Name node o not found, create name node
+Var o handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+517 handle result: obj_nodes=['2305'], name=o, name_nodes=['2924']
+add arg opt <- ['2579'], scope 2925
+add arg add <- ['2305'], scope 2925
+add arguments[2] <- new obj 2934, scope 2925, ast node 511
+FUNCTION 257 {anon} STARTS, SCOPE 2925, DECL OBJ 2624, this OBJs ['2551'], branches []
+BLOCK 272 STARTS, SCOPE 2938
+Running Line 59 to 63
+Var add handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+276 handle result: obj_nodes=['2305'], name=add, name_nodes=['2933']
+Var false handle result -> ['1164']
+	1164: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'false'}
+278 handle result: obj_nodes=['1164'], name=false, name_nodes=['1165']
+Check condition add !== false result: 0.5 False
+BLOCK 281 STARTS, SCOPE 2939
+Running Line 60 to 60
+Var addOption handle result -> ['2633']
+	2633: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+283 handle result: obj_nodes=['2633'], name=addOption, name_nodes=['2566']
+Var opt handle result -> ['2579']
+	2579: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L'}
+286 handle result: obj_nodes=['2579'], name=opt, name_nodes=['2931']
+add arg opt <- ['2579'], scope 2940
+add arguments[1] <- new obj 2947, scope 2940, ast node 282
+add arguments[2] <- new obj 2949, scope 2940, ast node 282
+FUNCTION 302 {anon} STARTS, SCOPE 2940, DECL OBJ 2633, this OBJs ['2551'], branches [BranchTag("If273-3db645#0")]
+BLOCK 313 STARTS, SCOPE 2953
+Running Line 67 to 67
+Var _string handle result -> ['2569']
+	2569: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+315 handle result: obj_nodes=['2569'], name=_string, name_nodes=['2554']
+Var opt handle result -> ['2579']
+	2579: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L'}
+318 handle result: obj_nodes=['2579'], name=opt, name_nodes=['2946']
+OBJ REACHES 218 -> 314 (Line 48 -> Line 67), by OBJ 2579
+314 handle result: obj_nodes=['2959'], name=None, name_nodes=[], used_objs=['2954', '2569']
+OBJ REACHES 210 -> 314 (Line 46 -> Line 67), by OBJ 2569
+CALLS 282 -> 302 (Line 60 -> Line 66) addOption
+282 handle result: obj_nodes=[], name=None, name_nodes=[]
+BLOCK 290 STARTS, SCOPE 2964
+Running Line 62 to 62
+Var removeOption handle result -> ['2642']
+	2642: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+292 handle result: obj_nodes=['2642'], name=removeOption, name_nodes=['2567']
+Var opt handle result -> ['2579']
+	2579: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L'}
+295 handle result: obj_nodes=['2579'], name=opt, name_nodes=['2931']
+add arg opt <- ['2579'], scope 2965
+add arguments[1] <- new obj 2972, scope 2965, ast node 291
+add arguments[2] <- new obj 2974, scope 2965, ast node 291
+FUNCTION 326 {anon} STARTS, SCOPE 2965, DECL OBJ 2642, this OBJs ['2551'], branches [BranchTag("If273-3db645#1")]
+BLOCK 337 STARTS, SCOPE 2978
+Running Line 71 to 71
+Var _string handle result -> ['2569', '2959']
+	2569: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+	2959: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L '}
+342 handle result: obj_nodes=['2569', '2959'], name=_string, name_nodes=['2554']
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+replace found in prototype chain
+341 handle result: obj_nodes=['1419'], name=_string.replace, name_nodes=['1426']
+Var RegExp handle result -> ['2141']
+	2141: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function regexp_constructor at 0xe7d98bb0c7c0>}
+347 handle result: obj_nodes=['2141'], name=RegExp, name_nodes=['2148']
+Var opt handle result -> ['2579']
+	2579: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L'}
+350 handle result: obj_nodes=['2579'], name=opt, name_nodes=['2971']
+Running Python function 2141 <function regexp_constructor at 0xe7d98bb0c7c0>...
+CALLS 338 -> 2136 (Line 71 -> Line ?) RegExp
+346 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['2579']
+OBJ REACHES 218 -> 338 (Line 48 -> Line 71), by OBJ 2579
+Running Python function 1419 <function string_p_replace at 0xe7d98bb0ca40>...
+[NodeHandleResult(ast_node='346', used_objs=['2579']), NodeHandleResult(value_sources=[[]], values=[''])]
+CALLS 338 -> 1414 (Line 71 -> Line ?) _string.replace
+341 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['2579', '2569', '2959']
+OBJ REACHES 218 -> 338 (Line 48 -> Line 71), by OBJ 2579
+OBJ REACHES 210 -> 338 (Line 46 -> Line 71), by OBJ 2569
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 2959
+Var _string handle result -> ['2569']
+	2569: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+339 handle result: obj_nodes=['2569'], name=_string, name_nodes=['2554']
+Right OBJ not found
+CALLS 291 -> 326 (Line 62 -> Line 70) removeOption
+291 handle result: obj_nodes=[], name=None, name_nodes=[]
+Merging branches in If273-3db645
+CALLS 511 -> 257 (Line 98 -> Line 58) modifyOptionString
+511 handle result: obj_nodes=[], name=None, name_nodes=[]
+Running Line 99 to 99
+Var this handle result -> ['2551', '2825']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+520 handle result: obj_nodes=['2551', '2825'], name=this, name_nodes=[]
+CALLS 100 -> 499 (Line 29 -> Line 97) opts.follow_redirects
+106 handle result: obj_nodes=['2551', '2825'], name=None, name_nodes=[]
+105 handle result: obj_nodes=['2690'], name=opts.follow_redirects().silent, name_nodes=['2901', '2699']
+add arguments[0] <- new obj 2984, scope 2979, ast node 105
+add arguments[1] <- new obj 2986, scope 2979, ast node 105
+add arguments[2] <- new obj 2988, scope 2979, ast node 105
+FUNCTION 529 {anon} STARTS, SCOPE 2979, DECL OBJ 2690, this OBJs ['2551', '2825'], branches []
+BLOCK 540 STARTS, SCOPE 2992
+Running Line 102 to 102
+Var modifyOptionString handle result -> ['2624']
+	2624: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+542 handle result: obj_nodes=['2624'], name=modifyOptionString, name_nodes=['2565']
+Var _silentOpt handle result -> ['2584']
+	2584: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-S'}
+545 handle result: obj_nodes=['2584'], name=_silentOpt, name_nodes=['2557']
+Var o handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+547 handle result: obj_nodes=['2305'], name=o, name_nodes=['2924']
+add arg opt <- ['2584'], scope 2993
+add arg add <- ['2305'], scope 2993
+add arguments[2] <- new obj 3002, scope 2993, ast node 541
+FUNCTION 257 {anon} STARTS, SCOPE 2993, DECL OBJ 2624, this OBJs ['2551'], branches []
+BLOCK 272 STARTS, SCOPE 3006
+Running Line 59 to 63
+Var add handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+276 handle result: obj_nodes=['2305'], name=add, name_nodes=['3001']
+Var false handle result -> ['1164']
+	1164: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'false'}
+278 handle result: obj_nodes=['1164'], name=false, name_nodes=['1165']
+Check condition add !== false result: 0.5 False
+BLOCK 281 STARTS, SCOPE 3007
+Running Line 60 to 60
+Var addOption handle result -> ['2633']
+	2633: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+283 handle result: obj_nodes=['2633'], name=addOption, name_nodes=['2566']
+Var opt handle result -> ['2584']
+	2584: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-S'}
+286 handle result: obj_nodes=['2584'], name=opt, name_nodes=['2999']
+add arg opt <- ['2584'], scope 3008
+add arguments[1] <- new obj 3015, scope 3008, ast node 282
+add arguments[2] <- new obj 3017, scope 3008, ast node 282
+FUNCTION 302 {anon} STARTS, SCOPE 3008, DECL OBJ 2633, this OBJs ['2551'], branches [BranchTag("If273-3f460a#0")]
+BLOCK 313 STARTS, SCOPE 3021
+Running Line 67 to 67
+Var _string handle result -> ['2305', '2959']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	2959: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L '}
+315 handle result: obj_nodes=['2305', '2959'], name=_string, name_nodes=['2554']
+Var opt handle result -> ['2584']
+	2584: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-S'}
+318 handle result: obj_nodes=['2584'], name=opt, name_nodes=['3014']
+OBJ REACHES 222 -> 314 (Line 49 -> Line 67), by OBJ 2584
+314 handle result: obj_nodes=['3027', '3032'], name=None, name_nodes=[], used_objs=['3022', '2305', '2959']
+CALLS 282 -> 302 (Line 60 -> Line 66) addOption
+282 handle result: obj_nodes=[], name=None, name_nodes=[]
+BLOCK 290 STARTS, SCOPE 3037
+Running Line 62 to 62
+Var removeOption handle result -> ['2642']
+	2642: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+292 handle result: obj_nodes=['2642'], name=removeOption, name_nodes=['2567']
+Var opt handle result -> ['2584']
+	2584: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-S'}
+295 handle result: obj_nodes=['2584'], name=opt, name_nodes=['2999']
+add arg opt <- ['2584'], scope 3038
+add arguments[1] <- new obj 3045, scope 3038, ast node 291
+add arguments[2] <- new obj 3047, scope 3038, ast node 291
+FUNCTION 326 {anon} STARTS, SCOPE 3038, DECL OBJ 2642, this OBJs ['2551'], branches [BranchTag("If273-3f460a#1")]
+BLOCK 337 STARTS, SCOPE 3051
+Running Line 71 to 71
+Var _string handle result -> ['3032', '3027', '2305', '2959']
+	3032: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L -S '}
+	3027: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined-S '}
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	2959: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L '}
+342 handle result: obj_nodes=['3032', '3027', '2305', '2959'], name=_string, name_nodes=['2554']
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+replace found in prototype chain
+341 handle result: obj_nodes=['1419'], name=_string.replace, name_nodes=['1426']
+Var RegExp handle result -> ['2141']
+	2141: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function regexp_constructor at 0xe7d98bb0c7c0>}
+347 handle result: obj_nodes=['2141'], name=RegExp, name_nodes=['2148']
+Var opt handle result -> ['2584']
+	2584: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-S'}
+350 handle result: obj_nodes=['2584'], name=opt, name_nodes=['3044']
+Running Python function 2141 <function regexp_constructor at 0xe7d98bb0c7c0>...
+CALLS 338 -> 2136 (Line 71 -> Line ?) RegExp
+346 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['2584']
+OBJ REACHES 222 -> 338 (Line 49 -> Line 71), by OBJ 2584
+Running Python function 1419 <function string_p_replace at 0xe7d98bb0ca40>...
+[NodeHandleResult(ast_node='346', used_objs=['2584']), NodeHandleResult(value_sources=[[]], values=[''])]
+CALLS 338 -> 1414 (Line 71 -> Line ?) _string.replace
+341 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['2959', '2584', '3027', '2305', '3032']
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 2959
+OBJ REACHES 222 -> 338 (Line 49 -> Line 71), by OBJ 2584
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3027
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3032
+Var _string handle result -> ['2305', '2959']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	2959: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L '}
+339 handle result: obj_nodes=['2305', '2959'], name=_string, name_nodes=['2554']
+Right OBJ not found
+CALLS 291 -> 326 (Line 62 -> Line 70) removeOption
+291 handle result: obj_nodes=[], name=None, name_nodes=[]
+Merging branches in If273-3f460a
+CALLS 541 -> 257 (Line 102 -> Line 58) modifyOptionString
+541 handle result: obj_nodes=[], name=None, name_nodes=[]
+Running Line 103 to 103
+Var this handle result -> ['2551', '2825']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+550 handle result: obj_nodes=['2551', '2825'], name=this, name_nodes=[]
+CALLS 100 -> 529 (Line 29 -> Line 101) opts.follow_redirects().silent
+105 handle result: obj_nodes=['2551', '2825'], name=None, name_nodes=[]
+104 handle result: obj_nodes=['2710'], name=opts.follow_redirects().silent().max_redirs, name_nodes=['2903', '2719']
+add arg maxRedirs <- ['3057'], scope 3052
+add arguments[1] <- new obj 3060, scope 3052, ast node 104
+add arguments[2] <- new obj 3062, scope 3052, ast node 104
+FUNCTION 589 {anon} STARTS, SCOPE 3052, DECL OBJ 2710, this OBJs ['2551', '2825'], branches []
+BLOCK 604 STARTS, SCOPE 3066
+Running Line 110 to 112
+Var maxRedirs handle result -> ['3057']
+	3057: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 5.0}
+608 handle result: obj_nodes=['3057'], name=maxRedirs, name_nodes=['3059']
+OBJ REACHES 100 -> 608 (Line 29 -> Line 110), by OBJ 3057
+Check condition !maxRedirs result: 0.0 True
+Merging branches in If605-b854ea
+Running Line 114 to 114
+Var removeOption handle result -> ['2642']
+	2642: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+616 handle result: obj_nodes=['2642'], name=removeOption, name_nodes=['2567']
+Var _maxRedirsOpt handle result -> ['2604']
+	2604: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs'}
+619 handle result: obj_nodes=['2604'], name=_maxRedirsOpt, name_nodes=['2561']
+add arg opt <- ['2604'], scope 3067
+add arguments[1] <- new obj 3074, scope 3067, ast node 615
+add arguments[2] <- new obj 3076, scope 3067, ast node 615
+FUNCTION 326 {anon} STARTS, SCOPE 3067, DECL OBJ 2642, this OBJs ['2551'], branches []
+BLOCK 337 STARTS, SCOPE 3080
+Running Line 71 to 71
+Var _string handle result -> ['3032', '3027']
+	3032: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L -S '}
+	3027: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined-S '}
+342 handle result: obj_nodes=['3032', '3027'], name=_string, name_nodes=['2554']
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+replace found in prototype chain
+341 handle result: obj_nodes=['1419'], name=_string.replace, name_nodes=['1426']
+Var RegExp handle result -> ['2141']
+	2141: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function regexp_constructor at 0xe7d98bb0c7c0>}
+347 handle result: obj_nodes=['2141'], name=RegExp, name_nodes=['2148']
+Var opt handle result -> ['2604']
+	2604: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs'}
+350 handle result: obj_nodes=['2604'], name=opt, name_nodes=['3073']
+Running Python function 2141 <function regexp_constructor at 0xe7d98bb0c7c0>...
+CALLS 338 -> 2136 (Line 71 -> Line ?) RegExp
+346 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['2604']
+OBJ REACHES 238 -> 338 (Line 53 -> Line 71), by OBJ 2604
+Running Python function 1419 <function string_p_replace at 0xe7d98bb0ca40>...
+[NodeHandleResult(ast_node='346', used_objs=['2604']), NodeHandleResult(value_sources=[[]], values=[''])]
+CALLS 338 -> 1414 (Line 71 -> Line ?) _string.replace
+341 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['3032', '3027', '2604']
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3032
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3027
+OBJ REACHES 238 -> 338 (Line 53 -> Line 71), by OBJ 2604
+Var _string handle result -> ['3032', '3027']
+	3032: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '-L -S '}
+	3027: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined-S '}
+339 handle result: obj_nodes=['3032', '3027'], name=_string, name_nodes=['2554']
+Right OBJ not found
+CALLS 615 -> 326 (Line 114 -> Line 70) removeOption
+615 handle result: obj_nodes=[], name=None, name_nodes=[]
+Running Line 116 to 116
+Var maxRedirs handle result -> ['3057']
+	3057: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 5.0}
+627 handle result: obj_nodes=['3057'], name=maxRedirs, name_nodes=['3059']
+OBJ REACHES 100 -> 621 (Line 29 -> Line 116), by OBJ 3057
+Var _maxRedirsOpt handle result -> ['2604']
+	2604: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs'}
+622 handle result: obj_nodes=['2604'], name=_maxRedirsOpt, name_nodes=['2561']
+Running Line 117 to 117
+Var modifyOptionString handle result -> ['2624']
+	2624: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+631 handle result: obj_nodes=['2624'], name=modifyOptionString, name_nodes=['2565']
+Var _maxRedirsOpt handle result -> ['3081']
+	3081: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs 5.0 '}
+634 handle result: obj_nodes=['3081'], name=_maxRedirsOpt, name_nodes=['2561']
+Var o handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+636 handle result: obj_nodes=['2305'], name=o, name_nodes=['2924']
+add arg opt <- ['3081'], scope 3086
+add arg add <- ['2305'], scope 3086
+add arguments[2] <- new obj 3095, scope 3086, ast node 630
+FUNCTION 257 {anon} STARTS, SCOPE 3086, DECL OBJ 2624, this OBJs ['2551'], branches []
+BLOCK 272 STARTS, SCOPE 3099
+Running Line 59 to 63
+Var add handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+276 handle result: obj_nodes=['2305'], name=add, name_nodes=['3094']
+Var false handle result -> ['1164']
+	1164: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'false'}
+278 handle result: obj_nodes=['1164'], name=false, name_nodes=['1165']
+Check condition add !== false result: 0.5 False
+BLOCK 281 STARTS, SCOPE 3100
+Running Line 60 to 60
+Var addOption handle result -> ['2633']
+	2633: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+283 handle result: obj_nodes=['2633'], name=addOption, name_nodes=['2566']
+Var opt handle result -> ['3081']
+	3081: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs 5.0 '}
+286 handle result: obj_nodes=['3081'], name=opt, name_nodes=['3092']
+add arg opt <- ['3081'], scope 3101
+add arguments[1] <- new obj 3108, scope 3101, ast node 282
+add arguments[2] <- new obj 3110, scope 3101, ast node 282
+FUNCTION 302 {anon} STARTS, SCOPE 3101, DECL OBJ 2633, this OBJs ['2551'], branches [BranchTag("If273-d384da#0")]
+BLOCK 313 STARTS, SCOPE 3114
+Running Line 67 to 67
+Var _string handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+315 handle result: obj_nodes=['2305'], name=_string, name_nodes=['2554']
+Var opt handle result -> ['3081']
+	3081: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs 5.0 '}
+318 handle result: obj_nodes=['3081'], name=opt, name_nodes=['3107']
+OBJ REACHES 621 -> 314 (Line 116 -> Line 67), by OBJ 3081
+314 handle result: obj_nodes=['3120'], name=None, name_nodes=[], used_objs=['3115', '2305']
+CALLS 282 -> 302 (Line 60 -> Line 66) addOption
+282 handle result: obj_nodes=[], name=None, name_nodes=[]
+BLOCK 290 STARTS, SCOPE 3125
+Running Line 62 to 62
+Var removeOption handle result -> ['2642']
+	2642: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+292 handle result: obj_nodes=['2642'], name=removeOption, name_nodes=['2567']
+Var opt handle result -> ['3081']
+	3081: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs 5.0 '}
+295 handle result: obj_nodes=['3081'], name=opt, name_nodes=['3092']
+add arg opt <- ['3081'], scope 3126
+add arguments[1] <- new obj 3133, scope 3126, ast node 291
+add arguments[2] <- new obj 3135, scope 3126, ast node 291
+FUNCTION 326 {anon} STARTS, SCOPE 3126, DECL OBJ 2642, this OBJs ['2551'], branches [BranchTag("If273-d384da#1")]
+BLOCK 337 STARTS, SCOPE 3139
+Running Line 71 to 71
+Var _string handle result -> ['3120', '2305']
+	3120: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined--max-redirs 5.0  '}
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+342 handle result: obj_nodes=['3120', '2305'], name=_string, name_nodes=['2554']
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+replace found in prototype chain
+341 handle result: obj_nodes=['1419'], name=_string.replace, name_nodes=['1426']
+Var RegExp handle result -> ['2141']
+	2141: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function regexp_constructor at 0xe7d98bb0c7c0>}
+347 handle result: obj_nodes=['2141'], name=RegExp, name_nodes=['2148']
+Var opt handle result -> ['3081']
+	3081: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--max-redirs 5.0 '}
+350 handle result: obj_nodes=['3081'], name=opt, name_nodes=['3132']
+Running Python function 2141 <function regexp_constructor at 0xe7d98bb0c7c0>...
+CALLS 338 -> 2136 (Line 71 -> Line ?) RegExp
+346 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['3081']
+OBJ REACHES 621 -> 338 (Line 116 -> Line 71), by OBJ 3081
+Running Python function 1419 <function string_p_replace at 0xe7d98bb0ca40>...
+[NodeHandleResult(ast_node='346', used_objs=['3081']), NodeHandleResult(value_sources=[[]], values=[''])]
+CALLS 338 -> 1414 (Line 71 -> Line ?) _string.replace
+341 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['3120', '3081', '2305']
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3120
+OBJ REACHES 621 -> 338 (Line 116 -> Line 71), by OBJ 3081
+Var _string handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+339 handle result: obj_nodes=['2305'], name=_string, name_nodes=['2554']
+Right OBJ not found
+CALLS 291 -> 326 (Line 62 -> Line 70) removeOption
+291 handle result: obj_nodes=[], name=None, name_nodes=[]
+Merging branches in If273-d384da
+CALLS 630 -> 257 (Line 117 -> Line 58) modifyOptionString
+630 handle result: obj_nodes=[], name=None, name_nodes=[]
+Running Line 118 to 118
+Var this handle result -> ['2551', '2825']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+639 handle result: obj_nodes=['2551', '2825'], name=this, name_nodes=[]
+CALLS 100 -> 589 (Line 29 -> Line 109) opts.follow_redirects().silent().max_redirs
+104 handle result: obj_nodes=['2551', '2825'], name=None, name_nodes=[]
+103 handle result: obj_nodes=['2720'], name=opts.follow_redirects().silent().max_redirs(5).connect_timeout, name_nodes=['2729', '2904']
+add arg timeout <- ['3145'], scope 3140
+add arguments[1] <- new obj 3148, scope 3140, ast node 103
+add arguments[2] <- new obj 3150, scope 3140, ast node 103
+FUNCTION 648 {anon} STARTS, SCOPE 3140, DECL OBJ 2720, this OBJs ['2551', '2825'], branches [BranchTag("If87-fc287c#0")]
+BLOCK 663 STARTS, SCOPE 3154
+Running Line 121 to 123
+Var timeout handle result -> ['3145']
+	3145: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 5.0}
+667 handle result: obj_nodes=['3145'], name=timeout, name_nodes=['3147']
+OBJ REACHES 100 -> 667 (Line 29 -> Line 121), by OBJ 3145
+Check condition !timeout result: 0.0 True
+Merging branches in If664-9bb353
+Running Line 125 to 125
+Var removeOption handle result -> ['2642']
+	2642: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+675 handle result: obj_nodes=['2642'], name=removeOption, name_nodes=['2567']
+Var _timeoutOpt handle result -> ['2609']
+	2609: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout'}
+678 handle result: obj_nodes=['2609'], name=_timeoutOpt, name_nodes=['2562']
+add arg opt <- ['2609'], scope 3155
+add arguments[1] <- new obj 3162, scope 3155, ast node 674
+add arguments[2] <- new obj 3164, scope 3155, ast node 674
+FUNCTION 326 {anon} STARTS, SCOPE 3155, DECL OBJ 2642, this OBJs ['2551'], branches [BranchTag("If87-fc287c#0")]
+BLOCK 337 STARTS, SCOPE 3168
+Running Line 71 to 71
+Var _string handle result -> ['3120']
+	3120: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined--max-redirs 5.0  '}
+342 handle result: obj_nodes=['3120'], name=_string, name_nodes=['2554']
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+replace found in prototype chain
+341 handle result: obj_nodes=['1419'], name=_string.replace, name_nodes=['1426']
+Var RegExp handle result -> ['2141']
+	2141: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function regexp_constructor at 0xe7d98bb0c7c0>}
+347 handle result: obj_nodes=['2141'], name=RegExp, name_nodes=['2148']
+Var opt handle result -> ['2609']
+	2609: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout'}
+350 handle result: obj_nodes=['2609'], name=opt, name_nodes=['3161']
+Running Python function 2141 <function regexp_constructor at 0xe7d98bb0c7c0>...
+CALLS 338 -> 2136 (Line 71 -> Line ?) RegExp
+346 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['2609']
+OBJ REACHES 242 -> 338 (Line 54 -> Line 71), by OBJ 2609
+Running Python function 1419 <function string_p_replace at 0xe7d98bb0ca40>...
+[NodeHandleResult(ast_node='346', used_objs=['2609']), NodeHandleResult(value_sources=[[]], values=[''])]
+CALLS 338 -> 1414 (Line 71 -> Line ?) _string.replace
+341 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['3120', '2609']
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3120
+OBJ REACHES 242 -> 338 (Line 54 -> Line 71), by OBJ 2609
+Var _string handle result -> ['3120']
+	3120: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined--max-redirs 5.0  '}
+339 handle result: obj_nodes=['3120'], name=_string, name_nodes=['2554']
+Right OBJ not found
+CALLS 674 -> 326 (Line 125 -> Line 70) removeOption
+674 handle result: obj_nodes=[], name=None, name_nodes=[]
+Running Line 127 to 127
+Var timeout handle result -> ['3145']
+	3145: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 5.0}
+686 handle result: obj_nodes=['3145'], name=timeout, name_nodes=['3147']
+OBJ REACHES 100 -> 680 (Line 29 -> Line 127), by OBJ 3145
+Var _timeoutOpt handle result -> ['2609']
+	2609: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout'}
+681 handle result: obj_nodes=['2609'], name=_timeoutOpt, name_nodes=['2562']
+Running Line 128 to 128
+Var modifyOptionString handle result -> ['2624']
+	2624: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+690 handle result: obj_nodes=['2624'], name=modifyOptionString, name_nodes=['2565']
+Var _timeoutOpt handle result -> ['3169']
+	3169: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout 5.0 '}
+693 handle result: obj_nodes=['3169'], name=_timeoutOpt, name_nodes=['2562']
+Var o handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+695 handle result: obj_nodes=['2305'], name=o, name_nodes=['2924']
+add arg opt <- ['3169'], scope 3174
+add arg add <- ['2305'], scope 3174
+add arguments[2] <- new obj 3183, scope 3174, ast node 689
+FUNCTION 257 {anon} STARTS, SCOPE 3174, DECL OBJ 2624, this OBJs ['2551'], branches [BranchTag("If87-fc287c#0")]
+BLOCK 272 STARTS, SCOPE 3187
+Running Line 59 to 63
+Var add handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+276 handle result: obj_nodes=['2305'], name=add, name_nodes=['3182']
+Var false handle result -> ['1164']
+	1164: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'false'}
+278 handle result: obj_nodes=['1164'], name=false, name_nodes=['1165']
+Check condition add !== false result: 0.5 False
+BLOCK 281 STARTS, SCOPE 3188
+Running Line 60 to 60
+Var addOption handle result -> ['2633']
+	2633: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+283 handle result: obj_nodes=['2633'], name=addOption, name_nodes=['2566']
+Var opt handle result -> ['3169']
+	3169: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout 5.0 '}
+286 handle result: obj_nodes=['3169'], name=opt, name_nodes=['3180']
+add arg opt <- ['3169'], scope 3189
+add arguments[1] <- new obj 3196, scope 3189, ast node 282
+add arguments[2] <- new obj 3198, scope 3189, ast node 282
+FUNCTION 302 {anon} STARTS, SCOPE 3189, DECL OBJ 2633, this OBJs ['2551'], branches [BranchTag("If87-fc287c#0"), BranchTag("If273-1ddfb5#0")]
+BLOCK 313 STARTS, SCOPE 3202
+Running Line 67 to 67
+Var _string handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+315 handle result: obj_nodes=['2305'], name=_string, name_nodes=['2554']
+Var opt handle result -> ['3169']
+	3169: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout 5.0 '}
+318 handle result: obj_nodes=['3169'], name=opt, name_nodes=['3195']
+OBJ REACHES 680 -> 314 (Line 127 -> Line 67), by OBJ 3169
+314 handle result: obj_nodes=['3208'], name=None, name_nodes=[], used_objs=['3203', '2305']
+CALLS 282 -> 302 (Line 60 -> Line 66) addOption
+282 handle result: obj_nodes=[], name=None, name_nodes=[]
+BLOCK 290 STARTS, SCOPE 3213
+Running Line 62 to 62
+Var removeOption handle result -> ['2642']
+	2642: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '2553', 'parent_scope_this': ['2551']}
+292 handle result: obj_nodes=['2642'], name=removeOption, name_nodes=['2567']
+Var opt handle result -> ['3169']
+	3169: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout 5.0 '}
+295 handle result: obj_nodes=['3169'], name=opt, name_nodes=['3180']
+add arg opt <- ['3169'], scope 3214
+add arguments[1] <- new obj 3221, scope 3214, ast node 291
+add arguments[2] <- new obj 3223, scope 3214, ast node 291
+FUNCTION 326 {anon} STARTS, SCOPE 3214, DECL OBJ 2642, this OBJs ['2551'], branches [BranchTag("If87-fc287c#0"), BranchTag("If273-1ddfb5#1")]
+BLOCK 337 STARTS, SCOPE 3227
+Running Line 71 to 71
+Var _string handle result -> ['3120', '2305', '3208']
+	3120: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined--max-redirs 5.0  '}
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	3208: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined--connect-timeout 5.0  '}
+342 handle result: obj_nodes=['3120', '2305', '3208'], name=_string, name_nodes=['2554']
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+Cannot find "direct" property, going into __proto__ ['1381']...
+  _string.__proto__.replace
+replace found in prototype chain
+replace found in prototype chain
+341 handle result: obj_nodes=['1419'], name=_string.replace, name_nodes=['1426']
+Var RegExp handle result -> ['2141']
+	2141: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function regexp_constructor at 0xe7d98bb0c7c0>}
+347 handle result: obj_nodes=['2141'], name=RegExp, name_nodes=['2148']
+Var opt handle result -> ['3169']
+	3169: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '--connect-timeout 5.0 '}
+350 handle result: obj_nodes=['3169'], name=opt, name_nodes=['3220']
+Running Python function 2141 <function regexp_constructor at 0xe7d98bb0c7c0>...
+CALLS 338 -> 2136 (Line 71 -> Line ?) RegExp
+346 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['3169']
+OBJ REACHES 680 -> 338 (Line 127 -> Line 71), by OBJ 3169
+Running Python function 1419 <function string_p_replace at 0xe7d98bb0ca40>...
+[NodeHandleResult(ast_node='346', used_objs=['3169']), NodeHandleResult(value_sources=[[]], values=[''])]
+CALLS 338 -> 1414 (Line 71 -> Line ?) _string.replace
+341 handle result: obj_nodes=[], name=None, name_nodes=[], used_objs=['3120', '3169', '2305', '3208']
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3120
+OBJ REACHES 680 -> 338 (Line 127 -> Line 71), by OBJ 3169
+OBJ REACHES 314 -> 338 (Line 67 -> Line 71), by OBJ 3208
+Var _string handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+339 handle result: obj_nodes=['2305'], name=_string, name_nodes=['2554']
+Right OBJ not found
+CALLS 291 -> 326 (Line 62 -> Line 70) removeOption
+291 handle result: obj_nodes=[], name=None, name_nodes=[]
+Merging branches in If273-1ddfb5
+CALLS 689 -> 257 (Line 128 -> Line 58) modifyOptionString
+689 handle result: obj_nodes=[], name=None, name_nodes=[]
+Running Line 129 to 129
+Var this handle result -> ['2551', '2825']
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+698 handle result: obj_nodes=['2551', '2825'], name=this, name_nodes=[]
+CALLS 100 -> 648 (Line 29 -> Line 120) opts.follow_redirects().silent().max_redirs(5).connect_timeout
+103 handle result: obj_nodes=['2551', '2825'], name=None, name_nodes=[]
+Var options handle result -> ['2790']
+	2790: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+101 handle result: obj_nodes=['2790'], name=options, name_nodes=['2789']
+Merging branches in If87-fc287c
+Running Line 32 to 32
+Var url handle result -> ['2787']
+	2787: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+125 handle result: obj_nodes=['2787'], name=url, name_nodes=['2786']
+OBJ REACHES 26 -> 119 (Line 15 -> Line 32), by OBJ 2783
+OBJ REACHES 26 -> 119 (Line 15 -> Line 32), by OBJ 2787
+Var curlString handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+120 handle result: obj_nodes=['2305'], name=curlString, name_nodes=['2800']
+Running Line 34 to 34
+Var curlString handle result -> ['3228']
+	3228: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+129 handle result: obj_nodes=['3228'], name=curlString, name_nodes=['2800']
+Var options handle result -> ['2790', '2551', '2825']
+	2790: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	2551: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	2825: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+132 handle result: obj_nodes=['2790', '2551', '2825'], name=options, name_nodes=['2789']
+2790 is a wildcard object, creating a wildcard object 3234 for its properties
+3234 marked as tainted 1
+131 handle result: obj_nodes=['2660', '3234'], name=options.stringify, name_nodes=['3233', '2898', '2669']
+add arguments[0] <- new obj 3240, scope 3235, ast node 131
+add arguments[1] <- new obj 3242, scope 3235, ast node 131
+add arguments[2] <- new obj 3244, scope 3235, ast node 131
+FUNCTION 451 {anon} STARTS, SCOPE 3235, DECL OBJ 2660, this OBJs ['2790', '2551', '2825'], branches [BranchTag("Call131-916356#0")]
+BLOCK 458 STARTS, SCOPE 3248
+Running Line 91 to 91
+Var _string handle result -> ['3120', '3208']
+	3120: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined--max-redirs 5.0  '}
+	3208: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'undefined--connect-timeout 5.0  '}
+460 handle result: obj_nodes=['3120', '3208'], name=_string, name_nodes=['2554']
+CALLS 128 -> 451 (Line 34 -> Line 90) options.stringify
+add arguments[0] <- new obj 3264, scope 3259, ast node 131
+add arguments[1] <- new obj 3266, scope 3259, ast node 131
+add arguments[2] <- new obj 3268, scope 3259, ast node 131
+FUNCTION 3249 ? STARTS, SCOPE 3259, DECL OBJ ?, this OBJs ['2790', '2551', '2825'], branches [BranchTag("Call131-916356#1")]
+CALLS 128 -> 3249 (Line 34 -> Line ?) options.stringify
+Merging branches in Call131-916356
+131 handle result: obj_nodes=['3120', '3272', '3208'], name=None, name_nodes=[], used_objs=['2790', '2551', '2825']
+OBJ REACHES 26 -> 128 (Line 15 -> Line 34), by OBJ 2790
+OBJ REACHES 26 -> 128 (Line 15 -> Line 34), by OBJ 2783
+OBJ REACHES 914 -> 128 (Line 170 -> Line 34), by OBJ 2551
+OBJ REACHES 93 -> 128 (Line 28 -> Line 34), by OBJ 2825
+128 handle result: obj_nodes=['3275', '3276', '3277'], name=None, name_nodes=[], used_objs=['3120', '3208', '3228', '3272']
+OBJ REACHES 314 -> 128 (Line 67 -> Line 34), by OBJ 3120
+OBJ REACHES 119 -> 128 (Line 32 -> Line 34), by OBJ 3228
+OBJ REACHES 314 -> 128 (Line 67 -> Line 34), by OBJ 3208
+Running Line 36 to 42
+BLOCK 137 STARTS, SCOPE 3278
+Running Line 37 to 39
+Var cp handle result -> ['2487']
+	2487: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+139 handle result: obj_nodes=['2487'], name=cp, name_nodes=['2374']
+138 handle result: obj_nodes=['2407'], name=cp.exec, name_nodes=['2490']
+Var curlString handle result -> ['3275', '3276', '3277']
+	3275: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	3276: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	3277: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+143 handle result: obj_nodes=['3275', '3276', '3277'], name=curlString, name_nodes=['2800']
+Declare function {anon} as 3279
+add arg command <- ['3275', '3276', '3277'], scope 3288
+add arg arguments[1] <- ['3279'], scope 3288
+add arguments[2] <- new obj 3296, scope 3288, ast node 138
+FUNCTION 943 exec STARTS, SCOPE 3288, DECL OBJ 2407, this OBJs ['2487'], branches []
+BLOCK 953 STARTS, SCOPE 3300
+Running Line 2 to 2
+Var err handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+955 handle result: obj_nodes=['2305'], name=err, name_nodes=['3301']
+Running Line 3 to 3
+Var stdout handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+959 handle result: obj_nodes=['2305'], name=stdout, name_nodes=['3302']
+Running Line 4 to 4
+Var stderr handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+963 handle result: obj_nodes=['2305'], name=stderr, name_nodes=['3303']
+Running Line 5 to 5
+Var command handle result -> ['3275', '3276', '3277']
+	3275: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	3276: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	3277: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+969 handle result: obj_nodes=['3275', '3276', '3277'], name=command, name_nodes=['3294']
+Var sink handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+967 handle result: obj_nodes=['2305'], name=sink, name_nodes=['3304']
+Running Line 6 to 6
+Name node sink_hqbpillvul_exec not found, create name node
+Var sink_hqbpillvul_exec handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+972 handle result: obj_nodes=['2305'], name=sink_hqbpillvul_exec, name_nodes=['3320']
+Var sink handle result -> ['3275', '3276', '3277']
+	3275: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	3276: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	3277: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+975 handle result: obj_nodes=['3275', '3276', '3277'], name=sink, name_nodes=['3304']
+add arg arguments[0] <- ['3275', '3276', '3277'], scope 3333
+add arguments[1] <- new obj 3339, scope 3333, ast node 971
+add arguments[2] <- new obj 3341, scope 3333, ast node 971
+FUNCTION 3321 {anonymous} STARTS, SCOPE 3333, DECL OBJ 3326, this OBJs ['1157'], branches []
+CALLS 971 -> 3321 (Line 6 -> Line ?) sink_hqbpillvul_exec
+971 handle result: obj_nodes=['3345'], name=None, name_nodes=[], used_objs=['3275', '3276', '3277']
+OBJ REACHES 943 -> 971 (Line 1 -> Line 6), by OBJ 3290
+OBJ REACHES 128 -> 971 (Line 34 -> Line 6), by OBJ 3275
+OBJ REACHES 128 -> 971 (Line 34 -> Line 6), by OBJ 3276
+OBJ REACHES 128 -> 971 (Line 34 -> Line 6), by OBJ 3277
+Running Line 7 to 7
+Name node callback1 not found, create name node
+Var callback1 handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+978 handle result: obj_nodes=['2305'], name=callback1, name_nodes=['3348']
+Var err handle result -> ['3305']
+	3305: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+981 handle result: obj_nodes=['3305'], name=err, name_nodes=['3301']
+Var stdout handle result -> ['3310']
+	3310: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+983 handle result: obj_nodes=['3310'], name=stdout, name_nodes=['3302']
+Var stderr handle result -> ['3315']
+	3315: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+985 handle result: obj_nodes=['3315'], name=stderr, name_nodes=['3303']
+add arg arguments[0] <- ['3305'], scope 3361
+add arg arguments[1] <- ['3310'], scope 3361
+add arg arguments[2] <- ['3315'], scope 3361
+FUNCTION 3349 {anonymous} STARTS, SCOPE 3361, DECL OBJ 3354, this OBJs ['1157'], branches []
+CALLS 977 -> 3349 (Line 7 -> Line ?) callback1
+977 handle result: obj_nodes=['3371'], name=None, name_nodes=[], used_objs=['3310', '3315', '3305']
+OBJ REACHES 958 -> 977 (Line 3 -> Line 7), by OBJ 3310
+OBJ REACHES 962 -> 977 (Line 4 -> Line 7), by OBJ 3315
+OBJ REACHES 954 -> 977 (Line 2 -> Line 7), by OBJ 3305
+Running Line 8 to 8
+Name node callback2 not found, create name node
+Var callback2 handle result -> ['2305']
+	2305: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+988 handle result: obj_nodes=['2305'], name=callback2, name_nodes=['3374']
+Var err handle result -> ['3305']
+	3305: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+991 handle result: obj_nodes=['3305'], name=err, name_nodes=['3301']
+Var stdout handle result -> ['3310']
+	3310: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+993 handle result: obj_nodes=['3310'], name=stdout, name_nodes=['3302']
+Var stderr handle result -> ['3315']
+	3315: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+995 handle result: obj_nodes=['3315'], name=stderr, name_nodes=['3303']
+add arg arguments[0] <- ['3305'], scope 3387
+add arg arguments[1] <- ['3310'], scope 3387
+add arg arguments[2] <- ['3315'], scope 3387
+FUNCTION 3375 {anonymous} STARTS, SCOPE 3387, DECL OBJ 3380, this OBJs ['1157'], branches []
+CALLS 987 -> 3375 (Line 8 -> Line ?) callback2
+987 handle result: obj_nodes=['3397'], name=None, name_nodes=[], used_objs=['3310', '3315', '3305']
+OBJ REACHES 958 -> 987 (Line 3 -> Line 8), by OBJ 3310
+OBJ REACHES 962 -> 987 (Line 4 -> Line 8), by OBJ 3315
+OBJ REACHES 954 -> 987 (Line 2 -> Line 8), by OBJ 3305
+CALLS 138 -> 943 (Line 37 -> Line 1) cp.exec
+138 handle result: obj_nodes=[], name=None, name_nodes=[]
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 116	        _maxRedirsOpt = "--max-redirs " + maxRedirs + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 127	        _timeoutOpt = "--connect-timeout " + timeout + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 48	    var _redirectOpt = "-L";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 49	    var _silentOpt   = "-S";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 46	    var _string      = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 32	    var curlString = "curl '" + url + "' ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 28	        var opts = new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 170	    return new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 1	function exec(command, callback1='nobk',callback2='nobk') {
+  var err = 'err';
+  var stdout = 'stdout';
+  var stderr = 'stderr';
+  var sink = command;
+  sink_hqbpillvul_exec(sink);
+  callback1(err, stdout, stderr);
+  callback2(err, stdout, stderr);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+os_command successfully found in stdin at module.exports(url,options,callback)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 116	        _maxRedirsOpt = "--max-redirs " + maxRedirs + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 127	        _timeoutOpt = "--connect-timeout " + timeout + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 48	    var _redirectOpt = "-L";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 49	    var _silentOpt   = "-S";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 46	    var _string      = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 32	    var curlString = "curl '" + url + "' ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 28	        var opts = new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 170	    return new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 1	function exec(command, callback1='nobk',callback2='nobk') {
+  var err = 'err';
+  var stdout = 'stdout';
+  var stderr = 'stderr';
+  var sink = command;
+  sink_hqbpillvul_exec(sink);
+  callback1(err, stdout, stderr);
+  callback2(err, stdout, stderr);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 5 -> 2029 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['2497'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 116	        _maxRedirsOpt = "--max-redirs " + maxRedirs + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 29	        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 127	        _timeoutOpt = "--connect-timeout " + timeout + " ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 48	    var _redirectOpt = "-L";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 49	    var _silentOpt   = "-S";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 46	    var _string      = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 67	        _string += opt + ' ';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 32	    var curlString = "curl '" + url + "' ";
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 15	var curl = function(url, options, callback) {
+//    opts.clear();
+
+    callback = callback || function () {};
+
+
+    if (typeof options == "function") {
+        callback = options;
+        options = null;
+    }
+
+    if (!options) {
+        // apply options
+        var opts = new optionsBuilder();
+        options = opts.follow_redirects().silent().max_redirs(5).connect_timeout(5);
+    }
+
+    var curlString = "curl '" + url + "' ";
+
+    curlString += options.stringify();
+
+    try {
+        cp.exec(curlString, function(err, stdout, stderr) {
+            callback(err, stdout, stderr);
+        });
+    } catch (err) {
+        callback(err, null, null);
+    }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 28	        var opts = new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 170	    return new optionsBuilder();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/curljs@0.1.2/package/index.js
+Line 34	    curlString += options.stringify();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 1	function exec(command, callback1='nobk',callback2='nobk') {
+  var err = 'err';
+  var stdout = 'stdout';
+  var stderr = 'stderr';
+  var sink = command;
+  sink_hqbpillvul_exec(sink);
+  callback1(err, stdout, stderr);
+  callback2(err, stdout, stderr);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

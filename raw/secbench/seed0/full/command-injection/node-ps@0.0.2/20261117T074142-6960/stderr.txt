@@ -1,0 +1,248 @@
+[92m|Checker| success: [['439', '481', '715'], ['576', '481', '715'], ['472', '481', '715'], ['561', '481', '715']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 63	function _ps(args, cb) {
+  if (process.platform === 'win32') {
+    // TODO add windows support
+    return cb('Windows support not implemented yet.');
+  } else {
+    var cmd = 'ps';
+    if (args) {
+      cmd += ' ' + args.join(' ');
+    }
+    childProcess.exec(cmd, function (err, stdout, stderr) {
+      if (err || stderr)
+        return cb(err || stderr.toString());
+      return cb(null, _parse(stdout.toString()));
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 81	  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 68	    var cmd = 'ps';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 80	function lookup(query, cb) {
+  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['439', '481', '715'], ['576', '481', '715'], ['472', '481', '715'], ['561', '481', '715']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 63	function _ps(args, cb) {
+  if (process.platform === 'win32') {
+    // TODO add windows support
+    return cb('Windows support not implemented yet.');
+  } else {
+    var cmd = 'ps';
+    if (args) {
+      cmd += ' ' + args.join(' ');
+    }
+    childProcess.exec(cmd, function (err, stdout, stderr) {
+      if (err || stderr)
+        return cb(err || stderr.toString());
+      return cb(null, _parse(stdout.toString()));
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 81	  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 68	    var cmd = 'ps';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 80	function lookup(query, cb) {
+  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['439', '481', '715'], ['576', '481', '715'], ['472', '481', '715'], ['561', '481', '715']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 63	function _ps(args, cb) {
+  if (process.platform === 'win32') {
+    // TODO add windows support
+    return cb('Windows support not implemented yet.');
+  } else {
+    var cmd = 'ps';
+    if (args) {
+      cmd += ' ' + args.join(' ');
+    }
+    childProcess.exec(cmd, function (err, stdout, stderr) {
+      if (err || stderr)
+        return cb(err || stderr.toString());
+      return cb(null, _parse(stdout.toString()));
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 81	  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 68	    var cmd = 'ps';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 80	function lookup(query, cb) {
+  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['439', '481', '715'], ['576', '481', '715'], ['472', '481', '715'], ['561', '481', '715']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 63	function _ps(args, cb) {
+  if (process.platform === 'win32') {
+    // TODO add windows support
+    return cb('Windows support not implemented yet.');
+  } else {
+    var cmd = 'ps';
+    if (args) {
+      cmd += ' ' + args.join(' ');
+    }
+    childProcess.exec(cmd, function (err, stdout, stderr) {
+      if (err || stderr)
+        return cb(err || stderr.toString());
+      return cb(null, _parse(stdout.toString()));
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 81	  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 68	    var cmd = 'ps';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 80	function lookup(query, cb) {
+  _ps(query.psargs, function(err, results) {
+    if (err)
+      return cb(err);
+    return cb(null, _filter(query, results));
+  });
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-ps@0.0.2/package/lib/index.js
+Line 70	      cmd += ' ' + args.join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

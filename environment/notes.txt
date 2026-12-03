@@ -1,0 +1,20 @@
+ODGen environment (A3)
+
+Upstream artifact: https://github.com/Song-Li/ODGen @ c5157ee9f560a93364708ff2276dba71d1967cc3 (GPL-3.0, not redistributed)
+Baseline checkout:  ../ODGen-baseline  (plain clone, detached at c5157ee, unmodified)
+Prototype checkout: ../ODGen           (fork https://github.com/max-49/ODGen, branch a3-await-sync = c5157ee + patches/a3-await-sync.patch)
+Both are built by scripts/setup_a3.sh from the same lockfiles in this folder (unchanged from A2).
+
+Python:    3.11.17 via uv (.python-version); deps locked in uv.lock (func-timeout 4.3.5, networkx 3.6.1, sty 1.0.0rc0, tqdm 4.70.1)
+Node:      v22.23.4 (system). node/package-lock.json -> @babel/core 7.29.7 (+ Babel 7 presets, class-properties plugin)
+           node/esprima/package-lock.json -> esprima 4.0.1, commander 3.0.2, ansicolor 1.1.100
+
+Machine for every A3 run (baseline and prototype alike): Linux aarch64 VM (4 vCPU, ~3 GB RAM) running on the
+student's MacBook Air (Apple Silicon). A2 runs were on macOS directly with Node v24.21.0; A2 numbers are not mixed
+into A3 tables. Baseline verdicts and graph sizes on the A2 cases match A2 (e.g. P1 Graph size 2663 in both).
+run_case.sh records python/node/babel versions, uv.lock hash, host, and git commit/diff hash per run (meta.txt).
+
+Deviations from the artifact's install.sh / requirements.txt: unchanged from A2 (see A2 environment/notes.txt):
+1. requirements.txt unpinned -> pyproject.toml + uv.lock.  2. UI-only deps (pysimplegui, flask, tinydb) dropped.
+3. Babel pinned to 7 (install.sh resolves to Babel 8, which breaks --babel).  4. Python 3.11 / Node 22 instead of 3.7+/12+.
+Cost measurement uses /usr/bin/time (GNU -v on Linux, BSD -l on macOS) for peak RSS.

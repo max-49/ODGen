@@ -1,0 +1,26 @@
+config=full
+await_mode=full
+case_id=r6_await_untainted
+case_file=/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r6_await_untainted_then_sink.js
+case_sha256=f7087b43865650e0efc54b2c7d6105fea2c6fb3824f4d8ce7d2826a59a811700
+vul_type=os_command
+command=ODGEN_AWAIT_MODE=full uv run --frozen python ./odgen.py /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r6_await_untainted_then_sink.js -m -a -q -t os_command --timeout 120
+odgen_dir=/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen
+odgen_commit=c5157ee9f560a93364708ff2276dba71d1967cc3
+odgen_branch=a3-await-sync
+odgen_diff_vs_c5157ee_sha256=6ba799e7fd763c920de9dd1d77337b4c3fe5712956946fa3f41f2bc2e38f0ee6
+odgen_modified_files=1
+python=Python 3.11.17
+node=v22.23.4
+babel=7.29.7
+uv_lock_sha256=82c942d7a111a943909f69213b2d4dff61a74aa05663bc0174358d1c999846a4
+host=Linux aarch64
+start_epoch=1793069349.61527
+end_epoch=1793069349.9169247
+wall_s=0.302
+peak_rss_kb=68512
+graph_size=2634
+await_sync_decisions=B2_nonpromise:1 
+exit_status=0
+status=ok
+verdict=DETECTED

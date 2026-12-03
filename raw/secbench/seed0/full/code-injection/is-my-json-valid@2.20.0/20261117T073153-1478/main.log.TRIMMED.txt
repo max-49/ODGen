@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=19670842
+original_sha256=9c76552e46bf9ca1d9cbd21fd60d8c320ca6df7d6c25e2dacdb36802638ddda9
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 1, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 1, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 1, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 1, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 1, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 1, parent: 24, funcid: 14)
+Searching generate-object-property in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package generate-object-property not found.
+Current node: 26 VariableDeclaration (line: 2, parent: 17, funcid: 14)
+Current node: 26 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 27 Identifier (line: 2, parent: 26, funcid: 14)
+Current node: 29 CallExpression (line: 2, parent: 26, funcid: 14)
+Current node: 31 Identifier (line: 2, parent: 29, funcid: 14)
+Current node: 33 Literal (line: 2, parent: 32, funcid: 14)
+Searching generate-function in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package generate-function not found.
+Current node: 34 VariableDeclaration (line: 3, parent: 17, funcid: 14)
+Current node: 34 VariableDeclarator (line: 3, parent: 17, funcid: 14)
+Current node: 35 Identifier (line: 3, parent: 34, funcid: 14)
+Current node: 37 CallExpression (line: 3, parent: 34, funcid: 14)
+Current node: 39 Identifier (line: 3, parent: 37, funcid: 14)
+Current node: 41 Literal (line: 3, parent: 40, funcid: 14)
+Searching jsonpointer in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package jsonpointer not found.
+Current node: 42 VariableDeclaration (line: 4, parent: 17, funcid: 14)
+Current node: 42 VariableDeclarator (line: 4, parent: 17, funcid: 14)
+Current node: 43 Identifier (line: 4, parent: 42, funcid: 14)
+Current node: 45 CallExpression (line: 4, parent: 42, funcid: 14)
+Current node: 47 Identifier (line: 4, parent: 45, funcid: 14)
+Current node: 49 Literal (line: 4, parent: 48, funcid: 14)
+Searching xtend in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package xtend not found.
+Current node: 50 VariableDeclaration (line: 5, parent: 17, funcid: 14)
+Current node: 50 VariableDeclarator (line: 5, parent: 17, funcid: 14)
+Current node: 51 Identifier (line: 5, parent: 50, funcid: 14)
+Current node: 53 CallExpression (line: 5, parent: 50, funcid: 14)
+Current node: 55 Identifier (line: 5, parent: 53, funcid: 14)
+Current node: 57 Literal (line: 5, parent: 56, funcid: 14)
+Searching ./formats in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./formats found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/is-my-json-valid@2.20.0/package/formats.js
+Current node: 58 VariableDeclaration (line: 7, parent: 17, funcid: 14)
+Current node: 58 VariableDeclarator (line: 7, parent: 17, funcid: 14)
+Current node: 59 Identifier (line: 7, parent: 58, funcid: 14)
+Current node: 61 FunctionExpression (line: 7, parent: 58, funcid: 14)
+Make 62 CFG_FUNC_ENTRY Artificial node
+Make 63 CFG_FUNC_EXIT Artificial node
+Current node: 69 Identifier (line: 7, parent: 67, funcid: 61)
+
+## last 100 lines
+	67480: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+393 handle result: obj_nodes=['67480'], name=field, name_nodes=['67431']
+Cannot find "direct" property, going into __proto__ ['4867']...
+  field.__proto__.replace
+Cannot find "direct" property, going into __proto__ ['4852']...
+  field.__proto__.__proto__.replace
+67480 is a wildcard object, creating a wildcard object 67500 for its properties
+392 handle result: obj_nodes=['67500'], name=field.replace, name_nodes=['67499']
+Var pattern handle result -> ['67445']
+	67445: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': '/\\[([^\\[\\]"]+)\\]/'}
+397 handle result: obj_nodes=['67445'], name=pattern, name_nodes=['67439']
+add arg arguments[0] <- ['67445'], scope 67511
+add arg arguments[1] <- ['67517'], scope 67511
+add arguments[2] <- new obj 67523, scope 67511, ast node 392
+FUNCTION 67501 ? STARTS, SCOPE 67511, DECL OBJ ?, this OBJs ['67480'], branches []
+CALLS 389 -> 67501 (Line 51 -> Line ?) field.replace
+392 handle result: obj_nodes=['67527'], name=None, name_nodes=[], used_objs=['67480', '67445']
+OBJ REACHES 376 -> 389 (Line 50 -> Line 51), by OBJ 67445
+Var field handle result -> ['67480']
+	67480: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+390 handle result: obj_nodes=['67480'], name=field, name_nodes=['67431']
+Var pattern handle result -> ['67445']
+	67445: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': '/\\[([^\\[\\]"]+)\\]/'}
+382 handle result: obj_nodes=['67445'], name=pattern, name_nodes=['67439']
+Cannot find "direct" property, going into __proto__ ['5836']...
+  pattern.__proto__.test
+test found in prototype chain
+test found in prototype chain
+381 handle result: obj_nodes=['5861'], name=pattern.test, name_nodes=['5868']
+Var field handle result -> ['67527']
+	67527: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+386 handle result: obj_nodes=['67527'], name=field, name_nodes=['67431']
+add arg arguments[0] <- ['67527'], scope 67530
+add arguments[1] <- new obj 67536, scope 67530, ast node 381
+add arguments[2] <- new obj 67538, scope 67530, ast node 381
+FUNCTION 5856 {anonymous} STARTS, SCOPE 67530, DECL OBJ 5861, this OBJs ['67445'], branches []
+CALLS 380 -> 5856 (Line 51 -> Line ?) pattern.test
+381 handle result: obj_nodes=['67542'], name=None, name_nodes=[], used_objs=['67527', '67445']
+OBJ REACHES 376 -> 389 (Line 50 -> Line 51), by OBJ 67445
+OBJ REACHES 380 -> 381 (Line 51 -> Line 51), by OBJ 67542
+While loop condition pattern.test(field) result: 0.5 False
+BLOCK 388 STARTS, SCOPE 67545
+Running Line 51 to 51
+Var field handle result -> ['67527']
+	67527: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+393 handle result: obj_nodes=['67527'], name=field, name_nodes=['67431']
+Cannot find "direct" property, going into __proto__ ['4867']...
+  field.__proto__.replace
+Cannot find "direct" property, going into __proto__ ['4852']...
+  field.__proto__.__proto__.replace
+67527 is a wildcard object, creating a wildcard object 67547 for its properties
+392 handle result: obj_nodes=['67547'], name=field.replace, name_nodes=['67546']
+Var pattern handle result -> ['67445']
+	67445: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': '/\\[([^\\[\\]"]+)\\]/'}
+397 handle result: obj_nodes=['67445'], name=pattern, name_nodes=['67439']
+add arg arguments[0] <- ['67445'], scope 67558
+add arg arguments[1] <- ['67564'], scope 67558
+add arguments[2] <- new obj 67570, scope 67558, ast node 392
+FUNCTION 67548 ? STARTS, SCOPE 67558, DECL OBJ ?, this OBJs ['67527'], branches []
+CALLS 389 -> 67548 (Line 51 -> Line ?) field.replace
+392 handle result: obj_nodes=['67574'], name=None, name_nodes=[], used_objs=['67445', '67527']
+OBJ REACHES 376 -> 389 (Line 50 -> Line 51), by OBJ 67445
+Var field handle result -> ['67527']
+	67527: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+390 handle result: obj_nodes=['67527'], name=field, name_nodes=['67431']
+Var pattern handle result -> ['67445']
+	67445: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': '/\\[([^\\[\\]"]+)\\]/'}
+382 handle result: obj_nodes=['67445'], name=pattern, name_nodes=['67439']
+Cannot find "direct" property, going into __proto__ ['5836']...
+  pattern.__proto__.test
+test found in prototype chain
+test found in prototype chain
+381 handle result: obj_nodes=['5861'], name=pattern.test, name_nodes=['5868']
+Var field handle result -> ['67574']
+	67574: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+386 handle result: obj_nodes=['67574'], name=field, name_nodes=['67431']
+add arg arguments[0] <- ['67574'], scope 67577
+add arguments[1] <- new obj 67583, scope 67577, ast node 381
+add arguments[2] <- new obj 67585, scope 67577, ast node 381
+FUNCTION 5856 {anonymous} STARTS, SCOPE 67577, DECL OBJ 5861, this OBJs ['67445'], branches []
+CALLS 380 -> 5856 (Line 51 -> Line ?) pattern.test
+381 handle result: obj_nodes=['67589'], name=None, name_nodes=[], used_objs=['67574', '67445']
+OBJ REACHES 376 -> 389 (Line 50 -> Line 51), by OBJ 67445
+OBJ REACHES 380 -> 381 (Line 51 -> Line 51), by OBJ 67589
+While loop condition pattern.test(field) result: 0.5 False
+BLOCK 388 STARTS, SCOPE 67592
+Running Line 51 to 51
+Var field handle result -> ['67574']
+	67574: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+393 handle result: obj_nodes=['67574'], name=field, name_nodes=['67431']
+Cannot find "direct" property, going into __proto__ ['4867']...
+  field.__proto__.replace
+Cannot find "direct" property, going into __proto__ ['4852']...
+  field.__proto__.__proto__.replace
+67574 is a wildcard object, creating a wildcard object 67594 for its properties
+392 handle result: obj_nodes=['67594'], name=field.replace, name_nodes=['67593']
+Var pattern handle result -> ['67445']
+	67445: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': '/\\[([^\\[\\]"]+)\\]/'}
+397 handle result: obj_nodes=['67445'], name=pattern, name_nodes=['67439']
+add arg arguments[0] <- ['67445'], scope 67605

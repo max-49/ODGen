@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=2743888
+original_sha256=4ba88f6c0c31222892013a89e3e770c33491600394940c4dd20a75382c1acf4e
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/./lib/git.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/./lib/git.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 1, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 1, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 1, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 1, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 1, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 1, parent: 24, funcid: 14)
+Package os found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/os.js.
+Current node: 26 VariableDeclaration (line: 2, parent: 17, funcid: 14)
+Current node: 26 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 27 Identifier (line: 2, parent: 26, funcid: 14)
+Current node: 29 CallExpression (line: 2, parent: 26, funcid: 14)
+Current node: 31 Identifier (line: 2, parent: 29, funcid: 14)
+Current node: 33 Literal (line: 2, parent: 32, funcid: 14)
+Package fs found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/fs.js.
+Current node: 34 VariableDeclaration (line: 3, parent: 17, funcid: 14)
+Current node: 34 VariableDeclarator (line: 3, parent: 17, funcid: 14)
+Current node: 35 Identifier (line: 3, parent: 34, funcid: 14)
+Current node: 37 CallExpression (line: 3, parent: 34, funcid: 14)
+Current node: 39 Identifier (line: 3, parent: 37, funcid: 14)
+Current node: 41 Literal (line: 3, parent: 40, funcid: 14)
+Current node: 42 VariableDeclaration (line: 4, parent: 17, funcid: 14)
+Current node: 42 VariableDeclarator (line: 4, parent: 17, funcid: 14)
+Current node: 43 Identifier (line: 4, parent: 42, funcid: 14)
+Current node: 45 CallExpression (line: 4, parent: 42, funcid: 14)
+Current node: 47 Identifier (line: 4, parent: 45, funcid: 14)
+Current node: 49 Literal (line: 4, parent: 48, funcid: 14)
+Current node: 50 VariableDeclaration (line: 5, parent: 17, funcid: 14)
+Current node: 50 VariableDeclarator (line: 5, parent: 17, funcid: 14)
+Current node: 51 Identifier (line: 5, parent: 50, funcid: 14)
+Current node: 53 CallExpression (line: 5, parent: 50, funcid: 14)
+Current node: 55 Identifier (line: 5, parent: 53, funcid: 14)
+Current node: 57 Literal (line: 5, parent: 56, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js.
+Current node: 58 VariableDeclaration (line: 6, parent: 17, funcid: 14)
+Current node: 58 VariableDeclarator (line: 6, parent: 17, funcid: 14)
+Current node: 59 Identifier (line: 6, parent: 58, funcid: 14)
+Current node: 61 MemberExpression (line: 6, parent: 58, funcid: 14)
+Current node: 62 Identifier (line: 6, parent: 61, funcid: 14)
+Current node: 64 Identifier (line: 6, parent: 61, funcid: 14)
+Current node: 65 VariableDeclaration (line: 7, parent: 17, funcid: 14)
+Current node: 65 VariableDeclarator (line: 7, parent: 17, funcid: 14)
+Current node: 66 Identifier (line: 7, parent: 65, funcid: 14)
+Current node: 68 CallExpression (line: 7, parent: 65, funcid: 14)
+Current node: 70 Identifier (line: 7, parent: 68, funcid: 14)
+Current node: 72 Literal (line: 7, parent: 71, funcid: 14)
+Current node: 73 VariableDeclaration (line: 8, parent: 17, funcid: 14)
+Current node: 73 VariableDeclarator (line: 8, parent: 17, funcid: 14)
+
+## last 100 lines
+	this.repos.on('push', this.onRequest.bind(this));
+	this.repos.on('tag', this.onRequest.bind(this));
+	this.repos.on('fetch', this.onRequest.bind(this));
+	this.repos.on('info', this.onRequest.bind(this));
+	this.repos.on('head', this.onRequest.bind(this));
+
+	this.auth = basic(opts.auth);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 221		var cmd = ['git', 'pull', 'file://' + path.resolve(self.repoDir, repo.organization, repo.name), repo.branch].join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 21			return new Git(opts);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 221		var cmd = ['git', 'pull', 'file://' + path.resolve(self.repoDir, repo.organization, repo.name), repo.branch].join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 54	Git.prototype.onRequest = function(info) {
+	var self = this;
+	var repo = {
+		read : info.method == 'GET',
+		write : info.method !== 'GET',
+		credentials : info.req.credentials,
+		cwd : info.cwd,
+		commit : info.commit,
+		branch : info.branch,
+		name : info.repo.split('/')[1].split('.')[0],
+		organization : info.repo.split('/')[0],
+		sidebandable : info.evName == 'push',
+		action : info.evName,
+		accepted : false,
+		rejected : false,
+		sideband : null,
+		accept : function() {
+			repo.accepted = true;
+			if (repo.sidebandable)
+				info.sideband().once('sideband', function(sideband) {
+					repo.sideband = sideband;
+					self.handlePush(repo);
+				});
+
+			info.accept();
+		},
+		reject : function() {
+			repo.rejected = true;
+			info.reject();
+		}
+	};
+
+	this.onPerm(repo);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 221		var cmd = ['git', 'pull', 'file://' + path.resolve(self.repoDir, repo.organization, repo.name), repo.branch].join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 28		if (!opts.dir)
+		opts.dir = process.cwd();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 221		var cmd = ['git', 'pull', 'file://' + path.resolve(self.repoDir, repo.organization, repo.name), repo.branch].join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/giting@0.0.7/package/lib/git.js
+Line 182			child.exec('git init', {
+			cwd : dir
+		}, function(err, stdo, stde) {
+			if (err)
+				return cb(err);
+			debug('init() ' + dir + ' finished');
+			fetch();
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

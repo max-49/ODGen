@@ -1,0 +1,1940 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$8$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$9$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$10$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$11$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 68	  return [url, url];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$12$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$13$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$14$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$15$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$16$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$17$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$18$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$8$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$9$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$10$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$11$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 68	  return [url, url];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$12$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$13$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$14$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$15$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$16$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$17$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$18$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$8$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$9$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$10$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$11$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 68	  return [url, url];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$12$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$13$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$14$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$15$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$16$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$17$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$18$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 75	    base = base.split('//')[1];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$8$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$9$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$10$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$11$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 68	  return [url, url];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 138	    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$12$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 31	  return shellescape([one]);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$13$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 136	function getBranches(config, privkey, done) {
+  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$14$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 71	function httpUrl(config) {
+  var base = config.url;
+
+  if (base.indexOf('//') !== -1) {
+    base = base.split('//')[1];
+  }
+
+  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+  var safe = `${config.auth.type}://[username]:[password]@${base}`;
+
+  return [url, safe];
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$15$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 137	  if (config.auth.type === 'ssh') {
+    gitane().run({
+      cmd: `git ls-remote -h ${gitUrl(config)[0]}`,
+      baseDir: '/',
+      privKey: config.auth.privkey || privkey,
+      detached: true
+    }, function (err, stdout, stderr, exitCode) {
+      if (err || exitCode !== 0) {
+        return done(err || new Error(stderr));
+      }
+
+      processBranches(stdout, done);
+    });
+  } else {
+    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+  }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$16$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 55	    return [base, base];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$17$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 36	  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$18$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 35	function gitUrl(config) {
+  return (config.auth.type === 'ssh' ? sshUrl : httpUrl)(config);
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 78	  var url = `${config.auth.type}://${encodeURIComponent(config.auth.username)}:${config.auth.password}@${base}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/strider-git@1.0.3/package/lib/index.js
+Line 151	    exec(`git ls-remote -h ${httpUrl(config)[0]}`, function (err, stdout) {
+      if (err) return done(err);
+      processBranches(stdout, done);
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+

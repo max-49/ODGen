@@ -1,0 +1,885 @@
+[92m|Checker| success: [['526', '356', '275', '571'], ['505', '356', '275', '571'], ['341', '356', '275', '571'], ['45', '356', '275', '571'], ['190', '356', '275', '571'], ['243', '223', '275', '571'], ['526', '223', '275', '571'], ['208', '223', '275', '571'], ['45', '223', '275', '571'], ['190', '223', '275', '571'], ['243', '275', '571'], ['526', '275', '571'], ['208', '275', '571'], ['45', '275', '571'], ['190', '275', '571']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 74	async function parseInput(input) {
+	const pid = await pidFromPort(input);
+	return {
+		pid,
+		port: input
+	}
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 55	async function win32Kill(input, opts) {
+	const inputs = input.map(parseInput);
+	const promises = inputs.map(killPortProcess);
+	await Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		const { port, pid } = await input;
+		return new Promise((resolve, reject) => {
+			exec(`taskkill /PID ${pid} /F`, (err, stdout, stderr) => {
+				if (err) {
+					reject(`Failed to terminate proccess on port ${port} with pid ${pid}`);
+				}
+				console.log(`Successfully terminated process running on port ${port} with pid ${pid}`);
+				resolve(stdout);
+			})
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 41		async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 37	async function defaultKill(input, opts) {
+	const promises = input.map(killPortProcess);
+	Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 41		async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 37	async function defaultKill(input, opts) {
+	const promises = input.map(killPortProcess);
+	Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['526', '356', '275', '571'], ['505', '356', '275', '571'], ['341', '356', '275', '571'], ['45', '356', '275', '571'], ['190', '356', '275', '571'], ['243', '223', '275', '571'], ['526', '223', '275', '571'], ['208', '223', '275', '571'], ['45', '223', '275', '571'], ['190', '223', '275', '571'], ['243', '275', '571'], ['526', '275', '571'], ['208', '275', '571'], ['45', '275', '571'], ['190', '275', '571']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 74	async function parseInput(input) {
+	const pid = await pidFromPort(input);
+	return {
+		pid,
+		port: input
+	}
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 55	async function win32Kill(input, opts) {
+	const inputs = input.map(parseInput);
+	const promises = inputs.map(killPortProcess);
+	await Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		const { port, pid } = await input;
+		return new Promise((resolve, reject) => {
+			exec(`taskkill /PID ${pid} /F`, (err, stdout, stderr) => {
+				if (err) {
+					reject(`Failed to terminate proccess on port ${port} with pid ${pid}`);
+				}
+				console.log(`Successfully terminated process running on port ${port} with pid ${pid}`);
+				resolve(stdout);
+			})
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 41		async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 37	async function defaultKill(input, opts) {
+	const promises = input.map(killPortProcess);
+	Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 41		async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 37	async function defaultKill(input, opts) {
+	const promises = input.map(killPortProcess);
+	Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['526', '356', '275', '571'], ['505', '356', '275', '571'], ['341', '356', '275', '571'], ['45', '356', '275', '571'], ['190', '356', '275', '571'], ['243', '223', '275', '571'], ['526', '223', '275', '571'], ['208', '223', '275', '571'], ['45', '223', '275', '571'], ['190', '223', '275', '571'], ['243', '275', '571'], ['526', '275', '571'], ['208', '275', '571'], ['45', '275', '571'], ['190', '275', '571']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 74	async function parseInput(input) {
+	const pid = await pidFromPort(input);
+	return {
+		pid,
+		port: input
+	}
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 55	async function win32Kill(input, opts) {
+	const inputs = input.map(parseInput);
+	const promises = inputs.map(killPortProcess);
+	await Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		const { port, pid } = await input;
+		return new Promise((resolve, reject) => {
+			exec(`taskkill /PID ${pid} /F`, (err, stdout, stderr) => {
+				if (err) {
+					reject(`Failed to terminate proccess on port ${port} with pid ${pid}`);
+				}
+				console.log(`Successfully terminated process running on port ${port} with pid ${pid}`);
+				resolve(stdout);
+			})
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 56		const inputs = input.map(parseInput);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 41		async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 37	async function defaultKill(input, opts) {
+	const promises = input.map(killPortProcess);
+	Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 38		const promises = input.map(killPortProcess);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 41		async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 76		return {
+		pid,
+		port: input
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 37	async function defaultKill(input, opts) {
+	const promises = input.map(killPortProcess);
+	Promise.all(promises).catch();
+
+	async function killPortProcess(input) {
+		return new Promise((resolve, reject) => {
+			const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+			exec(command, (err, stdout, stderr) => {
+				if (err) {
+					reject(err);
+				}
+				log(`Successfully terminated process running on port ${input}`);
+				resolve();
+			});
+		});
+	}
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 5	module.exports = async (input, opts = {}) => {
+	try {
+		validateInput(input);
+
+		const defaultOpts = {
+
+		};
+		opts = Object.assign(defaultOpts, opts);
+		const inputArray = arrayifyInput(input);
+
+		if (os.platform() === 'win32') {
+			await win32Kill(inputArray, opts)
+		} else {
+			await defaultKill(inputArray, opts);
+		}
+	} catch (error) {
+		throw error;
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 34		return Array.isArray(input) ? input : [input];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/kill-port-process@0.0.1/package/src/index.js
+Line 43				const command = `lsof -i tcp:${input} | grep LISTEN | awk '{print $2}' | xargs kill -9`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

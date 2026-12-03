@@ -1,0 +1,708 @@
+[92m|Checker| success: [['763', '118', '339', '856'], ['299', '118', '339', '856'], ['812', '118', '339', '856'], ['75', '118', '339', '856'], ['763', '339', '856'], ['299', '339', '856'], ['812', '339', '856'], ['101', '339', '856']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 6	stat.prototype._ensureAbsPath = function(path) {
+	if (path === '') {
+		return '';
+	}
+
+	if (this.path.isAbsolute(path)) {
+		return path;
+	}
+
+	return this.path.join(process.cwd(), path);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 8			return '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['763', '118', '339', '856'], ['299', '118', '339', '856'], ['812', '118', '339', '856'], ['75', '118', '339', '856'], ['763', '339', '856'], ['299', '339', '856'], ['812', '339', '856'], ['101', '339', '856']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 6	stat.prototype._ensureAbsPath = function(path) {
+	if (path === '') {
+		return '';
+	}
+
+	if (this.path.isAbsolute(path)) {
+		return path;
+	}
+
+	return this.path.join(process.cwd(), path);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 8			return '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['763', '118', '339', '856'], ['299', '118', '339', '856'], ['812', '118', '339', '856'], ['75', '118', '339', '856'], ['763', '339', '856'], ['299', '339', '856'], ['812', '339', '856'], ['101', '339', '856']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 6	stat.prototype._ensureAbsPath = function(path) {
+	if (path === '') {
+		return '';
+	}
+
+	if (this.path.isAbsolute(path)) {
+		return path;
+	}
+
+	return this.path.join(process.cwd(), path);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 8			return '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['763', '118', '339', '856'], ['299', '118', '339', '856'], ['812', '118', '339', '856'], ['75', '118', '339', '856'], ['763', '339', '856'], ['299', '339', '856'], ['812', '339', '856'], ['101', '339', '856']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 6	stat.prototype._ensureAbsPath = function(path) {
+	if (path === '') {
+		return '';
+	}
+
+	if (this.path.isAbsolute(path)) {
+		return path;
+	}
+
+	return this.path.join(process.cwd(), path);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 15		return this.path.join(process.cwd(), path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 96	module.exports = function(child_process, path) {
+	if (!child_process) {
+		child_process = require('child_process');
+	}
+
+	if (!path) {
+		path = require('path');
+	}
+
+	return new stat(child_process, path);
+}$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 42	stat.prototype._fetchSpace = function(path) {
+	return new Promise((resolve, reject) => {
+		this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+	});
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 105		return new stat(child_process, path);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 8			return '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/diskstats@0.0.2/package/lib/stat.js
+Line 44			this.child_process.exec('df ' + this._ensureAbsPath(path), (err, stdout) => {
+			if (err) {
+				return reject(err);
+			}			
+
+			return resolve(this._parseResponse(stdout));
+		});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

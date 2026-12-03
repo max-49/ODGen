@@ -1,0 +1,26 @@
+config=nonpromise_only
+await_mode=nonpromise_only
+case_id=P1_babel
+case_file=/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js
+case_sha256=244b1fa12b662159339c8e69c03c58bc0ded507daf7dd96ce2eb47eab0d05f6f
+vul_type=os_command
+command=ODGEN_AWAIT_MODE=nonpromise_only uv run --frozen python ./odgen.py /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/P1_await_async_helper.js -m -a -q -t os_command --timeout 120 --babel /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases
+odgen_dir=/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/ODGen
+odgen_commit=990e91ff8542ab4b4b074eda87848b4b4923f423
+odgen_branch=a3-await-sync
+odgen_diff_vs_c5157ee_sha256=0909b502a97f34633fe0bd31bf645ff898e09cf04bff5047492208091d08a04e
+odgen_modified_files=0
+python=Python 3.11.17
+node=v22.23.4
+babel=7.29.7
+uv_lock_sha256=82c942d7a111a943909f69213b2d4dff61a74aa05663bc0174358d1c999846a4
+host=Linux aarch64
+start_epoch=1793069655.8745263
+end_epoch=1793069658.7950628
+wall_s=2.921
+peak_rss_kb=154808
+graph_size=13497
+await_sync_decisions=
+exit_status=0
+status=ok
+verdict=NOT_DETECTED

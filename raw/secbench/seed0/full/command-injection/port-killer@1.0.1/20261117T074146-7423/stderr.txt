@@ -1,0 +1,159 @@
+[92m|Checker| success: [['29', '79', '298']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/port-killer@1.0.1/package/index.js
+Line 6	module.exports = port => {
+	let pid = null;
+
+	port = port || null;
+
+	if (!port) {
+		return {
+			message: 'No port provided. Exiting...',
+			error: true
+		};
+	}
+
+	try {
+		pid = execSync(`lsof -t -i:${port}`)
+			.toString()
+			.trim()
+			.split('\n');
+
+		if (pid.length > 0) {
+			try {
+				pid.forEach(proc => execSync(`kill -9 ${proc}`));
+
+				return {
+					message: `Killed process(es) ${pid.join(' ')}`,
+					error: false
+				};
+			} catch (err) {
+				/* istanbul ignore next */
+				return {
+					message: `Unable to kill process(es) ${pid.join(' ')}`,
+					error: true
+				};
+			}
+		}
+	} catch (err) {
+		return {
+			message: `Unable to find a process running on port ${port}`,
+			error: true
+		};
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/port-killer@1.0.1/package/index.js
+Line 19			pid = execSync(`lsof -t -i:${port}`)
+			.toString()
+			.trim()
+			.split('\n');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+ [0m
+[92m|Checker| success: [['29', '79', '298']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/port-killer@1.0.1/package/index.js
+Line 6	module.exports = port => {
+	let pid = null;
+
+	port = port || null;
+
+	if (!port) {
+		return {
+			message: 'No port provided. Exiting...',
+			error: true
+		};
+	}
+
+	try {
+		pid = execSync(`lsof -t -i:${port}`)
+			.toString()
+			.trim()
+			.split('\n');
+
+		if (pid.length > 0) {
+			try {
+				pid.forEach(proc => execSync(`kill -9 ${proc}`));
+
+				return {
+					message: `Killed process(es) ${pid.join(' ')}`,
+					error: false
+				};
+			} catch (err) {
+				/* istanbul ignore next */
+				return {
+					message: `Unable to kill process(es) ${pid.join(' ')}`,
+					error: true
+				};
+			}
+		}
+	} catch (err) {
+		return {
+			message: `Unable to find a process running on port ${port}`,
+			error: true
+		};
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/port-killer@1.0.1/package/index.js
+Line 19			pid = execSync(`lsof -t -i:${port}`)
+			.toString()
+			.trim()
+			.split('\n');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+ [0m
+[92m|Checker| success: [['29', '79', '298']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/port-killer@1.0.1/package/index.js
+Line 6	module.exports = port => {
+	let pid = null;
+
+	port = port || null;
+
+	if (!port) {
+		return {
+			message: 'No port provided. Exiting...',
+			error: true
+		};
+	}
+
+	try {
+		pid = execSync(`lsof -t -i:${port}`)
+			.toString()
+			.trim()
+			.split('\n');
+
+		if (pid.length > 0) {
+			try {
+				pid.forEach(proc => execSync(`kill -9 ${proc}`));
+
+				return {
+					message: `Killed process(es) ${pid.join(' ')}`,
+					error: false
+				};
+			} catch (err) {
+				/* istanbul ignore next */
+				return {
+					message: `Unable to kill process(es) ${pid.join(' ')}`,
+					error: true
+				};
+			}
+		}
+	} catch (err) {
+		return {
+			message: `Unable to find a process running on port ${port}`,
+			error: true
+		};
+	}
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/port-killer@1.0.1/package/index.js
+Line 19			pid = execSync(`lsof -t -i:${port}`)
+			.toString()
+			.trim()
+			.split('\n');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+ [0m

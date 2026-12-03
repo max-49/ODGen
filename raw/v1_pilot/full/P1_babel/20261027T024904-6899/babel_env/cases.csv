@@ -1,0 +1,23 @@
+case_id,file,vul_type,flags,role,expected,origin
+W0_authors_os_command,ODGEN:tests/packages/command_injection/os_command.js,os_command,,regression (known-working),vulnerable,authors' bundled test
+P1,P1_await_async_helper.js,os_command,,primary A2 failed case,vulnerable,A2 (unchanged)
+C1,C1_no_await_sync_helper.js,os_command,,matched control,vulnerable,A2 (unchanged)
+P1_babel,P1_await_async_helper.js,os_command,--babel,existing option on primary,vulnerable,A2 (unchanged)
+r4_await_inline,r4_await_inline.js,os_command,,regression (await inline in sink arg),vulnerable,A2 (unchanged)
+r5_new_promise,r5_new_promise.js,os_command,,variant (settled modeled Promise),vulnerable,A2 (unchanged)
+r6_await_untainted,r6_await_untainted_then_sink.js,os_command,,regression (await off taint path),vulnerable,A2 (unchanged)
+r7_promise_no_await,r7_promise_no_await.js,os_command,,safe control (known baseline FP),safe,A2 (unchanged)
+r8_pp_await,r8_pp_await.js,proto_pollution,,variant (other checker),vulnerable,A2 (unchanged)
+r9_pp_noawait,r9_pp_noawait.js,proto_pollution,,regression (other checker no await),vulnerable,A2 (unchanged)
+V1,V1_await_promise_all.js,os_command,,expected limitation (Promise.all unmodeled),vulnerable,A2 (unchanged)
+V1b,V1b_promise_all_then.js,os_command,,A2 loose end (Promise.all no await),vulnerable,A2 (written; first run in A3)
+V1c,V1c_array_no_await.js,os_command,,A2 loose end (array step only),vulnerable,A2 (written; first run in A3)
+N1_promise_resolve,N1_await_promise_resolve.js,os_command,,variant (Promise.resolve operand),vulnerable,A3 new
+N2_then_chain,N2_await_then_chain.js,os_command,,expected limitation (pending .then operand),vulnerable,A3 new
+N3_await_in_try,N3_await_in_try.js,os_command,,variant (try/catch),vulnerable,A3 new (A2 candidates/V_await_in_try.js)
+N4_nested_async,N4_nested_async.js,os_command,,variant (two awaits),vulnerable,A3 new
+N5_code_exec_await,N5_code_exec_await.js,code_exec,,variant (other checker),vulnerable,A3 new
+N5c_code_exec_noawait,N5c_code_exec_noawait.js,code_exec,,matched control for N5,vulnerable,A3 new
+S1_safe_two_awaits,S1_safe_two_awaits.js,os_command,,safe control (false-edge check),safe,A3 new
+S2_safe_overwrite,S2_safe_overwrite.js,os_command,,safe control (false-edge check),safe,A3 new
+SP1_spread_sink,SP1_spread_sink.js,os_command,,regression (AST_YIELD spread gate),vulnerable,A3 new

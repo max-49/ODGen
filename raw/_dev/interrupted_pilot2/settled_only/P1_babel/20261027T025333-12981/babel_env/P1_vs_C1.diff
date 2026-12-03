@@ -1,0 +1,13 @@
+--- P1_await_async_helper.js	2026-10-06 01:16:24.311974324 +0000
++++ C1_no_await_sync_helper.js	2026-10-06 01:16:24.312537947 +0000
+@@ -1,7 +1,7 @@
+-// P1 primary failed case: tainted arg flows through `await` of an async helper into child_process.exec
++// C1 matched control: identical to P1 except the helper is sync and the call is not awaited
+ var cp = require('child_process');
+-async function normalize(name) { return name; }
++function normalize(name) { return name; }
+ module.exports = async function listDir(dir) {
+-  var target = await normalize(dir);
++  var target = normalize(dir);
+   cp.exec('ls ' + target);
+ };

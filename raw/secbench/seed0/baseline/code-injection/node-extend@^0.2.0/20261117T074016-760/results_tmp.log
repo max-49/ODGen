@@ -1,0 +1,728 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$3$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$4$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$5$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$6$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+|checker| success id$7$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+

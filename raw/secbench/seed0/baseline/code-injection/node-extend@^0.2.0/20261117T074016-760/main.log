@@ -1,0 +1,1079 @@
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 1, parent: 17, funcid: 14)
+Current node: 18 AssignmentExpression (line: 1, parent: 17, funcid: 14)
+Current node: 19 MemberExpression (line: 1, parent: 18, funcid: 14)
+Current node: 20 Identifier (line: 1, parent: 19, funcid: 14)
+Current node: 22 Identifier (line: 1, parent: 19, funcid: 14)
+Current node: 23 CallExpression (line: 1, parent: 18, funcid: 14)
+Current node: 25 Identifier (line: 1, parent: 23, funcid: 14)
+Current node: 27 Literal (line: 1, parent: 26, funcid: 14)
+Searching ./lib/extend in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./lib/extend found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Current node: 29 Program (line: 1, parent: 28, funcid: null)
+Make 30 CFG_FUNC_ENTRY Artificial node
+Make 31 CFG_FUNC_EXIT Artificial node
+Current node: 33 VariableDeclaration (line: 1, parent: 32, funcid: 29)
+Current node: 33 VariableDeclarator (line: 1, parent: 32, funcid: 29)
+Current node: 34 Identifier (line: 1, parent: 33, funcid: 29)
+Current node: 36 CallExpression (line: 1, parent: 33, funcid: 29)
+Current node: 38 Identifier (line: 1, parent: 36, funcid: 29)
+Current node: 40 Literal (line: 1, parent: 39, funcid: 29)
+Current node: 41 ExpressionStatement (line: 3, parent: 32, funcid: 29)
+Current node: 41 AssignmentExpression (line: 3, parent: 32, funcid: 29)
+Current node: 42 MemberExpression (line: 3, parent: 41, funcid: 29)
+Current node: 43 Identifier (line: 3, parent: 42, funcid: 29)
+Current node: 45 Identifier (line: 3, parent: 42, funcid: 29)
+Current node: 46 Identifier (line: 3, parent: 41, funcid: 29)
+Current node: 48 FunctionDeclaration (line: 5, parent: 32, funcid: 29)
+Make 49 CFG_FUNC_ENTRY Artificial node
+Make 50 CFG_FUNC_EXIT Artificial node
+Current node: 51 Identifier (line: 5, parent: 48, funcid: 48)
+Current node: 56 Identifier (line: 5, parent: 54, funcid: 48)
+Current node: 60 Identifier (line: 5, parent: 58, funcid: 48)
+Current node: 64 Identifier (line: 5, parent: 62, funcid: 48)
+Current node: 68 Identifier (line: 5, parent: 66, funcid: 48)
+Current node: 70 BlockStatement (line: 5, parent: 48, funcid: 48)
+Current node: 71 VariableDeclaration (line: 7, parent: 70, funcid: 48)
+Current node: 71 VariableDeclarator (line: 7, parent: 70, funcid: 48)
+Current node: 72 Identifier (line: 7, parent: 71, funcid: 48)
+Current node: 74 Identifier (line: 7, parent: 71, funcid: 48)
+Current node: 76 VariableDeclaration (line: 8, parent: 70, funcid: 48)
+Current node: 76 VariableDeclarator (line: 8, parent: 70, funcid: 48)
+Current node: 77 Identifier (line: 8, parent: 76, funcid: 48)
+Current node: 79 Identifier (line: 8, parent: 76, funcid: 48)
+Current node: 81 IfStatement (line: 9, parent: 70, funcid: 48)
+Current node: 83 BinaryExpression (line: 9, parent: 82, funcid: 48)
+Current node: 84 MemberExpression (line: 9, parent: 83, funcid: 48)
+Current node: 85 Identifier (line: 9, parent: 84, funcid: 48)
+Current node: 87 Identifier (line: 9, parent: 84, funcid: 48)
+Current node: 88 Literal (line: 9, parent: 83, funcid: 48)
+Current node: 89 BlockStatement (line: 9, parent: 82, funcid: 48)
+Current node: 90 ThrowStatement (line: 10, parent: 89, funcid: 48)
+Current node: 91 NewExpression (line: 10, parent: 90, funcid: 48)
+Current node: 93 Identifier (line: 10, parent: 91, funcid: 48)
+Current node: 95 Literal (line: 10, parent: 94, funcid: 48)
+Current node: 96 VariableDeclaration (line: 13, parent: 70, funcid: 48)
+Current node: 96 VariableDeclarator (line: 13, parent: 70, funcid: 48)
+Current node: 97 Identifier (line: 13, parent: 96, funcid: 48)
+Current node: 99 Literal (line: 13, parent: 96, funcid: 48)
+Current node: 100 IfStatement (line: 15, parent: 70, funcid: 48)
+Current node: 102 BinaryExpression (line: 15, parent: 101, funcid: 48)
+Current node: 103 MemberExpression (line: 15, parent: 102, funcid: 48)
+Current node: 104 Identifier (line: 15, parent: 103, funcid: 48)
+Current node: 106 Identifier (line: 15, parent: 103, funcid: 48)
+Current node: 107 Literal (line: 15, parent: 102, funcid: 48)
+Current node: 108 BlockStatement (line: 15, parent: 101, funcid: 48)
+Current node: 109 IfStatement (line: 17, parent: 108, funcid: 48)
+Current node: 111 Identifier (line: 17, parent: 110, funcid: 48)
+Current node: 113 BlockStatement (line: 17, parent: 110, funcid: 48)
+Current node: 116 BlockStatement (line: 18, parent: 114, funcid: 48)
+Current node: 117 ExpressionStatement (line: 19, parent: 116, funcid: 48)
+Current node: 117 AssignmentExpression (line: 19, parent: 116, funcid: 48)
+Current node: 118 Identifier (line: 19, parent: 117, funcid: 48)
+Current node: 120 BinaryExpression (line: 19, parent: 117, funcid: 48)
+Current node: 121 BinaryExpression (line: 19, parent: 120, funcid: 48)
+Current node: 122 Literal (line: 19, parent: 121, funcid: 48)
+Current node: 123 CallExpression (line: 19, parent: 121, funcid: 48)
+Current node: 124 Identifier (line: 19, parent: 123, funcid: 48)
+Current node: 126 Identifier (line: 19, parent: 123, funcid: 48)
+Current node: 128 Identifier (line: 19, parent: 127, funcid: 48)
+Current node: 130 Literal (line: 19, parent: 120, funcid: 48)
+Current node: 131 VariableDeclaration (line: 23, parent: 70, funcid: 48)
+Current node: 131 VariableDeclarator (line: 23, parent: 70, funcid: 48)
+Current node: 132 Identifier (line: 23, parent: 131, funcid: 48)
+Current node: 134 CallExpression (line: 23, parent: 131, funcid: 48)
+Current node: 135 Identifier (line: 23, parent: 134, funcid: 48)
+Current node: 137 Identifier (line: 23, parent: 134, funcid: 48)
+Current node: 139 VariableDeclaration (line: 24, parent: 70, funcid: 48)
+Current node: 139 VariableDeclarator (line: 24, parent: 70, funcid: 48)
+Current node: 140 Identifier (line: 24, parent: 139, funcid: 48)
+Current node: 142 Literal (line: 24, parent: 139, funcid: 48)
+Current node: 143 VariableDeclaration (line: 25, parent: 70, funcid: 48)
+Current node: 143 VariableDeclarator (line: 25, parent: 70, funcid: 48)
+Current node: 144 Identifier (line: 25, parent: 143, funcid: 48)
+Current node: 146 CallExpression (line: 25, parent: 143, funcid: 48)
+Current node: 147 Identifier (line: 25, parent: 146, funcid: 48)
+Current node: 149 Identifier (line: 25, parent: 146, funcid: 48)
+Current node: 151 Literal (line: 25, parent: 150, funcid: 48)
+Current node: 152 VariableDeclaration (line: 26, parent: 70, funcid: 48)
+Current node: 152 VariableDeclarator (line: 26, parent: 70, funcid: 48)
+Current node: 153 Identifier (line: 26, parent: 152, funcid: 48)
+Current node: 155 Literal (line: 26, parent: 152, funcid: 48)
+Current node: 156 IfStatement (line: 27, parent: 70, funcid: 48)
+Current node: 158 Identifier (line: 27, parent: 157, funcid: 48)
+Current node: 160 BlockStatement (line: 27, parent: 157, funcid: 48)
+Current node: 161 ExpressionStatement (line: 27, parent: 160, funcid: 48)
+Current node: 161 AssignmentExpression (line: 27, parent: 160, funcid: 48)
+Current node: 162 Identifier (line: 27, parent: 161, funcid: 48)
+Current node: 164 Literal (line: 27, parent: 161, funcid: 48)
+Current node: 167 BlockStatement (line: 27, parent: 165, funcid: 48)
+Current node: 168 ExpressionStatement (line: 27, parent: 167, funcid: 48)
+Current node: 168 AssignmentExpression (line: 27, parent: 167, funcid: 48)
+Current node: 169 Identifier (line: 27, parent: 168, funcid: 48)
+Current node: 171 Literal (line: 27, parent: 168, funcid: 48)
+Current node: 172 ExpressionStatement (line: 28, parent: 70, funcid: 48)
+Current node: 172 AssignmentExpression (line: 28, parent: 70, funcid: 48)
+Current node: 173 Identifier (line: 28, parent: 172, funcid: 48)
+Current node: 175 Literal (line: 28, parent: 172, funcid: 48)
+Current node: 176 VariableDeclaration (line: 29, parent: 70, funcid: 48)
+Current node: 176 VariableDeclarator (line: 29, parent: 70, funcid: 48)
+Current node: 177 Identifier (line: 29, parent: 176, funcid: 48)
+Current node: 179 BinaryExpression (line: 29, parent: 176, funcid: 48)
+Current node: 180 BinaryExpression (line: 29, parent: 179, funcid: 48)
+Current node: 181 Identifier (line: 29, parent: 180, funcid: 48)
+Current node: 183 Identifier (line: 29, parent: 180, funcid: 48)
+Current node: 185 Identifier (line: 29, parent: 179, funcid: 48)
+Current node: 187 ExpressionStatement (line: 30, parent: 70, funcid: 48)
+Current node: 187 CallExpression (line: 30, parent: 70, funcid: 48)
+Current node: 188 Identifier (line: 30, parent: 187, funcid: 48)
+Current node: 190 Identifier (line: 30, parent: 187, funcid: 48)
+Current node: 192 Identifier (line: 30, parent: 191, funcid: 48)
+Current node: 194 VariableDeclaration (line: 31, parent: 70, funcid: 48)
+Current node: 194 VariableDeclarator (line: 31, parent: 70, funcid: 48)
+Current node: 195 Identifier (line: 31, parent: 194, funcid: 48)
+Current node: 197 CallExpression (line: 31, parent: 194, funcid: 48)
+Current node: 199 Identifier (line: 31, parent: 197, funcid: 48)
+Current node: 201 BinaryExpression (line: 31, parent: 200, funcid: 48)
+Current node: 202 BinaryExpression (line: 31, parent: 201, funcid: 48)
+Current node: 203 Literal (line: 31, parent: 202, funcid: 48)
+Current node: 204 Identifier (line: 31, parent: 202, funcid: 48)
+Current node: 206 Literal (line: 31, parent: 201, funcid: 48)
+Current node: 207 VariableDeclaration (line: 32, parent: 70, funcid: 48)
+Current node: 207 VariableDeclarator (line: 32, parent: 70, funcid: 48)
+Current node: 208 Identifier (line: 32, parent: 207, funcid: 48)
+Current node: 210 MemberExpression (line: 32, parent: 207, funcid: 48)
+Current node: 211 Identifier (line: 32, parent: 210, funcid: 48)
+Current node: 213 Identifier (line: 32, parent: 210, funcid: 48)
+Current node: 214 ExpressionStatement (line: 33, parent: 70, funcid: 48)
+Current node: 214 CallExpression (line: 33, parent: 70, funcid: 48)
+Current node: 215 Identifier (line: 33, parent: 214, funcid: 48)
+Current node: 217 Identifier (line: 33, parent: 214, funcid: 48)
+Current node: 219 Identifier (line: 33, parent: 218, funcid: 48)
+Current node: 221 Identifier (line: 33, parent: 218, funcid: 48)
+Current node: 223 ForInStatement (line: 35, parent: 70, funcid: 48)
+Current node: 224 Identifier (line: 35, parent: 223, funcid: 48)
+Current node: 229 BlockStatement (line: 35, parent: 223, funcid: 48)
+Current node: 230 ExpressionStatement (line: 36, parent: 229, funcid: 48)
+Current node: 230 AssignmentExpression (line: 36, parent: 229, funcid: 48)
+Current node: 231 MemberExpression (line: 36, parent: 230, funcid: 48)
+Current node: 232 Identifier (line: 36, parent: 231, funcid: 48)
+Current node: 234 Identifier (line: 36, parent: 231, funcid: 48)
+Current node: 236 MemberExpression (line: 36, parent: 230, funcid: 48)
+Current node: 237 Identifier (line: 36, parent: 236, funcid: 48)
+Current node: 239 Identifier (line: 36, parent: 236, funcid: 48)
+Current node: 241 ForInStatement (line: 39, parent: 70, funcid: 48)
+Current node: 242 Identifier (line: 39, parent: 241, funcid: 48)
+Current node: 247 BlockStatement (line: 39, parent: 241, funcid: 48)
+Current node: 248 ExpressionStatement (line: 40, parent: 247, funcid: 48)
+Current node: 248 AssignmentExpression (line: 40, parent: 247, funcid: 48)
+Current node: 249 MemberExpression (line: 40, parent: 248, funcid: 48)
+Current node: 250 Identifier (line: 40, parent: 249, funcid: 48)
+Current node: 252 Identifier (line: 40, parent: 249, funcid: 48)
+Current node: 254 MemberExpression (line: 40, parent: 248, funcid: 48)
+Current node: 255 Identifier (line: 40, parent: 254, funcid: 48)
+Current node: 257 Identifier (line: 40, parent: 254, funcid: 48)
+Current node: 259 ForInStatement (line: 43, parent: 70, funcid: 48)
+Current node: 260 Identifier (line: 43, parent: 259, funcid: 48)
+Current node: 265 BlockStatement (line: 43, parent: 259, funcid: 48)
+Current node: 266 ExpressionStatement (line: 44, parent: 265, funcid: 48)
+Current node: 266 AssignmentExpression (line: 44, parent: 265, funcid: 48)
+Current node: 267 MemberExpression (line: 44, parent: 266, funcid: 48)
+Current node: 268 MemberExpression (line: 44, parent: 267, funcid: 48)
+Current node: 269 Identifier (line: 44, parent: 268, funcid: 48)
+Current node: 271 Identifier (line: 44, parent: 268, funcid: 48)
+Current node: 272 Identifier (line: 44, parent: 267, funcid: 48)
+Current node: 274 MemberExpression (line: 44, parent: 266, funcid: 48)
+Current node: 275 Identifier (line: 44, parent: 274, funcid: 48)
+Current node: 277 Identifier (line: 44, parent: 274, funcid: 48)
+Current node: 279 ReturnStatement (line: 47, parent: 70, funcid: 48)
+Current node: 280 Identifier (line: 47, parent: 279, funcid: 48)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 48 to 29
+FILE stdin BEGINS
+Declare function stdin as 1444
+FUNCTION 1 stdin STARTS, SCOPE 1461, DECL OBJ 1444, this OBJs ['286'], branches []
+BLOCK 4 STARTS, SCOPE 1472
+Running Line 1 to 1
+Var require handle result -> ['1163']
+	1163: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfad151cc3880>}
+9 handle result: obj_nodes=['1163'], name=require, name_nodes=['1170']
+Running Python function 1163 <function handle_require at 0xfad151cc3880>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js as 1474
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js STARTS, SCOPE 1491, DECL OBJ 1474, this OBJs ['286'], branches []
+BLOCK 17 STARTS, SCOPE 1502
+Running Line 1 to 1
+Var require handle result -> ['1163']
+	1163: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfad151cc3880>}
+24 handle result: obj_nodes=['1163'], name=require, name_nodes=['1170']
+Running Python function 1163 <function handle_require at 0xfad151cc3880>...
+[NodeHandleResult(value_sources=[[]], values=['./lib/extend'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js as 1503
+FUNCTION 29 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js STARTS, SCOPE 1520, DECL OBJ 1503, this OBJs ['286'], branches []
+BLOCK 32 STARTS, SCOPE 1531
+Declare function extend as 1533
+Running Line 1 to 1
+Var require handle result -> ['1163']
+	1163: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfad151cc3880>}
+37 handle result: obj_nodes=['1163'], name=require, name_nodes=['1170']
+Running Python function 1163 <function handle_require at 0xfad151cc3880>...
+[NodeHandleResult(value_sources=[[]], values=['util'])]
+Trying to require package util.
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+CALLS 33 -> 1158 (Line 1 -> Line ?) require
+36 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var util handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+34 handle result: obj_nodes=['1434'], name=util, name_nodes=['1532']
+Right side handling error at statement 33
+Running Line 3 to 3
+Var extend handle result -> ['1533']
+	1533: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'extend', 'parent_scope': '1531'}
+46 handle result: obj_nodes=['1533'], name=extend, name_nodes=['1540']
+Var module handle result -> ['1522']
+	1522: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+43 handle result: obj_nodes=['1522'], name=module, name_nodes=['1521']
+42 handle result: obj_nodes=['1526'], name=module.exports, name_nodes=['1525']
+Running Line 5 to 48
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'name', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+Trying to require package ./lib/extend.
+Run exported function 1533 module.exports
+1555 marked as tainted [3]
+add arg A <- new obj 1555, scope 1549, ast node 54
+1558 marked as tainted [3]
+add arg B <- new obj 1558, scope 1549, ast node 58
+1561 marked as tainted [3]
+add arg as <- new obj 1561, scope 1549, ast node 62
+1564 marked as tainted [3]
+add arg isAargs <- new obj 1564, scope 1549, ast node 66
+FUNCTION 48 extend STARTS, SCOPE 1549, DECL OBJ 1533, this OBJs ['1568'], branches []
+BLOCK 70 STARTS, SCOPE 1570
+Running Line 7 to 7
+Var A handle result -> ['1555']
+	1555: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+74 handle result: obj_nodes=['1555'], name=A, name_nodes=['1554']
+Var ___A___ handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+72 handle result: obj_nodes=['1434'], name=___A___, name_nodes=['1571']
+Running Line 8 to 8
+Var B handle result -> ['1558']
+	1558: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+79 handle result: obj_nodes=['1558'], name=B, name_nodes=['1557']
+Var ___B___ handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+77 handle result: obj_nodes=['1434'], name=___B___, name_nodes=['1572']
+Running Line 9 to 11
+Var arguments handle result -> ['1551']
+	1551: {'export': True, 'labels:label': 'Object', 'type': 'array'}
+85 handle result: obj_nodes=['1551'], name=arguments, name_nodes=['1550']
+84 handle result: obj_nodes=['1567'], name=arguments.length, name_nodes=['1566']
+Check condition arguments.length < 2 result: 0.5 False
+BLOCK 89 STARTS, SCOPE 1582
+Running Line 10 to 10
+Merging branches in If81-f4e604
+Running Line 13 to 13
+Var args handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+97 handle result: obj_nodes=['1434'], name=args, name_nodes=['1573']
+Running Line 15 to 21
+Var arguments handle result -> ['1551']
+	1551: {'export': True, 'labels:label': 'Object', 'type': 'array'}
+104 handle result: obj_nodes=['1551'], name=arguments, name_nodes=['1550']
+103 handle result: obj_nodes=['1567'], name=arguments.length, name_nodes=['1566']
+Check condition arguments.length > 2 result: 0.55 True
+BLOCK 108 STARTS, SCOPE 1588
+Running Line 17 to 20
+Var isAargs handle result -> ['1564']
+	1564: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+111 handle result: obj_nodes=['1564'], name=isAargs, name_nodes=['1563']
+OBJ REACHES 48 -> 111 (Line 5 -> Line 17), by OBJ 1551
+OBJ REACHES 48 -> 111 (Line 5 -> Line 17), by OBJ 1564
+Check condition  result: 0.5 False
+BLOCK 113 STARTS, SCOPE 1589
+BLOCK 116 STARTS, SCOPE 1590
+Running Line 19 to 19
+Var JSON handle result -> ['1235']
+	1235: {'export': False, 'labels:label': 'Object', 'type': 'object'}
+124 handle result: obj_nodes=['1235'], name=JSON, name_nodes=['1234']
+123 handle result: obj_nodes=['1257'], name=JSON.stringify, name_nodes=['1264']
+Var as handle result -> ['1561']
+	1561: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+128 handle result: obj_nodes=['1561'], name=as, name_nodes=['1560']
+Running Python function 1257 <function string_returning_func at 0xfad151b29120>...
+[NodeHandleResult(ast_node='128', name='as', name_nodes=['1560'], obj_nodes=['1561'])]
+Object 1561 tainted(*) CONTRIBUTES TO 1591(*) (Operation: None, Index: 0), tainted: False
+CALLS 117 -> 1252 (Line 19 -> Line ?) JSON.stringify
+123 handle result: obj_nodes=['1591'], name=None, name_nodes=[], used_objs=['1561']
+OBJ REACHES 48 -> 117 (Line 5 -> Line 19), by OBJ 1551
+OBJ REACHES 48 -> 117 (Line 5 -> Line 19), by OBJ 1561
+Var args handle result -> ['1583']
+	1583: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+118 handle result: obj_nodes=['1583'], name=args, name_nodes=['1573']
+Merging branches in If109-cf12b0
+Merging branches in If100-97e782
+Running Line 23 to 23
+Var A handle result -> ['1555']
+	1555: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+135 handle result: obj_nodes=['1555'], name=A, name_nodes=['1554']
+1555 is a wildcard object, creating a wildcard object 1602 for its properties
+1602 marked as tainted 1
+134 handle result: obj_nodes=['1602'], name=A.toString, name_nodes=['1601']
+add arguments[0] <- new obj 1618, scope 1613, ast node 134
+add arguments[1] <- new obj 1620, scope 1613, ast node 134
+add arguments[2] <- new obj 1622, scope 1613, ast node 134
+FUNCTION 1603 ? STARTS, SCOPE 1613, DECL OBJ ?, this OBJs ['1555'], branches []
+CALLS 131 -> 1603 (Line 23 -> Line ?) A.toString
+134 handle result: obj_nodes=['1626'], name=None, name_nodes=[], used_objs=['1555']
+OBJ REACHES 48 -> 131 (Line 5 -> Line 23), by OBJ 1551
+OBJ REACHES 48 -> 131 (Line 5 -> Line 23), by OBJ 1555
+Var s handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+132 handle result: obj_nodes=['1434'], name=s, name_nodes=['1574']
+Running Line 24 to 24
+Var footer handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+140 handle result: obj_nodes=['1434'], name=footer, name_nodes=['1575']
+Running Line 25 to 25
+Var s handle result -> ['1626']
+	1626: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+147 handle result: obj_nodes=['1626'], name=s, name_nodes=['1574']
+Cannot find "direct" property, going into __proto__ ['303']...
+  s.__proto__.match
+Cannot find "direct" property, going into __proto__ ['288']...
+  s.__proto__.__proto__.match
+1626 is a wildcard object, creating a wildcard object 1635 for its properties
+1635 marked as tainted 1
+146 handle result: obj_nodes=['1635'], name=s.match, name_nodes=['1634']
+add arg arguments[0] <- ['1636'], scope 1648
+add arguments[1] <- new obj 1654, scope 1648, ast node 146
+add arguments[2] <- new obj 1656, scope 1648, ast node 146
+FUNCTION 1638 ? STARTS, SCOPE 1648, DECL OBJ ?, this OBJs ['1626'], branches []
+CALLS 143 -> 1638 (Line 25 -> Line ?) s.match
+146 handle result: obj_nodes=['1660'], name=None, name_nodes=[], used_objs=['1636', '1626']
+OBJ REACHES 131 -> 143 (Line 23 -> Line 25), by OBJ 1626
+Var header handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+144 handle result: obj_nodes=['1434'], name=header, name_nodes=['1576']
+Running Line 26 to 26
+Var e handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+153 handle result: obj_nodes=['1434'], name=e, name_nodes=['1577']
+Running Line 27 to 27
+Var isAargs handle result -> ['1564']
+	1564: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+158 handle result: obj_nodes=['1564'], name=isAargs, name_nodes=['1563']
+OBJ REACHES 48 -> 158 (Line 5 -> Line 27), by OBJ 1551
+OBJ REACHES 48 -> 158 (Line 5 -> Line 27), by OBJ 1564
+Check condition  result: 0.5 False
+BLOCK 160 STARTS, SCOPE 1668
+Running Line 27 to 27
+Var e handle result -> ['1663']
+	1663: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+162 handle result: obj_nodes=['1663'], name=e, name_nodes=['1577']
+161 handle result: obj_nodes=['1674'], name=None, name_nodes=[], used_objs=['1663', '1669']
+OBJ REACHES 152 -> 161 (Line 26 -> Line 27), by OBJ 1663
+BLOCK 167 STARTS, SCOPE 1679
+Running Line 27 to 27
+Var e handle result -> ['1663']
+	1663: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+169 handle result: obj_nodes=['1663'], name=e, name_nodes=['1577']
+168 handle result: obj_nodes=['1685'], name=None, name_nodes=[], used_objs=['1680', '1663']
+OBJ REACHES 152 -> 168 (Line 26 -> Line 27), by OBJ 1663
+Merging branches in If156-36c3ed
+Running Line 28 to 28
+Var e handle result -> ['1674', '1685']
+	1674: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '___B___.apply(this,arguments);'}
+	1685: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '___B___.apply(this);'}
+173 handle result: obj_nodes=['1674', '1685'], name=e, name_nodes=['1577']
+172 handle result: obj_nodes=['1695', '1700'], name=None, name_nodes=[], used_objs=['1674', '1690', '1685']
+OBJ REACHES 161 -> 172 (Line 27 -> Line 28), by OBJ 1674
+OBJ REACHES 168 -> 172 (Line 27 -> Line 28), by OBJ 1685
+Running Line 29 to 29
+Var header handle result -> ['1660']
+	1660: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+181 handle result: obj_nodes=['1660'], name=header, name_nodes=['1576']
+Var e handle result -> ['1700', '1695']
+	1700: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '___B___.apply(this);___A___.apply(this,arguments)'}
+	1695: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '___B___.apply(this,arguments);___A___.apply(this,arguments)'}
+183 handle result: obj_nodes=['1700', '1695'], name=e, name_nodes=['1577']
+OBJ REACHES 172 -> 176 (Line 28 -> Line 29), by OBJ 1700
+OBJ REACHES 143 -> 176 (Line 25 -> Line 29), by OBJ 1660
+OBJ REACHES 172 -> 176 (Line 28 -> Line 29), by OBJ 1695
+Var footer handle result -> ['1629']
+	1629: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '}'}
+185 handle result: obj_nodes=['1629'], name=footer, name_nodes=['1575']
+OBJ REACHES 139 -> 176 (Line 24 -> Line 29), by OBJ 1629
+Var ss handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+177 handle result: obj_nodes=['1434'], name=ss, name_nodes=['1578']
+Running Line 30 to 30
+Var console handle result -> ['1173']
+	1173: {'export': False, 'labels:label': 'Object', 'type': 'object'}
+188 handle result: obj_nodes=['1173'], name=console, name_nodes=['1172']
+187 handle result: obj_nodes=['1182'], name=console.log, name_nodes=['1189']
+Var args handle result -> ['1596', '1583']
+	1596: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	1583: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+192 handle result: obj_nodes=['1596', '1583'], name=args, name_nodes=['1573']
+Running Python function 1182 <function console_log at 0xfad151b29440>...
+[NodeHandleResult(ast_node='192', name='args', name_nodes=['1573'], obj_nodes=['1596', '1583'])]
+Argument 0 values: 1596: *, 1583: 
+CALLS 187 -> 1177 (Line 30 -> Line ?) console.log
+187 handle result: obj_nodes=['1434'], name=None, name_nodes=[], used_objs=['1596', '1583']
+OBJ REACHES 117 -> 187 (Line 19 -> Line 30), by OBJ 1596
+OBJ REACHES 96 -> 187 (Line 13 -> Line 30), by OBJ 1583
+Running Line 31 to 31
+Name node eval not found, create name node
+Var eval handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+198 handle result: obj_nodes=['1434'], name=eval, name_nodes=['1710']
+Var ss handle result -> ['1705']
+	1705: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+204 handle result: obj_nodes=['1705'], name=ss, name_nodes=['1578']
+OBJ REACHES 176 -> 194 (Line 29 -> Line 31), by OBJ 1705
+add arg arguments[0] <- ['1728'], scope 1723
+add arguments[1] <- new obj 1734, scope 1723, ast node 197
+add arguments[2] <- new obj 1736, scope 1723, ast node 197
+FUNCTION 1711 {anonymous} STARTS, SCOPE 1723, DECL OBJ 1716, this OBJs ['286'], branches []
+CALLS 194 -> 1711 (Line 31 -> Line ?) eval
+197 handle result: obj_nodes=['1740'], name=None, name_nodes=[]
+Var nn handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+195 handle result: obj_nodes=['1434'], name=nn, name_nodes=['1579']
+Running Line 32 to 32
+Var A handle result -> ['1555']
+	1555: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+211 handle result: obj_nodes=['1555'], name=A, name_nodes=['1554']
+Add prop name node A.prototype (1555->1743)
+210 handle result: obj_nodes=['1602'], name=A.prototype, name_nodes=['1601', '1743']
+Var ap handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+208 handle result: obj_nodes=['1434'], name=ap, name_nodes=['1580']
+Running Line 33 to 33
+Var util handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+215 handle result: obj_nodes=['1434'], name=util, name_nodes=['1532']
+PARENT OBJ util NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['303']...
+  util.__proto__.inherits
+Cannot find "direct" property, going into __proto__ ['288']...
+  util.__proto__.__proto__.inherits
+1744 is a wildcard object, creating a wildcard object 1748 for its properties
+214 handle result: obj_nodes=['1748'], name=util.inherits, name_nodes=['1747']
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+219 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+Var B handle result -> ['1558']
+	1558: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+221 handle result: obj_nodes=['1558'], name=B, name_nodes=['1557']
+add arg arguments[0] <- ['1740'], scope 1759
+add arg arguments[1] <- ['1558'], scope 1759
+add arguments[2] <- new obj 1766, scope 1759, ast node 214
+FUNCTION 1749 ? STARTS, SCOPE 1759, DECL OBJ ?, this OBJs ['1434'], branches []
+CALLS 214 -> 1749 (Line 33 -> Line ?) util.inherits
+214 handle result: obj_nodes=['1770'], name=None, name_nodes=[], used_objs=['1434', '1740', '1558']
+OBJ REACHES 194 -> 214 (Line 31 -> Line 33), by OBJ 1740
+OBJ REACHES 48 -> 214 (Line 5 -> Line 33), by OBJ 1558
+OBJ REACHES 48 -> 214 (Line 5 -> Line 33), by OBJ 1551
+Running Line 35 to 37
+Var B handle result -> ['1558']
+	1558: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+224 handle result: obj_nodes=['1558'], name=B, name_nodes=['1557']
+Var k handle result -> ['1434']
+	1434: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+227 handle result: obj_nodes=['1434'], name=k, name_nodes=['1581']
+1558 is a wildcard object.
+For-in loop variables: k: 1774: * from obj 1558
+BLOCK 229 STARTS, SCOPE 1779
+Running Line 36 to 36
+Var B handle result -> ['1558']
+	1558: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+237 handle result: obj_nodes=['1558'], name=B, name_nodes=['1557']
+Var k handle result -> ['1774']
+	1774: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+239 handle result: obj_nodes=['1774'], name=k, name_nodes=['1581']
+prop name is wildcard, fetch all the name nodes
+fetch res set()
+1558 is a wildcard object, creating a wildcard object 1781 for its properties
+1781 marked as tainted 1
+236 handle result: obj_nodes=['1781'], name=B.*, name_nodes=['1780'], name_tainted=True
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+232 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+Var k handle result -> ['1774']
+	1774: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+234 handle result: obj_nodes=['1774'], name=k, name_nodes=['1581']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1742', '1741'}
+1740 is a wildcard object, creating a wildcard object 1783 for its properties
+231 handle result: obj_nodes=['1783', '301', '303'], name=nn.*, name_nodes=['1742', '1741', '1782'], name_tainted=True
+For-in loop 223 finished
+Running Line 39 to 41
+Var A handle result -> ['1555']
+	1555: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+242 handle result: obj_nodes=['1555'], name=A, name_nodes=['1554']
+Var k handle result -> ['1774']
+	1774: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+245 handle result: obj_nodes=['1774'], name=k, name_nodes=['1581']
+1555 is a wildcard object.
+For-in loop variables: k: 1785: * from obj 1555
+BLOCK 247 STARTS, SCOPE 1790
+Running Line 40 to 40
+Var A handle result -> ['1555']
+	1555: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+255 handle result: obj_nodes=['1555'], name=A, name_nodes=['1554']
+Var k handle result -> ['1785']
+	1785: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+257 handle result: obj_nodes=['1785'], name=k, name_nodes=['1581']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1601', '1743'}
+254 handle result: obj_nodes=['1602'], name=A.*, name_nodes=['1601', '1743'], name_tainted=True
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+250 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+Var k handle result -> ['1785']
+	1785: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+252 handle result: obj_nodes=['1785'], name=k, name_nodes=['1581']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1742', '1741', '1782'}
+249 handle result: obj_nodes=['1781'], name=nn.*, name_nodes=['1742', '1741', '1782'], name_tainted=True
+For-in loop variables: k: 1791: prototype from obj 1555
+BLOCK 247 STARTS, SCOPE 1796
+Running Line 40 to 40
+Var A handle result -> ['1555']
+	1555: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+255 handle result: obj_nodes=['1555'], name=A, name_nodes=['1554']
+Var k handle result -> ['1791']
+	1791: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'prototype', 'tainted': True}
+257 handle result: obj_nodes=['1791'], name=k, name_nodes=['1581']
+254 handle result: obj_nodes=['1602'], name=A.prototype, name_nodes=['1601', '1743'], name_tainted=True
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+250 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+Var k handle result -> ['1791']
+	1791: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'prototype', 'tainted': True}
+252 handle result: obj_nodes=['1791'], name=k, name_nodes=['1581']
+Cannot find "direct" property, going into __proto__ ['1602']...
+  nn.__proto__.prototype
+__proto__ 1602 is tainted.
+1602 is a wildcard object, creating a wildcard object 1798 for its properties
+1798 marked as tainted 1
+prototype found in prototype chain
+prototype found in prototype chain
+249 handle result: obj_nodes=['1602', '1609', '1798'], name=nn.prototype, name_nodes=['1797', '1608', '1782'], name_tainted=True
+For-in loop 241 finished
+Running Line 43 to 45
+Var ap handle result -> ['1602']
+	1602: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+260 handle result: obj_nodes=['1602'], name=ap, name_nodes=['1580']
+Var k handle result -> ['1791']
+	1791: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'prototype', 'tainted': True}
+263 handle result: obj_nodes=['1791'], name=k, name_nodes=['1581']
+1602 is a wildcard object.
+For-in loop variables: k: 1800: * from obj 1602
+BLOCK 265 STARTS, SCOPE 1805
+Running Line 44 to 44
+Var ap handle result -> ['1602']
+	1602: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+275 handle result: obj_nodes=['1602'], name=ap, name_nodes=['1580']
+Var k handle result -> ['1800']
+	1800: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+277 handle result: obj_nodes=['1800'], name=k, name_nodes=['1581']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1797', '1608', '1612'}
+274 handle result: obj_nodes=['314', '1602'], name=ap.*, name_nodes=['1797', '1608', '1612'], name_tainted=True
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+269 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+Cannot find "direct" property, going into __proto__ ['1602']...
+  nn.__proto__.prototype
+__proto__ 1602 is tainted.
+prototype found in prototype chain
+prototype found in prototype chain
+268 handle result: obj_nodes=['1602'], name=nn.prototype, name_nodes=['1797', '1608', '1782']
+Var k handle result -> ['1800']
+	1800: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+272 handle result: obj_nodes=['1800'], name=k, name_nodes=['1581']
+prop name is wildcard, fetch all the name nodes
+fetch res {'1797', '1608', '1612'}
+267 handle result: obj_nodes=['314', '1602'], name=nn.prototype.*, name_nodes=['1797', '1608', '1612'], name_tainted=True
+For-in loop variables: k: 1806: __proto__ from obj 1602
+BLOCK 265 STARTS, SCOPE 1811
+Running Line 44 to 44
+Var ap handle result -> ['1602']
+	1602: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+275 handle result: obj_nodes=['1602'], name=ap, name_nodes=['1580']
+Var k handle result -> ['1806']
+	1806: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '__proto__', 'tainted': True}
+277 handle result: obj_nodes=['1806'], name=k, name_nodes=['1581']
+274 handle result: obj_nodes=['314', '1602'], name=ap.__proto__, name_nodes=['1797', '1612'], name_tainted=True
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+269 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+Cannot find "direct" property, going into __proto__ ['1602']...
+  nn.__proto__.prototype
+__proto__ 1602 is tainted.
+prototype found in prototype chain
+prototype found in prototype chain
+268 handle result: obj_nodes=['314', '1602'], name=nn.prototype, name_nodes=['1797', '1608', '1782']
+Var k handle result -> ['1806']
+	1806: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '__proto__', 'tainted': True}
+272 handle result: obj_nodes=['1806'], name=k, name_nodes=['1581']
+267 handle result: obj_nodes=['1602', '314', '303'], name=nn.prototype.__proto__, name_nodes=['318', '1797', '1612'], name_tainted=True
+For-in loop variables: k: 1812: prototype from obj 1602
+BLOCK 265 STARTS, SCOPE 1817
+Running Line 44 to 44
+Var ap handle result -> ['1602']
+	1602: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+275 handle result: obj_nodes=['1602'], name=ap, name_nodes=['1580']
+Var k handle result -> ['1812']
+	1812: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'prototype', 'tainted': True}
+277 handle result: obj_nodes=['1812'], name=k, name_nodes=['1581']
+274 handle result: obj_nodes=['314', '1602'], name=ap.prototype, name_nodes=['1797', '1608'], name_tainted=True
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+269 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+Cannot find "direct" property, going into __proto__ ['1602']...
+  nn.__proto__.prototype
+__proto__ 1602 is tainted.
+prototype found in prototype chain
+prototype found in prototype chain
+268 handle result: obj_nodes=['314', '1602'], name=nn.prototype, name_nodes=['1797', '1608', '1782']
+Var k handle result -> ['1812']
+	1812: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'prototype', 'tainted': True}
+272 handle result: obj_nodes=['1812'], name=k, name_nodes=['1581']
+__proto__ ['314', '1602'] and parent 314 have intersection
+Trying to add prop name node under 314
+267 handle result: obj_nodes=['314', '1602'], name=nn.prototype.prototype, name_nodes=['1797', '1608'], name_tainted=True
+For-in loop 259 finished
+Running Line 47 to 47
+Var nn handle result -> ['1740']
+	1740: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+280 handle result: obj_nodes=['1740'], name=nn, name_nodes=['1579']
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+code_exec successfully found in stdin at module.exports(A,B,as,isAargs)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+CALLS 18 -> 1158 (Line 1 -> Line ?) require
+23 handle result: obj_nodes=['1533'], name=None, name_nodes=[]
+Left side handling error at statement 18
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/index.js.
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+CALLS 5 -> 1158 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1497'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 5	function extend(A,B,as,isAargs){
+
+	var ___A___ = A;
+	var ___B___ = B;
+	if(arguments.length < 2){
+		throw new Error('arguments is error!');
+	}
+
+	var args = "";
+
+	if(arguments.length > 2){
+
+	  if(isAargs){
+	  }else{
+		args = 'var args = '+JSON.stringify(as)+';';
+	  }
+	}
+
+	var s = A.toString();
+	var footer = '}'
+	var header = s.match(/^(function)(.)*{/gi);
+	var e = '';
+	if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+	e+='___A___.apply(this,arguments)';
+	var ss  =  header+e+footer
+	console.log(args)
+	var nn = eval('('+ss+')');
+	var ap = A.prototype;
+	util.inherits(nn,B);
+
+	for(var k in B){
+		nn[k] = B[k];
+	}
+
+	for(var k in A){
+		nn[k] = A[k];
+	}
+	
+	for(var k in ap){
+		nn.prototype[k] = ap[k];
+	}
+
+	return nn;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 23		var s = A.toString();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 25		var header = s.match(/^(function)(.)*{/gi);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 26		var e = '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 27		if(isAargs){e += '___B___.apply(this,arguments);'}else{e += '___B___.apply(this);';}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 28		e+='___A___.apply(this,arguments)';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 24		var footer = '}'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 29		var ss  =  header+e+footer
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-extend@^0.2.0/package/lib/extend.js
+Line 31		var nn = eval('('+ss+')');
+

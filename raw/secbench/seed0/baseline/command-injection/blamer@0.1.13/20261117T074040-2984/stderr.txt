@@ -1,0 +1,780 @@
+[92m|Checker| success: [['310', '346', '387', '945'], ['310', '387', '945'], ['331', '387', '945']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 21	  var realFile = path.basename(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 20	  args = typeof args === 'string' ? args : '-w';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['310', '346', '387', '945'], ['310', '387', '945'], ['331', '387', '945']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 21	  var realFile = path.basename(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 20	  args = typeof args === 'string' ? args : '-w';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['310', '346', '387', '945'], ['310', '387', '945'], ['331', '387', '945']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 21	  var realFile = path.basename(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 20	  args = typeof args === 'string' ? args : '-w';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['310', '346', '387', '945'], ['310', '387', '945'], ['331', '387', '945']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 21	  var realFile = path.basename(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 20	  args = typeof args === 'string' ? args : '-w';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['310', '346', '387', '945'], ['310', '387', '945'], ['331', '387', '945']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 21	  var realFile = path.basename(file);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 19	module.exports = function(file, args) {
+  args = typeof args === 'string' ? args : '-w';
+  var realFile = path.basename(file);
+  var cwd = path.dirname(file);
+  return new Promise(function(resolve, reject) {
+    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+  });
+
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 20	  args = typeof args === 'string' ? args : '-w';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/blamer@0.1.13/package/src/vcs/git.js
+Line 24	    exec('git blame ' + args + ' ' + realFile, {
+      cwd: cwd,
+      maxBuffer: 1024 * 1024
+    }, function(error, stdout, stderr) {
+      var result = {},
+        lines, res = {};
+      if (error) {
+        reject({
+          error: error,
+          message: stderr
+        });
+      } else {
+        lines = stdout.split("\n");
+        lines.forEach(function(line) {
+          if (line !== '') {
+            line = convertStringToObject(line);
+            result[line.line] = line;
+          }
+        });
+        res[file] = result;
+        resolve(res);
+      }
+    });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

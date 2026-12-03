@@ -1,0 +1,147 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 26	const get = (repo) => new Promise((resolve, reject) => {
+	lsRemoteTags(repo)
+		.then((tags) => resolve(parseTags(tags)))
+		.catch(reject);
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 32	const latest = (repo) => new Promise((resolve, reject) => {
+	get(repo)
+		.then((tags) => resolve(tags.entries().next().value))
+		.catch(reject);
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 4	const lsRemoteTags = (repo) => new Promise((resolve, reject) => {
+	exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 26	const get = (repo) => new Promise((resolve, reject) => {
+	lsRemoteTags(repo)
+		.then((tags) => resolve(parseTags(tags)))
+		.catch(reject);
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 32	const latest = (repo) => new Promise((resolve, reject) => {
+	get(repo)
+		.then((tags) => resolve(tags.entries().next().value))
+		.catch(reject);
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 4	const lsRemoteTags = (repo) => new Promise((resolve, reject) => {
+	exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 26	const get = (repo) => new Promise((resolve, reject) => {
+	lsRemoteTags(repo)
+		.then((tags) => resolve(parseTags(tags)))
+		.catch(reject);
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$1$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 32	const latest = (repo) => new Promise((resolve, reject) => {
+	get(repo)
+		.then((tags) => resolve(tags.entries().next().value))
+		.catch(reject);
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$2$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 4	const lsRemoteTags = (repo) => new Promise((resolve, reject) => {
+	exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/git-tags-remote@1.0.2/package/index.js
+Line 5		exec(`git ls-remote --tags ${repo}`, (error, stdout, stderr) => {
+		if (stderr) reject(new Error(stderr));
+		resolve(stdout.toString().trim());
+	});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+

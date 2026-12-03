@@ -1,0 +1,72 @@
+run_all start=2026-10-27T02:56:24Z N=3 CONFIGS=off host=Linux aarch64
+[off] W0 authors' tests: Ran 6 tests in 3.869s OK 
+[off] W0_authors_os_command [os_command] -> DETECTED (ok) raw/off/W0_authors_os_command/20261027T025628-147
+[off] W0_authors_os_command [os_command] -> DETECTED (ok) raw/off/W0_authors_os_command/20261027T025628-230
+[off] W0_authors_os_command [os_command] -> DETECTED (ok) raw/off/W0_authors_os_command/20261027T025629-313
+[off] P1 [os_command] -> NOT_DETECTED (ok) raw/off/P1/20261027T025629-397
+[off] P1 [os_command] -> NOT_DETECTED (ok) raw/off/P1/20261027T025630-479
+[off] P1 [os_command] -> NOT_DETECTED (ok) raw/off/P1/20261027T025630-561
+[off] C1 [os_command] -> DETECTED (ok) raw/off/C1/20261027T025630-644
+[off] C1 [os_command] -> DETECTED (ok) raw/off/C1/20261027T025631-727
+[off] C1 [os_command] -> DETECTED (ok) raw/off/C1/20261027T025631-810
+[off] P1_babel [os_command --babel] -> NOT_DETECTED (ok) raw/off/P1_babel/20261027T025632-894
+[off] P1_babel [os_command --babel] -> NOT_DETECTED (ok) raw/off/P1_babel/20261027T025634-1005
+[off] P1_babel [os_command --babel] -> NOT_DETECTED (ok) raw/off/P1_babel/20261027T025637-1116
+[off] r4_await_inline [os_command] -> DETECTED (ok) raw/off/r4_await_inline/20261027T025640-1228
+[off] r4_await_inline [os_command] -> DETECTED (ok) raw/off/r4_await_inline/20261027T025641-1311
+[off] r4_await_inline [os_command] -> DETECTED (ok) raw/off/r4_await_inline/20261027T025641-1394
+[off] r5_new_promise [os_command] -> NOT_DETECTED (ok) raw/off/r5_new_promise/20261027T025642-1478
+[off] r5_new_promise [os_command] -> NOT_DETECTED (ok) raw/off/r5_new_promise/20261027T025642-1560
+[off] r5_new_promise [os_command] -> NOT_DETECTED (ok) raw/off/r5_new_promise/20261027T025642-1642
+[off] r6_await_untainted [os_command] -> DETECTED (ok) raw/off/r6_await_untainted/20261027T025643-1725
+[off] r6_await_untainted [os_command] -> DETECTED (ok) raw/off/r6_await_untainted/20261027T025643-1808
+[off] r6_await_untainted [os_command] -> DETECTED (ok) raw/off/r6_await_untainted/20261027T025644-1891
+[off] r7_promise_no_await [os_command] -> DETECTED (ok) raw/off/r7_promise_no_await/20261027T025644-1975
+[off] r7_promise_no_await [os_command] -> DETECTED (ok) raw/off/r7_promise_no_await/20261027T025645-2058
+[off] r7_promise_no_await [os_command] -> DETECTED (ok) raw/off/r7_promise_no_await/20261027T025645-2141
+[off] r8_pp_await [proto_pollution] -> NOT_DETECTED (ok) raw/off/r8_pp_await/20261027T025645-2225
+[off] r8_pp_await [proto_pollution] -> NOT_DETECTED (ok) raw/off/r8_pp_await/20261027T025646-2317
+[off] r8_pp_await [proto_pollution] -> NOT_DETECTED (ok) raw/off/r8_pp_await/20261027T025646-2409
+[off] r9_pp_noawait [proto_pollution] -> DETECTED (ok) raw/off/r9_pp_noawait/20261027T025647-2502
+[off] r9_pp_noawait [proto_pollution] -> DETECTED (ok) raw/off/r9_pp_noawait/20261027T025647-2586
+[off] r9_pp_noawait [proto_pollution] -> DETECTED (ok) raw/off/r9_pp_noawait/20261027T025647-2670
+[off] V1 [os_command] -> NOT_DETECTED (ok) raw/off/V1/20261027T025648-2755
+[off] V1 [os_command] -> NOT_DETECTED (ok) raw/off/V1/20261027T025648-2837
+[off] V1 [os_command] -> NOT_DETECTED (ok) raw/off/V1/20261027T025648-2919
+[off] V1b [os_command] -> NOT_DETECTED (ok) raw/off/V1b/20261027T025649-3002
+[off] V1b [os_command] -> NOT_DETECTED (ok) raw/off/V1b/20261027T025649-3084
+[off] V1b [os_command] -> NOT_DETECTED (ok) raw/off/V1b/20261027T025650-3166
+[off] V1c [os_command] -> DETECTED (ok) raw/off/V1c/20261027T025650-3249
+[off] V1c [os_command] -> DETECTED (ok) raw/off/V1c/20261027T025650-3332
+[off] V1c [os_command] -> DETECTED (ok) raw/off/V1c/20261027T025651-3415
+[off] N1_promise_resolve [os_command] -> NOT_DETECTED (ok) raw/off/N1_promise_resolve/20261027T025651-3499
+[off] N1_promise_resolve [os_command] -> NOT_DETECTED (ok) raw/off/N1_promise_resolve/20261027T025652-3581
+[off] N1_promise_resolve [os_command] -> NOT_DETECTED (ok) raw/off/N1_promise_resolve/20261027T025652-3663
+[off] N2_then_chain [os_command] -> NOT_DETECTED (ok) raw/off/N2_then_chain/20261027T025652-3746
+[off] N2_then_chain [os_command] -> NOT_DETECTED (ok) raw/off/N2_then_chain/20261027T025653-3828
+[off] N2_then_chain [os_command] -> NOT_DETECTED (ok) raw/off/N2_then_chain/20261027T025653-3910
+[off] N3_await_in_try [os_command] -> NOT_DETECTED (ok) raw/off/N3_await_in_try/20261027T025654-3993
+[off] N3_await_in_try [os_command] -> NOT_DETECTED (ok) raw/off/N3_await_in_try/20261027T025654-4075
+[off] N3_await_in_try [os_command] -> NOT_DETECTED (ok) raw/off/N3_await_in_try/20261027T025654-4157
+[off] N4_nested_async [os_command] -> NOT_DETECTED (ok) raw/off/N4_nested_async/20261027T025655-4240
+[off] N4_nested_async [os_command] -> NOT_DETECTED (ok) raw/off/N4_nested_async/20261027T025655-4322
+[off] N4_nested_async [os_command] -> NOT_DETECTED (ok) raw/off/N4_nested_async/20261027T025656-4404
+[off] N5_code_exec_await [code_exec] -> NOT_DETECTED (ok) raw/off/N5_code_exec_await/20261027T025656-4487
+[off] N5_code_exec_await [code_exec] -> NOT_DETECTED (ok) raw/off/N5_code_exec_await/20261027T025656-4569
+[off] N5_code_exec_await [code_exec] -> NOT_DETECTED (ok) raw/off/N5_code_exec_await/20261027T025657-4651
+[off] N5c_code_exec_noawait [code_exec] -> DETECTED (ok) raw/off/N5c_code_exec_noawait/20261027T025657-4734
+[off] N5c_code_exec_noawait [code_exec] -> DETECTED (ok) raw/off/N5c_code_exec_noawait/20261027T025657-4817
+[off] N5c_code_exec_noawait [code_exec] -> DETECTED (ok) raw/off/N5c_code_exec_noawait/20261027T025658-4900
+[off] S1_safe_two_awaits [os_command] -> NOT_DETECTED (ok) raw/off/S1_safe_two_awaits/20261027T025658-4984
+[off] S1_safe_two_awaits [os_command] -> NOT_DETECTED (ok) raw/off/S1_safe_two_awaits/20261027T025659-5066
+[off] S1_safe_two_awaits [os_command] -> NOT_DETECTED (ok) raw/off/S1_safe_two_awaits/20261027T025659-5148
+[off] S2_safe_overwrite [os_command] -> NOT_DETECTED (ok) raw/off/S2_safe_overwrite/20261027T025659-5231
+[off] S2_safe_overwrite [os_command] -> NOT_DETECTED (ok) raw/off/S2_safe_overwrite/20261027T025700-5313
+[off] S2_safe_overwrite [os_command] -> NOT_DETECTED (ok) raw/off/S2_safe_overwrite/20261027T025700-5395
+[off] SP1_spread_sink [os_command] -> NOT_DETECTED (ok) raw/off/SP1_spread_sink/20261027T025701-5478
+[off] SP1_spread_sink [os_command] -> NOT_DETECTED (ok) raw/off/SP1_spread_sink/20261027T025701-5560
+[off] SP1_spread_sink [os_command] -> NOT_DETECTED (ok) raw/off/SP1_spread_sink/20261027T025701-5642
+[off] N2s_then_chain_safe [os_command] -> NOT_DETECTED (ok) raw/off/N2s_then_chain_safe/20261027T025702-5725
+[off] N2s_then_chain_safe [os_command] -> NOT_DETECTED (ok) raw/off/N2s_then_chain_safe/20261027T025702-5807
+[off] N2s_then_chain_safe [os_command] -> NOT_DETECTED (ok) raw/off/N2s_then_chain_safe/20261027T025703-5889
+run_all end=2026-10-27T02:57:03Z

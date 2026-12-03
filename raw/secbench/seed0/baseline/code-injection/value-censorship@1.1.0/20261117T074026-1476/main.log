@@ -1,0 +1,830 @@
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 1, parent: 17, funcid: 14)
+Current node: 18 Literal (line: 1, parent: 17, funcid: 14)
+Current node: 19 VariableDeclaration (line: 3, parent: 17, funcid: 14)
+Current node: 19 VariableDeclarator (line: 3, parent: 17, funcid: 14)
+Current node: 20 Identifier (line: 3, parent: 19, funcid: 14)
+Current node: 22 CallExpression (line: 3, parent: 19, funcid: 14)
+Current node: 24 Identifier (line: 3, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 3, parent: 25, funcid: 14)
+Searching estraverse in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package estraverse not found.
+Current node: 27 VariableDeclaration (line: 4, parent: 17, funcid: 14)
+Current node: 27 VariableDeclarator (line: 4, parent: 17, funcid: 14)
+Current node: 28 Identifier (line: 4, parent: 27, funcid: 14)
+Current node: 30 CallExpression (line: 4, parent: 27, funcid: 14)
+Current node: 32 Identifier (line: 4, parent: 30, funcid: 14)
+Current node: 34 Literal (line: 4, parent: 33, funcid: 14)
+Searching acorn in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package acorn not found.
+Current node: 35 VariableDeclaration (line: 5, parent: 17, funcid: 14)
+Current node: 35 VariableDeclarator (line: 5, parent: 17, funcid: 14)
+Current node: 36 Identifier (line: 5, parent: 35, funcid: 14)
+Current node: 38 CallExpression (line: 5, parent: 35, funcid: 14)
+Current node: 40 Identifier (line: 5, parent: 38, funcid: 14)
+Current node: 42 Literal (line: 5, parent: 41, funcid: 14)
+Searching escodegen in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package escodegen not found.
+Current node: 43 VariableDeclaration (line: 6, parent: 17, funcid: 14)
+Current node: 43 VariableDeclarator (line: 6, parent: 17, funcid: 14)
+Current node: 44 Identifier (line: 6, parent: 43, funcid: 14)
+Current node: 46 CallExpression (line: 6, parent: 43, funcid: 14)
+Current node: 48 Identifier (line: 6, parent: 46, funcid: 14)
+Current node: 50 Literal (line: 6, parent: 49, funcid: 14)
+Searching ./censorfn in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./censorfn found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/censorfn.js
+Current node: 51 ClassDeclaration (line: 8, parent: 17, funcid: 14)
+Current node: 52 Identifier (line: 8, parent: 51, funcid: 14)
+Current node: 55 Identifier (line: 8, parent: 54, funcid: 14)
+Current node: 57 ClassBody (line: 8, parent: 51, funcid: 14)
+Make 58 CFG_FUNC_ENTRY Artificial node
+Make 59 CFG_FUNC_EXIT Artificial node
+Current node: 61 FunctionDeclaration (line: 10, parent: 17, funcid: 14)
+Make 62 CFG_FUNC_ENTRY Artificial node
+Make 63 CFG_FUNC_EXIT Artificial node
+Current node: 64 Identifier (line: 10, parent: 61, funcid: 61)
+Current node: 69 Identifier (line: 10, parent: 67, funcid: 61)
+Current node: 71 BlockStatement (line: 10, parent: 61, funcid: 61)
+Current node: 72 ReturnStatement (line: 11, parent: 71, funcid: 61)
+Current node: 73 ObjectExpression (line: 11, parent: 72, funcid: 61)
+Current node: 74 Property (line: 12, parent: 73, funcid: 61)
+Current node: 75 Literal (line: 12, parent: 74, funcid: 61)
+Current node: 76 Identifier (line: 12, parent: 74, funcid: 61)
+Current node: 77 Property (line: 13, parent: 73, funcid: 61)
+Current node: 78 ObjectExpression (line: 13, parent: 77, funcid: 61)
+Current node: 79 Property (line: 14, parent: 78, funcid: 61)
+Current node: 80 Literal (line: 14, parent: 79, funcid: 61)
+Current node: 81 Identifier (line: 14, parent: 79, funcid: 61)
+Current node: 82 Property (line: 15, parent: 78, funcid: 61)
+Current node: 83 Literal (line: 15, parent: 82, funcid: 61)
+Current node: 84 Identifier (line: 15, parent: 82, funcid: 61)
+Current node: 85 Identifier (line: 13, parent: 77, funcid: 61)
+Current node: 86 Property (line: 17, parent: 73, funcid: 61)
+Current node: 87 ArrayExpression (line: 17, parent: 86, funcid: 61)
+Current node: 89 Identifier (line: 17, parent: 87, funcid: 61)
+Current node: 92 Identifier (line: 17, parent: 86, funcid: 61)
+Current node: 95 FunctionDeclaration (line: 21, parent: 17, funcid: 14)
+Make 96 CFG_FUNC_ENTRY Artificial node
+Make 97 CFG_FUNC_EXIT Artificial node
+Current node: 98 Identifier (line: 21, parent: 95, funcid: 95)
+Current node: 103 Identifier (line: 21, parent: 101, funcid: 95)
+Current node: 105 BlockStatement (line: 21, parent: 95, funcid: 95)
+Current node: 106 ReturnStatement (line: 22, parent: 105, funcid: 95)
+Current node: 107 CallExpression (line: 22, parent: 106, funcid: 95)
+Current node: 108 CallExpression (line: 22, parent: 107, funcid: 95)
+Current node: 109 SequenceExpression (line: 22, parent: 108, funcid: 95)
+Current node: 110 Literal (line: 22, parent: 109, funcid: 95)
+Current node: 111 Identifier (line: 22, parent: 109, funcid: 95)
+Current node: 114 BinaryExpression (line: 22, parent: 113, funcid: 95)
+Current node: 115 BinaryExpression (line: 22, parent: 114, funcid: 95)
+Current node: 116 Literal (line: 22, parent: 115, funcid: 95)
+Current node: 117 CallExpression (line: 22, parent: 115, funcid: 95)
+Current node: 118 Identifier (line: 22, parent: 117, funcid: 95)
+Current node: 120 Identifier (line: 22, parent: 117, funcid: 95)
+Current node: 122 Identifier (line: 22, parent: 121, funcid: 95)
+Current node: 124 Literal (line: 22, parent: 114, funcid: 95)
+Current node: 126 Identifier (line: 22, parent: 125, funcid: 95)
+Current node: 130 FunctionDeclaration (line: 25, parent: 17, funcid: 14)
+Make 131 CFG_FUNC_ENTRY Artificial node
+Make 132 CFG_FUNC_EXIT Artificial node
+Current node: 133 Identifier (line: 25, parent: 130, funcid: 130)
+Current node: 138 Identifier (line: 25, parent: 136, funcid: 130)
+Current node: 140 BlockStatement (line: 25, parent: 130, funcid: 130)
+Current node: 141 VariableDeclaration (line: 26, parent: 140, funcid: 130)
+Current node: 141 VariableDeclarator (line: 26, parent: 140, funcid: 130)
+Current node: 142 Identifier (line: 26, parent: 141, funcid: 130)
+Current node: 144 CallExpression (line: 26, parent: 141, funcid: 130)
+Current node: 145 Identifier (line: 26, parent: 144, funcid: 130)
+Current node: 147 Identifier (line: 26, parent: 144, funcid: 130)
+Current node: 149 Identifier (line: 26, parent: 148, funcid: 130)
+Current node: 151 ObjectExpression (line: 26, parent: 148, funcid: 130)
+Current node: 152 Property (line: 26, parent: 151, funcid: 130)
+Current node: 153 Literal (line: 26, parent: 152, funcid: 130)
+Current node: 156 Identifier (line: 26, parent: 152, funcid: 130)
+Current node: 157 ReturnStatement (line: 27, parent: 140, funcid: 130)
+Current node: 158 CallExpression (line: 27, parent: 157, funcid: 130)
+Current node: 159 Identifier (line: 27, parent: 158, funcid: 130)
+Current node: 161 Identifier (line: 27, parent: 158, funcid: 130)
+Current node: 163 Identifier (line: 27, parent: 162, funcid: 130)
+Current node: 165 ObjectExpression (line: 27, parent: 162, funcid: 130)
+Current node: 166 Property (line: 28, parent: 165, funcid: 130)
+Current node: 167 FunctionExpression (line: 28, parent: 166, funcid: 130)
+Make 168 CFG_FUNC_ENTRY Artificial node
+Make 169 CFG_FUNC_EXIT Artificial node
+Current node: 175 Identifier (line: 28, parent: 173, funcid: 167)
+Current node: 178 BlockStatement (line: 28, parent: 167, funcid: 167)
+Current node: 179 IfStatement (line: 29, parent: 178, funcid: 167)
+Current node: 181 LogicalExpression (line: 29, parent: 180, funcid: 167)
+Current node: 182 BinaryExpression (line: 29, parent: 181, funcid: 167)
+Current node: 183 MemberExpression (line: 29, parent: 182, funcid: 167)
+Current node: 184 Identifier (line: 29, parent: 183, funcid: 167)
+Current node: 186 Identifier (line: 29, parent: 183, funcid: 167)
+Current node: 187 Literal (line: 29, parent: 182, funcid: 167)
+Current node: 188 BinaryExpression (line: 29, parent: 181, funcid: 167)
+Current node: 189 MemberExpression (line: 29, parent: 188, funcid: 167)
+Current node: 190 Identifier (line: 29, parent: 189, funcid: 167)
+Current node: 192 Identifier (line: 29, parent: 189, funcid: 167)
+Current node: 193 Literal (line: 29, parent: 188, funcid: 167)
+Current node: 194 BlockStatement (line: 29, parent: 180, funcid: 167)
+Current node: 195 ExpressionStatement (line: 30, parent: 194, funcid: 167)
+Current node: 195 AssignmentExpression (line: 30, parent: 194, funcid: 167)
+Current node: 196 MemberExpression (line: 30, parent: 195, funcid: 167)
+Current node: 197 Identifier (line: 30, parent: 196, funcid: 167)
+Current node: 199 Identifier (line: 30, parent: 196, funcid: 167)
+Current node: 200 CallExpression (line: 30, parent: 195, funcid: 167)
+Current node: 201 MemberExpression (line: 30, parent: 200, funcid: 167)
+Current node: 202 Identifier (line: 30, parent: 201, funcid: 167)
+Current node: 204 Identifier (line: 30, parent: 201, funcid: 167)
+Current node: 205 Identifier (line: 30, parent: 200, funcid: 167)
+Current node: 207 ArrowFunctionExpression (line: 30, parent: 206, funcid: 167)
+Make 208 CFG_FUNC_ENTRY Artificial node
+Make 209 CFG_FUNC_EXIT Artificial node
+Current node: 215 Identifier (line: 30, parent: 213, funcid: 207)
+Current node: 218 BlockStatement (line: 30, parent: 207, funcid: 207)
+Current node: 219 IfStatement (line: 31, parent: 218, funcid: 207)
+Current node: 221 BinaryExpression (line: 31, parent: 220, funcid: 207)
+Current node: 222 MemberExpression (line: 31, parent: 221, funcid: 207)
+Current node: 223 Identifier (line: 31, parent: 222, funcid: 207)
+Current node: 225 Identifier (line: 31, parent: 222, funcid: 207)
+Current node: 226 Literal (line: 31, parent: 221, funcid: 207)
+Current node: 228 ReturnStatement (line: 31, parent: 227, funcid: 207)
+Current node: 229 CallExpression (line: 31, parent: 228, funcid: 207)
+Current node: 231 Identifier (line: 31, parent: 229, funcid: 207)
+Current node: 233 Identifier (line: 31, parent: 232, funcid: 207)
+Current node: 235 ReturnStatement (line: 32, parent: 218, funcid: 207)
+Current node: 236 Identifier (line: 32, parent: 235, funcid: 207)
+Current node: 240 ReturnStatement (line: 34, parent: 194, funcid: 167)
+Current node: 241 ObjectExpression (line: 34, parent: 240, funcid: 167)
+Current node: 242 Property (line: 35, parent: 241, funcid: 167)
+Current node: 243 Literal (line: 35, parent: 242, funcid: 167)
+Current node: 244 Identifier (line: 35, parent: 242, funcid: 167)
+Current node: 245 Property (line: 36, parent: 241, funcid: 167)
+Current node: 246 ArrayExpression (line: 36, parent: 245, funcid: 167)
+Current node: 248 CallExpression (line: 36, parent: 246, funcid: 167)
+Current node: 250 Identifier (line: 36, parent: 248, funcid: 167)
+Current node: 252 MemberExpression (line: 36, parent: 251, funcid: 167)
+Current node: 253 Identifier (line: 36, parent: 252, funcid: 167)
+Current node: 255 Identifier (line: 36, parent: 252, funcid: 167)
+Current node: 258 Identifier (line: 36, parent: 246, funcid: 167)
+Current node: 261 Identifier (line: 36, parent: 245, funcid: 167)
+Current node: 262 IfStatement (line: 39, parent: 178, funcid: 167)
+Current node: 264 BinaryExpression (line: 39, parent: 263, funcid: 167)
+Current node: 265 MemberExpression (line: 39, parent: 264, funcid: 167)
+Current node: 266 Identifier (line: 39, parent: 265, funcid: 167)
+Current node: 268 Identifier (line: 39, parent: 265, funcid: 167)
+Current node: 269 Literal (line: 39, parent: 264, funcid: 167)
+Current node: 270 BlockStatement (line: 39, parent: 263, funcid: 167)
+Current node: 271 ThrowStatement (line: 40, parent: 270, funcid: 167)
+Current node: 272 CallExpression (line: 40, parent: 271, funcid: 167)
+Current node: 274 Identifier (line: 40, parent: 272, funcid: 167)
+Current node: 276 Literal (line: 40, parent: 275, funcid: 167)
+Current node: 277 ReturnStatement (line: 42, parent: 178, funcid: 167)
+Current node: 278 Identifier (line: 42, parent: 277, funcid: 167)
+Current node: 282 Identifier (line: 28, parent: 166, funcid: 130)
+Current node: 285 ExpressionStatement (line: 47, parent: 17, funcid: 14)
+Current node: 285 AssignmentExpression (line: 47, parent: 17, funcid: 14)
+Current node: 286 MemberExpression (line: 47, parent: 285, funcid: 14)
+Current node: 287 Identifier (line: 47, parent: 286, funcid: 14)
+Current node: 289 Identifier (line: 47, parent: 286, funcid: 14)
+Current node: 290 FunctionExpression (line: 47, parent: 285, funcid: 14)
+Make 291 CFG_FUNC_ENTRY Artificial node
+Make 292 CFG_FUNC_EXIT Artificial node
+Current node: 293 Identifier (line: 47, parent: 290, funcid: 290)
+Current node: 298 Identifier (line: 47, parent: 296, funcid: 290)
+Current node: 300 BlockStatement (line: 47, parent: 290, funcid: 290)
+Current node: 301 VariableDeclaration (line: 48, parent: 300, funcid: 290)
+Current node: 301 VariableDeclarator (line: 48, parent: 300, funcid: 290)
+Current node: 302 Identifier (line: 48, parent: 301, funcid: 290)
+Current node: 304 CallExpression (line: 48, parent: 301, funcid: 290)
+Current node: 306 Identifier (line: 48, parent: 304, funcid: 290)
+Current node: 308 Identifier (line: 48, parent: 307, funcid: 290)
+Current node: 310 ReturnStatement (line: 49, parent: 300, funcid: 290)
+Current node: 311 CallExpression (line: 49, parent: 310, funcid: 290)
+Current node: 313 Identifier (line: 49, parent: 311, funcid: 290)
+Current node: 315 Identifier (line: 49, parent: 314, funcid: 290)
+Current node: 319 ExpressionStatement (line: 52, parent: 17, funcid: 14)
+Current node: 319 AssignmentExpression (line: 52, parent: 17, funcid: 14)
+Current node: 320 MemberExpression (line: 52, parent: 319, funcid: 14)
+Current node: 321 MemberExpression (line: 52, parent: 320, funcid: 14)
+Current node: 322 Identifier (line: 52, parent: 321, funcid: 14)
+Current node: 324 Identifier (line: 52, parent: 321, funcid: 14)
+Current node: 325 Identifier (line: 52, parent: 320, funcid: 14)
+Current node: 326 MemberExpression (line: 52, parent: 319, funcid: 14)
+Current node: 327 Identifier (line: 52, parent: 326, funcid: 14)
+Current node: 329 Identifier (line: 52, parent: 326, funcid: 14)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/censorfn.js
+Current node: 331 Program (line: 1, parent: 330, funcid: null)
+Make 332 CFG_FUNC_ENTRY Artificial node
+Make 333 CFG_FUNC_EXIT Artificial node
+Current node: 335 ExpressionStatement (line: 1, parent: 334, funcid: 331)
+Current node: 335 Literal (line: 1, parent: 334, funcid: 331)
+Current node: 336 VariableDeclaration (line: 3, parent: 334, funcid: 331)
+Current node: 336 VariableDeclarator (line: 3, parent: 334, funcid: 331)
+Current node: 337 Identifier (line: 3, parent: 336, funcid: 331)
+Current node: 339 CallExpression (line: 3, parent: 336, funcid: 331)
+Current node: 341 Identifier (line: 3, parent: 339, funcid: 331)
+Current node: 343 Literal (line: 3, parent: 342, funcid: 331)
+Searching lodash/isEqual in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package lodash/isEqual not found.
+Current node: 344 VariableDeclaration (line: 4, parent: 334, funcid: 331)
+Current node: 344 VariableDeclarator (line: 4, parent: 334, funcid: 331)
+Current node: 345 Identifier (line: 4, parent: 344, funcid: 331)
+Current node: 347 CallExpression (line: 4, parent: 344, funcid: 331)
+Current node: 349 Identifier (line: 4, parent: 347, funcid: 331)
+Current node: 351 VariableDeclaration (line: 6, parent: 334, funcid: 331)
+Current node: 351 VariableDeclarator (line: 6, parent: 334, funcid: 331)
+Current node: 352 Identifier (line: 6, parent: 351, funcid: 331)
+Current node: 354 MemberExpression (line: 6, parent: 351, funcid: 331)
+Current node: 355 FunctionExpression (line: 6, parent: 354, funcid: 331)
+Make 356 CFG_FUNC_ENTRY Artificial node
+Make 357 CFG_FUNC_EXIT Artificial node
+Current node: 362 BlockStatement (line: 6, parent: 355, funcid: 355)
+Current node: 365 Identifier (line: 6, parent: 354, funcid: 331)
+Current node: 366 ExpressionStatement (line: 8, parent: 334, funcid: 331)
+Current node: 366 AssignmentExpression (line: 8, parent: 334, funcid: 331)
+Current node: 367 MemberExpression (line: 8, parent: 366, funcid: 331)
+Current node: 368 Identifier (line: 8, parent: 367, funcid: 331)
+Current node: 370 Identifier (line: 8, parent: 367, funcid: 331)
+Current node: 371 ArrowFunctionExpression (line: 8, parent: 366, funcid: 331)
+Make 372 CFG_FUNC_ENTRY Artificial node
+Make 373 CFG_FUNC_EXIT Artificial node
+Current node: 379 Identifier (line: 8, parent: 377, funcid: 371)
+Current node: 382 BlockStatement (line: 8, parent: 371, funcid: 371)
+Current node: 383 VariableDeclaration (line: 9, parent: 382, funcid: 371)
+Current node: 383 VariableDeclarator (line: 9, parent: 382, funcid: 371)
+Current node: 384 Identifier (line: 9, parent: 383, funcid: 371)
+Current node: 386 Identifier (line: 9, parent: 383, funcid: 371)
+Current node: 388 IfStatement (line: 10, parent: 382, funcid: 371)
+Current node: 390 BinaryExpression (line: 10, parent: 389, funcid: 371)
+Current node: 391 UnaryExpression (line: 10, parent: 390, funcid: 371)
+Current node: 395 Identifier (line: 10, parent: 394, funcid: 371)
+Current node: 397 Literal (line: 10, parent: 390, funcid: 371)
+Current node: 398 BlockStatement (line: 10, parent: 389, funcid: 371)
+Current node: 399 IfStatement (line: 11, parent: 398, funcid: 371)
+Current node: 401 LogicalExpression (line: 11, parent: 400, funcid: 371)
+Current node: 402 LogicalExpression (line: 11, parent: 401, funcid: 371)
+Current node: 403 LogicalExpression (line: 11, parent: 402, funcid: 371)
+Current node: 404 BinaryExpression (line: 11, parent: 403, funcid: 371)
+Current node: 405 MemberExpression (line: 11, parent: 404, funcid: 371)
+Current node: 406 Identifier (line: 11, parent: 405, funcid: 371)
+Current node: 408 Identifier (line: 11, parent: 405, funcid: 371)
+Current node: 409 Literal (line: 11, parent: 404, funcid: 371)
+Current node: 410 BinaryExpression (line: 11, parent: 403, funcid: 371)
+Current node: 411 UnaryExpression (line: 11, parent: 410, funcid: 371)
+Current node: 415 MemberExpression (line: 11, parent: 414, funcid: 371)
+Current node: 416 Identifier (line: 11, parent: 415, funcid: 371)
+Current node: 418 Identifier (line: 11, parent: 415, funcid: 371)
+Current node: 419 Literal (line: 11, parent: 410, funcid: 371)
+Current node: 420 BinaryExpression (line: 11, parent: 402, funcid: 371)
+Current node: 421 UnaryExpression (line: 11, parent: 420, funcid: 371)
+Current node: 425 MemberExpression (line: 11, parent: 424, funcid: 371)
+Current node: 426 MemberExpression (line: 11, parent: 425, funcid: 371)
+Current node: 427 Identifier (line: 11, parent: 426, funcid: 371)
+Current node: 429 Identifier (line: 11, parent: 426, funcid: 371)
+Current node: 430 Identifier (line: 11, parent: 425, funcid: 371)
+Current node: 431 Literal (line: 11, parent: 420, funcid: 371)
+Current node: 432 BinaryExpression (line: 11, parent: 401, funcid: 371)
+Current node: 433 Identifier (line: 11, parent: 432, funcid: 371)
+Current node: 435 Identifier (line: 11, parent: 432, funcid: 371)
+Current node: 437 BlockStatement (line: 11, parent: 400, funcid: 371)
+Current node: 438 ThrowStatement (line: 12, parent: 437, funcid: 371)
+Current node: 439 NewExpression (line: 12, parent: 438, funcid: 371)
+Current node: 441 Identifier (line: 12, parent: 439, funcid: 371)
+Current node: 443 Literal (line: 12, parent: 442, funcid: 371)
+Current node: 444 IfStatement (line: 14, parent: 398, funcid: 371)
+Current node: 446 LogicalExpression (line: 14, parent: 445, funcid: 371)
+Current node: 447 LogicalExpression (line: 14, parent: 446, funcid: 371)
+Current node: 448 BinaryExpression (line: 14, parent: 447, funcid: 371)
+Current node: 449 MemberExpression (line: 14, parent: 448, funcid: 371)
+Current node: 450 Identifier (line: 14, parent: 449, funcid: 371)
+Current node: 452 Identifier (line: 14, parent: 449, funcid: 371)
+Current node: 453 Literal (line: 14, parent: 448, funcid: 371)
+Current node: 454 BinaryExpression (line: 14, parent: 447, funcid: 371)
+Current node: 455 CallExpression (line: 14, parent: 454, funcid: 371)
+Current node: 456 NewExpression (line: 14, parent: 455, funcid: 371)
+Current node: 458 Identifier (line: 14, parent: 456, funcid: 371)
+Current node: 460 Literal (line: 14, parent: 459, funcid: 371)
+Current node: 461 Literal (line: 14, parent: 459, funcid: 371)
+Current node: 463 Identifier (line: 14, parent: 462, funcid: 371)
+Current node: 465 Identifier (line: 14, parent: 454, funcid: 371)
+Current node: 467 BinaryExpression (line: 14, parent: 446, funcid: 371)
+Current node: 468 Identifier (line: 14, parent: 467, funcid: 371)
+Current node: 470 Identifier (line: 14, parent: 467, funcid: 371)
+Current node: 472 BlockStatement (line: 14, parent: 445, funcid: 371)
+Current node: 473 ThrowStatement (line: 15, parent: 472, funcid: 371)
+Current node: 474 NewExpression (line: 15, parent: 473, funcid: 371)
+Current node: 476 Identifier (line: 15, parent: 474, funcid: 371)
+Current node: 478 Literal (line: 15, parent: 477, funcid: 371)
+Current node: 479 IfStatement (line: 17, parent: 398, funcid: 371)
+Current node: 481 LogicalExpression (line: 17, parent: 480, funcid: 371)
+Current node: 482 LogicalExpression (line: 17, parent: 481, funcid: 371)
+Current node: 483 BinaryExpression (line: 17, parent: 482, funcid: 371)
+Current node: 484 MemberExpression (line: 17, parent: 483, funcid: 371)
+Current node: 485 Identifier (line: 17, parent: 484, funcid: 371)
+Current node: 487 Identifier (line: 17, parent: 484, funcid: 371)
+Current node: 488 Literal (line: 17, parent: 483, funcid: 371)
+Current node: 489 BinaryExpression (line: 17, parent: 482, funcid: 371)
+Current node: 490 CallExpression (line: 17, parent: 489, funcid: 371)
+Current node: 491 CallExpression (line: 17, parent: 490, funcid: 371)
+Current node: 493 Identifier (line: 17, parent: 491, funcid: 371)
+Current node: 495 Literal (line: 17, parent: 494, funcid: 371)
+Current node: 497 Identifier (line: 17, parent: 496, funcid: 371)
+Current node: 499 Identifier (line: 17, parent: 489, funcid: 371)
+Current node: 501 BinaryExpression (line: 17, parent: 481, funcid: 371)
+Current node: 502 Identifier (line: 17, parent: 501, funcid: 371)
+Current node: 504 Identifier (line: 17, parent: 501, funcid: 371)
+Current node: 506 BlockStatement (line: 17, parent: 480, funcid: 371)
+Current node: 507 ThrowStatement (line: 18, parent: 506, funcid: 371)
+Current node: 508 NewExpression (line: 18, parent: 507, funcid: 371)
+Current node: 510 Identifier (line: 18, parent: 508, funcid: 371)
+Current node: 512 Literal (line: 18, parent: 511, funcid: 371)
+Current node: 513 IfStatement (line: 20, parent: 398, funcid: 371)
+Current node: 515 LogicalExpression (line: 20, parent: 514, funcid: 371)
+Current node: 516 LogicalExpression (line: 20, parent: 515, funcid: 371)
+Current node: 517 BinaryExpression (line: 20, parent: 516, funcid: 371)
+Current node: 518 MemberExpression (line: 20, parent: 517, funcid: 371)
+Current node: 519 Identifier (line: 20, parent: 518, funcid: 371)
+Current node: 521 Identifier (line: 20, parent: 518, funcid: 371)
+Current node: 522 Literal (line: 20, parent: 517, funcid: 371)
+Current node: 523 BinaryExpression (line: 20, parent: 516, funcid: 371)
+Current node: 524 UnaryExpression (line: 20, parent: 523, funcid: 371)
+Current node: 528 Identifier (line: 20, parent: 527, funcid: 371)
+Current node: 530 Literal (line: 20, parent: 523, funcid: 371)
+Current node: 531 BinaryExpression (line: 20, parent: 515, funcid: 371)
+Current node: 532 Identifier (line: 20, parent: 531, funcid: 371)
+Current node: 534 Identifier (line: 20, parent: 531, funcid: 371)
+Current node: 536 BlockStatement (line: 20, parent: 514, funcid: 371)
+Current node: 537 ThrowStatement (line: 21, parent: 536, funcid: 371)
+Current node: 538 NewExpression (line: 21, parent: 537, funcid: 371)
+Current node: 540 Identifier (line: 21, parent: 538, funcid: 371)
+Current node: 542 Literal (line: 21, parent: 541, funcid: 371)
+Current node: 543 ReturnStatement (line: 24, parent: 382, funcid: 371)
+Current node: 544 Identifier (line: 24, parent: 543, funcid: 371)
+Current node: 548 VariableDeclaration (line: 27, parent: 334, funcid: 331)
+Current node: 548 VariableDeclarator (line: 27, parent: 334, funcid: 331)
+Current node: 549 Identifier (line: 27, parent: 548, funcid: 331)
+Current node: 551 AssignmentExpression (line: 27, parent: 548, funcid: 331)
+Current node: 552 MemberExpression (line: 27, parent: 551, funcid: 331)
+Current node: 553 MemberExpression (line: 27, parent: 552, funcid: 331)
+Current node: 554 Identifier (line: 27, parent: 553, funcid: 331)
+Current node: 556 Identifier (line: 27, parent: 553, funcid: 331)
+Current node: 557 Identifier (line: 27, parent: 552, funcid: 331)
+Current node: 558 ClassExpression (line: 27, parent: 551, funcid: 331)
+Current node: 559 Identifier (line: 27, parent: 558, funcid: 331)
+Current node: 562 Identifier (line: 27, parent: 561, funcid: 331)
+Current node: 564 ClassBody (line: 27, parent: 558, funcid: 331)
+Make 565 CFG_FUNC_ENTRY Artificial node
+Make 566 CFG_FUNC_EXIT Artificial node
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 61 to 14
+REGISTER 95 to 14
+REGISTER 130 to 14
+REGISTER 290 to 17
+FILE stdin BEGINS
+Declare function stdin as 1728
+FUNCTION 1 stdin STARTS, SCOPE 1745, DECL OBJ 1728, this OBJs ['570'], branches []
+BLOCK 4 STARTS, SCOPE 1756
+Running Line 1 to 1
+Var require handle result -> ['1447']
+	1447: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xef8114d9b880>}
+9 handle result: obj_nodes=['1447'], name=require, name_nodes=['1454']
+Running Python function 1447 <function handle_require at 0xef8114d9b880>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js as 1758
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js STARTS, SCOPE 1775, DECL OBJ 1758, this OBJs ['570'], branches []
+BLOCK 17 STARTS, SCOPE 1786
+Declare function wrap as 1787
+Declare function run as 1803
+Declare function transform as 1819
+Running Line 1 to 1
+Running Line 3 to 3
+Var require handle result -> ['1447']
+	1447: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xef8114d9b880>}
+23 handle result: obj_nodes=['1447'], name=require, name_nodes=['1454']
+Running Python function 1447 <function handle_require at 0xef8114d9b880>...
+[NodeHandleResult(value_sources=[[]], values=['estraverse'])]
+Trying to require package estraverse.
+Searching estraverse in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package estraverse not found.
+
+CALLS 19 -> 1442 (Line 3 -> Line ?) require
+22 handle result: obj_nodes=[], name=None, name_nodes=[]
+Name node estraverse not found, create name node
+Var estraverse handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+20 handle result: obj_nodes=['1718'], name=estraverse, name_nodes=['1835']
+Right side handling error at statement 19
+Running Line 4 to 4
+Var require handle result -> ['1447']
+	1447: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xef8114d9b880>}
+31 handle result: obj_nodes=['1447'], name=require, name_nodes=['1454']
+Running Python function 1447 <function handle_require at 0xef8114d9b880>...
+[NodeHandleResult(value_sources=[[]], values=['acorn'])]
+Trying to require package acorn.
+Searching acorn in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package acorn not found.
+
+CALLS 27 -> 1442 (Line 4 -> Line ?) require
+30 handle result: obj_nodes=[], name=None, name_nodes=[]
+Name node acorn not found, create name node
+Var acorn handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+28 handle result: obj_nodes=['1718'], name=acorn, name_nodes=['1836']
+Right side handling error at statement 27
+Running Line 5 to 5
+Var require handle result -> ['1447']
+	1447: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xef8114d9b880>}
+39 handle result: obj_nodes=['1447'], name=require, name_nodes=['1454']
+Running Python function 1447 <function handle_require at 0xef8114d9b880>...
+[NodeHandleResult(value_sources=[[]], values=['escodegen'])]
+Trying to require package escodegen.
+Searching escodegen in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package escodegen not found.
+
+CALLS 35 -> 1442 (Line 5 -> Line ?) require
+38 handle result: obj_nodes=[], name=None, name_nodes=[]
+Name node escodegen not found, create name node
+Var escodegen handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+36 handle result: obj_nodes=['1718'], name=escodegen, name_nodes=['1837']
+Right side handling error at statement 35
+Running Line 6 to 6
+Var require handle result -> ['1447']
+	1447: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xef8114d9b880>}
+47 handle result: obj_nodes=['1447'], name=require, name_nodes=['1454']
+Running Python function 1447 <function handle_require at 0xef8114d9b880>...
+[NodeHandleResult(value_sources=[[]], values=['./censorfn'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/censorfn.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/censorfn.js as 1838
+FUNCTION 331 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/censorfn.js STARTS, SCOPE 1855, DECL OBJ 1838, this OBJs ['570'], branches []
+BLOCK 334 STARTS, SCOPE 1866
+Running Line 1 to 1
+Running Line 3 to 3
+Var require handle result -> ['1447']
+	1447: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xef8114d9b880>}
+340 handle result: obj_nodes=['1447'], name=require, name_nodes=['1454']
+Running Python function 1447 <function handle_require at 0xef8114d9b880>...
+[NodeHandleResult(value_sources=[[]], values=['lodash/isEqual'])]
+Trying to require package lodash/isEqual.
+Searching lodash/isEqual in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package lodash/isEqual not found.
+
+CALLS 336 -> 1442 (Line 3 -> Line ?) require
+339 handle result: obj_nodes=[], name=None, name_nodes=[]
+Name node isEqual not found, create name node
+Var isEqual handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+337 handle result: obj_nodes=['1718'], name=isEqual, name_nodes=['1867']
+Right side handling error at statement 336
+Running Line 4 to 4
+Var Symbol handle result -> ['1251']
+	1251: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function this_returning_func at 0xef8114c05080>}
+348 handle result: obj_nodes=['1251'], name=Symbol, name_nodes=['1258']
+Running Python function 1251 <function this_returning_func at 0xef8114c05080>...
+[]
+CALLS 344 -> 1246 (Line 4 -> Line ?) Symbol
+347 handle result: obj_nodes=[], name=None, name_nodes=[]
+Name node unreachableSymbol not found, create name node
+Var unreachableSymbol handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+345 handle result: obj_nodes=['1718'], name=unreachableSymbol, name_nodes=['1868']
+Right side handling error at statement 344
+Running Line 6 to 6
+Declare function {anon} as 1869
+354 handle result: obj_nodes=['596'], name=Unknown.constructor, name_nodes=['1875']
+Name node GeneratorFunction not found, create name node
+Var GeneratorFunction handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+352 handle result: obj_nodes=['1718'], name=GeneratorFunction, name_nodes=['1878']
+Running Line 8 to 25
+Declare function {anon} as 1879
+Var module handle result -> ['1857']
+	1857: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+368 handle result: obj_nodes=['1857'], name=module, name_nodes=['1856']
+367 handle result: obj_nodes=['1861'], name=module.exports, name_nodes=['1860']
+Running Line 27 to 27
+Var module handle result -> ['1857']
+	1857: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+554 handle result: obj_nodes=['1857'], name=module, name_nodes=['1856']
+553 handle result: obj_nodes=['1879'], name=module.exports, name_nodes=['1860']
+Cannot find "direct" property, going into __proto__ ['598']...
+  module.exports.__proto__.CensorStop
+Cannot find "direct" property, going into __proto__ ['587']...
+  module.exports.__proto__.__proto__.CensorStop
+Cannot find "direct" property, going into __proto__ ['572']...
+  module.exports.__proto__.__proto__.__proto__.CensorStop
+Add prop name node module.exports.CensorStop (1879->1888)
+552 handle result: obj_nodes=['1718'], name=module.exports.CensorStop, name_nodes=['1888']
+Right side handling error at statement 551
+Name node CensorStop not found, create name node
+Var CensorStop handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+549 handle result: obj_nodes=['1718'], name=CensorStop, name_nodes=['1889']
+Right side handling error at statement 548
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/censorfn.js exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'CensorStop', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+Trying to require package ./censorfn.
+Run exported function 1879 module.exports
+1896 marked as tainted [3]
+add arg value <- new obj 1896, scope 1890, ast node 377
+1898 marked as tainted [4]
+add arguments[1] <- new obj 1898, scope 1890, ast node None
+1900 marked as tainted [4]
+add arguments[2] <- new obj 1900, scope 1890, ast node None
+FUNCTION 371 {anon} STARTS, SCOPE 1890, DECL OBJ 1879, this OBJs ['1904'], branches []
+BLOCK 382 STARTS, SCOPE 1906
+Running Line 9 to 9
+Var value handle result -> ['1896']
+	1896: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+386 handle result: obj_nodes=['1896'], name=value, name_nodes=['1895']
+Name node Value not found, create name node
+Var Value handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+384 handle result: obj_nodes=['1718'], name=Value, name_nodes=['1907']
+Running Line 10 to 23
+Name node gettype not found, create name node
+Var gettype handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+392 handle result: obj_nodes=['1718'], name=gettype, name_nodes=['1908']
+Var value handle result -> ['1896']
+	1896: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+395 handle result: obj_nodes=['1896'], name=value, name_nodes=['1895']
+391 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+Check condition typeof value === 'function' result: 0.0 True
+Merging branches in If388-f47f00
+Running Line 24 to 24
+Var value handle result -> ['1896']
+	1896: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+544 handle result: obj_nodes=['1896'], name=value, name_nodes=['1895']
+CALLS 43 -> 1442 (Line 6 -> Line ?) require
+46 handle result: obj_nodes=['1879'], name=None, name_nodes=[]
+Name node censorFn not found, create name node
+Var censorFn handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+44 handle result: obj_nodes=['1718'], name=censorFn, name_nodes=['1909']
+Running Line 8 to 8
+Running Line 10 to 19
+Running Line 21 to 23
+Running Line 25 to 45
+Running Line 47 to 50
+Declare function censor as 1910
+Var module handle result -> ['1777']
+	1777: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+287 handle result: obj_nodes=['1777'], name=module, name_nodes=['1776']
+286 handle result: obj_nodes=['1781'], name=module.exports, name_nodes=['1780']
+Running Line 52 to 52
+Var censorFn handle result -> ['1879']
+	1879: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '1866', 'parent_scope_this': ['570'], 'init_run': 'True'}
+327 handle result: obj_nodes=['1879'], name=censorFn, name_nodes=['1909']
+326 handle result: obj_nodes=['1718'], name=censorFn.CensorStop, name_nodes=['1888']
+Var module handle result -> ['1777']
+	1777: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+322 handle result: obj_nodes=['1777'], name=module, name_nodes=['1776']
+321 handle result: obj_nodes=['1910'], name=module.exports, name_nodes=['1780']
+Cannot find "direct" property, going into __proto__ ['598']...
+  module.exports.__proto__.CensorStop
+Cannot find "direct" property, going into __proto__ ['587']...
+  module.exports.__proto__.__proto__.CensorStop
+Cannot find "direct" property, going into __proto__ ['572']...
+  module.exports.__proto__.__proto__.__proto__.CensorStop
+Add prop name node module.exports.CensorStop (1910->1926)
+320 handle result: obj_nodes=['1718'], name=module.exports.CensorStop, name_nodes=['1926']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'CensorStop', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'name', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/value-censorship@1.1.0/package/index.js.
+Run exported function 1910 module.exports
+1933 marked as tainted [3]
+add arg code <- new obj 1933, scope 1927, ast node 296
+1935 marked as tainted [4]
+add arguments[1] <- new obj 1935, scope 1927, ast node None
+1937 marked as tainted [4]
+add arguments[2] <- new obj 1937, scope 1927, ast node None
+FUNCTION 290 censor STARTS, SCOPE 1927, DECL OBJ 1910, this OBJs ['1941'], branches []
+BLOCK 300 STARTS, SCOPE 1943
+Running Line 48 to 48
+Var transform handle result -> ['1819']
+	1819: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'transform', 'parent_scope': '1786'}
+305 handle result: obj_nodes=['1819'], name=transform, name_nodes=['1826']
+Var code handle result -> ['1933']
+	1933: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+308 handle result: obj_nodes=['1933'], name=code, name_nodes=['1932']
+add arg code <- ['1933'], scope 1944
+add arguments[1] <- new obj 1951, scope 1944, ast node 304
+add arguments[2] <- new obj 1953, scope 1944, ast node 304
+FUNCTION 130 transform STARTS, SCOPE 1944, DECL OBJ 1819, this OBJs ['570'], branches []
+BLOCK 140 STARTS, SCOPE 1957
+Running Line 26 to 26
+Var acorn handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+145 handle result: obj_nodes=['1718'], name=acorn, name_nodes=['1836']
+PARENT OBJ acorn NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['587']...
+  acorn.__proto__.parse
+Cannot find "direct" property, going into __proto__ ['572']...
+  acorn.__proto__.__proto__.parse
+1958 is a wildcard object, creating a wildcard object 1962 for its properties
+144 handle result: obj_nodes=['1962'], name=acorn.parse, name_nodes=['1961']
+Var code handle result -> ['1933']
+	1933: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+149 handle result: obj_nodes=['1933'], name=code, name_nodes=['1950']
+Var true handle result -> ['574']
+	574: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+153 handle result: obj_nodes=['574'], name=true, name_nodes=['575']
+add arg arguments[0] <- ['1933'], scope 1979
+add arg arguments[1] <- ['1963'], scope 1979
+add arguments[2] <- new obj 1986, scope 1979, ast node 144
+FUNCTION 1969 ? STARTS, SCOPE 1979, DECL OBJ ?, this OBJs ['1718'], branches []
+CALLS 141 -> 1969 (Line 26 -> Line ?) acorn.parse
+144 handle result: obj_nodes=['1990'], name=None, name_nodes=[], used_objs=['1963', '1933', '1718']
+OBJ REACHES 285 -> 141 (Line 47 -> Line 26), by OBJ 1933
+OBJ REACHES 285 -> 141 (Line 47 -> Line 26), by OBJ 1929
+OBJ REACHES 130 -> 141 (Line 25 -> Line 26), by OBJ 1946
+Name node parsed not found, create name node
+Var parsed handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+142 handle result: obj_nodes=['1718'], name=parsed, name_nodes=['1993']
+Running Line 27 to 44
+Var estraverse handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+159 handle result: obj_nodes=['1718'], name=estraverse, name_nodes=['1835']
+PARENT OBJ estraverse NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['587']...
+  estraverse.__proto__.replace
+Cannot find "direct" property, going into __proto__ ['572']...
+  estraverse.__proto__.__proto__.replace
+1994 is a wildcard object, creating a wildcard object 1998 for its properties
+158 handle result: obj_nodes=['1998'], name=estraverse.replace, name_nodes=['1997']
+Var parsed handle result -> ['1990']
+	1990: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+163 handle result: obj_nodes=['1990'], name=parsed, name_nodes=['1993']
+Declare function {anon} as 2002
+add arg arguments[0] <- ['1990'], scope 2024
+add arg arguments[1] <- ['1999'], scope 2024
+add arguments[2] <- new obj 2031, scope 2024, ast node 158
+FUNCTION 2014 ? STARTS, SCOPE 2024, DECL OBJ ?, this OBJs ['1718'], branches []
+CALLS 157 -> 2014 (Line 27 -> Line ?) estraverse.replace
+158 handle result: obj_nodes=['2035'], name=None, name_nodes=[], used_objs=['1718', '1990', '1999']
+OBJ REACHES 141 -> 157 (Line 26 -> Line 27), by OBJ 1990
+CALLS 301 -> 130 (Line 48 -> Line 25) transform
+304 handle result: obj_nodes=['2035'], name=None, name_nodes=[]
+Name node transformed not found, create name node
+Var transformed handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+302 handle result: obj_nodes=['1718'], name=transformed, name_nodes=['2038']
+Running Line 49 to 49
+Var run handle result -> ['1803']
+	1803: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'run', 'parent_scope': '1786'}
+312 handle result: obj_nodes=['1803'], name=run, name_nodes=['1810']
+Var transformed handle result -> ['2035']
+	2035: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+315 handle result: obj_nodes=['2035'], name=transformed, name_nodes=['2038']
+add arg parsed <- ['2035'], scope 2039
+add arguments[1] <- new obj 2046, scope 2039, ast node 311
+add arguments[2] <- new obj 2048, scope 2039, ast node 311
+FUNCTION 95 run STARTS, SCOPE 2039, DECL OBJ 1803, this OBJs ['570'], branches []
+BLOCK 105 STARTS, SCOPE 2052
+Running Line 22 to 22
+Name node eval not found, create name node
+Var eval handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+111 handle result: obj_nodes=['1718'], name=eval, name_nodes=['2053']
+Var escodegen handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+118 handle result: obj_nodes=['1718'], name=escodegen, name_nodes=['1837']
+PARENT OBJ escodegen NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['587']...
+  escodegen.__proto__.generate
+Cannot find "direct" property, going into __proto__ ['572']...
+  escodegen.__proto__.__proto__.generate
+2054 is a wildcard object, creating a wildcard object 2058 for its properties
+117 handle result: obj_nodes=['2058'], name=escodegen.generate, name_nodes=['2057']
+Var parsed handle result -> ['2035']
+	2035: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+122 handle result: obj_nodes=['2035'], name=parsed, name_nodes=['2045']
+add arg arguments[0] <- ['2035'], scope 2069
+add arguments[1] <- new obj 2075, scope 2069, ast node 117
+add arguments[2] <- new obj 2077, scope 2069, ast node 117
+FUNCTION 2059 ? STARTS, SCOPE 2069, DECL OBJ ?, this OBJs ['1718'], branches []
+CALLS 106 -> 2059 (Line 22 -> Line ?) escodegen.generate
+117 handle result: obj_nodes=['2081'], name=None, name_nodes=[], used_objs=['2035', '1718']
+OBJ REACHES 95 -> 106 (Line 21 -> Line 22), by OBJ 2041
+OBJ REACHES 157 -> 106 (Line 27 -> Line 22), by OBJ 2035
+add arg arguments[0] <- ['2101'], scope 2096
+add arguments[1] <- new obj 2107, scope 2096, ast node 108
+add arguments[2] <- new obj 2109, scope 2096, ast node 108
+FUNCTION 2084 {anonymous} STARTS, SCOPE 2096, DECL OBJ 2089, this OBJs ['570'], branches []
+CALLS 106 -> 2084 (Line 22 -> Line ?) eval
+108 handle result: obj_nodes=['2113'], name=None, name_nodes=[]
+Var censorFn handle result -> ['1879']
+	1879: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': '{anon}', 'parent_scope': '1866', 'parent_scope_this': ['570'], 'init_run': 'True'}
+126 handle result: obj_nodes=['1879'], name=censorFn, name_nodes=['1909']
+add arg arguments[0] <- ['1879'], scope 2125
+add arguments[1] <- new obj 2131, scope 2125, ast node 107
+add arguments[2] <- new obj 2133, scope 2125, ast node 107
+FUNCTION 2116 ? STARTS, SCOPE 2125, DECL OBJ ?, this OBJs ['570'], branches []
+callback functions = ['1879']
+add arguments[0] <- new obj 2145, scope 2140, ast node 107
+add arguments[1] <- new obj 2147, scope 2140, ast node 107
+add arguments[2] <- new obj 2149, scope 2140, ast node 107
+FUNCTION 371 {anon} STARTS, SCOPE 2140, DECL OBJ 1879, this OBJs ['570'], branches []
+BLOCK 382 STARTS, SCOPE 2153
+Running Line 9 to 9
+Name node value not found, create name node
+Var value handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+386 handle result: obj_nodes=['1718'], name=value, name_nodes=['2154']
+Name node Value not found, create name node
+Var Value handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+384 handle result: obj_nodes=['1718'], name=Value, name_nodes=['2155']
+Running Line 10 to 23
+Var gettype handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+392 handle result: obj_nodes=['1718'], name=gettype, name_nodes=['1908']
+Var value handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+395 handle result: obj_nodes=['1718'], name=value, name_nodes=['2154']
+391 handle result: obj_nodes=[], name=None, name_nodes=[], values=['undefined']
+Check condition typeof value === 'function' result: 0.0 True
+Merging branches in If388-4775de
+Running Line 24 to 24
+Var value handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+544 handle result: obj_nodes=['1718'], name=value, name_nodes=['2154']
+CALLS 106 -> 371 (Line 22 -> Line 8) {anon}
+CALLS 106 -> 2116 (Line 22 -> Line ?) {anonymous}
+107 handle result: obj_nodes=['2137'], name=None, name_nodes=[], used_objs=['1879']
+OBJ REACHES 366 -> 106 (Line 8 -> Line 22), by OBJ 1879
+CALLS 310 -> 95 (Line 49 -> Line 21) run
+311 handle result: obj_nodes=['2137'], name=None, name_nodes=[]
+CALLS 5 -> 1442 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1910'], name=None, name_nodes=[]
+Var main_func handle result -> ['1718']
+	1718: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+6 handle result: obj_nodes=['1718'], name=main_func, name_nodes=['1757']
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}

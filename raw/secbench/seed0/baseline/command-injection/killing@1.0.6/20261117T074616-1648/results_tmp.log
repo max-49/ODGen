@@ -1,0 +1,316 @@
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 30	module.exports = function(name, callback) {
+
+  var res = [];
+  retry(function() {
+    return new Promise(function(resolve, reject) {
+      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+    });
+  }, 1000, 100).then(function(list) {
+    callback(list);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 35	      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 30	module.exports = function(name, callback) {
+
+  var res = [];
+  retry(function() {
+    return new Promise(function(resolve, reject) {
+      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+    });
+  }, 1000, 100).then(function(list) {
+    callback(list);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 35	      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 30	module.exports = function(name, callback) {
+
+  var res = [];
+  retry(function() {
+    return new Promise(function(resolve, reject) {
+      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+    });
+  }, 1000, 100).then(function(list) {
+    callback(list);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 35	      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+|checker| success id$0$color:green$: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 30	module.exports = function(name, callback) {
+
+  var res = [];
+  retry(function() {
+    return new Promise(function(resolve, reject) {
+      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+    });
+  }, 1000, 100).then(function(list) {
+    callback(list);
+  });
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/killing@1.0.6/package/lib/killing.js
+Line 35	      exec('ps -ef | grep ' + name, function(error, stdout) {
+        if (error) {
+          reject(error);
+        };
+
+        var items = stdout.split(EOL);
+        var list = [];
+
+        items.forEach(function(i) {
+          var content = i.split(' ');
+          content = filter(content);
+          content = content.reverse();
+
+          if (!!content[0]) {
+            if (!new RegExp('grep|kill').test(content[1])) {
+              content = content.reverse();
+              list.push(content[1]);
+            }
+          }
+        });
+
+        if (!list.length) {
+          resolve(res);
+        }
+
+        res = res.concat(list);
+
+        exec('sudo kill -SIGKILL ' + list.join(' '), function(error) {
+          reject();
+        });
+      });
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+

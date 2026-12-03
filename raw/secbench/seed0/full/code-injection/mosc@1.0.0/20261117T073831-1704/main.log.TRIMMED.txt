@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=1092499
+original_sha256=4e423ab81674dd69bd4b1a4c979b04e0542d1164b4ef96772e45755bc0ff9b29
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 1, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 1, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 1, parent: 18, funcid: 14)
+Current node: 21 FunctionExpression (line: 1, parent: 18, funcid: 14)
+Make 22 CFG_FUNC_ENTRY Artificial node
+Make 23 CFG_FUNC_EXIT Artificial node
+Current node: 29 Identifier (line: 1, parent: 27, funcid: 21)
+Current node: 32 BlockStatement (line: 2, parent: 21, funcid: 21)
+Current node: 33 ExpressionStatement (line: 3, parent: 32, funcid: 21)
+Current node: 33 AssignmentExpression (line: 3, parent: 32, funcid: 21)
+Current node: 34 MemberExpression (line: 3, parent: 33, funcid: 21)
+Current node: 35 ThisExpression (line: 3, parent: 34, funcid: 21)
+Current node: 37 Identifier (line: 3, parent: 34, funcid: 21)
+Current node: 38 Identifier (line: 3, parent: 33, funcid: 21)
+Current node: 40 ExpressionStatement (line: 4, parent: 32, funcid: 21)
+Current node: 40 AssignmentExpression (line: 4, parent: 32, funcid: 21)
+Current node: 41 MemberExpression (line: 4, parent: 40, funcid: 21)
+Current node: 42 ThisExpression (line: 4, parent: 41, funcid: 21)
+Current node: 44 Identifier (line: 4, parent: 41, funcid: 21)
+Current node: 45 ObjectExpression (line: 4, parent: 40, funcid: 21)
+Current node: 46 ExpressionStatement (line: 5, parent: 32, funcid: 21)
+Current node: 46 AssignmentExpression (line: 5, parent: 32, funcid: 21)
+Current node: 47 MemberExpression (line: 5, parent: 46, funcid: 21)
+Current node: 48 ThisExpression (line: 5, parent: 47, funcid: 21)
+Current node: 50 Identifier (line: 5, parent: 47, funcid: 21)
+Current node: 51 Literal (line: 5, parent: 46, funcid: 21)
+Current node: 54 FunctionDeclaration (line: 7, parent: 32, funcid: 21)
+Make 55 CFG_FUNC_ENTRY Artificial node
+Make 56 CFG_FUNC_EXIT Artificial node
+Current node: 57 Identifier (line: 7, parent: 54, funcid: 54)
+Current node: 62 Identifier (line: 7, parent: 60, funcid: 54)
+Current node: 66 Identifier (line: 7, parent: 64, funcid: 54)
+Current node: 68 BlockStatement (line: 8, parent: 54, funcid: 54)
+Current node: 69 IfStatement (line: 9, parent: 68, funcid: 54)
+Current node: 71 LogicalExpression (line: 9, parent: 70, funcid: 54)
+Current node: 72 BinaryExpression (line: 9, parent: 71, funcid: 54)
+Current node: 73 UnaryExpression (line: 9, parent: 72, funcid: 54)
+Current node: 77 Identifier (line: 9, parent: 76, funcid: 54)
+Current node: 79 Literal (line: 9, parent: 72, funcid: 54)
+Current node: 80 UnaryExpression (line: 9, parent: 71, funcid: 54)
+Current node: 81 Identifier (line: 9, parent: 80, funcid: 54)
+Current node: 83 BlockStatement (line: 9, parent: 70, funcid: 54)
+Current node: 84 ThrowStatement (line: 10, parent: 83, funcid: 54)
+Current node: 85 NewExpression (line: 10, parent: 84, funcid: 54)
+Current node: 87 Identifier (line: 10, parent: 85, funcid: 54)
+Current node: 89 Identifier (line: 10, parent: 88, funcid: 54)
+Current node: 93 ExpressionStatement (line: 14, parent: 32, funcid: 21)
+
+## last 100 lines
+Line 96					buildBase = buildBase[paths[x]] = {};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 41			    property_parts[0] = property_parts[0].trim();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 18				return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 50			    		propertyBase[property_parts[0]] = eval(get_eval_string(pvalue));
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 38			    emptyCheck(property_parts[0], 'Invalid key:value pair passed');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 41			    property_parts[0] = property_parts[0].trim();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 18				return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 50			    		propertyBase[property_parts[0]] = eval(get_eval_string(pvalue));
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 14		this.parse_properties = function (key, properties, baseObject, eval_dict)
+	{
+		function get_eval_string(path) {
+			var eval_prop = path.match(/\*([a-zA-Z_0-9]+)\*/)[1];
+			return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+		}
+
+		var propertyBase      = {}; 
+		if(properties){ 
+		   baseObject[key] = baseObject[key] || {}; 
+		   propertyBase         = baseObject[key];
+	    }else{
+	    	propertyBase = baseObject;
+	    	properties = key;
+	    }
+		properties            = properties.split(',');
+		var properties_length = properties.length;
+		var property_parts    = null;
+
+		for(var i = 0; i < properties_length; i++)
+		{
+			properties[i]     = properties[i].trim();
+		    property_parts    = properties[i].split(':');
+
+		    emptyCheck(property_parts[0], 'Invalid key:value pair passed');
+		    emptyCheck(property_parts[1], 'Invalid key:value pair passed');
+
+		    property_parts[0] = property_parts[0].trim();
+		    var pvalue        = property_parts[1].trim();
+		    if(pvalue.indexOf('*') < 0){
+		    	propertyBase[property_parts[0]] = pvalue;
+		    }
+		    else
+		    {
+		    	try
+		    	{
+		    		propertyBase[property_parts[0]] = eval(get_eval_string(pvalue));
+		    	}
+		    	catch(e)
+		    	{
+		    		throw new Error('Context not found in eval_dict');
+		    	}
+
+		    }
+			  
+		} 
+		return baseObject;
+	}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 18				return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 50			    		propertyBase[property_parts[0]] = eval(get_eval_string(pvalue));
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 16			function get_eval_string(path) {
+			var eval_prop = path.match(/\*([a-zA-Z_0-9]+)\*/)[1];
+			return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+		}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 18				return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 50			    		propertyBase[property_parts[0]] = eval(get_eval_string(pvalue));
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 23			   baseObject[key] = baseObject[key] || {}; 
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 18				return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 50			    		propertyBase[property_parts[0]] = eval(get_eval_string(pvalue));
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 96					buildBase = buildBase[paths[x]] = {};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 18				return 'eval_dict["'+eval_prop+'"]' + path.replace(/\*[a-zA-Z_0-9]+\*/, '');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/mosc@1.0.0/package/mosc.js
+Line 50			    		propertyBase[property_parts[0]] = eval(get_eval_string(pvalue));
+

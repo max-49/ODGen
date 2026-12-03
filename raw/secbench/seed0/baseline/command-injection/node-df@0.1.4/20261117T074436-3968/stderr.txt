@@ -1,0 +1,246 @@
+[92m|Checker| success: [['36', '145', '267'], ['134', '145', '267'], ['138', '145', '267']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 4	module.exports = function df(aOptions, aCallback) {
+    var options
+    var callback
+
+    if (typeof aOptions === 'function') {
+        options = {}
+        callback = aOptions
+    } else {
+        options = aOptions
+        callback = aCallback
+    }
+
+    // TODO: this should throw an error because invoking df without a callback function is pointless.
+    // It's a breaking change to be made after releasing 0.1.4
+    if (typeof callback !== 'function') {
+        callback = function() {}
+    }
+
+    // TODO: this should invoke callback with an error
+    // It's a breaking change to be made after releasing 0.1.4
+    if (typeof options !== 'object') {
+        options = {}
+    }
+
+    // TODO: snould validate options and merge with defaults
+    // It's a breaking change to be made after releasing 0.1.4
+
+    // TODO: should throw if prefixMultiplier is not a string
+    // It should invoke callback with `err` but it's a breaking change
+
+    // TODO: should fail if unit is not a string
+
+    var command = 'df -kP'
+    if (options.file) {
+        command += ' ' + options.file
+    }
+
+    exec(command, function(err, stdout, stderr) {
+        if (err) {
+            callback(err)
+            return
+        }
+
+        if (stderr) {
+            callback(new Error(err))
+            return
+        }
+
+        var entries = parse(stdout, options)
+
+        callback(null, entries)
+    })
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 36	    var command = 'df -kP'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 37	    if (options.file) {
+        command += ' ' + options.file
+    }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['36', '145', '267'], ['134', '145', '267'], ['138', '145', '267']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 4	module.exports = function df(aOptions, aCallback) {
+    var options
+    var callback
+
+    if (typeof aOptions === 'function') {
+        options = {}
+        callback = aOptions
+    } else {
+        options = aOptions
+        callback = aCallback
+    }
+
+    // TODO: this should throw an error because invoking df without a callback function is pointless.
+    // It's a breaking change to be made after releasing 0.1.4
+    if (typeof callback !== 'function') {
+        callback = function() {}
+    }
+
+    // TODO: this should invoke callback with an error
+    // It's a breaking change to be made after releasing 0.1.4
+    if (typeof options !== 'object') {
+        options = {}
+    }
+
+    // TODO: snould validate options and merge with defaults
+    // It's a breaking change to be made after releasing 0.1.4
+
+    // TODO: should throw if prefixMultiplier is not a string
+    // It should invoke callback with `err` but it's a breaking change
+
+    // TODO: should fail if unit is not a string
+
+    var command = 'df -kP'
+    if (options.file) {
+        command += ' ' + options.file
+    }
+
+    exec(command, function(err, stdout, stderr) {
+        if (err) {
+            callback(err)
+            return
+        }
+
+        if (stderr) {
+            callback(new Error(err))
+            return
+        }
+
+        var entries = parse(stdout, options)
+
+        callback(null, entries)
+    })
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 36	    var command = 'df -kP'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 37	    if (options.file) {
+        command += ' ' + options.file
+    }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['36', '145', '267'], ['134', '145', '267'], ['138', '145', '267']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 4	module.exports = function df(aOptions, aCallback) {
+    var options
+    var callback
+
+    if (typeof aOptions === 'function') {
+        options = {}
+        callback = aOptions
+    } else {
+        options = aOptions
+        callback = aCallback
+    }
+
+    // TODO: this should throw an error because invoking df without a callback function is pointless.
+    // It's a breaking change to be made after releasing 0.1.4
+    if (typeof callback !== 'function') {
+        callback = function() {}
+    }
+
+    // TODO: this should invoke callback with an error
+    // It's a breaking change to be made after releasing 0.1.4
+    if (typeof options !== 'object') {
+        options = {}
+    }
+
+    // TODO: snould validate options and merge with defaults
+    // It's a breaking change to be made after releasing 0.1.4
+
+    // TODO: should throw if prefixMultiplier is not a string
+    // It should invoke callback with `err` but it's a breaking change
+
+    // TODO: should fail if unit is not a string
+
+    var command = 'df -kP'
+    if (options.file) {
+        command += ' ' + options.file
+    }
+
+    exec(command, function(err, stdout, stderr) {
+        if (err) {
+            callback(err)
+            return
+        }
+
+        if (stderr) {
+            callback(new Error(err))
+            return
+        }
+
+        var entries = parse(stdout, options)
+
+        callback(null, entries)
+    })
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 36	    var command = 'df -kP'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 37	    if (options.file) {
+        command += ' ' + options.file
+    }
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-df@0.1.4/package/lib/index.js
+Line 38	        command += ' ' + options.file
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

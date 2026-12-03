@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=10623366
+original_sha256=f30072524c2f9f5a25bfc05ef6296874cc3b55e35af60c75c66376a6dc38987b
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/underscore@1.13.0-0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/underscore@1.13.0-0/package/underscore-umd.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/underscore@1.13.0-0/package/underscore-umd.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/underscore@1.13.0-0/package/underscore-umd.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/underscore@1.13.0-0/package/underscore-umd.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 1, parent: 17, funcid: 14)
+Current node: 18 CallExpression (line: 1, parent: 17, funcid: 14)
+Current node: 19 FunctionExpression (line: 1, parent: 18, funcid: 14)
+Make 20 CFG_FUNC_ENTRY Artificial node
+Make 21 CFG_FUNC_EXIT Artificial node
+Current node: 27 Identifier (line: 1, parent: 25, funcid: 19)
+Current node: 31 Identifier (line: 1, parent: 29, funcid: 19)
+Current node: 34 BlockStatement (line: 1, parent: 19, funcid: 19)
+Current node: 35 ExpressionStatement (line: 2, parent: 34, funcid: 19)
+Current node: 35 ConditionalExpression (line: 2, parent: 34, funcid: 19)
+Current node: 36 LogicalExpression (line: 2, parent: 35, funcid: 19)
+Current node: 37 BinaryExpression (line: 2, parent: 36, funcid: 19)
+Current node: 38 UnaryExpression (line: 2, parent: 37, funcid: 19)
+Current node: 42 Identifier (line: 2, parent: 41, funcid: 19)
+Current node: 44 Literal (line: 2, parent: 37, funcid: 19)
+Current node: 45 BinaryExpression (line: 2, parent: 36, funcid: 19)
+Current node: 46 UnaryExpression (line: 2, parent: 45, funcid: 19)
+Current node: 50 Identifier (line: 2, parent: 49, funcid: 19)
+Current node: 52 Literal (line: 2, parent: 45, funcid: 19)
+Current node: 53 AssignmentExpression (line: 2, parent: 35, funcid: 19)
+Current node: 54 MemberExpression (line: 2, parent: 53, funcid: 19)
+Current node: 55 Identifier (line: 2, parent: 54, funcid: 19)
+Current node: 57 Identifier (line: 2, parent: 54, funcid: 19)
+Current node: 58 CallExpression (line: 2, parent: 53, funcid: 19)
+Current node: 60 Identifier (line: 2, parent: 58, funcid: 19)
+Current node: 62 ConditionalExpression (line: 3, parent: 35, funcid: 19)
+Current node: 63 LogicalExpression (line: 3, parent: 62, funcid: 19)
+Current node: 64 BinaryExpression (line: 3, parent: 63, funcid: 19)
+Current node: 65 UnaryExpression (line: 3, parent: 64, funcid: 19)
+Current node: 69 Identifier (line: 3, parent: 68, funcid: 19)
+Current node: 71 Literal (line: 3, parent: 64, funcid: 19)
+Current node: 72 MemberExpression (line: 3, parent: 63, funcid: 19)
+Current node: 73 Identifier (line: 3, parent: 72, funcid: 19)
+Current node: 75 Identifier (line: 3, parent: 72, funcid: 19)
+Current node: 76 CallExpression (line: 3, parent: 62, funcid: 19)
+Current node: 78 Identifier (line: 3, parent: 76, funcid: 19)
+Current node: 80 Literal (line: 3, parent: 79, funcid: 19)
+Current node: 81 Identifier (line: 3, parent: 79, funcid: 19)
+Current node: 83 SequenceExpression (line: 4, parent: 62, funcid: 19)
+Current node: 84 AssignmentExpression (line: 4, parent: 83, funcid: 19)
+Current node: 85 Identifier (line: 4, parent: 84, funcid: 19)
+Current node: 87 ConditionalExpression (line: 4, parent: 84, funcid: 19)
+Current node: 88 BinaryExpression (line: 4, parent: 87, funcid: 19)
+Current node: 89 UnaryExpression (line: 4, parent: 88, funcid: 19)
+Current node: 93 Identifier (line: 4, parent: 92, funcid: 19)
+Current node: 95 Literal (line: 4, parent: 88, funcid: 19)
+Current node: 96 Identifier (line: 4, parent: 87, funcid: 19)
+
+## last 100 lines
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Cannot find "direct" property, going into __proto__ ['26109']...
+  _$1.prototype.__proto__.Obj#19740
+Obj#19740 found in prototype chain
+Obj#19740 found in prototype chain
+12139 handle result: obj_nodes=['14494', '15871', '14380', '15921', '15360', '15170', '15738', '15259', '15591', '15722', '16085', '15378', '16003', '15575', '19170', '13049', '15953', '15802', '16069', '19209', '15410', '18721', '15058', '15657', '14724', '15154', '15275', '15292', '14332', '15641', '14316', '17314', '14442', '15905', '13491', '16568', '15969', '14627', '14994', '15010', '13034', '16920', '16844', '16036', '15673', '15474', '16135', '15106', '14930', '14783', '14180', '15026', '22686', '15937', '15442', '14643', '14348', '17091', '15770', '14561', '14659', '15786', '14898', '13047', '26109', '17274', '15754', '15458', '19258', '15394', '15559', '14831', '19740', '19331', '18808', '14396', '15855', '15689', '14914', '14740', '16365', '15818', '15426', '15202', '15042', '14510', '14946', '15308', '15705', '14815', '17900', '14799', '15985', '14478', '16117', '15186', '14364', '14611', '15607', '15138', '18976', '15491', '16020', '15525', '16053'], name=_$1.prototype.*/Obj#19740, name_nodes=['15576', '15531', '14356', '15281', '26121', '26137', '14401', '16575', '15475', '14633', '14372', '17905', '26136', '15612', '15208', '15913', '15184', '26169', '15938', '15723', '16948', '15784', '15047', '14349', '14820', '15730', '15203', '16034', '14832', '15395', '15861', '15991', '26167', '15856', '16011', '15027', '19746', '15819', '26184', '15015', '26468', '26140', '13143', '17279', '15114', '26162', '14330', '14516', '16138', '17315', '15207', '26166', '14944', '15663', '15885', '15771', '13104', '15464', '15961', '15743', '14651', '16090', '15306', '26133', '18732', '15383', '15107', '15775', '14324', '13052', '14741', '14353', '18814', '26180', '26189', '26172', '16125', '15863', '26182', '18726', '15152', '26155', '15144', '26173', '14388', '17275', '17906', '15300', '26131', '19332', '15583', '14386', '26171', '13048', '26154', '26153', '14954', '14566', '14502', '15011', '14800', '13078', '16366', '15621', '14625', '14495', '15762', '14632', '26174', '14447', '26185', '26143', '26165', '26200', '16093', '26108', '26134', '15120', '14448', '26212', '15646', '14333', '15273', '15803', '26179', '26186', '14397', '16008', '15567', '26164', '15365', '15800', '16091', '26188', '15719', '26122', '14845', '14784', '18983', '19263', '15064', '15945', '26147', '15658', '15824', '15713', '14569', '15744', '16370', '15990', '15539', '26214', '15655', '15066', '26150', '14947', '14738', '15178', '15384', '26246', '15954', '16845', '15191', '26216', '15008', '14673', '15597', '15159', '26217', '26372', '15711', '26181', '14365', '26129', '15056', '26130', '15703', '15415', '14628', '14617', '19747', '15018', '26141', '15472', '15482', '14952', '26132', '16372', '16851', '15581', '15002', '15200', '26210', '16083', '18981', '15034', '16099', '26144', '15059', '16025', '14938', '15573', '15942', '15778', '26197', '14791', '18815', '17320', '15322', '15970', '16028', '19176', '17092', '26127', '26204', '15499', '15599', '13209', '16136', '16041', '14664', '15869', '15872', '15681', '15063', '15608', '14821', '26176', '14899', '14730', '26110', '26157', '14648', '26125', '15810', '15112', '16059', '13157', '16021', '15400', '26175', '14500', '15459', '15752', '15755', '18809', '18813', '14748', '26177', '15072', '15615', '15432', '16037', '19177', '26342', '16137', '26119', '16026', '15671', '15983', '15216', '15111', '15155', '26190', '15456', '14789', '14511', '15440', '14635', '26201', '26198', '15316', '26146', '16077', '17096', '14912', '16004', '16070', '14479', '17098', '16058', '13492', '14483', '27169', '14839', '13156', '15816', '17312', '15386', '14931', '15424', '13091', '15746', '16009', '19337', '26203', '15760', '15418', '14999', '14667', '26497', '14922', '16371', '15695', '14797', '15293', '16054', '15264', '15313', '15171', '14562', '17281', '16850', '14508', '14732', '26142', '19745', '26161', '13183', '13130', '14402', '15168', '15605', '26151', '15479', '17097', '15665', '14804', '15283', '26135', '15876', '15048', '14381', '15565', '14385', '15919', '15943', '15000', '15794', '15690', '16075', '15860', '17319', '18723', '15935', '15187', '15911', '26340', '14443', '14499', '15564', '26209', '15210', '14725', '14660', '16118', '15768', '26194', '26170', '15392', '15309', '15592', '15280', '14928', '26205', '15975', '15642', '14567', '15431', '15448', '15580', '15560', '15959', '27171', '15416', '15443', '14906', '26208', '15192', '15374', '15368', '15298', '16131', '16574', '15379', '15497', '15649', '26138', '26148', '15728', '15927', '15727', '13196', '14378', '18735', '15929', '26191', '14641', '14665', '15906', '15146', '26213', '15427', '14338', '15040', '14369', '16925', '14995', '16123', '15697', '16017', '15879', '15792', '15739', '15366', '17907', '16849', '26467', '14807', '15492', '15877', '15832', '14321', '15662', '19215', '15505', '26163', '14649', '16074', '15411', '15314', '26195', '26202', '14936', '15267', '14657', '15289', '14951', '26207', '15679', '15687', '15016', '14346', '16067', '13170', '14518', '18817', '14823', '14644', '26118', '14837', '14322', '15807', '26178', '14788', '15399', '26159', '15710', '26196', '18722', '19259', '15466', '15361', '15139', '26123', '15910', '15922', '19265', '17321', '26192', '15050', '15297', '14394', '14903', '26158', '18982', '15967', '26124', '17901', '14370', '15674', '15791', '15958', '15496', '16573', '16926', '15526', '16569', '14816', '15032', '15480', '14805', '13497', '14484', '14746', '15678', '15450', '15402', '14450', '26145', '15530', '15986', '15974', '14410', '14745', '15160', '26128', '15434', '14317', '26116', '16122', '26199', '15589', '15175', '26206', '14362', '15951', '18729', '26126', '15759', '16042', '15977', '15706', '15647', '19264', '19171', '14919', '27200', '15823', '15776', '26168', '15031', '15194', '14754', '14619', '26115', '14836', '15260', '15999', '14612', '19175', '26211', '14813', '13065', '14340', '26215', '14515', '16050', '15162', '26183', '14935', '15447', '15736', '14904', '14960', '15926', '15808', '26343', '26120', '18977', '15826', '16921', '15176', '15787', '26139', '14524', '14829', '19214', '26149', '13496', '19336', '14920', '14337', '15024', '15993', '16044', '26341', '26193', '15276', '14492', '15613', '17311', '26466', '14575', '26152', '14456', '15533', '16927', '19216', '15143', '26156', '14729', '16086', '26160', '15408', '13117', '15043', '26114', '15488', '14354', '16061', '14486', '14915', '19210', '19338', '19741', '14616', '27170', '15463', '15596', '26187', '18733', '15265', '17280', '14404', '15694']

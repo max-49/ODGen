@@ -1,0 +1,1303 @@
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Current node: 14 Program (line: 4, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 4, parent: 17, funcid: 14)
+Current node: 18 Literal (line: 4, parent: 17, funcid: 14)
+Current node: 19 VariableDeclaration (line: 6, parent: 17, funcid: 14)
+Current node: 19 VariableDeclarator (line: 6, parent: 17, funcid: 14)
+Current node: 20 Identifier (line: 6, parent: 19, funcid: 14)
+Current node: 22 CallExpression (line: 6, parent: 19, funcid: 14)
+Current node: 24 Identifier (line: 6, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 6, parent: 25, funcid: 14)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js.
+Current node: 27 VariableDeclaration (line: 7, parent: 17, funcid: 14)
+Current node: 27 VariableDeclarator (line: 7, parent: 17, funcid: 14)
+Current node: 28 Identifier (line: 7, parent: 27, funcid: 14)
+Current node: 30 Literal (line: 7, parent: 27, funcid: 14)
+Current node: 31 VariableDeclaration (line: 8, parent: 17, funcid: 14)
+Current node: 31 VariableDeclarator (line: 8, parent: 17, funcid: 14)
+Current node: 32 Identifier (line: 8, parent: 31, funcid: 14)
+Current node: 34 Literal (line: 8, parent: 31, funcid: 14)
+Current node: 35 FunctionDeclaration (line: 10, parent: 17, funcid: 14)
+Make 36 CFG_FUNC_ENTRY Artificial node
+Make 37 CFG_FUNC_EXIT Artificial node
+Current node: 38 Identifier (line: 10, parent: 35, funcid: 35)
+Current node: 43 Identifier (line: 10, parent: 41, funcid: 35)
+Current node: 45 BlockStatement (line: 10, parent: 35, funcid: 35)
+Current node: 46 VariableDeclaration (line: 11, parent: 45, funcid: 35)
+Current node: 46 VariableDeclarator (line: 11, parent: 45, funcid: 35)
+Current node: 47 Identifier (line: 11, parent: 46, funcid: 35)
+Current node: 49 IfStatement (line: 13, parent: 45, funcid: 35)
+Current node: 51 BinaryExpression (line: 13, parent: 50, funcid: 35)
+Current node: 52 MemberExpression (line: 13, parent: 51, funcid: 35)
+Current node: 53 Identifier (line: 13, parent: 52, funcid: 35)
+Current node: 55 Identifier (line: 13, parent: 52, funcid: 35)
+Current node: 56 Literal (line: 13, parent: 51, funcid: 35)
+Current node: 57 BlockStatement (line: 13, parent: 50, funcid: 35)
+Current node: 58 ExpressionStatement (line: 14, parent: 57, funcid: 35)
+Current node: 58 AssignmentExpression (line: 14, parent: 57, funcid: 35)
+Current node: 59 Identifier (line: 14, parent: 58, funcid: 35)
+Current node: 61 MemberExpression (line: 14, parent: 58, funcid: 35)
+Current node: 62 CallExpression (line: 14, parent: 61, funcid: 35)
+Current node: 63 Literal (line: 14, parent: 62, funcid: 35)
+Current node: 64 Identifier (line: 14, parent: 62, funcid: 35)
+Current node: 66 CallExpression (line: 14, parent: 65, funcid: 35)
+Current node: 67 Identifier (line: 14, parent: 66, funcid: 35)
+Current node: 69 Identifier (line: 14, parent: 66, funcid: 35)
+Current node: 71 Literal (line: 14, parent: 61, funcid: 35)
+Current node: 72 ExpressionStatement (line: 15, parent: 57, funcid: 35)
+Current node: 72 AssignmentExpression (line: 15, parent: 57, funcid: 35)
+Current node: 73 Identifier (line: 15, parent: 72, funcid: 35)
+Current node: 75 CallExpression (line: 15, parent: 72, funcid: 35)
+Current node: 76 Identifier (line: 15, parent: 75, funcid: 35)
+Current node: 78 Identifier (line: 15, parent: 75, funcid: 35)
+Current node: 80 Literal (line: 15, parent: 79, funcid: 35)
+Current node: 81 Literal (line: 15, parent: 79, funcid: 35)
+Current node: 82 ExpressionStatement (line: 16, parent: 57, funcid: 35)
+Current node: 82 AssignmentExpression (line: 16, parent: 57, funcid: 35)
+Current node: 83 Identifier (line: 16, parent: 82, funcid: 35)
+Current node: 85 CallExpression (line: 16, parent: 82, funcid: 35)
+Current node: 87 Identifier (line: 16, parent: 85, funcid: 35)
+Current node: 89 Identifier (line: 16, parent: 88, funcid: 35)
+Current node: 93 BlockStatement (line: 17, parent: 91, funcid: 35)
+Current node: 94 ExpressionStatement (line: 18, parent: 93, funcid: 35)
+Current node: 94 AssignmentExpression (line: 18, parent: 93, funcid: 35)
+Current node: 95 Identifier (line: 18, parent: 94, funcid: 35)
+Current node: 97 CallExpression (line: 18, parent: 94, funcid: 35)
+Current node: 98 Identifier (line: 18, parent: 97, funcid: 35)
+Current node: 100 Identifier (line: 18, parent: 97, funcid: 35)
+Current node: 102 ExpressionStatement (line: 19, parent: 93, funcid: 35)
+Current node: 102 AssignmentExpression (line: 19, parent: 93, funcid: 35)
+Current node: 103 Identifier (line: 19, parent: 102, funcid: 35)
+Current node: 105 BinaryExpression (line: 19, parent: 102, funcid: 35)
+Current node: 106 CallExpression (line: 19, parent: 105, funcid: 35)
+Current node: 108 Identifier (line: 19, parent: 106, funcid: 35)
+Current node: 110 Identifier (line: 19, parent: 109, funcid: 35)
+Current node: 112 Literal (line: 19, parent: 105, funcid: 35)
+Current node: 113 ReturnStatement (line: 22, parent: 45, funcid: 35)
+Current node: 114 Identifier (line: 22, parent: 113, funcid: 35)
+Current node: 118 ExpressionStatement (line: 25, parent: 17, funcid: 14)
+Current node: 118 AssignmentExpression (line: 25, parent: 17, funcid: 14)
+Current node: 119 MemberExpression (line: 25, parent: 118, funcid: 14)
+Current node: 120 Identifier (line: 25, parent: 119, funcid: 14)
+Current node: 122 Identifier (line: 25, parent: 119, funcid: 14)
+Current node: 123 FunctionExpression (line: 25, parent: 118, funcid: 14)
+Make 124 CFG_FUNC_ENTRY Artificial node
+Make 125 CFG_FUNC_EXIT Artificial node
+Current node: 131 Identifier (line: 25, parent: 129, funcid: 123)
+Current node: 135 Identifier (line: 25, parent: 133, funcid: 123)
+Current node: 138 BlockStatement (line: 25, parent: 123, funcid: 123)
+Current node: 139 ReturnStatement (line: 26, parent: 138, funcid: 123)
+Current node: 140 CallExpression (line: 26, parent: 139, funcid: 123)
+Current node: 141 CallExpression (line: 26, parent: 140, funcid: 123)
+Current node: 142 NewExpression (line: 26, parent: 141, funcid: 123)
+Current node: 144 Identifier (line: 26, parent: 142, funcid: 123)
+Current node: 146 FunctionExpression (line: 26, parent: 145, funcid: 123)
+Make 147 CFG_FUNC_ENTRY Artificial node
+Make 148 CFG_FUNC_EXIT Artificial node
+Current node: 154 Identifier (line: 26, parent: 152, funcid: 146)
+Current node: 158 Identifier (line: 26, parent: 156, funcid: 146)
+Current node: 161 BlockStatement (line: 26, parent: 146, funcid: 146)
+Current node: 162 VariableDeclaration (line: 27, parent: 161, funcid: 146)
+Current node: 162 VariableDeclarator (line: 27, parent: 161, funcid: 146)
+Current node: 163 Identifier (line: 27, parent: 162, funcid: 146)
+Current node: 165 FunctionExpression (line: 27, parent: 162, funcid: 146)
+Make 166 CFG_FUNC_ENTRY Artificial node
+Make 167 CFG_FUNC_EXIT Artificial node
+Current node: 173 Identifier (line: 27, parent: 171, funcid: 165)
+Current node: 177 Identifier (line: 27, parent: 175, funcid: 165)
+Current node: 181 Identifier (line: 27, parent: 179, funcid: 165)
+Current node: 184 BlockStatement (line: 27, parent: 165, funcid: 165)
+Current node: 185 ExpressionStatement (line: 28, parent: 184, funcid: 165)
+Current node: 185 CallExpression (line: 28, parent: 184, funcid: 165)
+Current node: 186 Identifier (line: 28, parent: 185, funcid: 165)
+Current node: 188 Identifier (line: 28, parent: 185, funcid: 165)
+Current node: 190 CallExpression (line: 28, parent: 189, funcid: 165)
+Current node: 191 Identifier (line: 28, parent: 190, funcid: 165)
+Current node: 193 Identifier (line: 28, parent: 190, funcid: 165)
+Current node: 195 IfStatement (line: 29, parent: 184, funcid: 165)
+Current node: 197 Identifier (line: 29, parent: 196, funcid: 165)
+Current node: 199 BlockStatement (line: 29, parent: 196, funcid: 165)
+Current node: 200 IfStatement (line: 30, parent: 199, funcid: 165)
+Current node: 202 Identifier (line: 30, parent: 201, funcid: 165)
+Current node: 205 ExpressionStatement (line: 30, parent: 204, funcid: 165)
+Current node: 205 CallExpression (line: 30, parent: 204, funcid: 165)
+Current node: 207 Identifier (line: 30, parent: 205, funcid: 165)
+Current node: 209 Identifier (line: 30, parent: 208, funcid: 165)
+Current node: 211 ExpressionStatement (line: 31, parent: 199, funcid: 165)
+Current node: 211 CallExpression (line: 31, parent: 199, funcid: 165)
+Current node: 213 Identifier (line: 31, parent: 211, funcid: 165)
+Current node: 215 Identifier (line: 31, parent: 214, funcid: 165)
+Current node: 220 IfStatement (line: 32, parent: 219, funcid: 165)
+Current node: 222 Identifier (line: 32, parent: 221, funcid: 165)
+Current node: 224 BlockStatement (line: 32, parent: 221, funcid: 165)
+Current node: 225 VariableDeclaration (line: 33, parent: 224, funcid: 165)
+Current node: 225 VariableDeclarator (line: 33, parent: 224, funcid: 165)
+Current node: 226 Identifier (line: 33, parent: 225, funcid: 165)
+Current node: 228 NewExpression (line: 33, parent: 225, funcid: 165)
+Current node: 230 Identifier (line: 33, parent: 228, funcid: 165)
+Current node: 232 CallExpression (line: 33, parent: 231, funcid: 165)
+Current node: 233 Identifier (line: 33, parent: 232, funcid: 165)
+Current node: 235 Identifier (line: 33, parent: 232, funcid: 165)
+Current node: 237 IfStatement (line: 34, parent: 224, funcid: 165)
+Current node: 239 Identifier (line: 34, parent: 238, funcid: 165)
+Current node: 242 ExpressionStatement (line: 34, parent: 241, funcid: 165)
+Current node: 242 CallExpression (line: 34, parent: 241, funcid: 165)
+Current node: 244 Identifier (line: 34, parent: 242, funcid: 165)
+Current node: 246 Identifier (line: 34, parent: 245, funcid: 165)
+Current node: 248 ExpressionStatement (line: 35, parent: 224, funcid: 165)
+Current node: 248 CallExpression (line: 35, parent: 224, funcid: 165)
+Current node: 250 Identifier (line: 35, parent: 248, funcid: 165)
+Current node: 252 Identifier (line: 35, parent: 251, funcid: 165)
+Current node: 256 BlockStatement (line: 36, parent: 254, funcid: 165)
+Current node: 257 VariableDeclaration (line: 37, parent: 256, funcid: 165)
+Current node: 257 VariableDeclarator (line: 37, parent: 256, funcid: 165)
+Current node: 258 Identifier (line: 37, parent: 257, funcid: 165)
+Current node: 260 CallExpression (line: 37, parent: 257, funcid: 165)
+Current node: 262 Identifier (line: 37, parent: 260, funcid: 165)
+Current node: 264 Identifier (line: 37, parent: 263, funcid: 165)
+Current node: 266 IfStatement (line: 38, parent: 256, funcid: 165)
+Current node: 268 Identifier (line: 38, parent: 267, funcid: 165)
+Current node: 271 ExpressionStatement (line: 38, parent: 270, funcid: 165)
+Current node: 271 CallExpression (line: 38, parent: 270, funcid: 165)
+Current node: 273 Identifier (line: 38, parent: 271, funcid: 165)
+Current node: 275 Literal (line: 38, parent: 274, funcid: 165)
+Current node: 278 Identifier (line: 38, parent: 274, funcid: 165)
+Current node: 280 ExpressionStatement (line: 39, parent: 256, funcid: 165)
+Current node: 280 CallExpression (line: 39, parent: 256, funcid: 165)
+Current node: 282 Identifier (line: 39, parent: 280, funcid: 165)
+Current node: 284 Identifier (line: 39, parent: 283, funcid: 165)
+Current node: 288 IfStatement (line: 42, parent: 161, funcid: 146)
+Current node: 290 UnaryExpression (line: 42, parent: 289, funcid: 146)
+Current node: 291 CallExpression (line: 42, parent: 290, funcid: 146)
+Current node: 292 Identifier (line: 42, parent: 291, funcid: 146)
+Current node: 294 Identifier (line: 42, parent: 291, funcid: 146)
+Current node: 296 Identifier (line: 42, parent: 295, funcid: 146)
+Current node: 298 BlockStatement (line: 42, parent: 289, funcid: 146)
+Current node: 299 VariableDeclaration (line: 43, parent: 298, funcid: 146)
+Current node: 299 VariableDeclarator (line: 43, parent: 298, funcid: 146)
+Current node: 300 Identifier (line: 43, parent: 299, funcid: 146)
+Current node: 302 NewExpression (line: 43, parent: 299, funcid: 146)
+Current node: 304 Identifier (line: 43, parent: 302, funcid: 146)
+Current node: 306 Identifier (line: 43, parent: 305, funcid: 146)
+Current node: 308 IfStatement (line: 44, parent: 298, funcid: 146)
+Current node: 310 Identifier (line: 44, parent: 309, funcid: 146)
+Current node: 313 ExpressionStatement (line: 44, parent: 312, funcid: 146)
+Current node: 313 CallExpression (line: 44, parent: 312, funcid: 146)
+Current node: 315 Identifier (line: 44, parent: 313, funcid: 146)
+Current node: 317 Identifier (line: 44, parent: 316, funcid: 146)
+Current node: 319 ReturnStatement (line: 45, parent: 298, funcid: 146)
+Current node: 320 CallExpression (line: 45, parent: 319, funcid: 146)
+Current node: 322 Identifier (line: 45, parent: 320, funcid: 146)
+Current node: 324 Identifier (line: 45, parent: 323, funcid: 146)
+Current node: 326 IfStatement (line: 47, parent: 161, funcid: 146)
+Current node: 328 BinaryExpression (line: 47, parent: 327, funcid: 146)
+Current node: 329 MemberExpression (line: 47, parent: 328, funcid: 146)
+Current node: 330 Identifier (line: 47, parent: 329, funcid: 146)
+Current node: 332 Identifier (line: 47, parent: 329, funcid: 146)
+Current node: 333 Literal (line: 47, parent: 328, funcid: 146)
+Current node: 334 BlockStatement (line: 47, parent: 327, funcid: 146)
+Current node: 335 ExpressionStatement (line: 48, parent: 334, funcid: 146)
+Current node: 335 AssignmentExpression (line: 48, parent: 334, funcid: 146)
+Current node: 336 Identifier (line: 48, parent: 335, funcid: 146)
+Current node: 338 CallExpression (line: 48, parent: 335, funcid: 146)
+Current node: 339 CallExpression (line: 48, parent: 338, funcid: 146)
+Current node: 340 Identifier (line: 48, parent: 339, funcid: 146)
+Current node: 342 Identifier (line: 48, parent: 339, funcid: 146)
+Current node: 344 Literal (line: 48, parent: 343, funcid: 146)
+Current node: 345 Identifier (line: 48, parent: 338, funcid: 146)
+Current node: 347 ExpressionStatement (line: 49, parent: 334, funcid: 146)
+Current node: 347 CallExpression (line: 49, parent: 334, funcid: 146)
+Current node: 348 Identifier (line: 49, parent: 347, funcid: 146)
+Current node: 350 Identifier (line: 49, parent: 347, funcid: 146)
+Current node: 352 TemplateLiteral (line: 49, parent: 351, funcid: 146)
+Current node: 353 TemplateElement (line: 49, parent: undefined, funcid: 146)
+Current node: 354 Identifier (line: 49, parent: undefined, funcid: 146)
+Current node: 356 TemplateElement (line: 49, parent: undefined, funcid: 146)
+Current node: 357 ObjectExpression (line: 49, parent: 351, funcid: 146)
+Current node: 358 Identifier (line: 49, parent: 351, funcid: 146)
+Current node: 362 BlockStatement (line: 50, parent: 360, funcid: 146)
+Current node: 363 ExpressionStatement (line: 51, parent: 362, funcid: 146)
+Current node: 363 CallExpression (line: 51, parent: 362, funcid: 146)
+Current node: 364 Identifier (line: 51, parent: 363, funcid: 146)
+Current node: 366 Identifier (line: 51, parent: 363, funcid: 146)
+Current node: 368 TemplateLiteral (line: 51, parent: 367, funcid: 146)
+Current node: 369 TemplateElement (line: 51, parent: undefined, funcid: 146)
+Current node: 370 Identifier (line: 51, parent: undefined, funcid: 146)
+Current node: 372 TemplateElement (line: 51, parent: undefined, funcid: 146)
+Current node: 373 ObjectExpression (line: 51, parent: 367, funcid: 146)
+Current node: 374 Identifier (line: 51, parent: 367, funcid: 146)
+Current node: 378 Identifier (line: 53, parent: 141, funcid: 123)
+Current node: 380 FunctionExpression (line: 53, parent: 379, funcid: 123)
+Make 381 CFG_FUNC_ENTRY Artificial node
+Make 382 CFG_FUNC_EXIT Artificial node
+Current node: 388 Identifier (line: 53, parent: 386, funcid: 380)
+Current node: 391 BlockStatement (line: 53, parent: 380, funcid: 380)
+Current node: 392 ReturnStatement (line: 53, parent: 391, funcid: 380)
+Current node: 393 Identifier (line: 53, parent: 392, funcid: 380)
+Current node: 397 Identifier (line: 54, parent: 140, funcid: 123)
+Current node: 399 FunctionExpression (line: 54, parent: 398, funcid: 123)
+Make 400 CFG_FUNC_ENTRY Artificial node
+Make 401 CFG_FUNC_EXIT Artificial node
+Current node: 407 Identifier (line: 54, parent: 405, funcid: 399)
+Current node: 410 BlockStatement (line: 54, parent: 399, funcid: 399)
+Current node: 411 ReturnStatement (line: 54, parent: 410, funcid: 399)
+Current node: 412 CallExpression (line: 54, parent: 411, funcid: 399)
+Current node: 413 Identifier (line: 54, parent: 412, funcid: 399)
+Current node: 415 Identifier (line: 54, parent: 412, funcid: 399)
+Current node: 417 Identifier (line: 54, parent: 416, funcid: 399)
+Current node: 423 ExpressionStatement (line: 57, parent: 17, funcid: 14)
+Current node: 423 AssignmentExpression (line: 57, parent: 17, funcid: 14)
+Current node: 424 MemberExpression (line: 57, parent: 423, funcid: 14)
+Current node: 425 Identifier (line: 57, parent: 424, funcid: 14)
+Current node: 427 Identifier (line: 57, parent: 424, funcid: 14)
+Current node: 428 FunctionExpression (line: 57, parent: 423, funcid: 14)
+Make 429 CFG_FUNC_ENTRY Artificial node
+Make 430 CFG_FUNC_EXIT Artificial node
+Current node: 436 Identifier (line: 57, parent: 434, funcid: 428)
+Current node: 439 BlockStatement (line: 57, parent: 428, funcid: 428)
+Current node: 440 VariableDeclaration (line: 58, parent: 439, funcid: 428)
+Current node: 440 VariableDeclarator (line: 58, parent: 439, funcid: 428)
+Current node: 441 Identifier (line: 58, parent: 440, funcid: 428)
+Current node: 443 IfStatement (line: 60, parent: 439, funcid: 428)
+Current node: 445 UnaryExpression (line: 60, parent: 444, funcid: 428)
+Current node: 446 CallExpression (line: 60, parent: 445, funcid: 428)
+Current node: 447 Identifier (line: 60, parent: 446, funcid: 428)
+Current node: 449 Identifier (line: 60, parent: 446, funcid: 428)
+Current node: 451 Identifier (line: 60, parent: 450, funcid: 428)
+Current node: 453 BlockStatement (line: 60, parent: 444, funcid: 428)
+Current node: 454 ThrowStatement (line: 61, parent: 453, funcid: 428)
+Current node: 455 NewExpression (line: 61, parent: 454, funcid: 428)
+Current node: 457 Identifier (line: 61, parent: 455, funcid: 428)
+Current node: 459 Identifier (line: 61, parent: 458, funcid: 428)
+Current node: 461 IfStatement (line: 63, parent: 439, funcid: 428)
+Current node: 463 BinaryExpression (line: 63, parent: 462, funcid: 428)
+Current node: 464 MemberExpression (line: 63, parent: 463, funcid: 428)
+Current node: 465 Identifier (line: 63, parent: 464, funcid: 428)
+Current node: 467 Identifier (line: 63, parent: 464, funcid: 428)
+Current node: 468 Literal (line: 63, parent: 463, funcid: 428)
+Current node: 469 BlockStatement (line: 63, parent: 462, funcid: 428)
+Current node: 470 ExpressionStatement (line: 64, parent: 469, funcid: 428)
+Current node: 470 AssignmentExpression (line: 64, parent: 469, funcid: 428)
+Current node: 471 Identifier (line: 64, parent: 470, funcid: 428)
+Current node: 473 CallExpression (line: 64, parent: 470, funcid: 428)
+Current node: 474 CallExpression (line: 64, parent: 473, funcid: 428)
+Current node: 475 Identifier (line: 64, parent: 474, funcid: 428)
+Current node: 477 Identifier (line: 64, parent: 474, funcid: 428)
+Current node: 479 Literal (line: 64, parent: 478, funcid: 428)
+Current node: 480 Identifier (line: 64, parent: 473, funcid: 428)
+Current node: 482 ExpressionStatement (line: 65, parent: 469, funcid: 428)
+Current node: 482 AssignmentExpression (line: 65, parent: 469, funcid: 428)
+Current node: 483 Identifier (line: 65, parent: 482, funcid: 428)
+Current node: 485 CallExpression (line: 65, parent: 482, funcid: 428)
+Current node: 486 Identifier (line: 65, parent: 485, funcid: 428)
+Current node: 488 Identifier (line: 65, parent: 485, funcid: 428)
+Current node: 490 TemplateLiteral (line: 65, parent: 489, funcid: 428)
+Current node: 491 TemplateElement (line: 65, parent: undefined, funcid: 428)
+Current node: 492 Identifier (line: 65, parent: undefined, funcid: 428)
+Current node: 494 TemplateElement (line: 65, parent: undefined, funcid: 428)
+Current node: 495 ObjectExpression (line: 65, parent: 489, funcid: 428)
+Current node: 498 BlockStatement (line: 66, parent: 496, funcid: 428)
+Current node: 499 ExpressionStatement (line: 67, parent: 498, funcid: 428)
+Current node: 499 AssignmentExpression (line: 67, parent: 498, funcid: 428)
+Current node: 500 Identifier (line: 67, parent: 499, funcid: 428)
+Current node: 502 CallExpression (line: 67, parent: 499, funcid: 428)
+Current node: 503 Identifier (line: 67, parent: 502, funcid: 428)
+Current node: 505 Identifier (line: 67, parent: 502, funcid: 428)
+Current node: 507 TemplateLiteral (line: 67, parent: 506, funcid: 428)
+Current node: 508 TemplateElement (line: 67, parent: undefined, funcid: 428)
+Current node: 509 Identifier (line: 67, parent: undefined, funcid: 428)
+Current node: 511 TemplateElement (line: 67, parent: undefined, funcid: 428)
+Current node: 512 ObjectExpression (line: 67, parent: 506, funcid: 428)
+Current node: 513 IfStatement (line: 70, parent: 439, funcid: 428)
+Current node: 515 BinaryExpression (line: 70, parent: 514, funcid: 428)
+Current node: 516 MemberExpression (line: 70, parent: 515, funcid: 428)
+Current node: 517 Identifier (line: 70, parent: 516, funcid: 428)
+Current node: 519 Identifier (line: 70, parent: 516, funcid: 428)
+Current node: 520 Literal (line: 70, parent: 515, funcid: 428)
+Current node: 521 BlockStatement (line: 70, parent: 514, funcid: 428)
+Current node: 522 ThrowStatement (line: 71, parent: 521, funcid: 428)
+Current node: 523 NewExpression (line: 71, parent: 522, funcid: 428)
+Current node: 525 Identifier (line: 71, parent: 523, funcid: 428)
+Current node: 527 Literal (line: 71, parent: 526, funcid: 428)
+Current node: 528 ReturnStatement (line: 73, parent: 439, funcid: 428)
+Current node: 529 CallExpression (line: 73, parent: 528, funcid: 428)
+Current node: 531 Identifier (line: 73, parent: 529, funcid: 428)
+Current node: 533 Identifier (line: 73, parent: 532, funcid: 428)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Current node: 538 Program (line: 1, parent: 537, funcid: null)
+Make 539 CFG_FUNC_ENTRY Artificial node
+Make 540 CFG_FUNC_EXIT Artificial node
+Current node: 542 FunctionDeclaration (line: 1, parent: 541, funcid: 538)
+Make 543 CFG_FUNC_ENTRY Artificial node
+Make 544 CFG_FUNC_EXIT Artificial node
+Current node: 545 Identifier (line: 1, parent: 542, funcid: 542)
+Current node: 550 Identifier (line: 1, parent: 548, funcid: 542)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 552 BlockStatement (line: 1, parent: 542, funcid: 542)
+Current node: 553 VariableDeclaration (line: 2, parent: 552, funcid: 542)
+Current node: 553 VariableDeclarator (line: 2, parent: 552, funcid: 542)
+Current node: 554 Identifier (line: 2, parent: 553, funcid: 542)
+Current node: 556 Literal (line: 2, parent: 553, funcid: 542)
+Current node: 557 VariableDeclaration (line: 3, parent: 552, funcid: 542)
+Current node: 557 VariableDeclarator (line: 3, parent: 552, funcid: 542)
+Current node: 558 Identifier (line: 3, parent: 557, funcid: 542)
+Current node: 560 Literal (line: 3, parent: 557, funcid: 542)
+Current node: 561 VariableDeclaration (line: 4, parent: 552, funcid: 542)
+Current node: 561 VariableDeclarator (line: 4, parent: 552, funcid: 542)
+Current node: 562 Identifier (line: 4, parent: 561, funcid: 542)
+Current node: 564 Literal (line: 4, parent: 561, funcid: 542)
+Current node: 565 VariableDeclaration (line: 5, parent: 552, funcid: 542)
+Current node: 565 VariableDeclarator (line: 5, parent: 552, funcid: 542)
+Current node: 566 Identifier (line: 5, parent: 565, funcid: 542)
+Current node: 568 Identifier (line: 5, parent: 565, funcid: 542)
+Current node: 570 ExpressionStatement (line: 6, parent: 552, funcid: 542)
+Current node: 570 CallExpression (line: 6, parent: 552, funcid: 542)
+Current node: 572 Identifier (line: 6, parent: 570, funcid: 542)
+Current node: 574 Identifier (line: 6, parent: 573, funcid: 542)
+Current node: 576 ExpressionStatement (line: 7, parent: 552, funcid: 542)
+Current node: 576 CallExpression (line: 7, parent: 552, funcid: 542)
+Current node: 578 Identifier (line: 7, parent: 576, funcid: 542)
+Current node: 580 Identifier (line: 7, parent: 579, funcid: 542)
+Current node: 582 Identifier (line: 7, parent: 579, funcid: 542)
+Current node: 584 Identifier (line: 7, parent: 579, funcid: 542)
+Current node: 586 ExpressionStatement (line: 8, parent: 552, funcid: 542)
+Current node: 586 CallExpression (line: 8, parent: 552, funcid: 542)
+Current node: 588 Identifier (line: 8, parent: 586, funcid: 542)
+Current node: 590 Identifier (line: 8, parent: 589, funcid: 542)
+Current node: 592 Identifier (line: 8, parent: 589, funcid: 542)
+Current node: 594 Identifier (line: 8, parent: 589, funcid: 542)
+Current node: 598 FunctionDeclaration (line: 11, parent: 541, funcid: 538)
+Make 599 CFG_FUNC_ENTRY Artificial node
+Make 600 CFG_FUNC_EXIT Artificial node
+Current node: 601 Identifier (line: 11, parent: 598, funcid: 598)
+Current node: 606 Identifier (line: 11, parent: 604, funcid: 598)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 608 BlockStatement (line: 11, parent: 598, funcid: 598)
+Current node: 609 VariableDeclaration (line: 12, parent: 608, funcid: 598)
+Current node: 609 VariableDeclarator (line: 12, parent: 608, funcid: 598)
+Current node: 610 Identifier (line: 12, parent: 609, funcid: 598)
+Current node: 612 Literal (line: 12, parent: 609, funcid: 598)
+Current node: 613 VariableDeclaration (line: 13, parent: 608, funcid: 598)
+Current node: 613 VariableDeclarator (line: 13, parent: 608, funcid: 598)
+Current node: 614 Identifier (line: 13, parent: 613, funcid: 598)
+Current node: 616 Literal (line: 13, parent: 613, funcid: 598)
+Current node: 617 VariableDeclaration (line: 14, parent: 608, funcid: 598)
+Current node: 617 VariableDeclarator (line: 14, parent: 608, funcid: 598)
+Current node: 618 Identifier (line: 14, parent: 617, funcid: 598)
+Current node: 620 Literal (line: 14, parent: 617, funcid: 598)
+Current node: 621 VariableDeclaration (line: 15, parent: 608, funcid: 598)
+Current node: 621 VariableDeclarator (line: 15, parent: 608, funcid: 598)
+Current node: 622 Identifier (line: 15, parent: 621, funcid: 598)
+Current node: 624 Identifier (line: 15, parent: 621, funcid: 598)
+Current node: 626 ExpressionStatement (line: 16, parent: 608, funcid: 598)
+Current node: 626 CallExpression (line: 16, parent: 608, funcid: 598)
+Current node: 628 Identifier (line: 16, parent: 626, funcid: 598)
+Current node: 630 Identifier (line: 16, parent: 629, funcid: 598)
+Current node: 632 ExpressionStatement (line: 17, parent: 608, funcid: 598)
+Current node: 632 CallExpression (line: 17, parent: 608, funcid: 598)
+Current node: 634 Identifier (line: 17, parent: 632, funcid: 598)
+Current node: 636 Identifier (line: 17, parent: 635, funcid: 598)
+Current node: 638 Identifier (line: 17, parent: 635, funcid: 598)
+Current node: 640 Identifier (line: 17, parent: 635, funcid: 598)
+Current node: 644 FunctionDeclaration (line: 20, parent: 541, funcid: 538)
+Make 645 CFG_FUNC_ENTRY Artificial node
+Make 646 CFG_FUNC_EXIT Artificial node
+Current node: 647 Identifier (line: 20, parent: 644, funcid: 644)
+Current node: 652 Identifier (line: 20, parent: 650, funcid: 644)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 654 BlockStatement (line: 20, parent: 644, funcid: 644)
+Current node: 655 VariableDeclaration (line: 21, parent: 654, funcid: 644)
+Current node: 655 VariableDeclarator (line: 21, parent: 654, funcid: 644)
+Current node: 656 Identifier (line: 21, parent: 655, funcid: 644)
+Current node: 658 Literal (line: 21, parent: 655, funcid: 644)
+Current node: 659 VariableDeclaration (line: 22, parent: 654, funcid: 644)
+Current node: 659 VariableDeclarator (line: 22, parent: 654, funcid: 644)
+Current node: 660 Identifier (line: 22, parent: 659, funcid: 644)
+Current node: 662 Literal (line: 22, parent: 659, funcid: 644)
+Current node: 663 VariableDeclaration (line: 23, parent: 654, funcid: 644)
+Current node: 663 VariableDeclarator (line: 23, parent: 654, funcid: 644)
+Current node: 664 Identifier (line: 23, parent: 663, funcid: 644)
+Current node: 666 Literal (line: 23, parent: 663, funcid: 644)
+Current node: 667 VariableDeclaration (line: 24, parent: 654, funcid: 644)
+Current node: 667 VariableDeclarator (line: 24, parent: 654, funcid: 644)
+Current node: 668 Identifier (line: 24, parent: 667, funcid: 644)
+Current node: 670 Identifier (line: 24, parent: 667, funcid: 644)
+Current node: 672 ExpressionStatement (line: 25, parent: 654, funcid: 644)
+Current node: 672 CallExpression (line: 25, parent: 654, funcid: 644)
+Current node: 674 Identifier (line: 25, parent: 672, funcid: 644)
+Current node: 676 Identifier (line: 25, parent: 675, funcid: 644)
+Current node: 678 ExpressionStatement (line: 26, parent: 654, funcid: 644)
+Current node: 678 CallExpression (line: 26, parent: 654, funcid: 644)
+Current node: 680 Identifier (line: 26, parent: 678, funcid: 644)
+Current node: 682 Identifier (line: 26, parent: 681, funcid: 644)
+Current node: 684 Identifier (line: 26, parent: 681, funcid: 644)
+Current node: 686 Identifier (line: 26, parent: 681, funcid: 644)
+Current node: 690 FunctionDeclaration (line: 29, parent: 541, funcid: 538)
+Make 691 CFG_FUNC_ENTRY Artificial node
+Make 692 CFG_FUNC_EXIT Artificial node
+Current node: 693 Identifier (line: 29, parent: 690, funcid: 690)
+Current node: 698 Identifier (line: 29, parent: 696, funcid: 690)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 700 BlockStatement (line: 29, parent: 690, funcid: 690)
+Current node: 701 ExpressionStatement (line: 30, parent: 700, funcid: 690)
+Current node: 701 CallExpression (line: 30, parent: 700, funcid: 690)
+Current node: 703 Identifier (line: 30, parent: 701, funcid: 690)
+Current node: 705 Identifier (line: 30, parent: 704, funcid: 690)
+Current node: 709 FunctionDeclaration (line: 33, parent: 541, funcid: 538)
+Make 710 CFG_FUNC_ENTRY Artificial node
+Make 711 CFG_FUNC_EXIT Artificial node
+Current node: 712 Identifier (line: 33, parent: 709, funcid: 709)
+Current node: 717 Identifier (line: 33, parent: 715, funcid: 709)
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+  Warning: uncompleted support for FunctionDeclaration as a function parameter, may have unexpected errors.
+Current node: 719 BlockStatement (line: 33, parent: 709, funcid: 709)
+Current node: 720 ExpressionStatement (line: 34, parent: 719, funcid: 709)
+Current node: 720 CallExpression (line: 34, parent: 719, funcid: 709)
+Current node: 722 Identifier (line: 34, parent: 720, funcid: 709)
+Current node: 724 Identifier (line: 34, parent: 723, funcid: 709)
+Current node: 728 ExpressionStatement (line: 38, parent: 541, funcid: 538)
+Current node: 728 AssignmentExpression (line: 38, parent: 541, funcid: 538)
+Current node: 729 MemberExpression (line: 38, parent: 728, funcid: 538)
+Current node: 730 Identifier (line: 38, parent: 729, funcid: 538)
+Current node: 732 Identifier (line: 38, parent: 729, funcid: 538)
+Current node: 733 ObjectExpression (line: 38, parent: 728, funcid: 538)
+Current node: 734 Property (line: 39, parent: 733, funcid: 538)
+Current node: 735 Identifier (line: 39, parent: 734, funcid: 538)
+Current node: 737 Identifier (line: 39, parent: 734, funcid: 538)
+Current node: 738 Property (line: 40, parent: 733, funcid: 538)
+Current node: 739 Identifier (line: 40, parent: 738, funcid: 538)
+Current node: 741 Identifier (line: 40, parent: 738, funcid: 538)
+Current node: 742 Property (line: 41, parent: 733, funcid: 538)
+Current node: 743 Identifier (line: 41, parent: 742, funcid: 538)
+Current node: 745 Identifier (line: 41, parent: 742, funcid: 538)
+Current node: 746 Property (line: 42, parent: 733, funcid: 538)
+Current node: 747 Identifier (line: 42, parent: 746, funcid: 538)
+Current node: 749 Identifier (line: 42, parent: 746, funcid: 538)
+Current node: 750 Property (line: 43, parent: 733, funcid: 538)
+Current node: 751 Identifier (line: 43, parent: 750, funcid: 538)
+Current node: 753 Identifier (line: 43, parent: 750, funcid: 538)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 35 to 14
+REGISTER 542 to 538
+REGISTER 598 to 538
+REGISTER 644 to 538
+REGISTER 690 to 538
+REGISTER 709 to 538
+FILE stdin BEGINS
+Declare function stdin as 1914
+FUNCTION 1 stdin STARTS, SCOPE 1931, DECL OBJ 1914, this OBJs ['756'], branches []
+BLOCK 4 STARTS, SCOPE 1942
+Running Line 1 to 1
+Var require handle result -> ['1633']
+	1633: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf2a7f8bca700>}
+9 handle result: obj_nodes=['1633'], name=require, name_nodes=['1640']
+Running Python function 1633 <function handle_require at 0xf2a7f8bca700>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js as 1944
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js STARTS, SCOPE 1961, DECL OBJ 1944, this OBJs ['756'], branches []
+BLOCK 17 STARTS, SCOPE 1972
+Declare function getBytesFromOutput as 1973
+Running Line 4 to 4
+Running Line 6 to 6
+Var require handle result -> ['1633']
+	1633: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xf2a7f8bca700>}
+23 handle result: obj_nodes=['1633'], name=require, name_nodes=['1640']
+Running Python function 1633 <function handle_require at 0xf2a7f8bca700>...
+[NodeHandleResult(value_sources=[[]], values=['child_process'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js as 1989
+FUNCTION 538 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js STARTS, SCOPE 2006, DECL OBJ 1989, this OBJs ['756'], branches []
+BLOCK 541 STARTS, SCOPE 2017
+Declare function exec as 2018
+Declare function execSync as 2034
+Declare function execFile as 2050
+Declare function spawn as 2066
+Declare function spawnSync as 2082
+Running Line 1 to 9
+Running Line 11 to 18
+Running Line 20 to 27
+Running Line 29 to 31
+Running Line 33 to 35
+Running Line 38 to 44
+Var exec handle result -> ['2018']
+	2018: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'exec', 'parent_scope': '2017'}
+735 handle result: obj_nodes=['2018'], name=exec, name_nodes=['2025']
+Var execFile handle result -> ['2050']
+	2050: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execFile', 'parent_scope': '2017'}
+739 handle result: obj_nodes=['2050'], name=execFile, name_nodes=['2057']
+Var execSync handle result -> ['2034']
+	2034: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'execSync', 'parent_scope': '2017'}
+743 handle result: obj_nodes=['2034'], name=execSync, name_nodes=['2041']
+Var spawn handle result -> ['2066']
+	2066: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawn', 'parent_scope': '2017'}
+747 handle result: obj_nodes=['2066'], name=spawn, name_nodes=['2073']
+Var spawnSync handle result -> ['2082']
+	2082: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'spawnSync', 'parent_scope': '2017'}
+751 handle result: obj_nodes=['2082'], name=spawnSync, name_nodes=['2089']
+Var module handle result -> ['2008']
+	2008: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+730 handle result: obj_nodes=['2008'], name=module, name_nodes=['2007']
+729 handle result: obj_nodes=['2012'], name=module.exports, name_nodes=['2011']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'spawnSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execFile', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'exec', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'spawn', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'execSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+Trying to require package child_process.
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 19 -> 1628 (Line 6 -> Line ?) require
+22 handle result: obj_nodes=['2098'], name=None, name_nodes=[]
+Name node cp not found, create name node
+Var cp handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+20 handle result: obj_nodes=['1904'], name=cp, name_nodes=['2108']
+Running Line 7 to 7
+Name node driveOrMountRegex not found, create name node
+Var driveOrMountRegex handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+28 handle result: obj_nodes=['1904'], name=driveOrMountRegex, name_nodes=['2111']
+Running Line 8 to 8
+Name node DRIVE_STRING_ERROR not found, create name node
+Var DRIVE_STRING_ERROR handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+32 handle result: obj_nodes=['1904'], name=DRIVE_STRING_ERROR, name_nodes=['2112']
+Running Line 10 to 23
+Running Line 25 to 55
+Declare function {anon} as 2118
+Var exports handle result -> ['1967']
+	1967: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+120 handle result: obj_nodes=['1967'], name=exports, name_nodes=['1970']
+Cannot find "direct" property, going into __proto__ ['773']...
+  exports.__proto__.check
+Cannot find "direct" property, going into __proto__ ['758']...
+  exports.__proto__.__proto__.check
+Add prop name node exports.check (1967->2127)
+119 handle result: obj_nodes=['1904'], name=exports.check, name_nodes=['2127']
+Running Line 57 to 74
+Declare function {anon} as 2128
+Var exports handle result -> ['1967']
+	1967: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+425 handle result: obj_nodes=['1967'], name=exports, name_nodes=['1970']
+Cannot find "direct" property, going into __proto__ ['773']...
+  exports.__proto__.checkSync
+Cannot find "direct" property, going into __proto__ ['758']...
+  exports.__proto__.__proto__.checkSync
+Add prop name node exports.checkSync (1967->2137)
+424 handle result: obj_nodes=['1904'], name=exports.checkSync, name_nodes=['2137']
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'checkSync', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'check', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js.
+Run exported function 2128 module.exports.checkSync
+2144 marked as tainted [3]
+add arg driveOrMount <- new obj 2144, scope 2138, ast node 434
+2146 marked as tainted [4]
+add arguments[1] <- new obj 2146, scope 2138, ast node None
+2148 marked as tainted [4]
+add arguments[2] <- new obj 2148, scope 2138, ast node None
+FUNCTION 428 {anon} STARTS, SCOPE 2138, DECL OBJ 2128, this OBJs ['2152'], branches []
+BLOCK 439 STARTS, SCOPE 2154
+Running Line 58 to 58
+Name node output not found, create name node
+Var output handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+441 handle result: obj_nodes=['1904'], name=output, name_nodes=['2155']
+Running Line 60 to 62
+Var driveOrMountRegex handle result -> ['2109']
+	2109: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': '/(^[a-zA-Z]|^\\/).*/'}
+447 handle result: obj_nodes=['2109'], name=driveOrMountRegex, name_nodes=['2111']
+Cannot find "direct" property, going into __proto__ ['1742']...
+  driveOrMountRegex.__proto__.test
+test found in prototype chain
+test found in prototype chain
+446 handle result: obj_nodes=['1767'], name=driveOrMountRegex.test, name_nodes=['1774']
+Var driveOrMount handle result -> ['2144']
+	2144: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+451 handle result: obj_nodes=['2144'], name=driveOrMount, name_nodes=['2143']
+add arg arguments[0] <- ['2144'], scope 2156
+add arguments[1] <- new obj 2162, scope 2156, ast node 446
+add arguments[2] <- new obj 2164, scope 2156, ast node 446
+FUNCTION 1762 {anonymous} STARTS, SCOPE 2156, DECL OBJ 1767, this OBJs ['2109'], branches []
+CALLS 443 -> 1762 (Line 60 -> Line ?) driveOrMountRegex.test
+446 handle result: obj_nodes=['2168'], name=None, name_nodes=[], used_objs=['2144', '2109']
+OBJ REACHES 423 -> 443 (Line 57 -> Line 60), by OBJ 2144
+OBJ REACHES 423 -> 443 (Line 57 -> Line 60), by OBJ 2140
+OBJ REACHES 27 -> 443 (Line 7 -> Line 60), by OBJ 2109
+OBJ REACHES 443 -> 446 (Line 60 -> Line 60), by OBJ 2168
+Check condition !driveOrMountRegex.test(driveOrMount) result: 0.5 False
+BLOCK 453 STARTS, SCOPE 2171
+Running Line 61 to 61
+Merging branches in If443-09fd73
+Running Line 63 to 68
+Var process handle result -> ['1674']
+	1674: {'export': False, 'labels:label': 'Object', 'type': 'object', 'code': *}
+465 handle result: obj_nodes=['1674'], name=process, name_nodes=['1673']
+1674 is a wildcard object, creating a wildcard object 2173 for its properties
+464 handle result: obj_nodes=['1693', '2173'], name=process.platform, name_nodes=['2172', '1692']
+OBJ REACHES 461 -> 463 (Line 63 -> Line 63), by OBJ 2173
+Check condition process.platform === 'win32' result: 0.5 False
+BLOCK 469 STARTS, SCOPE 2174
+Running Line 64 to 64
+Var driveOrMount handle result -> ['2144']
+	2144: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+475 handle result: obj_nodes=['2144'], name=driveOrMount, name_nodes=['2143']
+2144 is a wildcard object, creating a wildcard object 2176 for its properties
+2176 marked as tainted 1
+474 handle result: obj_nodes=['2176'], name=driveOrMount.charAt, name_nodes=['2175']
+add arg arguments[0] <- ['2192'], scope 2187
+add arguments[1] <- new obj 2194, scope 2187, ast node 474
+add arguments[2] <- new obj 2196, scope 2187, ast node 474
+FUNCTION 2177 ? STARTS, SCOPE 2187, DECL OBJ ?, this OBJs ['2144'], branches []
+CALLS 470 -> 2177 (Line 64 -> Line ?) driveOrMount.charAt
+474 handle result: obj_nodes=['2200'], name=None, name_nodes=[], used_objs=['2144']
+OBJ REACHES 423 -> 470 (Line 57 -> Line 64), by OBJ 2144
+OBJ REACHES 423 -> 470 (Line 57 -> Line 64), by OBJ 2140
+Cannot find "direct" property, going into __proto__ ['773']...
+  driveOrMount.charAt(0).__proto__.toLowerCase
+Cannot find "direct" property, going into __proto__ ['758']...
+  driveOrMount.charAt(0).__proto__.__proto__.toLowerCase
+2200 is a wildcard object, creating a wildcard object 2204 for its properties
+2204 marked as tainted 1
+473 handle result: obj_nodes=['2204'], name=driveOrMount.charAt(0).toLowerCase, name_nodes=['2203']
+add arguments[0] <- new obj 2220, scope 2215, ast node 473
+add arguments[1] <- new obj 2222, scope 2215, ast node 473
+add arguments[2] <- new obj 2224, scope 2215, ast node 473
+FUNCTION 2205 ? STARTS, SCOPE 2215, DECL OBJ ?, this OBJs ['2200'], branches [BranchTag("If461-7dae6c#0")]
+CALLS 470 -> 2205 (Line 64 -> Line ?) driveOrMount.charAt(0).toLowerCase
+473 handle result: obj_nodes=['2228'], name=None, name_nodes=[], used_objs=['2200']
+Var driveOrMount handle result -> ['2144']
+	2144: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+471 handle result: obj_nodes=['2144'], name=driveOrMount, name_nodes=['2143']
+Running Line 65 to 65
+Var cp handle result -> ['2098']
+	2098: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+486 handle result: obj_nodes=['2098'], name=cp, name_nodes=['2108']
+485 handle result: obj_nodes=['2034'], name=cp.execSync, name_nodes=['2103']
+Var driveOrMount handle result -> ['2228']
+	2228: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+492 handle result: obj_nodes=['2228'], name=driveOrMount, name_nodes=['2143']
+Object 2231('fsutil volume diskfree ') CONTRIBUTES TO 2241(*) (Operation: string_concat, Index: 0), tainted: False
+Object 2228 tainted(*) CONTRIBUTES TO 2241(*) (Operation: string_concat, Index: 1), tainted: False
+Object 2236(':') CONTRIBUTES TO 2241(*) (Operation: string_concat, Index: 2), tainted: True
+490 handle result: obj_nodes=['2241'], name=None, name_nodes=[], used_objs=['2236', '2228', '2231']
+OBJ REACHES 470 -> 482 (Line 64 -> Line 65), by OBJ 2228
+add arg command <- ['2241'], scope 2251
+add arg arguments[1] <- ['2246'], scope 2251
+add arguments[2] <- new obj 2259, scope 2251, ast node 485
+FUNCTION 598 execSync STARTS, SCOPE 2251, DECL OBJ 2034, this OBJs ['2098'], branches [BranchTag("If461-7dae6c#0")]
+BLOCK 608 STARTS, SCOPE 2263
+Running Line 12 to 12
+Var err handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+610 handle result: obj_nodes=['1904'], name=err, name_nodes=['2264']
+Running Line 13 to 13
+Var stdout handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+614 handle result: obj_nodes=['1904'], name=stdout, name_nodes=['2265']
+Running Line 14 to 14
+Var stderr handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+618 handle result: obj_nodes=['1904'], name=stderr, name_nodes=['2266']
+Running Line 15 to 15
+Var command handle result -> ['2241']
+	2241: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+624 handle result: obj_nodes=['2241'], name=command, name_nodes=['2257']
+Var sink handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+622 handle result: obj_nodes=['1904'], name=sink, name_nodes=['2267']
+Running Line 16 to 16
+Name node sink_hqbpillvul_execSync not found, create name node
+Var sink_hqbpillvul_execSync handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+627 handle result: obj_nodes=['1904'], name=sink_hqbpillvul_execSync, name_nodes=['2283']
+Var sink handle result -> ['2241']
+	2241: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+630 handle result: obj_nodes=['2241'], name=sink, name_nodes=['2267']
+add arg arguments[0] <- ['2241'], scope 2296
+add arguments[1] <- new obj 2302, scope 2296, ast node 626
+add arguments[2] <- new obj 2304, scope 2296, ast node 626
+FUNCTION 2284 {anonymous} STARTS, SCOPE 2296, DECL OBJ 2289, this OBJs ['756'], branches [BranchTag("If461-7dae6c#0")]
+CALLS 626 -> 2284 (Line 16 -> Line ?) sink_hqbpillvul_execSync
+626 handle result: obj_nodes=['2308'], name=None, name_nodes=[], used_objs=['2241']
+OBJ REACHES 482 -> 626 (Line 65 -> Line 16), by OBJ 2241
+Running Line 17 to 17
+Name node callback not found, create name node
+Var callback handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+633 handle result: obj_nodes=['1904'], name=callback, name_nodes=['2311']
+Var err handle result -> ['2268']
+	2268: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+636 handle result: obj_nodes=['2268'], name=err, name_nodes=['2264']
+Var stdout handle result -> ['2273']
+	2273: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+638 handle result: obj_nodes=['2273'], name=stdout, name_nodes=['2265']
+Var stderr handle result -> ['2278']
+	2278: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+640 handle result: obj_nodes=['2278'], name=stderr, name_nodes=['2266']
+add arg arguments[0] <- ['2268'], scope 2324
+add arg arguments[1] <- ['2273'], scope 2324
+add arg arguments[2] <- ['2278'], scope 2324
+FUNCTION 2312 {anonymous} STARTS, SCOPE 2324, DECL OBJ 2317, this OBJs ['756'], branches [BranchTag("If461-7dae6c#0")]
+CALLS 632 -> 2312 (Line 17 -> Line ?) callback
+632 handle result: obj_nodes=['2334'], name=None, name_nodes=[], used_objs=['2268', '2278', '2273']
+OBJ REACHES 609 -> 632 (Line 12 -> Line 17), by OBJ 2268
+OBJ REACHES 617 -> 632 (Line 14 -> Line 17), by OBJ 2278
+OBJ REACHES 613 -> 632 (Line 13 -> Line 17), by OBJ 2273
+CALLS 482 -> 598 (Line 65 -> Line 11) cp.execSync
+485 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var output handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+483 handle result: obj_nodes=['1904'], name=output, name_nodes=['2155']
+Right side handling error at statement 482
+BLOCK 498 STARTS, SCOPE 2337
+Running Line 67 to 67
+Var cp handle result -> ['2098']
+	2098: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+503 handle result: obj_nodes=['2098'], name=cp, name_nodes=['2108']
+502 handle result: obj_nodes=['2034'], name=cp.execSync, name_nodes=['2103']
+Var driveOrMount handle result -> ['2144']
+	2144: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+509 handle result: obj_nodes=['2144'], name=driveOrMount, name_nodes=['2143']
+Object 2338('df -P ') CONTRIBUTES TO 2348(*) (Operation: string_concat, Index: 0), tainted: False
+Object 2144 tainted(*) CONTRIBUTES TO 2348(*) (Operation: string_concat, Index: 1), tainted: False
+Object 2343(" | awk 'NR==2 {print $4}'") CONTRIBUTES TO 2348(*) (Operation: string_concat, Index: 2), tainted: True
+507 handle result: obj_nodes=['2348'], name=None, name_nodes=[], used_objs=['2144', '2338', '2343']
+OBJ REACHES 423 -> 499 (Line 57 -> Line 67), by OBJ 2144
+OBJ REACHES 423 -> 499 (Line 57 -> Line 67), by OBJ 2140
+add arg command <- ['2348'], scope 2358
+add arg arguments[1] <- ['2353'], scope 2358
+add arguments[2] <- new obj 2366, scope 2358, ast node 502
+FUNCTION 598 execSync STARTS, SCOPE 2358, DECL OBJ 2034, this OBJs ['2098'], branches [BranchTag("If461-7dae6c#1")]
+BLOCK 608 STARTS, SCOPE 2370
+Running Line 12 to 12
+Var err handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+610 handle result: obj_nodes=['1904'], name=err, name_nodes=['2371']
+Running Line 13 to 13
+Var stdout handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+614 handle result: obj_nodes=['1904'], name=stdout, name_nodes=['2372']
+Running Line 14 to 14
+Var stderr handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+618 handle result: obj_nodes=['1904'], name=stderr, name_nodes=['2373']
+Running Line 15 to 15
+Var command handle result -> ['2348']
+	2348: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+624 handle result: obj_nodes=['2348'], name=command, name_nodes=['2364']
+Var sink handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+622 handle result: obj_nodes=['1904'], name=sink, name_nodes=['2374']
+Running Line 16 to 16
+Var sink_hqbpillvul_execSync handle result -> ['2289']
+	2289: {'export': True, 'labels:label': 'Object', 'type': 'function'}
+627 handle result: obj_nodes=['2289'], name=sink_hqbpillvul_execSync, name_nodes=['2283']
+Var sink handle result -> ['2348']
+	2348: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+630 handle result: obj_nodes=['2348'], name=sink, name_nodes=['2374']
+add arg arguments[0] <- ['2348'], scope 2390
+add arguments[1] <- new obj 2396, scope 2390, ast node 626
+add arguments[2] <- new obj 2398, scope 2390, ast node 626
+FUNCTION 2284 {anonymous} STARTS, SCOPE 2390, DECL OBJ 2289, this OBJs ['756'], branches [BranchTag("If461-7dae6c#1")]
+CALLS 626 -> 2284 (Line 16 -> Line ?) sink_hqbpillvul_execSync
+626 handle result: obj_nodes=['2402'], name=None, name_nodes=[], used_objs=['2348']
+OBJ REACHES 499 -> 626 (Line 67 -> Line 16), by OBJ 2348
+Running Line 17 to 17
+Var callback handle result -> ['2317']
+	2317: {'export': True, 'labels:label': 'Object', 'type': 'function'}
+633 handle result: obj_nodes=['2317'], name=callback, name_nodes=['2311']
+Var err handle result -> ['2375']
+	2375: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'err'}
+636 handle result: obj_nodes=['2375'], name=err, name_nodes=['2371']
+Var stdout handle result -> ['2380']
+	2380: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stdout'}
+638 handle result: obj_nodes=['2380'], name=stdout, name_nodes=['2372']
+Var stderr handle result -> ['2385']
+	2385: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'stderr'}
+640 handle result: obj_nodes=['2385'], name=stderr, name_nodes=['2373']
+add arg arguments[0] <- ['2375'], scope 2405
+add arg arguments[1] <- ['2380'], scope 2405
+add arg arguments[2] <- ['2385'], scope 2405
+FUNCTION 2312 {anonymous} STARTS, SCOPE 2405, DECL OBJ 2317, this OBJs ['756'], branches [BranchTag("If461-7dae6c#1")]
+CALLS 632 -> 2312 (Line 17 -> Line ?) callback
+632 handle result: obj_nodes=['2415'], name=None, name_nodes=[], used_objs=['2385', '2380', '2375']
+OBJ REACHES 617 -> 632 (Line 14 -> Line 17), by OBJ 2385
+OBJ REACHES 613 -> 632 (Line 13 -> Line 17), by OBJ 2380
+OBJ REACHES 609 -> 632 (Line 12 -> Line 17), by OBJ 2375
+CALLS 499 -> 598 (Line 67 -> Line 11) cp.execSync
+502 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var output handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+500 handle result: obj_nodes=['1904'], name=output, name_nodes=['2155']
+Right side handling error at statement 499
+Merging branches in If461-7dae6c
+Running Line 70 to 72
+Var output handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+517 handle result: obj_nodes=['1904'], name=output, name_nodes=['2155']
+PARENT OBJ output NOT DEFINED, creating object nodes
+Cannot find "direct" property, going into __proto__ ['773']...
+  output.__proto__.length
+Cannot find "direct" property, going into __proto__ ['758']...
+  output.__proto__.__proto__.length
+2418 is a wildcard object, creating a wildcard object 2422 for its properties
+516 handle result: obj_nodes=['2422'], name=output.length, name_nodes=['2421']
+OBJ REACHES 513 -> 515 (Line 70 -> Line 70), by OBJ 2422
+OBJ REACHES 513 -> 515 (Line 70 -> Line 70), by OBJ 2418
+Check condition output.length === 0 result: 0.5 False
+BLOCK 521 STARTS, SCOPE 2423
+Running Line 71 to 71
+Merging branches in If513-f89c7a
+Running Line 73 to 73
+Var getBytesFromOutput handle result -> ['1973']
+	1973: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'getBytesFromOutput', 'parent_scope': '1972'}
+530 handle result: obj_nodes=['1973'], name=getBytesFromOutput, name_nodes=['1980']
+Var output handle result -> ['2418']
+	2418: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+533 handle result: obj_nodes=['2418'], name=output, name_nodes=['2155']
+add arg output <- ['2418'], scope 2424
+add arguments[1] <- new obj 2431, scope 2424, ast node 529
+add arguments[2] <- new obj 2433, scope 2424, ast node 529
+FUNCTION 35 getBytesFromOutput STARTS, SCOPE 2424, DECL OBJ 1973, this OBJs ['756'], branches []
+BLOCK 45 STARTS, SCOPE 2437
+Running Line 11 to 11
+Name node bytes not found, create name node
+Var bytes handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+47 handle result: obj_nodes=['1904'], name=bytes, name_nodes=['2438']
+Running Line 13 to 20
+Var process handle result -> ['1674']
+	1674: {'export': False, 'labels:label': 'Object', 'type': 'object', 'code': *}
+53 handle result: obj_nodes=['1674'], name=process, name_nodes=['1673']
+52 handle result: obj_nodes=['1693', '2173'], name=process.platform, name_nodes=['2172', '1692']
+OBJ REACHES 461 -> 51 (Line 63 -> Line 13), by OBJ 2173
+Check condition process.platform === 'win32' result: 0.5 False
+BLOCK 57 STARTS, SCOPE 2439
+Running Line 14 to 14
+Cannot find "direct" property, going into __proto__ ['1742']...
+  /(quota|avail) free bytes\s*:\s*([\d,]*)/.__proto__.exec
+exec found in prototype chain
+exec found in prototype chain
+62 handle result: obj_nodes=['1754'], name=/(quota|avail) free bytes\s*:\s*([\d,]*)/.exec, name_nodes=['1761']
+Var output handle result -> ['2418']
+	2418: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+67 handle result: obj_nodes=['2418'], name=output, name_nodes=['2430']
+Cannot find "direct" property, going into __proto__ ['773']...
+  output.__proto__.toString
+toString found in prototype chain
+toString found in prototype chain
+66 handle result: obj_nodes=['2422', '887'], name=output.toString, name_nodes=['2421', '894']
+add arguments[0] <- new obj 2457, scope 2452, ast node 66
+add arguments[1] <- new obj 2459, scope 2452, ast node 66
+add arguments[2] <- new obj 2461, scope 2452, ast node 66
+FUNCTION 2442 ? STARTS, SCOPE 2452, DECL OBJ ?, this OBJs ['2418'], branches [BranchTag("If49-8379ec#0"), BranchTag("Call66-00be80#0")]
+CALLS 58 -> 2442 (Line 14 -> Line ?) output.toString
+Running Python function 887 <function object_p_to_string at 0xf2a7f8bfb4c0>...
+[]
+Object 2418(*) CONTRIBUTES TO 2468('[object Object]') (Operation: None, Index: 0), tainted: False
+CALLS 58 -> 882 (Line 14 -> Line ?) output.toString
+Merging branches in Call66-00be80
+66 handle result: obj_nodes=['2468', '2465'], name=None, name_nodes=[], used_objs=['2418']
+OBJ REACHES 35 -> 58 (Line 10 -> Line 14), by OBJ 2426
+OBJ REACHES 513 -> 58 (Line 70 -> Line 14), by OBJ 2418
+add arg arguments[0] <- ['2468', '2465'], scope 2473
+add arguments[1] <- new obj 2479, scope 2473, ast node 62
+add arguments[2] <- new obj 2481, scope 2473, ast node 62
+FUNCTION 1749 {anonymous} STARTS, SCOPE 2473, DECL OBJ 1754, this OBJs ['2440'], branches [BranchTag("If49-8379ec#0")]
+CALLS 58 -> 1749 (Line 14 -> Line ?) /(quota|avail) free bytes\s*:\s*([\d,]*)/.exec
+62 handle result: obj_nodes=['2485'], name=None, name_nodes=[], used_objs=['2468', '2465', '2440']
+Cannot find "direct" property, going into __proto__ ['773']...
+  /(quota|avail) free bytes\s*:\s*([\d,]*)/.exec(output.toString()).__proto__.2
+Cannot find "direct" property, going into __proto__ ['758']...
+  /(quota|avail) free bytes\s*:\s*([\d,]*)/.exec(output.toString()).__proto__.__proto__.2
+2485 is a wildcard object, creating a wildcard object 2489 for its properties
+61 handle result: obj_nodes=['2489'], name=/(quota|avail) free bytes\s*:\s*([\d,]*)/.exec(output.toString()).2, name_nodes=['2488']
+Var output handle result -> ['2418']
+	2418: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+59 handle result: obj_nodes=['2418'], name=output, name_nodes=['2430']
+Running Line 15 to 15
+Var output handle result -> ['2489', '2418']
+	2489: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	2418: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+76 handle result: obj_nodes=['2489', '2418'], name=output, name_nodes=['2430']
+2489 is a wildcard object, creating a wildcard object 2491 for its properties
+Cannot find "direct" property, going into __proto__ ['773']...
+  output.__proto__.replace
+Cannot find "direct" property, going into __proto__ ['758']...
+  output.__proto__.__proto__.replace
+Add prop name node output.replace (2418->2492)
+75 handle result: obj_nodes=['2422', '2491'], name=output.replace, name_nodes=['2421', '2492', '2490']
+add arg arguments[0] <- ['2493'], scope 2495
+add arg arguments[1] <- ['2501'], scope 2495
+add arguments[2] <- new obj 2507, scope 2495, ast node 75
+FUNCTION 2442 ? STARTS, SCOPE 2495, DECL OBJ ?, this OBJs ['2489', '2418'], branches [BranchTag("If49-8379ec#0"), BranchTag("Call75-1b0e02#0")]
+CALLS 72 -> 2442 (Line 15 -> Line ?) output.replace
+add arg arguments[0] <- ['2493'], scope 2524
+add arg arguments[1] <- ['2530'], scope 2524
+add arguments[2] <- new obj 2536, scope 2524, ast node 75
+FUNCTION 2514 ? STARTS, SCOPE 2524, DECL OBJ ?, this OBJs ['2489', '2418'], branches [BranchTag("If49-8379ec#0"), BranchTag("Call75-1b0e02#1")]
+CALLS 72 -> 2514 (Line 15 -> Line ?) output.replace
+Merging branches in Call75-1b0e02
+75 handle result: obj_nodes=['2511'], name=None, name_nodes=[], used_objs=['2493', '2489', '2418']
+OBJ REACHES 58 -> 72 (Line 14 -> Line 15), by OBJ 2485
+OBJ REACHES 513 -> 72 (Line 70 -> Line 15), by OBJ 2418
+OBJ REACHES 58 -> 72 (Line 14 -> Line 15), by OBJ 2489
+OBJ REACHES 35 -> 72 (Line 10 -> Line 15), by OBJ 2426
+Var output handle result -> ['2489']
+	2489: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+73 handle result: obj_nodes=['2489'], name=output, name_nodes=['2430']
+Running Line 16 to 16
+Var parseInt handle result -> ['1465']
+	1465: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function parse_number at 0xf2a7f8bfbd80>}
+86 handle result: obj_nodes=['1465'], name=parseInt, name_nodes=['1472']
+Var output handle result -> ['2511']
+	2511: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+89 handle result: obj_nodes=['2511'], name=output, name_nodes=['2430']
+Running Python function 1465 <function parse_number at 0xf2a7f8bfbd80>...
+[NodeHandleResult(ast_node='89', name='output', name_nodes=['2430'], obj_nodes=['2511'])]
+Object 2511(*) CONTRIBUTES TO 2540(None) (Operation: None, Index: 0), tainted: False
+CALLS 82 -> 1460 (Line 16 -> Line ?) parseInt
+85 handle result: obj_nodes=['2540'], name=None, name_nodes=[], used_objs=['2511']
+OBJ REACHES 72 -> 82 (Line 15 -> Line 16), by OBJ 2511
+Var bytes handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+83 handle result: obj_nodes=['1904'], name=bytes, name_nodes=['2438']
+BLOCK 93 STARTS, SCOPE 2541
+Running Line 18 to 18
+Var output handle result -> ['2511', '2418']
+	2511: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+	2418: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+98 handle result: obj_nodes=['2511', '2418'], name=output, name_nodes=['2430']
+Cannot find "direct" property, going into __proto__ ['773']...
+  output.__proto__.toString
+toString found in prototype chain
+2511 is a wildcard object, creating a wildcard object 2543 for its properties
+Cannot find "direct" property, going into __proto__ ['773']...
+  output.__proto__.toString
+toString found in prototype chain
+toString found in prototype chain
+97 handle result: obj_nodes=['2422', '2543', '887'], name=output.toString, name_nodes=['2542', '2421', '894']
+add arguments[0] <- new obj 2549, scope 2544, ast node 97
+add arguments[1] <- new obj 2551, scope 2544, ast node 97
+add arguments[2] <- new obj 2553, scope 2544, ast node 97
+FUNCTION 2442 ? STARTS, SCOPE 2544, DECL OBJ ?, this OBJs ['2511', '2418'], branches [BranchTag("If49-8379ec#1"), BranchTag("Call97-422a49#0")]
+CALLS 94 -> 2442 (Line 18 -> Line ?) output.toString
+add arguments[0] <- new obj 2575, scope 2570, ast node 97
+add arguments[1] <- new obj 2577, scope 2570, ast node 97
+add arguments[2] <- new obj 2579, scope 2570, ast node 97
+FUNCTION 2560 ? STARTS, SCOPE 2570, DECL OBJ ?, this OBJs ['2511', '2418'], branches [BranchTag("If49-8379ec#1"), BranchTag("Call97-422a49#1")]
+CALLS 94 -> 2560 (Line 18 -> Line ?) output.toString
+Running Python function 887 <function object_p_to_string at 0xf2a7f8bfb4c0>...
+[]
+Object 2511(*) CONTRIBUTES TO 2583('[object Object]') (Operation: None, Index: 0), tainted: False
+Object 2418(*) CONTRIBUTES TO 2588('[object Object]') (Operation: None, Index: 0), tainted: False
+CALLS 94 -> 882 (Line 18 -> Line ?) output.toString
+Merging branches in Call97-422a49
+97 handle result: obj_nodes=['2583', '2557', '2588'], name=None, name_nodes=[], used_objs=['2511', '2418']
+OBJ REACHES 72 -> 94 (Line 15 -> Line 18), by OBJ 2511
+OBJ REACHES 35 -> 94 (Line 10 -> Line 18), by OBJ 2426
+OBJ REACHES 513 -> 94 (Line 70 -> Line 18), by OBJ 2418
+Var output handle result -> ['2418']
+	2418: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+95 handle result: obj_nodes=['2418'], name=output, name_nodes=['2430']
+Running Line 19 to 19
+Var bytes handle result -> ['1904']
+	1904: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+103 handle result: obj_nodes=['1904'], name=bytes, name_nodes=['2438']
+Merging branches in If49-8379ec
+Running Line 22 to 22
+Var bytes handle result -> ['760', '763', '2540']
+	760: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+	763: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'false'}
+	2540: {'export': True, 'labels:label': 'Object', 'type': 'number'}
+114 handle result: obj_nodes=['760', '763', '2540'], name=bytes, name_nodes=['2438']
+CALLS 528 -> 35 (Line 73 -> Line 10) getBytesFromOutput
+529 handle result: obj_nodes=['760', '763', '2540'], name=None, name_nodes=[]
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 64	        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 65	        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 67	        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+os_command successfully found in stdin at module.exports.checkSync(driveOrMount)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 64	        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 65	        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 67	        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+
+CALLS 5 -> 1628 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1967'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 64	        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 65	        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 57	exports.checkSync = function(driveOrMount) {
+    let output;
+
+    if (!driveOrMountRegex.test(driveOrMount)) {
+        throw new Error(DRIVE_STRING_ERROR);
+    }
+    if (process.platform === 'win32') {
+        driveOrMount = driveOrMount.charAt(0).toLowerCase();
+        output = cp.execSync(`fsutil volume diskfree ${driveOrMount}:`, {});
+    } else {
+        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+    }
+
+    if (output.length === 0) {
+        throw new Error('Failed to read free space');
+    }
+    return getBytesFromOutput(output);
+};$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/freespace@1.0.4/package/index.js
+Line 67	        output = cp.execSync(`df -P ${driveOrMount} | awk 'NR==2 {print $4}'`, {});
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 16	  sink_hqbpillvul_execSync(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 25	  sink_hqbpillvul_execFile(sink);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

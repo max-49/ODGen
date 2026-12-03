@@ -1,0 +1,17 @@
+new instance
+Testing proto_pollution /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js
+new instance
+Pre-running file
+['stdin']
+['stdin', '/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js']
+Pre run finished
+Entrance function list: ['merge_recursive', 'extend_recursive', 'getAndCreate', 'getAndSet', 'mergeObjects', 'mergeConfig', 'mergeDeep', 'deepCopy', 'setValue', 'deepSet', 'setPath', 'extend', 'merge', 'put', 'set', 'create']
+Running setPath by name node
+[92m[7mPrototype pollution detected at node 71 (Line 4)[0m
+[['53']] 1351 71
+Val success [['57', '71']]
+Proto map [['103', '71']]
+{'proto_pollution': {'/sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js'}}
+[92m[7mproto_pollution detected at /sessions/rcw-01qv62hueh8atrjzxhoqcmnf/mnt/csec-759-assignment-3/submission/cases/r9_pp_noawait.js[0m
+Graph size: 2107, GC removed 0 nodes
+Cleaning up tmp dirs

@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=1177422
+original_sha256=d85205b7e5986f46176e2e397d2214b23a63eee783374ed3d120f37fe7a9851b
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package/index.js
+Current node: 14 Program (line: 2, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 2, parent: 17, funcid: 14)
+Current node: 18 AssignmentExpression (line: 2, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 2, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 2, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 2, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 2, parent: 24, funcid: 14)
+Searching ./lib/mpv/mpv.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package ./lib/mpv/mpv.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package/lib/mpv/mpv.js
+Current node: 26 ExpressionStatement (line: 4, parent: 17, funcid: 14)
+Current node: 26 AssignmentExpression (line: 4, parent: 17, funcid: 14)
+Current node: 27 MemberExpression (line: 4, parent: 26, funcid: 14)
+Current node: 28 Identifier (line: 4, parent: 27, funcid: 14)
+Current node: 30 Identifier (line: 4, parent: 27, funcid: 14)
+Current node: 31 Identifier (line: 4, parent: 26, funcid: 14)
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node-mpv@0.12.2/package/lib/mpv/mpv.js
+Current node: 34 Program (line: 2, parent: 33, funcid: null)
+Make 35 CFG_FUNC_ENTRY Artificial node
+Make 36 CFG_FUNC_EXIT Artificial node
+Current node: 38 VariableDeclaration (line: 2, parent: 37, funcid: 34)
+Current node: 38 VariableDeclarator (line: 2, parent: 37, funcid: 34)
+Current node: 39 Identifier (line: 2, parent: 38, funcid: 34)
+Current node: 41 MemberExpression (line: 2, parent: 38, funcid: 34)
+Current node: 42 CallExpression (line: 2, parent: 41, funcid: 34)
+Current node: 44 Identifier (line: 2, parent: 42, funcid: 34)
+Current node: 46 Literal (line: 2, parent: 45, funcid: 34)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js.
+Current node: 47 Identifier (line: 2, parent: 41, funcid: 34)
+Current node: 48 VariableDeclaration (line: 3, parent: 37, funcid: 34)
+Current node: 48 VariableDeclarator (line: 3, parent: 37, funcid: 34)
+Current node: 49 Identifier (line: 3, parent: 48, funcid: 34)
+Current node: 51 MemberExpression (line: 3, parent: 48, funcid: 34)
+Current node: 52 CallExpression (line: 3, parent: 51, funcid: 34)
+Current node: 54 Identifier (line: 3, parent: 52, funcid: 34)
+Current node: 56 Literal (line: 3, parent: 55, funcid: 34)
+Package child_process found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js.
+Current node: 57 Identifier (line: 3, parent: 51, funcid: 34)
+Current node: 58 VariableDeclaration (line: 5, parent: 37, funcid: 34)
+Current node: 58 VariableDeclarator (line: 5, parent: 37, funcid: 34)
+Current node: 59 Identifier (line: 5, parent: 58, funcid: 34)
+Current node: 61 MemberExpression (line: 5, parent: 58, funcid: 34)
+Current node: 62 CallExpression (line: 5, parent: 61, funcid: 34)
+Current node: 64 Identifier (line: 5, parent: 62, funcid: 34)
+Current node: 66 Literal (line: 5, parent: 65, funcid: 34)
+Package events found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/events.js.
+Current node: 67 Identifier (line: 5, parent: 61, funcid: 34)
+Current node: 68 VariableDeclaration (line: 9, parent: 37, funcid: 34)
+Current node: 68 VariableDeclarator (line: 9, parent: 37, funcid: 34)
+
+## last 100 lines
+			// observe timeposition
+			this.socket.command("observe_property", [0, "time-pos"]);
+		}.bind(this), 1000);
+	}.bind(this));
+
+	// if spawn fails to start mpv player
+	this.mpvPlayer.on('error', function(error) {
+		if(this.options.debug){
+			console.log(error);
+		}
+	}.bind(this));
+
+	// handles the data received from the IPC socket
+	this.socket.on('message', function(data) {
+		// console.log("Message: " + JSON.stringify(data));
+		// handle events
+		if(data.hasOwnProperty("event")){
+
+			// if verbose was specified output the event
+			// property-changes are output in the statuschange emit
+			if(this.options.verbose ){
+				if(data.hasOwnProperty("event")){
+					if(!(data.event === "property-change")){
+						console.log("Message received: " + JSON.stringify(data));
+					}
+				}
+				else{
+					console.log("Message received: " + JSON.stringify(data));
+				}
+			}
+
+
+			switch(data.event) {
+				case "idle":
+					if(this.options.verbose){console.log("Event: stopped")};
+					// emit stopped event
+					this.emit("stopped");
+					break;
+				case "playback-restart":
+					if(this.options.verbose){console.log("Event: start")};
+					// emit play event
+					this.emit("started");
+					break;
+				case "pause":
+					if(this.options.verbose){console.log("Event: pause")};
+					// emit paused event
+					this.emit("paused");
+					break;
+				case "unpause":
+					if(this.options.verbose){console.log("Event: unpause")};
+					// emit unpaused event
+					this.emit("resumed");
+					break;
+				// observed properties
+				case "property-change":
+					// time position events are handled seperately
+					if(data.name === "time-pos"){
+						// set the current time position
+						currentTimePos = data.data;
+						break;
+					}
+					else{
+						// updates the observed value or adds it, if it was previously unobserved
+						this.observed[data.name] = data.data;
+						// emit a status change event
+						this.emit('statuschange', this.observed);
+						// output if verbose
+						if(this.options.verbose){
+							console.log("Event: statuschange");
+							console.log("Property change: " + data.name + " - " + data.data);
+						}
+						break;
+					}
+				default:
+
+			}
+
+		}
+		// this API assumes that only get_property requests will have a request_id
+		else if(data.hasOwnProperty("request_id")){
+			// output if verbose
+			if(this.options.verbose){
+				console.log("Get Request: " + data.request_id + " - " + data.data);
+			}
+			// emit a getRequest event
+			this.emit("getrequest", data.request_id, data.data);
+		}
+
+
+	}.bind(this));
+
+
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 30	  sink_hqbpillvul_spawn(command);
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 34	  sink_hqbpillvul_spawnSync(command);
+

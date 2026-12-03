@@ -1,0 +1,1365 @@
+[92m|Checker| success: [['2638', '1815', '1834', '2665', '1288'], ['2710', '1815', '1834', '2665', '1288'], ['1788', '1815', '1834', '2665', '1288'], ['2638', '1803', '1834', '2665', '1288'], ['1788', '1803', '1834', '2665', '1288'], ['1917', '2775', '2665', '1288'], ['1861', '2775', '2665', '1288'], ['1879', '2775', '2665', '1288'], ['2710', '1834', '2665', '1288'], ['2638', '1834', '2665', '1288'], ['1788', '1834', '2665', '1288'], ['1879', '2665', '1288'], ['1890', '2665', '1288'], ['1896', '2665', '1288'], ['1861', '2665', '1288']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 89		this.execOptions = opts.execOptions || {};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 86		this.inputOptions = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 87		this.commands = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['2638', '1815', '1834', '2665', '1288'], ['2710', '1815', '1834', '2665', '1288'], ['1788', '1815', '1834', '2665', '1288'], ['2638', '1803', '1834', '2665', '1288'], ['1788', '1803', '1834', '2665', '1288'], ['1917', '2775', '2665', '1288'], ['1861', '2775', '2665', '1288'], ['1879', '2775', '2665', '1288'], ['2710', '1834', '2665', '1288'], ['2638', '1834', '2665', '1288'], ['1788', '1834', '2665', '1288'], ['1879', '2665', '1288'], ['1890', '2665', '1288'], ['1896', '2665', '1288'], ['1861', '2665', '1288']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 89		this.execOptions = opts.execOptions || {};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 86		this.inputOptions = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 87		this.commands = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['2638', '1815', '1834', '2665', '1288'], ['2710', '1815', '1834', '2665', '1288'], ['1788', '1815', '1834', '2665', '1288'], ['2638', '1803', '1834', '2665', '1288'], ['1788', '1803', '1834', '2665', '1288'], ['1917', '2775', '2665', '1288'], ['1861', '2775', '2665', '1288'], ['1879', '2775', '2665', '1288'], ['2710', '1834', '2665', '1288'], ['2638', '1834', '2665', '1288'], ['1788', '1834', '2665', '1288'], ['1879', '2665', '1288'], ['1890', '2665', '1288'], ['1896', '2665', '1288'], ['1861', '2665', '1288']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 89		this.execOptions = opts.execOptions || {};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 86		this.inputOptions = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 87		this.commands = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['2638', '1815', '1834', '2665', '1288'], ['2710', '1815', '1834', '2665', '1288'], ['1788', '1815', '1834', '2665', '1288'], ['2638', '1803', '1834', '2665', '1288'], ['1788', '1803', '1834', '2665', '1288'], ['1917', '2775', '2665', '1288'], ['1861', '2775', '2665', '1288'], ['1879', '2775', '2665', '1288'], ['2710', '1834', '2665', '1288'], ['2638', '1834', '2665', '1288'], ['1788', '1834', '2665', '1288'], ['1879', '2665', '1288'], ['1890', '2665', '1288'], ['1896', '2665', '1288'], ['1861', '2665', '1288']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 89		this.execOptions = opts.execOptions || {};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 86		this.inputOptions = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 87		this.commands = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['2638', '1815', '1834', '2665', '1288'], ['2710', '1815', '1834', '2665', '1288'], ['1788', '1815', '1834', '2665', '1288'], ['2638', '1803', '1834', '2665', '1288'], ['1788', '1803', '1834', '2665', '1288'], ['1917', '2775', '2665', '1288'], ['1861', '2775', '2665', '1288'], ['1879', '2775', '2665', '1288'], ['2710', '1834', '2665', '1288'], ['2638', '1834', '2665', '1288'], ['1788', '1834', '2665', '1288'], ['1879', '2665', '1288'], ['1890', '2665', '1288'], ['1896', '2665', '1288'], ['1861', '2665', '1288']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 79		const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 78		format = format ? `${format}:` : '';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 89		this.execOptions = opts.execOptions || {};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 270		const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 262	ImageMagickCommands.prototype.exec = function (src, dst, opts = {}, callback) {
+	if (typeof (opts) === 'function') {
+		callback = opts;
+		opts = {};
+	}
+
+	debug('Executing', this.get(src, dst, opts.format));
+
+	const execOpts = Object.assign(
+		{ stdio: ['pipe', 'pipe'], maxBuffer: this.maxBuffer, encoding: 'binary' },
+		this.execOptions
+	);
+
+	const promise = new Promise((resolve, reject) => {
+		const shell = exec(this.get(src, dst, opts.format), execOpts, (err) => {
+			if (err) {
+				return reject(err);
+			}
+
+			resolve(dst);
+		});
+
+		if (typeof (src.pipe) === 'function') {
+			src.pipe(shell.stdin);
+		}
+
+		if (typeof (dst.pipe) === 'function') {
+			shell.stdout.pipe(dst);
+		}
+	});
+
+	return promise.asCallback(callback);
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 249	ImageMagickCommands.prototype.get = function (src, dst, outputFormat) {
+	return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+};
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 77	function pipeOrPath(obj, format) {
+	format = format ? `${format}:` : '';
+	const quoted = typeof obj === 'string' ? `"${obj}"` : obj;
+	return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 80		return typeof (obj.pipe) === 'function' ? `${format}-` : `${format}${quoted}`;
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 85		this.executable = opts.executable || 'convert';
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 86		this.inputOptions = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 87		this.commands = [];
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 83	function ImageMagickCommands(opts) {
+	opts = opts || {};
+	this.executable = opts.executable || 'convert';
+	this.inputOptions = [];
+	this.commands = [];
+	this.maxBuffer = opts.maxBuffer || 1024 * 1024 * 100;
+	this.execOptions = opts.execOptions || {};
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/imagickal@5.0.1/package/lib/commands.js
+Line 250		return [this.executable].concat(this.inputOptions, [pipeOrPath(src)], this.commands, [pipeOrPath(dst, outputFormat)]).join(' ');
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m

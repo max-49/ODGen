@@ -1,0 +1,1224 @@
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/full4/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Current node: 14 Program (line: 2, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 2, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 2, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 2, parent: 18, funcid: 14)
+Current node: 21 CallExpression (line: 2, parent: 18, funcid: 14)
+Current node: 23 Identifier (line: 2, parent: 21, funcid: 14)
+Current node: 25 Literal (line: 2, parent: 24, funcid: 14)
+Searching any-promise in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package any-promise not found.
+Current node: 26 VariableDeclaration (line: 3, parent: 17, funcid: 14)
+Current node: 26 VariableDeclarator (line: 3, parent: 17, funcid: 14)
+Current node: 27 Identifier (line: 3, parent: 26, funcid: 14)
+Current node: 29 CallExpression (line: 3, parent: 26, funcid: 14)
+Current node: 31 Identifier (line: 3, parent: 29, funcid: 14)
+Current node: 33 Literal (line: 3, parent: 32, funcid: 14)
+Current node: 34 ExpressionStatement (line: 5, parent: 17, funcid: 14)
+Current node: 34 AssignmentExpression (line: 5, parent: 17, funcid: 14)
+Current node: 35 MemberExpression (line: 5, parent: 34, funcid: 14)
+Current node: 36 Identifier (line: 5, parent: 35, funcid: 14)
+Current node: 38 Identifier (line: 5, parent: 35, funcid: 14)
+Current node: 39 Identifier (line: 5, parent: 34, funcid: 14)
+Current node: 41 FunctionDeclaration (line: 15, parent: 17, funcid: 14)
+Make 42 CFG_FUNC_ENTRY Artificial node
+Make 43 CFG_FUNC_EXIT Artificial node
+Current node: 44 Identifier (line: 15, parent: 41, funcid: 41)
+Current node: 49 Identifier (line: 15, parent: 47, funcid: 41)
+Current node: 53 Identifier (line: 15, parent: 51, funcid: 41)
+Current node: 55 BlockStatement (line: 15, parent: 41, funcid: 41)
+Current node: 56 ExpressionStatement (line: 16, parent: 55, funcid: 41)
+Current node: 56 CallExpression (line: 16, parent: 55, funcid: 41)
+Current node: 58 Identifier (line: 16, parent: 56, funcid: 41)
+Current node: 60 BinaryExpression (line: 16, parent: 59, funcid: 41)
+Current node: 61 UnaryExpression (line: 16, parent: 60, funcid: 41)
+Current node: 65 Identifier (line: 16, parent: 64, funcid: 41)
+Current node: 67 Literal (line: 16, parent: 60, funcid: 41)
+Current node: 68 ReturnStatement (line: 17, parent: 55, funcid: 41)
+Current node: 69 CallExpression (line: 17, parent: 68, funcid: 41)
+Current node: 71 Identifier (line: 17, parent: 69, funcid: 41)
+Current node: 73 CallExpression (line: 17, parent: 72, funcid: 41)
+Current node: 75 Identifier (line: 17, parent: 73, funcid: 41)
+Current node: 77 MemberExpression (line: 17, parent: 76, funcid: 41)
+Current node: 78 Identifier (line: 17, parent: 77, funcid: 41)
+Current node: 80 Identifier (line: 17, parent: 77, funcid: 41)
+Current node: 81 Identifier (line: 17, parent: 76, funcid: 41)
+Current node: 85 ExpressionStatement (line: 28, parent: 17, funcid: 14)
+Current node: 85 AssignmentExpression (line: 28, parent: 17, funcid: 14)
+Current node: 86 MemberExpression (line: 28, parent: 85, funcid: 14)
+Current node: 87 Identifier (line: 28, parent: 86, funcid: 14)
+Current node: 89 Identifier (line: 28, parent: 86, funcid: 14)
+Current node: 90 FunctionExpression (line: 28, parent: 85, funcid: 14)
+Make 91 CFG_FUNC_ENTRY Artificial node
+Make 92 CFG_FUNC_EXIT Artificial node
+Current node: 98 Identifier (line: 28, parent: 96, funcid: 90)
+Current node: 102 Identifier (line: 28, parent: 100, funcid: 90)
+Current node: 105 BlockStatement (line: 28, parent: 90, funcid: 90)
+Current node: 106 ExpressionStatement (line: 29, parent: 105, funcid: 90)
+Current node: 106 CallExpression (line: 29, parent: 105, funcid: 90)
+Current node: 108 Identifier (line: 29, parent: 106, funcid: 90)
+Current node: 110 BinaryExpression (line: 29, parent: 109, funcid: 90)
+Current node: 111 UnaryExpression (line: 29, parent: 110, funcid: 90)
+Current node: 115 Identifier (line: 29, parent: 114, funcid: 90)
+Current node: 117 Literal (line: 29, parent: 110, funcid: 90)
+Current node: 118 ExpressionStatement (line: 30, parent: 105, funcid: 90)
+Current node: 118 AssignmentExpression (line: 30, parent: 105, funcid: 90)
+Current node: 119 Identifier (line: 30, parent: 118, funcid: 90)
+Current node: 121 LogicalExpression (line: 30, parent: 118, funcid: 90)
+Current node: 122 Identifier (line: 30, parent: 121, funcid: 90)
+Current node: 124 ObjectExpression (line: 30, parent: 121, funcid: 90)
+Current node: 125 ExpressionStatement (line: 31, parent: 105, funcid: 90)
+Current node: 125 AssignmentExpression (line: 31, parent: 105, funcid: 90)
+Current node: 126 MemberExpression (line: 31, parent: 125, funcid: 90)
+Current node: 127 Identifier (line: 31, parent: 126, funcid: 90)
+Current node: 129 Identifier (line: 31, parent: 126, funcid: 90)
+Current node: 130 Literal (line: 31, parent: 125, funcid: 90)
+Current node: 133 IfStatement (line: 32, parent: 105, funcid: 90)
+Current node: 135 BinaryExpression (line: 32, parent: 134, funcid: 90)
+Current node: 136 MemberExpression (line: 32, parent: 135, funcid: 90)
+Current node: 137 Identifier (line: 32, parent: 136, funcid: 90)
+Current node: 139 Identifier (line: 32, parent: 136, funcid: 90)
+Current node: 140 Identifier (line: 32, parent: 135, funcid: 90)
+Current node: 143 ExpressionStatement (line: 32, parent: 142, funcid: 90)
+Current node: 143 AssignmentExpression (line: 32, parent: 142, funcid: 90)
+Current node: 144 MemberExpression (line: 32, parent: 143, funcid: 90)
+Current node: 145 Identifier (line: 32, parent: 144, funcid: 90)
+Current node: 147 Identifier (line: 32, parent: 144, funcid: 90)
+Current node: 148 Literal (line: 32, parent: 143, funcid: 90)
+Current node: 151 ReturnStatement (line: 33, parent: 105, funcid: 90)
+Current node: 152 CallExpression (line: 33, parent: 151, funcid: 90)
+Current node: 154 Identifier (line: 33, parent: 152, funcid: 90)
+Current node: 156 CallExpression (line: 33, parent: 155, funcid: 90)
+Current node: 158 Identifier (line: 33, parent: 156, funcid: 90)
+Current node: 160 MemberExpression (line: 33, parent: 159, funcid: 90)
+Current node: 161 Identifier (line: 33, parent: 160, funcid: 90)
+Current node: 163 Identifier (line: 33, parent: 160, funcid: 90)
+Current node: 164 Identifier (line: 33, parent: 159, funcid: 90)
+Current node: 168 FunctionDeclaration (line: 36, parent: 17, funcid: 14)
+Make 169 CFG_FUNC_ENTRY Artificial node
+Make 170 CFG_FUNC_EXIT Artificial node
+Current node: 171 Identifier (line: 36, parent: 168, funcid: 168)
+Current node: 176 Identifier (line: 36, parent: 174, funcid: 168)
+Current node: 180 Identifier (line: 36, parent: 178, funcid: 168)
+Current node: 184 Identifier (line: 36, parent: 182, funcid: 168)
+Current node: 186 BlockStatement (line: 36, parent: 168, funcid: 168)
+Current node: 187 ReturnStatement (line: 37, parent: 186, funcid: 168)
+Current node: 188 FunctionExpression (line: 37, parent: 187, funcid: 168)
+Make 189 CFG_FUNC_ENTRY Artificial node
+Make 190 CFG_FUNC_EXIT Artificial node
+Current node: 196 Identifier (line: 37, parent: 194, funcid: 188)
+Current node: 200 Identifier (line: 37, parent: 198, funcid: 188)
+Current node: 203 BlockStatement (line: 37, parent: 188, funcid: 188)
+Current node: 204 IfStatement (line: 38, parent: 203, funcid: 188)
+Current node: 206 Identifier (line: 38, parent: 205, funcid: 188)
+Current node: 209 ReturnStatement (line: 38, parent: 208, funcid: 188)
+Current node: 210 CallExpression (line: 38, parent: 209, funcid: 188)
+Current node: 212 Identifier (line: 38, parent: 210, funcid: 188)
+Current node: 214 Identifier (line: 38, parent: 213, funcid: 188)
+Current node: 216 VariableDeclaration (line: 39, parent: 203, funcid: 188)
+Current node: 216 VariableDeclarator (line: 39, parent: 203, funcid: 188)
+Current node: 217 Identifier (line: 39, parent: 216, funcid: 188)
+Current node: 219 MemberExpression (line: 39, parent: 216, funcid: 188)
+Current node: 220 Identifier (line: 39, parent: 219, funcid: 188)
+Current node: 222 Identifier (line: 39, parent: 219, funcid: 188)
+Current node: 223 IfStatement (line: 41, parent: 203, funcid: 188)
+Current node: 225 LogicalExpression (line: 41, parent: 224, funcid: 188)
+Current node: 226 BinaryExpression (line: 41, parent: 225, funcid: 188)
+Current node: 227 Identifier (line: 41, parent: 226, funcid: 188)
+Current node: 229 Literal (line: 41, parent: 226, funcid: 188)
+Current node: 230 UnaryExpression (line: 41, parent: 225, funcid: 188)
+Current node: 231 Identifier (line: 41, parent: 230, funcid: 188)
+Current node: 234 ReturnStatement (line: 41, parent: 233, funcid: 188)
+Current node: 235 CallExpression (line: 41, parent: 234, funcid: 188)
+Current node: 237 Identifier (line: 41, parent: 235, funcid: 188)
+Current node: 239 Identifier (line: 41, parent: 238, funcid: 188)
+Current node: 241 IfStatement (line: 43, parent: 203, funcid: 188)
+Current node: 243 CallExpression (line: 43, parent: 242, funcid: 188)
+Current node: 244 Identifier (line: 43, parent: 243, funcid: 188)
+Current node: 246 Identifier (line: 43, parent: 243, funcid: 188)
+Current node: 248 Identifier (line: 43, parent: 247, funcid: 188)
+Current node: 250 BlockStatement (line: 43, parent: 242, funcid: 188)
+Current node: 251 VariableDeclaration (line: 44, parent: 250, funcid: 188)
+Current node: 251 VariableDeclarator (line: 44, parent: 250, funcid: 188)
+Current node: 252 Identifier (line: 44, parent: 251, funcid: 188)
+Current node: 254 ObjectExpression (line: 44, parent: 251, funcid: 188)
+Current node: 255 ForStatement (line: 45, parent: 250, funcid: 188)
+Current node: 256 VariableDeclaration (line: 45, parent: 255, funcid: 188)
+Current node: 257 VariableDeclarator (line: 45, parent: 256, funcid: 188)
+Current node: 258 Identifier (line: 45, parent: 257, funcid: 188)
+Current node: 260 Literal (line: 45, parent: 257, funcid: 188)
+Current node: 262 BinaryExpression (line: 45, parent: 261, funcid: 188)
+Current node: 263 Identifier (line: 45, parent: 262, funcid: 188)
+Current node: 265 Identifier (line: 45, parent: 262, funcid: 188)
+Current node: 268 UpdateExpression (line: 45, parent: 267, funcid: 188)
+Current node: 269 Identifier (line: 45, parent: 268, funcid: 188)
+Current node: 272 ExpressionStatement (line: 45, parent: 271, funcid: 188)
+Current node: 272 AssignmentExpression (line: 45, parent: 271, funcid: 188)
+Current node: 273 MemberExpression (line: 45, parent: 272, funcid: 188)
+Current node: 274 Identifier (line: 45, parent: 273, funcid: 188)
+Current node: 276 MemberExpression (line: 45, parent: 273, funcid: 188)
+Current node: 277 Identifier (line: 45, parent: 276, funcid: 188)
+Current node: 279 BinaryExpression (line: 45, parent: 276, funcid: 188)
+Current node: 280 Identifier (line: 45, parent: 279, funcid: 188)
+Current node: 282 Literal (line: 45, parent: 279, funcid: 188)
+Current node: 283 MemberExpression (line: 45, parent: 272, funcid: 188)
+Current node: 284 Identifier (line: 45, parent: 283, funcid: 188)
+Current node: 286 Identifier (line: 45, parent: 283, funcid: 188)
+Current node: 288 ReturnStatement (line: 46, parent: 250, funcid: 188)
+Current node: 289 CallExpression (line: 46, parent: 288, funcid: 188)
+Current node: 291 Identifier (line: 46, parent: 289, funcid: 188)
+Current node: 293 Identifier (line: 46, parent: 292, funcid: 188)
+Current node: 295 VariableDeclaration (line: 49, parent: 203, funcid: 188)
+Current node: 295 VariableDeclarator (line: 49, parent: 203, funcid: 188)
+Current node: 296 Identifier (line: 49, parent: 295, funcid: 188)
+Current node: 298 NewExpression (line: 49, parent: 295, funcid: 188)
+Current node: 300 Identifier (line: 49, parent: 298, funcid: 188)
+Current node: 302 BinaryExpression (line: 49, parent: 301, funcid: 188)
+Current node: 303 Identifier (line: 49, parent: 302, funcid: 188)
+Current node: 305 Literal (line: 49, parent: 302, funcid: 188)
+Current node: 306 ForStatement (line: 50, parent: 203, funcid: 188)
+Current node: 307 VariableDeclaration (line: 50, parent: 306, funcid: 188)
+Current node: 308 VariableDeclarator (line: 50, parent: 307, funcid: 188)
+Current node: 309 Identifier (line: 50, parent: 308, funcid: 188)
+Current node: 311 Literal (line: 50, parent: 308, funcid: 188)
+Current node: 313 BinaryExpression (line: 50, parent: 312, funcid: 188)
+Current node: 314 Identifier (line: 50, parent: 313, funcid: 188)
+Current node: 316 Identifier (line: 50, parent: 313, funcid: 188)
+Current node: 319 UpdateExpression (line: 50, parent: 318, funcid: 188)
+Current node: 320 Identifier (line: 50, parent: 319, funcid: 188)
+Current node: 323 ExpressionStatement (line: 50, parent: 322, funcid: 188)
+Current node: 323 AssignmentExpression (line: 50, parent: 322, funcid: 188)
+Current node: 324 MemberExpression (line: 50, parent: 323, funcid: 188)
+Current node: 325 Identifier (line: 50, parent: 324, funcid: 188)
+Current node: 327 BinaryExpression (line: 50, parent: 324, funcid: 188)
+Current node: 328 Identifier (line: 50, parent: 327, funcid: 188)
+Current node: 330 Literal (line: 50, parent: 327, funcid: 188)
+Current node: 331 MemberExpression (line: 50, parent: 323, funcid: 188)
+Current node: 332 Identifier (line: 50, parent: 331, funcid: 188)
+Current node: 334 Identifier (line: 50, parent: 331, funcid: 188)
+Current node: 336 ExpressionStatement (line: 51, parent: 203, funcid: 188)
+Current node: 336 CallExpression (line: 51, parent: 203, funcid: 188)
+Current node: 338 Identifier (line: 51, parent: 336, funcid: 188)
+Current node: 340 Identifier (line: 51, parent: 339, funcid: 188)
+Current node: 346 FunctionDeclaration (line: 55, parent: 17, funcid: 14)
+Make 347 CFG_FUNC_ENTRY Artificial node
+Make 348 CFG_FUNC_EXIT Artificial node
+Current node: 349 Identifier (line: 55, parent: 346, funcid: 346)
+Current node: 354 Identifier (line: 55, parent: 352, funcid: 346)
+Current node: 358 Identifier (line: 55, parent: 356, funcid: 346)
+Current node: 360 BlockStatement (line: 55, parent: 346, funcid: 346)
+Current node: 361 ExpressionStatement (line: 56, parent: 360, funcid: 346)
+Current node: 361 AssignmentExpression (line: 56, parent: 360, funcid: 346)
+Current node: 362 Identifier (line: 56, parent: 361, funcid: 346)
+Current node: 364 CallExpression (line: 56, parent: 361, funcid: 346)
+Current node: 365 LogicalExpression (line: 56, parent: 364, funcid: 346)
+Current node: 366 Identifier (line: 56, parent: 365, funcid: 346)
+Current node: 368 Literal (line: 56, parent: 365, funcid: 346)
+Current node: 369 Identifier (line: 56, parent: 364, funcid: 346)
+Current node: 371 Literal (line: 56, parent: 370, funcid: 346)
+Current node: 372 Literal (line: 56, parent: 370, funcid: 346)
+Current node: 373 ExpressionStatement (line: 57, parent: 360, funcid: 346)
+Current node: 373 AssignmentExpression (line: 57, parent: 360, funcid: 346)
+Current node: 374 Identifier (line: 57, parent: 373, funcid: 346)
+Current node: 376 LogicalExpression (line: 57, parent: 373, funcid: 346)
+Current node: 377 Identifier (line: 57, parent: 376, funcid: 346)
+Current node: 379 ObjectExpression (line: 57, parent: 376, funcid: 346)
+Current node: 380 VariableDeclaration (line: 59, parent: 360, funcid: 346)
+Current node: 380 VariableDeclarator (line: 59, parent: 360, funcid: 346)
+Current node: 381 Identifier (line: 59, parent: 380, funcid: 346)
+Current node: 383 ConditionalExpression (line: 59, parent: 380, funcid: 346)
+Current node: 384 BinaryExpression (line: 59, parent: 383, funcid: 346)
+Current node: 385 MemberExpression (line: 59, parent: 384, funcid: 346)
+Current node: 386 Identifier (line: 59, parent: 385, funcid: 346)
+Current node: 388 Identifier (line: 59, parent: 385, funcid: 346)
+Current node: 389 Identifier (line: 59, parent: 384, funcid: 346)
+Current node: 391 MemberExpression (line: 59, parent: 383, funcid: 346)
+Current node: 392 Identifier (line: 59, parent: 391, funcid: 346)
+Current node: 394 Identifier (line: 59, parent: 391, funcid: 346)
+Current node: 395 Literal (line: 59, parent: 383, funcid: 346)
+Current node: 398 ExpressionStatement (line: 60, parent: 360, funcid: 346)
+Current node: 398 AssignmentExpression (line: 60, parent: 360, funcid: 346)
+Current node: 399 Identifier (line: 60, parent: 398, funcid: 346)
+Current node: 401 BinaryExpression (line: 60, parent: 398, funcid: 346)
+Current node: 402 BinaryExpression (line: 60, parent: 401, funcid: 346)
+Current node: 403 Literal (line: 60, parent: 402, funcid: 346)
+Current node: 404 CallExpression (line: 60, parent: 402, funcid: 346)
+Current node: 405 Identifier (line: 60, parent: 404, funcid: 346)
+Current node: 407 Identifier (line: 60, parent: 404, funcid: 346)
+Current node: 409 Identifier (line: 60, parent: 408, funcid: 346)
+Current node: 411 Literal (line: 60, parent: 401, funcid: 346)
+Current node: 412 VariableDeclaration (line: 62, parent: 360, funcid: 346)
+Current node: 412 VariableDeclarator (line: 62, parent: 360, funcid: 346)
+Current node: 413 Identifier (line: 62, parent: 412, funcid: 346)
+Current node: 415 ConditionalExpression (line: 62, parent: 412, funcid: 346)
+Current node: 416 MemberExpression (line: 62, parent: 415, funcid: 346)
+Current node: 417 Identifier (line: 62, parent: 416, funcid: 346)
+Current node: 419 Identifier (line: 62, parent: 416, funcid: 346)
+Current node: 420 BinaryExpression (line: 63, parent: 415, funcid: 346)
+Current node: 421 Literal (line: 63, parent: 420, funcid: 346)
+Current node: 422 Literal (line: 64, parent: 420, funcid: 346)
+Current node: 423 Literal (line: 65, parent: 415, funcid: 346)
+Current node: 424 ReturnStatement (line: 67, parent: 360, funcid: 346)
+Current node: 425 BinaryExpression (line: 67, parent: 424, funcid: 346)
+Current node: 426 BinaryExpression (line: 67, parent: 425, funcid: 346)
+Current node: 427 BinaryExpression (line: 67, parent: 426, funcid: 346)
+Current node: 428 BinaryExpression (line: 67, parent: 427, funcid: 346)
+Current node: 429 BinaryExpression (line: 67, parent: 428, funcid: 346)
+Current node: 430 BinaryExpression (line: 67, parent: 429, funcid: 346)
+Current node: 431 BinaryExpression (line: 67, parent: 430, funcid: 346)
+Current node: 432 BinaryExpression (line: 67, parent: 431, funcid: 346)
+Current node: 433 BinaryExpression (line: 67, parent: 432, funcid: 346)
+Current node: 434 BinaryExpression (line: 67, parent: 433, funcid: 346)
+Current node: 435 BinaryExpression (line: 67, parent: 434, funcid: 346)
+Current node: 436 BinaryExpression (line: 67, parent: 435, funcid: 346)
+Current node: 437 BinaryExpression (line: 67, parent: 436, funcid: 346)
+Current node: 438 BinaryExpression (line: 67, parent: 437, funcid: 346)
+Current node: 439 Literal (line: 67, parent: 438, funcid: 346)
+Current node: 440 Identifier (line: 67, parent: 438, funcid: 346)
+Current node: 442 Literal (line: 67, parent: 437, funcid: 346)
+Current node: 443 Literal (line: 68, parent: 436, funcid: 346)
+Current node: 444 Literal (line: 69, parent: 435, funcid: 346)
+Current node: 445 Identifier (line: 70, parent: 434, funcid: 346)
+Current node: 447 Identifier (line: 71, parent: 433, funcid: 346)
+Current node: 449 Literal (line: 72, parent: 432, funcid: 346)
+Current node: 450 Literal (line: 73, parent: 431, funcid: 346)
+Current node: 451 Literal (line: 74, parent: 430, funcid: 346)
+Current node: 452 Literal (line: 75, parent: 429, funcid: 346)
+Current node: 453 Literal (line: 76, parent: 428, funcid: 346)
+Current node: 454 Literal (line: 77, parent: 427, funcid: 346)
+Current node: 455 Literal (line: 78, parent: 426, funcid: 346)
+Current node: 456 Literal (line: 79, parent: 425, funcid: 346)
+
+GENERATE OBJECT GRAPH: 0
+REGISTER 41 to 14
+REGISTER 168 to 14
+REGISTER 346 to 14
+FILE stdin BEGINS
+Declare function stdin as 1619
+FUNCTION 1 stdin STARTS, SCOPE 1636, DECL OBJ 1619, this OBJs ['461'], branches []
+BLOCK 4 STARTS, SCOPE 1647
+Running Line 1 to 1
+Var require handle result -> ['1338']
+	1338: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfcec3b652700>}
+9 handle result: obj_nodes=['1338'], name=require, name_nodes=['1345']
+Running Python function 1338 <function handle_require at 0xfcec3b652700>...
+[NodeHandleResult(value_sources=[[]], values=['/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js'])]
+FILE /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js BEGINS
+Declare function /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js as 1649
+FUNCTION 14 /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js STARTS, SCOPE 1666, DECL OBJ 1649, this OBJs ['461'], branches []
+BLOCK 17 STARTS, SCOPE 1677
+Declare function thenify as 1680
+Declare function createCallback as 1696
+Declare function createWrapper as 1712
+Running Line 2 to 2
+Var require handle result -> ['1338']
+	1338: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfcec3b652700>}
+22 handle result: obj_nodes=['1338'], name=require, name_nodes=['1345']
+Running Python function 1338 <function handle_require at 0xfcec3b652700>...
+[NodeHandleResult(value_sources=[[]], values=['any-promise'])]
+Trying to require package any-promise.
+Searching any-promise in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package any-promise not found.
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 33	  return eval(createWrapper($$__fn__$$.name, options))
+
+CALLS 18 -> 1333 (Line 2 -> Line ?) require
+21 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var Promise handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+19 handle result: obj_nodes=['1609'], name=Promise, name_nodes=['1678']
+Right side handling error at statement 18
+Running Line 3 to 3
+Var require handle result -> ['1338']
+	1338: {'export': False, 'labels:label': 'Object', 'type': 'function', 'pythonfunc': <function handle_require at 0xfcec3b652700>}
+30 handle result: obj_nodes=['1338'], name=require, name_nodes=['1345']
+Running Python function 1338 <function handle_require at 0xfcec3b652700>...
+[NodeHandleResult(value_sources=[[]], values=['assert'])]
+Trying to require package assert.
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 33	  return eval(createWrapper($$__fn__$$.name, options))
+
+CALLS 26 -> 1333 (Line 3 -> Line ?) require
+29 handle result: obj_nodes=[], name=None, name_nodes=[]
+Var assert handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+27 handle result: obj_nodes=['1609'], name=assert, name_nodes=['1679']
+Right side handling error at statement 26
+Running Line 5 to 5
+Var thenify handle result -> ['1680']
+	1680: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'thenify', 'parent_scope': '1677'}
+39 handle result: obj_nodes=['1680'], name=thenify, name_nodes=['1687']
+Var module handle result -> ['1668']
+	1668: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+36 handle result: obj_nodes=['1668'], name=module, name_nodes=['1667']
+35 handle result: obj_nodes=['1672'], name=module.exports, name_nodes=['1671']
+Running Line 15 to 18
+Running Line 28 to 34
+Declare function {anon} as 1728
+Var thenify handle result -> ['1680']
+	1680: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'thenify', 'parent_scope': '1677'}
+87 handle result: obj_nodes=['1680'], name=thenify, name_nodes=['1687']
+Cannot find "direct" property, going into __proto__ ['489']...
+  thenify.__proto__.withCallback
+Cannot find "direct" property, going into __proto__ ['478']...
+  thenify.__proto__.__proto__.withCallback
+Cannot find "direct" property, going into __proto__ ['463']...
+  thenify.__proto__.__proto__.__proto__.withCallback
+Add prop name node thenify.withCallback (1680->1737)
+86 handle result: obj_nodes=['1609'], name=thenify.withCallback, name_nodes=['1737']
+Running Line 36 to 53
+Running Line 55 to 80
+/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js exported
+	{'export': True, 'labels:label': 'Name', 'name': 'name', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'length', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'prototype', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'withCallback', 'type': 'NAMENODE'}
+Trying to require package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js.
+Run exported function 1680 module.exports
+1744 marked as tainted [3]
+add arg $$__fn__$$ <- new obj 1744, scope 1738, ast node 47
+1747 marked as tainted [3]
+add arg options <- new obj 1747, scope 1738, ast node 51
+1749 marked as tainted [4]
+add arguments[2] <- new obj 1749, scope 1738, ast node None
+FUNCTION 41 thenify STARTS, SCOPE 1738, DECL OBJ 1680, this OBJs ['1753'], branches []
+BLOCK 55 STARTS, SCOPE 1755
+Running Line 16 to 16
+Var assert handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+57 handle result: obj_nodes=['1609'], name=assert, name_nodes=['1679']
+Name node gettype not found, create name node
+Var gettype handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+62 handle result: obj_nodes=['1609'], name=gettype, name_nodes=['1756']
+Var $$__fn__$$ handle result -> ['1744']
+	1744: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+65 handle result: obj_nodes=['1744'], name=$$__fn__$$, name_nodes=['1743']
+61 handle result: obj_nodes=[], name=None, name_nodes=[], values=['object', 'string', 'number', 'boolean']
+add arg arguments[0] <- ['468'], scope 1769
+add arguments[1] <- new obj 1775, scope 1769, ast node 56
+add arguments[2] <- new obj 1777, scope 1769, ast node 56
+FUNCTION 1757 {anonymous} STARTS, SCOPE 1769, DECL OBJ 1762, this OBJs ['461'], branches []
+CALLS 56 -> 1757 (Line 16 -> Line ?) assert
+56 handle result: obj_nodes=['1781'], name=None, name_nodes=[], used_objs=['468']
+Running Line 17 to 17
+Name node eval not found, create name node
+Var eval handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+70 handle result: obj_nodes=['1609'], name=eval, name_nodes=['1784']
+Var createWrapper handle result -> ['1712']
+	1712: {'export': True, 'labels:label': 'Object', 'type': 'function', 'name': 'createWrapper', 'parent_scope': '1677'}
+74 handle result: obj_nodes=['1712'], name=createWrapper, name_nodes=['1719']
+Var $$__fn__$$ handle result -> ['1744']
+	1744: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+78 handle result: obj_nodes=['1744'], name=$$__fn__$$, name_nodes=['1743']
+1744 is a wildcard object, creating a wildcard object 1786 for its properties
+1786 marked as tainted 1
+77 handle result: obj_nodes=['1786'], name=$$__fn__$$.name, name_nodes=['1785']
+Var options handle result -> ['1747']
+	1747: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+81 handle result: obj_nodes=['1747'], name=options, name_nodes=['1746']
+add arg name <- ['1786'], scope 1787
+add arg options <- ['1747'], scope 1787
+add arguments[2] <- new obj 1796, scope 1787, ast node 73
+FUNCTION 346 createWrapper STARTS, SCOPE 1787, DECL OBJ 1712, this OBJs ['461'], branches []
+BLOCK 360 STARTS, SCOPE 1800
+Running Line 56 to 56
+Var name handle result -> ['1786']
+	1786: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+366 handle result: obj_nodes=['1786'], name=name, name_nodes=['1793']
+1786 is a wildcard object, creating a wildcard object 1809 for its properties
+1809 marked as tainted 1
+Cannot find "direct" property, going into __proto__ ['685']...
+  name || ''.__proto__.replace
+replace found in prototype chain
+replace found in prototype chain
+364 handle result: obj_nodes=['1809', '723'], name=name || ''.replace, name_nodes=['730', '1808']
+add arg arguments[0] <- ['1810'], scope 1822
+add arg arguments[1] <- ['1828'], scope 1822
+add arguments[2] <- new obj 1834, scope 1822, ast node 364
+FUNCTION 1812 ? STARTS, SCOPE 1822, DECL OBJ ?, this OBJs ['1786', '1803'], branches [BranchTag("Call364-55f223#0")]
+CALLS 361 -> 1812 (Line 56 -> Line ?) name || ''.replace
+Running Python function 723 <function string_p_replace at 0xfcec3b4b8a40>...
+[NodeHandleResult(obj_nodes=['1810']), NodeHandleResult(value_sources=[[]], values=[''])]
+Object 1786 tainted(*) CONTRIBUTES TO 1846(*) (Operation: None, Index: 0), tainted: False
+Object 1810('/\\s|bound(?!$)/g') CONTRIBUTES TO 1846(*) (Operation: None, Index: 0), tainted: False
+Object 1841('') CONTRIBUTES TO 1846(*) (Operation: None, Index: 0), tainted: False
+string replace /\s|bound(?!$)/g in  -> 
+Object 1803('') CONTRIBUTES TO 1856('') (Operation: None, Index: 0), tainted: False
+Object 1810('/\\s|bound(?!$)/g') CONTRIBUTES TO 1856('') (Operation: None, Index: 0), tainted: False
+Object 1851('') CONTRIBUTES TO 1856('') (Operation: None, Index: 0), tainted: False
+CALLS 361 -> 718 (Line 56 -> Line ?) name || ''.replace
+Merging branches in Call364-55f223
+364 handle result: obj_nodes=['1838', '1846', '1856'], name=None, name_nodes=[], used_objs=['1810', '1803', '1786']
+OBJ REACHES 41 -> 361 (Line 15 -> Line 56), by OBJ 1740
+OBJ REACHES 41 -> 361 (Line 15 -> Line 56), by OBJ 1744
+OBJ REACHES 68 -> 361 (Line 17 -> Line 56), by OBJ 1786
+OBJ REACHES 346 -> 361 (Line 55 -> Line 56), by OBJ 1789
+Var name handle result -> ['1786']
+	1786: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+362 handle result: obj_nodes=['1786'], name=name, name_nodes=['1793']
+Running Line 57 to 57
+Var options handle result -> ['1747']
+	1747: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+377 handle result: obj_nodes=['1747'], name=options, name_nodes=['1795']
+Var options handle result -> ['1747']
+	1747: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+374 handle result: obj_nodes=['1747'], name=options, name_nodes=['1795']
+Running Line 59 to 59
+Ternary operator: 384 ? 391 : 395
+Var options handle result -> ['1747', '1861']
+	1747: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1861: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+386 handle result: obj_nodes=['1747', '1861'], name=options, name_nodes=['1795']
+1747 is a wildcard object, creating a wildcard object 1867 for its properties
+1867 marked as tainted 1
+Cannot find "direct" property, going into __proto__ ['478']...
+  options.__proto__.multiArgs
+Cannot find "direct" property, going into __proto__ ['463']...
+  options.__proto__.__proto__.multiArgs
+Add prop name node options.multiArgs (1861->1868)
+385 handle result: obj_nodes=['1867'], name=options.multiArgs, name_nodes=['1868', '1866']
+Var undefined handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+389 handle result: obj_nodes=['1609'], name=undefined, name_nodes=['1610']
+OBJ REACHES 41 -> 384 (Line 15 -> Line 59), by OBJ 1740
+OBJ REACHES 41 -> 384 (Line 15 -> Line 59), by OBJ 1747
+OBJ REACHES 346 -> 384 (Line 55 -> Line 59), by OBJ 1789
+OBJ REACHES 380 -> 384 (Line 59 -> Line 59), by OBJ 1867
+Var options handle result -> ['1747', '1861']
+	1747: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1861: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+392 handle result: obj_nodes=['1747', '1861'], name=options, name_nodes=['1795']
+Add prop name node options.multiArgs (1747->1869)
+391 handle result: obj_nodes=['1867'], name=options.multiArgs, name_nodes=['1868', '1866', '1869']
+Var true handle result -> ['465']
+	465: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+395 handle result: obj_nodes=['465'], name=true, name_nodes=['466']
+383 handle result: obj_nodes=['1867', '465'], name=None, name_nodes=['1868', '1866', '1869', '466']
+Var multiArgs handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+381 handle result: obj_nodes=['1609'], name=multiArgs, name_nodes=['1801']
+Running Line 60 to 60
+Var JSON handle result -> ['1410']
+	1410: {'export': False, 'labels:label': 'Object', 'type': 'object'}
+405 handle result: obj_nodes=['1410'], name=JSON, name_nodes=['1409']
+404 handle result: obj_nodes=['1432'], name=JSON.stringify, name_nodes=['1439']
+Var multiArgs handle result -> ['1867', '465']
+	1867: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	465: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+409 handle result: obj_nodes=['1867', '465'], name=multiArgs, name_nodes=['1801']
+Running Python function 1432 <function string_returning_func at 0xfcec3b4b8040>...
+[NodeHandleResult(ast_node='409', name='multiArgs', name_nodes=['1801'], obj_nodes=['1867', '465'])]
+Object 1867 tainted(*) CONTRIBUTES TO 1870(*) (Operation: None, Index: 0), tainted: False
+Object 465('true') CONTRIBUTES TO 1870(*) (Operation: None, Index: 0), tainted: False
+CALLS 398 -> 1427 (Line 60 -> Line ?) JSON.stringify
+404 handle result: obj_nodes=['1870'], name=None, name_nodes=[], used_objs=['1867', '465']
+OBJ REACHES 41 -> 398 (Line 15 -> Line 60), by OBJ 1740
+OBJ REACHES 41 -> 398 (Line 15 -> Line 60), by OBJ 1747
+OBJ REACHES 380 -> 398 (Line 59 -> Line 60), by OBJ 1867
+OBJ REACHES 346 -> 398 (Line 55 -> Line 60), by OBJ 1789
+Var multiArgs handle result -> ['1867', '465']
+	1867: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	465: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+399 handle result: obj_nodes=['1867', '465'], name=multiArgs, name_nodes=['1801']
+Running Line 62 to 65
+Ternary operator: 416 ? 420 : 423
+Var options handle result -> ['1747', '1861']
+	1747: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	1861: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+417 handle result: obj_nodes=['1747', '1861'], name=options, name_nodes=['1795']
+Add prop name node options.withCallback (1747->1880)
+Cannot find "direct" property, going into __proto__ ['478']...
+  options.__proto__.withCallback
+Cannot find "direct" property, going into __proto__ ['463']...
+  options.__proto__.__proto__.withCallback
+Add prop name node options.withCallback (1861->1881)
+416 handle result: obj_nodes=['1867'], name=options.withCallback, name_nodes=['1881', '1866', '1880']
+OBJ REACHES 41 -> 416 (Line 15 -> Line 62), by OBJ 1740
+OBJ REACHES 41 -> 416 (Line 15 -> Line 62), by OBJ 1747
+OBJ REACHES 346 -> 416 (Line 55 -> Line 62), by OBJ 1789
+OBJ REACHES 380 -> 416 (Line 59 -> Line 62), by OBJ 1867
+415 handle result: obj_nodes=[], name=None, name_nodes=[], values=['var lastType = typeof arguments[len - 1]\\nif (lastType === "function") return $$__fn__$$.apply(self, arguments)\\n', '']
+Var withCallback handle result -> ['1609']
+	1609: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+413 handle result: obj_nodes=['1609'], name=withCallback, name_nodes=['1802']
+Running Line 67 to 79
+Var name handle result -> ['1838', '1846', '1856']
+	1838: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	1846: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+	1856: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+440 handle result: obj_nodes=['1838', '1846', '1856'], name=name, name_nodes=['1793']
+OBJ REACHES 361 -> 424 (Line 56 -> Line 67), by OBJ 1838
+OBJ REACHES 361 -> 424 (Line 56 -> Line 67), by OBJ 1846
+OBJ REACHES 361 -> 424 (Line 56 -> Line 67), by OBJ 1856
+Var multiArgs handle result -> ['1875']
+	1875: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *, 'tainted': True}
+445 handle result: obj_nodes=['1875'], name=multiArgs, name_nodes=['1801']
+OBJ REACHES 398 -> 424 (Line 60 -> Line 67), by OBJ 1875
+Var withCallback handle result -> ['1887', '1882']
+	1887: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': ''}
+	1882: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': 'var lastType = typeof arguments[len - 1]\\nif (lastType === "function") return $$__fn__$$.apply(self, arguments)\\n'}
+447 handle result: obj_nodes=['1887', '1882'], name=withCallback, name_nodes=['1802']
+OBJ REACHES 412 -> 424 (Line 62 -> Line 67), by OBJ 1887
+OBJ REACHES 412 -> 424 (Line 62 -> Line 67), by OBJ 1882
+CALLS 68 -> 346 (Line 17 -> Line 55) createWrapper
+73 handle result: obj_nodes=['1892'], name=None, name_nodes=[]
+add arg arguments[0] <- ['1892'], scope 1909
+add arguments[1] <- new obj 1915, scope 1909, ast node 69
+add arguments[2] <- new obj 1917, scope 1909, ast node 69
+FUNCTION 1897 {anonymous} STARTS, SCOPE 1909, DECL OBJ 1902, this OBJs ['461'], branches []
+CALLS 68 -> 1897 (Line 17 -> Line ?) eval
+69 handle result: obj_nodes=['1921'], name=None, name_nodes=[], used_objs=['1892']
+OBJ REACHES 424 -> 68 (Line 67 -> Line 17), by OBJ 1892
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 33	  return eval(createWrapper($$__fn__$$.name, options))
+
+code_exec successfully found in stdin at module.exports($$__fn__$$,options)
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 33	  return eval(createWrapper($$__fn__$$.name, options))
+
+CALLS 5 -> 1333 (Line 1 -> Line ?) require
+8 handle result: obj_nodes=['1680'], name=None, name_nodes=[]
+Left side handling error at statement 5
+stdin exported
+	{'export': True, 'labels:label': 'Name', 'name': '__proto__', 'type': 'NAMENODE'}
+	{'export': True, 'labels:label': 'Name', 'name': 'constructor', 'type': 'NAMENODE'}
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 56	  name = (name || '').replace(/\s|bound(?!$)/g, '')
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 55	function createWrapper(name, options) {
+  name = (name || '').replace(/\s|bound(?!$)/g, '')
+  options = options || {}
+  // default to true
+  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+
+  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+
+  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 15	function thenify($$__fn__$$, options) {
+  assert(typeof $$__fn__$$ === 'function')
+  return eval(createWrapper($$__fn__$$.name, options))
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 59	  var multiArgs = options.multiArgs !== undefined ? options.multiArgs : true
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 60	  multiArgs = 'var multiArgs = ' + JSON.stringify(multiArgs) + '\n'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 62	  var withCallback = options.withCallback ?
+    'var lastType = typeof arguments[len - 1]\n'
+    + 'if (lastType === "function") return $$__fn__$$.apply(self, arguments)\n'
+   : ''
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 67	  return '(function ' + name + '() {\n'
+    + 'var self = this\n'
+    + 'var len = arguments.length\n'
+    + multiArgs
+    + withCallback
+    + 'var args = new Array(len + 1)\n'
+    + 'for (var i = 0; i < len; ++i) args[i] = arguments[i]\n'
+    + 'var lastIndex = i\n'
+    + 'return new Promise(function (resolve, reject) {\n'
+      + 'args[lastIndex] = createCallback(resolve, reject, multiArgs)\n'
+      + '$$__fn__$$.apply(self, args)\n'
+    + '})\n'
+  + '})'
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 17	  return eval(createWrapper($$__fn__$$.name, options))
+
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/thenify@3.3.0/package/index.js
+Line 33	  return eval(createWrapper($$__fn__$$.name, options))
+

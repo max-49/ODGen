@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=1152684
+original_sha256=73ae73d028396b4f62c30da347b2e2b915a47fa5b28b3ba46318b10d22f4cc61
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: os_command
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base2/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 ExpressionStatement (line: 1, parent: 17, funcid: 14)
+Current node: 18 Literal (line: 1, parent: 17, funcid: 14)
+Current node: 19 ExpressionStatement (line: 3, parent: 17, funcid: 14)
+Current node: 19 AssignmentExpression (line: 3, parent: 17, funcid: 14)
+Current node: 20 MemberExpression (line: 3, parent: 19, funcid: 14)
+Current node: 21 Identifier (line: 3, parent: 20, funcid: 14)
+Current node: 23 Identifier (line: 3, parent: 20, funcid: 14)
+Current node: 24 Literal (line: 3, parent: 19, funcid: 14)
+Current node: 27 ExpressionStatement (line: 4, parent: 17, funcid: 14)
+Current node: 27 AssignmentExpression (line: 4, parent: 17, funcid: 14)
+Current node: 28 MemberExpression (line: 4, parent: 27, funcid: 14)
+Current node: 29 Identifier (line: 4, parent: 28, funcid: 14)
+Current node: 31 Identifier (line: 4, parent: 28, funcid: 14)
+Current node: 32 AssignmentExpression (line: 4, parent: 27, funcid: 14)
+Current node: 33 MemberExpression (line: 4, parent: 32, funcid: 14)
+Current node: 34 Identifier (line: 4, parent: 33, funcid: 14)
+Current node: 36 Identifier (line: 4, parent: 33, funcid: 14)
+Current node: 37 AssignmentExpression (line: 4, parent: 32, funcid: 14)
+Current node: 38 MemberExpression (line: 4, parent: 37, funcid: 14)
+Current node: 39 Identifier (line: 4, parent: 38, funcid: 14)
+Current node: 41 Identifier (line: 4, parent: 38, funcid: 14)
+Current node: 42 AssignmentExpression (line: 4, parent: 37, funcid: 14)
+Current node: 43 MemberExpression (line: 4, parent: 42, funcid: 14)
+Current node: 44 Identifier (line: 4, parent: 43, funcid: 14)
+Current node: 46 Identifier (line: 4, parent: 43, funcid: 14)
+Current node: 47 AssignmentExpression (line: 4, parent: 42, funcid: 14)
+Current node: 48 MemberExpression (line: 4, parent: 47, funcid: 14)
+Current node: 49 Identifier (line: 4, parent: 48, funcid: 14)
+Current node: 51 Identifier (line: 4, parent: 48, funcid: 14)
+Current node: 52 AssignmentExpression (line: 4, parent: 47, funcid: 14)
+Current node: 53 MemberExpression (line: 4, parent: 52, funcid: 14)
+Current node: 54 Identifier (line: 4, parent: 53, funcid: 14)
+Current node: 56 Identifier (line: 4, parent: 53, funcid: 14)
+Current node: 57 AssignmentExpression (line: 4, parent: 52, funcid: 14)
+Current node: 58 MemberExpression (line: 4, parent: 57, funcid: 14)
+Current node: 59 Identifier (line: 4, parent: 58, funcid: 14)
+Current node: 61 Identifier (line: 4, parent: 58, funcid: 14)
+Current node: 62 AssignmentExpression (line: 4, parent: 57, funcid: 14)
+Current node: 63 MemberExpression (line: 4, parent: 62, funcid: 14)
+Current node: 64 Identifier (line: 4, parent: 63, funcid: 14)
+Current node: 66 Identifier (line: 4, parent: 63, funcid: 14)
+Current node: 67 AssignmentExpression (line: 4, parent: 62, funcid: 14)
+Current node: 68 MemberExpression (line: 4, parent: 67, funcid: 14)
+Current node: 69 Identifier (line: 4, parent: 68, funcid: 14)
+Current node: 71 Identifier (line: 4, parent: 68, funcid: 14)
+Current node: 72 AssignmentExpression (line: 4, parent: 67, funcid: 14)
+Current node: 73 MemberExpression (line: 4, parent: 72, funcid: 14)
+
+## last 100 lines
+add arguments[2] <- new obj 21828, scope 21821, ast node 14972
+FUNCTION 21582 ? STARTS, SCOPE 21821, DECL OBJ ?, this OBJs ['15959', '21228', '15894', '15857', '16012', '15988', '21170', '15844', '15849', '15883', '15933', '15961', '21337', '16001', '16038', '18679', '18640', '16040', '15935', '16051', '15896', '15922', '15986', '15909', '16990', '15946', '15948', '15881', '21313', '15907', '15868', '15859', '21194', '16014', '16025', '15920', '16027', '15999', '15870', '15975', '15973', '18644', '16053'], branches [BranchTag("If14862-5ce02d#1"), BranchTag("If14958-15d7fb#0"), BranchTag("Call14972-1d1c3f#5")]
+CALLS 14969 -> 21582 (Line 52 -> Line ?) nestedFormula.apply
+add arg arguments[0] <- ['16990', '21081', '21083', '21085'], scope 21832
+add arg arguments[1] <- ['21078'], scope 21832
+add arguments[2] <- new obj 21839, scope 21832, ast node 14972
+FUNCTION 21164 ? STARTS, SCOPE 21832, DECL OBJ ?, this OBJs ['15959', '21228', '15894', '15857', '16012', '15988', '21170', '15844', '15849', '15883', '15933', '15961', '21337', '16001', '16038', '18679', '18640', '16040', '15935', '16051', '15896', '15922', '15986', '15909', '16990', '15946', '15948', '15881', '21313', '15907', '15868', '15859', '21194', '16014', '16025', '15920', '16027', '15999', '15870', '15975', '15973', '18644', '16053'], branches [BranchTag("If14862-5ce02d#1"), BranchTag("If14958-15d7fb#0"), BranchTag("Call14972-1d1c3f#6")]
+CALLS 14969 -> 21164 (Line 52 -> Line ?) nestedFormula.apply
+Merging branches in Call14972-1d1c3f
+14972 handle result: obj_nodes=['21081', '21542', '21508', '21391', '21373', '21501', '21663', '21748', '21557', '21515', '21085', '21552', '16990', '21388', '21376', '21083', '21738', '21547', '21494', '21743', '21753'], name=None, name_nodes=[], values=[*], used_objs=['15959', '21228', '21081', '16053', '15894', '15857', '16012', '15988', '21170', '15844', '15849', '15883', '15933', '15961', '21337', '16001', '16038', '18679', '18640', '16040', '15935', '16051', '15896', '15922', '21085', '15986', '16990', '15909', '15946', '15948', '15881', '21313', '15907', '15868', '15859', '21194', '16014', '16025', '15920', '16027', '15999', '15870', '15975', '15973', '18644', '21083', '21078']
+OBJ REACHES 14826 -> 14969 (Line 24 -> Line 52), by OBJ 21078
+OBJ REACHES 14930 -> 14969 (Line 42 -> Line 52), by OBJ 21337
+OBJ REACHES 14728 -> 14969 (Line 19 -> Line 52), by OBJ 18640
+OBJ REACHES 14744 -> 14969 (Line 19 -> Line 52), by OBJ 18647
+OBJ REACHES 14930 -> 14969 (Line 42 -> Line 52), by OBJ 21313
+OBJ REACHES 14728 -> 14969 (Line 19 -> Line 52), by OBJ 18644
+Var result handle result -> ['21155']
+	21155: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 0.0}
+14970 handle result: obj_nodes=['21155'], name=result, name_nodes=['21094']
+Merging branches in If14958-15d7fb
+Merging branches in If14862-5ce02d
+Running Line 56 to 58
+Var foundFormula handle result -> ['15846', '15849']
+	15846: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'true'}
+	15849: {'export': True, 'labels:label': 'Object', 'type': 'boolean', 'code': 'false'}
+14984 handle result: obj_nodes=['15846', '15849'], name=foundFormula, name_nodes=['21093']
+Check condition !foundFormula result: 0.44999999999999996 True
+BLOCK 14986 STARTS, SCOPE 21848
+Running Line 57 to 57
+Merging branches in If14981-baafc4
+Running Line 60 to 60
+Var result handle result -> ['21081', '21843', '21542', '21508', '21391', '21373', '21501', '21663', '21748', '21557', '21271', '21515', '21085', '21552', '16990', '21219', '21388', '21376', '21083', '21155', '21738', '21547', '21494', '21743', '21753', '21185']
+	21081: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	21843: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': *}
+	21542: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]'}
+	21508: {'export': True, 'labels:label': 'Object', 'type': 'function', 'target_func': '21083', 'bound_this': NodeHandleResult(obj_nodes=['21081']), 'bound_args': (NodeHandleResult(obj_nodes=['21083']), NodeHandleResult(obj_nodes=['21085']))}
+	21391: {'export': True, 'labels:label': 'Object', 'type': 'object', 'tainted': True}
+	21373: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	21501: {'export': True, 'labels:label': 'Object', 'type': 'function', 'target_func': '21081', 'bound_this': NodeHandleResult(obj_nodes=['21081']), 'bound_args': (NodeHandleResult(obj_nodes=['21083']), NodeHandleResult(obj_nodes=['21085']))}
+	21663: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	21748: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]', 'tainted': True}
+	21557: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]', 'tainted': True}
+	21271: {'export': True, 'labels:label': 'Object', 'type': 'object', 'tainted': True}
+	21515: {'export': True, 'labels:label': 'Object', 'type': 'function', 'target_func': '21085', 'bound_this': NodeHandleResult(obj_nodes=['21081']), 'bound_args': (NodeHandleResult(obj_nodes=['21083']), NodeHandleResult(obj_nodes=['21085']))}
+	21085: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	21552: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]', 'tainted': True}
+	16990: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+	21219: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	21388: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+	21376: {'export': True, 'labels:label': 'Object', 'type': 'object'}
+	21083: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True, 'fake_arg': True}
+	21155: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 0.0}
+	21738: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]'}
+	21547: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]', 'tainted': True}
+	21494: {'export': True, 'labels:label': 'Object', 'type': 'function', 'target_func': '16990', 'bound_this': NodeHandleResult(obj_nodes=['21081']), 'bound_args': (NodeHandleResult(obj_nodes=['21083']), NodeHandleResult(obj_nodes=['21085']))}
+	21743: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]', 'tainted': True}
+	21753: {'export': True, 'labels:label': 'Object', 'type': 'string', 'code': '[object Object]', 'tainted': True}
+	21185: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *}
+14997 handle result: obj_nodes=['21081', '21843', '21542', '21508', '21391', '21373', '21501', '21663', '21748', '21557', '21271', '21515', '21085', '21552', '16990', '21219', '21388', '21376', '21083', '21155', '21738', '21547', '21494', '21743', '21753', '21185'], name=result, name_nodes=['21094']
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/grammar-parser/grammar-parser.js
+Line 258	                    var arr = eval("[" + yytext + "]");
+
+Run exported function 21508 module.exports.default()()
+Bound function found (21083->21508), this=['21081']
+add arg arguments[0] <- ['21083'], scope 21849
+add arg arguments[1] <- ['21085'], scope 21849
+21856 marked as tainted [4]
+add arguments[2] <- new obj 21856, scope 21849, ast node None
+FUNCTION 21666 ? STARTS, SCOPE 21849, DECL OBJ ?, this OBJs ['21860'], branches []
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/grammar-parser/grammar-parser.js
+Line 258	                    var arr = eval("[" + yytext + "]");
+
+Run exported function 21501 module.exports.default()()
+Bound function found (21081->21501), this=['21081']
+add arg arguments[0] <- ['21083'], scope 21864
+add arg arguments[1] <- ['21085'], scope 21864
+21871 marked as tainted [4]
+add arguments[2] <- new obj 21871, scope 21864, ast node None
+FUNCTION 21642 ? STARTS, SCOPE 21864, DECL OBJ ?, this OBJs ['21875'], branches []
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/grammar-parser/grammar-parser.js
+Line 258	                    var arr = eval("[" + yytext + "]");
+
+Run exported function 21515 module.exports.default()()
+Bound function found (21085->21515), this=['21081']
+add arg arguments[0] <- ['21083'], scope 21879
+add arg arguments[1] <- ['21085'], scope 21879
+21886 marked as tainted [4]
+add arguments[2] <- new obj 21886, scope 21879, ast node None
+FUNCTION 21687 ? STARTS, SCOPE 21879, DECL OBJ ?, this OBJs ['21890'], branches []
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/hot-formula-parser@3.0.0/package/lib/grammar-parser/grammar-parser.js
+Line 258	                    var arr = eval("[" + yytext + "]");
+
+Run exported function 21494 module.exports.default()()
+Bound function found (16990->21494), this=['21081']
+Error: Trying to run an internal obj 16990 undefined, skipped
+Error: No function was run during this function call

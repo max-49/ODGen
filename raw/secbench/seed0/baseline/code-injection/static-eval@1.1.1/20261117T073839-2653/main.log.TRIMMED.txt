@@ -1,0 +1,211 @@
+original_file=main.log
+original_bytes=51108076
+original_sha256=a810eeee91795785a111b108a89b850028a5da2d7f45473b5581d44a41706789
+await_sync_lines=0
+
+## AWAIT-SYNC lines
+
+
+## first 100 lines
+All args:
+print: False
+vul_type: code_exec
+prototype_pollution: False
+module: False
+exit: True
+single_branch: False
+run_all: True
+function_timeout: None
+timeout: 60
+package_timeout: None
+call_limit: 3
+entry_func: None
+list: None
+install: False
+max_rep: 4
+run_all_files: False
+no_prioritized_funcs: False
+entrance_func: None
+pre_timeout: 30
+exported_func_timeout: None
+no_exports: False
+max_file_stack: None
+skip_func: None
+add_sinks: None
+print_all_pathes: False
+run_env: ./tmp_env/
+no_file_based: False
+parallel: None
+auto_type: False
+export: None
+nodejs: True
+gc: False
+more_output: False
+run_test: False
+babel: None
+input_file: /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/package
+Analyzing stdin
+Current node: 1 Program (line: 1, parent: 0, funcid: null)
+Make 2 CFG_FUNC_ENTRY Artificial node
+Make 3 CFG_FUNC_EXIT Artificial node
+Current node: 5 VariableDeclaration (line: 1, parent: 4, funcid: 1)
+Current node: 5 VariableDeclarator (line: 1, parent: 4, funcid: 1)
+Current node: 6 Identifier (line: 1, parent: 5, funcid: 1)
+Current node: 8 CallExpression (line: 1, parent: 5, funcid: 1)
+Current node: 10 Identifier (line: 1, parent: 8, funcid: 1)
+Current node: 12 Literal (line: 1, parent: 11, funcid: 1)
+Searching /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/package/index.js in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base3/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Package /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/package/index.js found at /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/package/index.js
+Analyzing /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/package/index.js
+Current node: 14 Program (line: 1, parent: 13, funcid: null)
+Make 15 CFG_FUNC_ENTRY Artificial node
+Make 16 CFG_FUNC_EXIT Artificial node
+Current node: 18 VariableDeclaration (line: 1, parent: 17, funcid: 14)
+Current node: 18 VariableDeclarator (line: 1, parent: 17, funcid: 14)
+Current node: 19 Identifier (line: 1, parent: 18, funcid: 14)
+Current node: 21 MemberExpression (line: 1, parent: 18, funcid: 14)
+Current node: 22 CallExpression (line: 1, parent: 21, funcid: 14)
+Current node: 24 Identifier (line: 1, parent: 22, funcid: 14)
+Current node: 26 Literal (line: 1, parent: 25, funcid: 14)
+Searching escodegen in /sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/package,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/package/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/static-eval@1.1.1/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/node_modules,/sessions/node_modules,/node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_modules,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/.node_libraries,/sessions/rcw-01qv62hwc9fogyfdhjflrxat/packagecrawler
+Error: required package escodegen not found.
+Current node: 27 Identifier (line: 1, parent: 21, funcid: 14)
+Current node: 28 ExpressionStatement (line: 3, parent: 17, funcid: 14)
+Current node: 28 AssignmentExpression (line: 3, parent: 17, funcid: 14)
+Current node: 29 MemberExpression (line: 3, parent: 28, funcid: 14)
+Current node: 30 Identifier (line: 3, parent: 29, funcid: 14)
+Current node: 32 Identifier (line: 3, parent: 29, funcid: 14)
+Current node: 33 FunctionExpression (line: 3, parent: 28, funcid: 14)
+Make 34 CFG_FUNC_ENTRY Artificial node
+Make 35 CFG_FUNC_EXIT Artificial node
+Current node: 41 Identifier (line: 3, parent: 39, funcid: 33)
+Current node: 45 Identifier (line: 3, parent: 43, funcid: 33)
+Current node: 48 BlockStatement (line: 3, parent: 33, funcid: 33)
+Current node: 49 IfStatement (line: 4, parent: 48, funcid: 33)
+Current node: 51 UnaryExpression (line: 4, parent: 50, funcid: 33)
+Current node: 52 Identifier (line: 4, parent: 51, funcid: 33)
+Current node: 55 ExpressionStatement (line: 4, parent: 54, funcid: 33)
+Current node: 55 AssignmentExpression (line: 4, parent: 54, funcid: 33)
+Current node: 56 Identifier (line: 4, parent: 55, funcid: 33)
+Current node: 58 ObjectExpression (line: 4, parent: 55, funcid: 33)
+Current node: 59 VariableDeclaration (line: 5, parent: 48, funcid: 33)
+Current node: 59 VariableDeclarator (line: 5, parent: 48, funcid: 33)
+Current node: 60 Identifier (line: 5, parent: 59, funcid: 33)
+Current node: 62 ObjectExpression (line: 5, parent: 59, funcid: 33)
+Current node: 63 VariableDeclaration (line: 7, parent: 48, funcid: 33)
+Current node: 63 VariableDeclarator (line: 7, parent: 48, funcid: 33)
+Current node: 64 Identifier (line: 7, parent: 63, funcid: 33)
+Current node: 66 CallExpression (line: 7, parent: 63, funcid: 33)
+Current node: 67 FunctionExpression (line: 7, parent: 66, funcid: 33)
+Make 68 CFG_FUNC_ENTRY Artificial node
+Make 69 CFG_FUNC_EXIT Artificial node
+Current node: 70 Identifier (line: 7, parent: 67, funcid: 67)
+Current node: 75 Identifier (line: 7, parent: 73, funcid: 67)
+Current node: 77 BlockStatement (line: 7, parent: 67, funcid: 67)
+Current node: 78 IfStatement (line: 8, parent: 77, funcid: 67)
+Current node: 80 BinaryExpression (line: 8, parent: 79, funcid: 67)
+Current node: 81 MemberExpression (line: 8, parent: 80, funcid: 67)
+Current node: 82 Identifier (line: 8, parent: 81, funcid: 67)
+Current node: 84 Identifier (line: 8, parent: 81, funcid: 67)
+
+## last 100 lines
+OBJ REACHES 63 -> 143 (Line 7 -> Line 15), by OBJ 2609
+OBJ REACHES 78 -> 143 (Line 8 -> Line 15), by OBJ 2622
+OBJ REACHES 63 -> 143 (Line 7 -> Line 15), by OBJ 2631
+OBJ REACHES 63 -> 143 (Line 7 -> Line 15), by OBJ 2587
+OBJ REACHES 78 -> 143 (Line 8 -> Line 15), by OBJ 2644
+OBJ REACHES 63 -> 143 (Line 7 -> Line 15), by OBJ 23106
+Check condition node.operator === '~' result: 0.5 False
+BLOCK 149 STARTS, SCOPE 23126
+Running Line 15 to 15
+Var val handle result -> ['2452']
+	2452: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+152 handle result: obj_nodes=['2452'], name=val, name_nodes=['23121']
+New values: [nan]
+Running Line 16 to 16
+Var node handle result -> ['2709']
+	2709: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+158 handle result: obj_nodes=['2709'], name=node, name_nodes=['23110']
+157 handle result: obj_nodes=['2728'], name=node.operator, name_nodes=['2727', '2736']
+OBJ REACHES 28 -> 156 (Line 3 -> Line 16), by OBJ 2544
+OBJ REACHES 78 -> 156 (Line 8 -> Line 16), by OBJ 2728
+OBJ REACHES 186 -> 156 (Line 21 -> Line 16), by OBJ 2709
+OBJ REACHES 78 -> 156 (Line 8 -> Line 16), by OBJ 2600
+OBJ REACHES 259 -> 156 (Line 29 -> Line 16), by OBJ 3896
+OBJ REACHES 28 -> 156 (Line 3 -> Line 16), by OBJ 2540
+OBJ REACHES 818 -> 156 (Line 90 -> Line 16), by OBJ 6877
+OBJ REACHES 182 -> 156 (Line 20 -> Line 16), by OBJ 2698
+OBJ REACHES 78 -> 156 (Line 8 -> Line 16), by OBJ 2666
+OBJ REACHES 63 -> 156 (Line 7 -> Line 16), by OBJ 15249
+OBJ REACHES 63 -> 156 (Line 7 -> Line 16), by OBJ 2609
+OBJ REACHES 78 -> 156 (Line 8 -> Line 16), by OBJ 2622
+OBJ REACHES 63 -> 156 (Line 7 -> Line 16), by OBJ 2631
+OBJ REACHES 63 -> 156 (Line 7 -> Line 16), by OBJ 2587
+OBJ REACHES 78 -> 156 (Line 8 -> Line 16), by OBJ 2644
+OBJ REACHES 63 -> 156 (Line 7 -> Line 16), by OBJ 23106
+Check condition node.operator === '!' result: 0.5 False
+BLOCK 162 STARTS, SCOPE 23128
+Running Line 16 to 16
+Var val handle result -> ['2452']
+	2452: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+165 handle result: obj_nodes=['2452'], name=val, name_nodes=['23121']
+New values: [nan]
+Running Line 17 to 17
+Var FAIL handle result -> ['2564']
+	2564: {'export': True, 'labels:label': 'Object', 'type': 'function'}
+168 handle result: obj_nodes=['2564'], name=FAIL, name_nodes=['2556']
+BLOCK 172 STARTS, SCOPE 23130
+Running Line 19 to 139
+Var node handle result -> ['2709']
+	2709: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+177 handle result: obj_nodes=['2709'], name=node, name_nodes=['23110']
+176 handle result: obj_nodes=['2728'], name=node.type, name_nodes=['2732', '2727']
+OBJ REACHES 28 -> 175 (Line 3 -> Line 19), by OBJ 2544
+OBJ REACHES 78 -> 175 (Line 8 -> Line 19), by OBJ 2728
+OBJ REACHES 186 -> 175 (Line 21 -> Line 19), by OBJ 2709
+OBJ REACHES 78 -> 175 (Line 8 -> Line 19), by OBJ 2600
+OBJ REACHES 259 -> 175 (Line 29 -> Line 19), by OBJ 3896
+OBJ REACHES 28 -> 175 (Line 3 -> Line 19), by OBJ 2540
+OBJ REACHES 818 -> 175 (Line 90 -> Line 19), by OBJ 6877
+OBJ REACHES 182 -> 175 (Line 20 -> Line 19), by OBJ 2698
+OBJ REACHES 78 -> 175 (Line 8 -> Line 19), by OBJ 2666
+OBJ REACHES 63 -> 175 (Line 7 -> Line 19), by OBJ 15249
+OBJ REACHES 63 -> 175 (Line 7 -> Line 19), by OBJ 2609
+OBJ REACHES 78 -> 175 (Line 8 -> Line 19), by OBJ 2622
+OBJ REACHES 63 -> 175 (Line 7 -> Line 19), by OBJ 2631
+OBJ REACHES 63 -> 175 (Line 7 -> Line 19), by OBJ 2587
+OBJ REACHES 78 -> 175 (Line 8 -> Line 19), by OBJ 2644
+OBJ REACHES 63 -> 175 (Line 7 -> Line 19), by OBJ 23106
+Check condition node.type === 'ArrayExpression' result: 0.5 False
+BLOCK 181 STARTS, SCOPE 23131
+Running Line 20 to 20
+Name node xs not found, create name node
+Var xs handle result -> ['2452']
+	2452: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+183 handle result: obj_nodes=['2452'], name=xs, name_nodes=['23137']
+Running Line 21 to 25
+Name node i not found, create name node
+Var i handle result -> ['2452']
+	2452: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+189 handle result: obj_nodes=['2452'], name=i, name_nodes=['23139']
+Var node handle result -> ['2709']
+	2709: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+197 handle result: obj_nodes=['2709'], name=node, name_nodes=['23110']
+196 handle result: obj_nodes=['2728'], name=node.elements, name_nodes=['2727', '2756']
+195 handle result: obj_nodes=['2758'], name=node.elements.length, name_nodes=['2788', '2757']
+Name node l not found, create name node
+Var l handle result -> ['2452']
+	2452: {'export': True, 'labels:label': 'Object', 'type': 'undefined', 'code': 'undefined'}
+193 handle result: obj_nodes=['2452'], name=l, name_nodes=['23141']
+Var i handle result -> ['23140']
+	23140: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 0.0}
+209 handle result: obj_nodes=['23140'], name=i, name_nodes=['23139']
+For loop variables:
+i: 23140 0
+Var i handle result -> ['23140']
+	23140: {'export': True, 'labels:label': 'Object', 'type': 'number', 'code': 0.0}
+203 handle result: obj_nodes=['23140'], name=i, name_nodes=['23139']
+Var l handle result -> ['2758']
+	2758: {'export': True, 'labels:label': 'Object', 'type': 'object', 'code': *, 'tainted': True}
+205 handle result: obj_nodes=['2758'], name=l, name_nodes=['23141']
+OBJ REACHES 186 -> 202 (Line 21 -> Line 21), by OBJ 23140

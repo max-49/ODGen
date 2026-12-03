@@ -1,0 +1,72 @@
+run_all start=2026-10-27T02:57:06Z N=3 CONFIGS=settled_only host=Linux aarch64
+[settled_only] W0 authors' tests: Ran 6 tests in 3.801s OK 
+[settled_only] W0_authors_os_command [os_command] -> DETECTED (ok) raw/settled_only/W0_authors_os_command/20261027T025710-147
+[settled_only] W0_authors_os_command [os_command] -> DETECTED (ok) raw/settled_only/W0_authors_os_command/20261027T025710-230
+[settled_only] W0_authors_os_command [os_command] -> DETECTED (ok) raw/settled_only/W0_authors_os_command/20261027T025711-313
+[settled_only] P1 [os_command] -> NOT_DETECTED (ok) raw/settled_only/P1/20261027T025711-397
+[settled_only] P1 [os_command] -> NOT_DETECTED (ok) raw/settled_only/P1/20261027T025712-479
+[settled_only] P1 [os_command] -> NOT_DETECTED (ok) raw/settled_only/P1/20261027T025712-561
+[settled_only] C1 [os_command] -> DETECTED (ok) raw/settled_only/C1/20261027T025712-644
+[settled_only] C1 [os_command] -> DETECTED (ok) raw/settled_only/C1/20261027T025713-727
+[settled_only] C1 [os_command] -> DETECTED (ok) raw/settled_only/C1/20261027T025713-810
+[settled_only] P1_babel [os_command --babel] -> NOT_DETECTED (ok) raw/settled_only/P1_babel/20261027T025714-894
+[settled_only] P1_babel [os_command --babel] -> NOT_DETECTED (ok) raw/settled_only/P1_babel/20261027T025717-1005
+[settled_only] P1_babel [os_command --babel] -> NOT_DETECTED (ok) raw/settled_only/P1_babel/20261027T025720-1116
+[settled_only] r4_await_inline [os_command] -> DETECTED (ok) raw/settled_only/r4_await_inline/20261027T025723-1228
+[settled_only] r4_await_inline [os_command] -> DETECTED (ok) raw/settled_only/r4_await_inline/20261027T025723-1311
+[settled_only] r4_await_inline [os_command] -> DETECTED (ok) raw/settled_only/r4_await_inline/20261027T025724-1394
+[settled_only] r5_new_promise [os_command] -> DETECTED (ok) raw/settled_only/r5_new_promise/20261027T025724-1478
+[settled_only] r5_new_promise [os_command] -> DETECTED (ok) raw/settled_only/r5_new_promise/20261027T025725-1561
+[settled_only] r5_new_promise [os_command] -> DETECTED (ok) raw/settled_only/r5_new_promise/20261027T025725-1644
+[settled_only] r6_await_untainted [os_command] -> DETECTED (ok) raw/settled_only/r6_await_untainted/20261027T025725-1728
+[settled_only] r6_await_untainted [os_command] -> DETECTED (ok) raw/settled_only/r6_await_untainted/20261027T025726-1811
+[settled_only] r6_await_untainted [os_command] -> DETECTED (ok) raw/settled_only/r6_await_untainted/20261027T025726-1894
+[settled_only] r7_promise_no_await [os_command] -> DETECTED (ok) raw/settled_only/r7_promise_no_await/20261027T025727-1978
+[settled_only] r7_promise_no_await [os_command] -> DETECTED (ok) raw/settled_only/r7_promise_no_await/20261027T025727-2061
+[settled_only] r7_promise_no_await [os_command] -> DETECTED (ok) raw/settled_only/r7_promise_no_await/20261027T025727-2144
+[settled_only] r8_pp_await [proto_pollution] -> NOT_DETECTED (ok) raw/settled_only/r8_pp_await/20261027T025728-2228
+[settled_only] r8_pp_await [proto_pollution] -> NOT_DETECTED (ok) raw/settled_only/r8_pp_await/20261027T025728-2320
+[settled_only] r8_pp_await [proto_pollution] -> NOT_DETECTED (ok) raw/settled_only/r8_pp_await/20261027T025729-2412
+[settled_only] r9_pp_noawait [proto_pollution] -> DETECTED (ok) raw/settled_only/r9_pp_noawait/20261027T025729-2505
+[settled_only] r9_pp_noawait [proto_pollution] -> DETECTED (ok) raw/settled_only/r9_pp_noawait/20261027T025729-2589
+[settled_only] r9_pp_noawait [proto_pollution] -> DETECTED (ok) raw/settled_only/r9_pp_noawait/20261027T025730-2673
+[settled_only] V1 [os_command] -> NOT_DETECTED (ok) raw/settled_only/V1/20261027T025730-2758
+[settled_only] V1 [os_command] -> NOT_DETECTED (ok) raw/settled_only/V1/20261027T025731-2840
+[settled_only] V1 [os_command] -> NOT_DETECTED (ok) raw/settled_only/V1/20261027T025731-2922
+[settled_only] V1b [os_command] -> NOT_DETECTED (ok) raw/settled_only/V1b/20261027T025731-3005
+[settled_only] V1b [os_command] -> NOT_DETECTED (ok) raw/settled_only/V1b/20261027T025732-3087
+[settled_only] V1b [os_command] -> NOT_DETECTED (ok) raw/settled_only/V1b/20261027T025732-3169
+[settled_only] V1c [os_command] -> DETECTED (ok) raw/settled_only/V1c/20261027T025733-3252
+[settled_only] V1c [os_command] -> DETECTED (ok) raw/settled_only/V1c/20261027T025733-3335
+[settled_only] V1c [os_command] -> DETECTED (ok) raw/settled_only/V1c/20261027T025734-3418
+[settled_only] N1_promise_resolve [os_command] -> DETECTED (ok) raw/settled_only/N1_promise_resolve/20261027T025734-3502
+[settled_only] N1_promise_resolve [os_command] -> DETECTED (ok) raw/settled_only/N1_promise_resolve/20261027T025734-3585
+[settled_only] N1_promise_resolve [os_command] -> DETECTED (ok) raw/settled_only/N1_promise_resolve/20261027T025735-3668
+[settled_only] N2_then_chain [os_command] -> NOT_DETECTED (ok) raw/settled_only/N2_then_chain/20261027T025735-3752
+[settled_only] N2_then_chain [os_command] -> NOT_DETECTED (ok) raw/settled_only/N2_then_chain/20261027T025736-3834
+[settled_only] N2_then_chain [os_command] -> NOT_DETECTED (ok) raw/settled_only/N2_then_chain/20261027T025736-3916
+[settled_only] N3_await_in_try [os_command] -> NOT_DETECTED (ok) raw/settled_only/N3_await_in_try/20261027T025736-3999
+[settled_only] N3_await_in_try [os_command] -> NOT_DETECTED (ok) raw/settled_only/N3_await_in_try/20261027T025737-4081
+[settled_only] N3_await_in_try [os_command] -> NOT_DETECTED (ok) raw/settled_only/N3_await_in_try/20261027T025737-4163
+[settled_only] N4_nested_async [os_command] -> NOT_DETECTED (ok) raw/settled_only/N4_nested_async/20261027T025738-4246
+[settled_only] N4_nested_async [os_command] -> NOT_DETECTED (ok) raw/settled_only/N4_nested_async/20261027T025738-4328
+[settled_only] N4_nested_async [os_command] -> NOT_DETECTED (ok) raw/settled_only/N4_nested_async/20261027T025738-4410
+[settled_only] N5_code_exec_await [code_exec] -> NOT_DETECTED (ok) raw/settled_only/N5_code_exec_await/20261027T025739-4493
+[settled_only] N5_code_exec_await [code_exec] -> NOT_DETECTED (ok) raw/settled_only/N5_code_exec_await/20261027T025739-4575
+[settled_only] N5_code_exec_await [code_exec] -> NOT_DETECTED (ok) raw/settled_only/N5_code_exec_await/20261027T025740-4657
+[settled_only] N5c_code_exec_noawait [code_exec] -> DETECTED (ok) raw/settled_only/N5c_code_exec_noawait/20261027T025740-4740
+[settled_only] N5c_code_exec_noawait [code_exec] -> DETECTED (ok) raw/settled_only/N5c_code_exec_noawait/20261027T025740-4823
+[settled_only] N5c_code_exec_noawait [code_exec] -> DETECTED (ok) raw/settled_only/N5c_code_exec_noawait/20261027T025741-4906
+[settled_only] S1_safe_two_awaits [os_command] -> NOT_DETECTED (ok) raw/settled_only/S1_safe_two_awaits/20261027T025741-4990
+[settled_only] S1_safe_two_awaits [os_command] -> NOT_DETECTED (ok) raw/settled_only/S1_safe_two_awaits/20261027T025741-5072
+[settled_only] S1_safe_two_awaits [os_command] -> NOT_DETECTED (ok) raw/settled_only/S1_safe_two_awaits/20261027T025742-5154
+[settled_only] S2_safe_overwrite [os_command] -> NOT_DETECTED (ok) raw/settled_only/S2_safe_overwrite/20261027T025742-5237
+[settled_only] S2_safe_overwrite [os_command] -> NOT_DETECTED (ok) raw/settled_only/S2_safe_overwrite/20261027T025743-5319
+[settled_only] S2_safe_overwrite [os_command] -> NOT_DETECTED (ok) raw/settled_only/S2_safe_overwrite/20261027T025743-5401
+[settled_only] SP1_spread_sink [os_command] -> NOT_DETECTED (ok) raw/settled_only/SP1_spread_sink/20261027T025743-5484
+[settled_only] SP1_spread_sink [os_command] -> NOT_DETECTED (ok) raw/settled_only/SP1_spread_sink/20261027T025744-5566
+[settled_only] SP1_spread_sink [os_command] -> NOT_DETECTED (ok) raw/settled_only/SP1_spread_sink/20261027T025744-5648
+[settled_only] N2s_then_chain_safe [os_command] -> NOT_DETECTED (ok) raw/settled_only/N2s_then_chain_safe/20261027T025745-5731
+[settled_only] N2s_then_chain_safe [os_command] -> NOT_DETECTED (ok) raw/settled_only/N2s_then_chain_safe/20261027T025745-5813
+[settled_only] N2s_then_chain_safe [os_command] -> NOT_DETECTED (ok) raw/settled_only/N2s_then_chain_safe/20261027T025745-5895
+run_all end=2026-10-27T02:57:46Z

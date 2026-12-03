@@ -1,0 +1,168 @@
+[92m|Checker| success: [['334', '355', '531']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 2	module.exports = function(app, cb) {
+  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 3	  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['334', '355', '531']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 2	module.exports = function(app, cb) {
+  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 3	  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['334', '355', '531']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 2	module.exports = function(app, cb) {
+  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 3	  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
+[92m|Checker| success: [['334', '355', '531']] color: green[0m
+[92mAttack Path: 
+==========================
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 2	module.exports = function(app, cb) {
+  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+}
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/secbench_pkgs/heroku-env@0.2.0/package/lib/get.js
+Line 3	  exec('heroku config --app ' + app, function(err, stdout) {
+    if(err) return cb(err);
+    var config = {}
+    var lines = stdout.split('\n')
+    lines.shift()
+    lines.forEach(function(line) {
+      if(!line.trim()) return;
+      var parts = line.split(': ')
+      if(!parts[1]) {
+        console.log('could not parse', line)
+      } else {
+        config[parts[0].trim()] = parts[1].trim()
+      }
+    })
+    cb(null, config)
+  })
+$FilePath$/sessions/rcw-01qv62hwc9fogyfdhjflrxat/work/base1/builtin_packages/child_process.js
+Line 6	  sink_hqbpillvul_exec(sink);
+ [0m
