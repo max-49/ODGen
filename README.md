@@ -1,10 +1,8 @@
-# When `await` breaks the graph: restoring data flow through async code in ODGen
+# Restoring data flow through async code in ODGen
 
-CSEC 759 (Advanced Software Security Analysis, RIT, Fall 2026) final project — Massimo (mrm8990).
+CSEC 759 - Advanced Software Security Analysis - Fall 2026 final project
 
-[ODGen](https://github.com/Song-Li/ODGen) (Li et al., USENIX Security 2022) finds Node.js package vulnerabilities by
-building an Object Dependence Graph and querying it for data flow from attacker input to sinks. It loses a tainted
-value whenever the value passes through `await`:
+[ODGen](https://github.com/Song-Li/ODGen) (Li et al., USENIX Security 2022) finds Node.js package vulnerabilities by building an Object Dependence Graph and querying it for data flow from attacker input to sinks. It loses a tainted value whenever the value passes through `await`:
 
 ```js
 var cp = require('child_process');
@@ -27,7 +25,7 @@ original path (**B3**). No sink list, checker or query changes (+110/−1 lines 
 | SecBench.js mean wall time (112 packages) | 1.41 s | 1.40 s |
 | Await chains detected (N = 1–75, 8 lengths) | 0/8 | 8/8 |
 
-Full write-up: [`report/final_report.pdf`](report/final_report.pdf) · slides: [`slides/final_presentation.pdf`](slides/final_presentation.pdf)
+Full write-up: [`report/final_report.pdf`](final_report.pdf) · slides: [`slides/final_presentation.pdf`](final_presentation.pdf)
 
 ## Repository layout
 
@@ -50,8 +48,7 @@ Full write-up: [`report/final_report.pdf`](report/final_report.pdf) · slides: [
 
 git, [uv](https://docs.astral.sh/uv/) (installs Python 3.11 itself), Node.js ≥ 18 with npm, GNU `time` (`/usr/bin/time`).
 All reported runs: Linux aarch64 VM (4 vCPU, 3 GB RAM) on Apple Silicon, Python 3.11.17, Node 22.23.4,
-networkx 3.6.1, esprima 4.0.1, Babel 7.29.7. ODGen needs roughly 100 MB RAM per pilot case; a few SecBench.js
-packages need up to 3 GB.
+networkx 3.6.1, esprima 4.0.1, Babel 7.29.7. ODGen needs roughly 100 MB RAM per pilot case; a few SecBench.js packages need up to 3 GB.
 
 ## Setup (~3 minutes)
 
@@ -59,9 +56,7 @@ packages need up to 3 GB.
 scripts/setup_a3.sh
 ```
 
-This clones the pristine baseline into `ODGen-baseline/` (Song-Li/ODGen @ c5157ee, never modified; the harness refuses to
-run it if tracked files change), installs the pinned dependencies into both checkouts, and runs the authors' 6 tests in
-each (expected: `Ran 6 tests ... OK`).
+This clones the pristine baseline into `ODGen-baseline/` (Song-Li/ODGen @ c5157ee, never modified; the harness refuses to run it if tracked files change), installs the pinned dependencies into both checkouts, and runs the authors' 6 tests in each (expected: `Ran 6 tests ... OK`).
 
 ## Quick check (~10 seconds)
 
@@ -87,8 +82,7 @@ PASS [full] N2s_then_chain_safe -> NOT_DETECTED
 
 ## Reproducing the results
 
-Configurations: `CONFIG=baseline` runs `ODGen-baseline/`; `full | settled_only | nonpromise_only | off` run `ODGen/`
-with `ODGEN_AWAIT_MODE` set (B1+B2 | B1 only | B2 only | change disabled).
+Configurations: `CONFIG=baseline` runs `ODGen-baseline/`; `full | settled_only | nonpromise_only | off` run `ODGen/` with `ODGEN_AWAIT_MODE` set (B1+B2 | B1 only | B2 only | change disabled).
 
 | Experiment | Command | Time (4 vCPU) | Output |
 |---|---|---|---|
@@ -102,14 +96,9 @@ with `ODGEN_AWAIT_MODE` set (B1+B2 | B1 only | B2 only | change disabled).
 | | `SEED=0 scripts/run_secbench_chunk.sh` (repeat until `pending=0`) | ~15 min | `raw/secbench/seed0/` |
 | | `python3 scripts/make_secbench_table.py` | seconds | `derived/secbench_summary.md`, `secbench_runs.csv` |
 
-SecBench.js runs use package mode (`--nodejs -a -q`), `--timeout 60` with a 75 s hard wall cap, and
-`PYTHONHASHSEED=0` for both versions (ODGen's package mode explores in hash order; see the report, Section 6.2).
-`run_secbench_chunk.sh` is resumable because the VM used imposed a per-command time limit. One package
-(@thi.ng/egf) was rerun alone after an out-of-memory kill in the parallel batch (`raw/secbench_isolated/`).
+SecBench.js runs use package mode (`--nodejs -a -q`), `--timeout 60` with a 75 s hard wall cap, and `PYTHONHASHSEED=0` for both versions (ODGen's package mode explores in hash order; see the report, Section 6.2). `run_secbench_chunk.sh` is resumable because the VM used imposed a per-command time limit. One package (@thi.ng/egf) was rerun alone after an out-of-memory kill in the parallel batch (`raw/secbench_isolated/`).
 
-To keep the repository small, ODGen log files over 1 MB in `raw/secbench*` were replaced by `<name>.TRIMMED.txt`
-(original size and sha256, every AWAIT-SYNC line, first and last 100 lines), listed in `raw/secbench/TRIMMED.tsv`
-(`scripts/trim_copy_raw.py`). `meta.txt`, stdout and stderr of every run are complete.
+To keep the repository small, ODGen log files over 1 MB in `raw/secbench*` were replaced by `<name>.TRIMMED.txt` (original size and sha256, every AWAIT-SYNC line, first and last 100 lines), listed in `raw/secbench/TRIMMED.tsv` (`scripts/trim_copy_raw.py`). `meta.txt`, stdout and stderr of every run are complete.
 
 ## Data provenance
 
